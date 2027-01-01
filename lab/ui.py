@@ -169,6 +169,7 @@ class LabApp(tk.Tk):
         self.ir_var = tk.StringVar(value=str(ir_builds.IR_DEFAULT))
         self.ir_build_var = tk.StringVar(value=ir_builds.DEFAULT_BUILD_KEY)
         self.ir_desc_var = tk.StringVar(value=ir_builds.describe(ir_builds.IR_DEFAULT, ir_builds.DEFAULT_BUILD_KEY))
+        self.zeal_var = tk.BooleanVar(value=False)
         self.spec_var = tk.StringVar(value="")
         self.rot_var = tk.StringVar(value="")
         self.preset_info_var = tk.StringVar(value="")
@@ -575,6 +576,8 @@ class LabApp(tk.Tk):
                   justify="left").pack(fill="x", padx=6, pady=(0, 4))
         save_row = ttk.Frame(ir_frame); save_row.pack(fill="x", padx=4, pady=(0, 4))
         ttk.Button(save_row, text="Save build...", command=self._save_build).pack(side="left")
+        ttk.Checkbutton(ir_frame, text="Guild Zeal (+5% Alacrity; off in MM Ops/PvP)",
+                        variable=self.zeal_var, command=self._load_ir_build).pack(anchor="w", padx=6, pady=(0, 4))
 
         grid = ttk.LabelFrame(left, text="Gear ratings (level 85)")
         grid.pack(fill="x")
@@ -1149,13 +1152,15 @@ class LabApp(tk.Tk):
         try:
             ir = ir_builds.validate_ir(self.ir_var.get())
             key = self.ir_build_var.get()
-            b = ir_builds.build(ir, key)
-            desc = ir_builds.describe(ir, key)
+            zeal = bool(self.zeal_var.get())
+            b = ir_builds.build(ir, key, zeal)
+            desc = ir_builds.describe(ir, key, zeal)
         except Exception as exc:
             messagebox.showerror("IR default build", str(exc))
             return
         self.ir = ir
         self.ir_key = key
+        self.ir_zeal = zeal
         self.ir_var.set(str(ir))
         self.ir_build_var.set(key)
         self._gp_applied_power = 0
@@ -1165,13 +1170,15 @@ class LabApp(tk.Tk):
         self._apply_build(b)
         self.preset_desc_var.set("")
         self.ir_desc_var.set(desc)
-        self.status_var.set(f"Loaded {ir} IR default build: {key}")
+        self.status_var.set(f"Loaded {ir} IR default build: {key}" + (" + Zeal" if zeal else ""))
 
     def _apply_tank_default(self):
+        self.zeal_var.set(False)
         self.ir_build_var.set("tank_1.5")
         self._load_ir_build()
 
     def _apply_heal_default(self):
+        self.zeal_var.set(False)
         self.ir_build_var.set("heal_1.3")
         self._load_ir_build()
 

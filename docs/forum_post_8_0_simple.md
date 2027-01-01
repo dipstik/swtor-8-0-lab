@@ -22,7 +22,7 @@
 | **Augment** | 14 sockets; **147 rating** each at the 8.0 tier (or 193 Endurance). |
 | **Armor weight multiplier** | Scales the heavy reference armor to the class weight: Assassin/Shadow light **0.52967**; Juggernaut/Powertech heavy **1.0**. |
 | **Accuracy cap** | **110% total** = **2,862** Accuracy Rating with companion/legacy base (101% at 0). Tank stance adds +10%, so 0 rating = **111%**. |
-| **Alacrity GCD quanta** | 1.4 s = **2,182**; 1.3 s = **5,770**; 1.2 s = **14,376** rating (without Zeal). |
+| **Alacrity GCD quanta** | 1.4 s = **2,182**; 1.3 s = **5,770**; 1.2 s = **14,376** without Zeal; with **+5% Zeal**: 595 / 3,409 / 8,815. |
 | **Mastery / Power / F-T Power** | Offensive stats. `Mastery_buffed` includes the class +5% Mastery buff. Force/Tech Power adds to Power for Force/Tech abilities and healing. |
 | **Bonus damage / healing** | Sheet values: bonus damage = `0.20 × Mastery_buffed + 0.23 × Power (+ F-T Power)`; bonus healing = `0.14 × Mastery_buffed + 0.17 × Power (+ 0.17 × F-T Power)`. |
 | **Endurance** | `HP = base HP + 14 × Endurance`. |
@@ -73,7 +73,7 @@
    Windows may show a SmartScreen prompt because the exe is unsigned: **More info → Run anyway**.
 2. **Build & Sheet**
    - Pick your discipline at the top.
-   - In **8.0 default build — item rating & GCD**, choose **Item rating** (**352–412**, step 2; live 8.0 range 352–380, 382–412 are PTS/future ratings) and a build: `tank_1.5`, `tank_1.5_balanced`, `tank_1.5_crit`, `tank_1.4`, `tank_1.4_zeal`, `dps_1.5`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.5`, `heal_1.4`, `heal_1.3`. Selecting either dropdown loads the generated build immediately.
+   - In **8.0 default build — item rating & GCD**, choose **Item rating** (**352–412**, step 2; live 8.0 range 352–380, 382–412 are PTS/future ratings) and a build: `tank_1.5`, `tank_1.5_balanced`, `tank_1.5_crit`, `tank_1.4`, `tank_1.4_zeal`, `dps_1.5`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.5`, `heal_1.4`, `heal_1.3`, `heal_1.2`. Selecting either dropdown loads the generated build immediately; tick **Guild Zeal (+5% Alacrity; off in MM Ops/PvP)** to lower Alacrity targets and move the saved rating into Crit.
    - Builds are regenerated from the 8.0 item budget at that IR (10 tertiary pieces + 14 augments × 147; armor, Mastery, Endurance, Power and GCD targets scale with IR).
    - Use **Save build...** next to the build selector to export the current build as JSON. Legacy preset builds have been removed.
    - Edit gear ratings on the left; the sheet and build analysis update automatically.
@@ -125,12 +125,12 @@
 - **Target debuffs:** default is the **7-debuff Operation Training Dummy bundle**: Sundered −20% armor; Beat Down +5% melee taken; Marked +5% ranged taken; Vulnerable +5% Force taken; Susceptible +5% Tech taken; Assailable +7% internal/elemental taken; Overwhelmed +10% AoE taken. In general 8.0 raid content only **Sundered** has practical 100% uptime from class rotations; use **Sundered only** for a real-raid estimate, or **None** for raw dummy/baseline checks. Disabling dummy Sundered does **not** turn off Sundered applied by your own rotation.
 - **Rotations are the stock SwtorSim rotation files** (plus mirrored Republic/custom files). The closed-form sustained manifold mutes long cooldown abilities (>30 s) by default with the **Mute long CDs (keep resource CDs)** toggle; engine Sim runs execute the rotation as written.
 - **Closed-form DPS** uses `DPS ≈ G/G_ref × (A × X + B)` where X = Mastery/Power-effective plus the fitted alacrity/crit terms; it **does not model crit-driven extra casts/resets** for specs with strong crit feedback (Deception, Hatred, Vigilance, Vengeance, Sharpshooter, Rage/Focus). Use simulation mode for those when crit-sensitive.
-- **Accuracy cap:** 110% needs **2,862** Accuracy Rating at level 85. **Alacrity GCD quanta:** 1.4 s at 2,182; 1.3 s at 5,770; 1.2 s at 14,376 (with guild Zeal +5%: 595 / 3,409 / 8,814).
+- **Accuracy cap:** 110% needs **2,862** Accuracy Rating at level 85. **Alacrity GCD quanta:** 1.4 s at 2,182; 1.3 s at 5,770; 1.2 s at 14,376 (with guild Zeal +5%: 595 / 3,409 / 8,815). Zeal is a checkbox in the IR build panel and lowers the Alacrity rating needed, moving the saved budget into Crit.
 - **DPS vs dummy parses:** the sim is an ideal-uptime, perfect-rotation sustained model at the listed stats; real parses include gear/consumable/uptime/crit variance and 10M-dummy kill-time timing. Example from the local leaderboard: top Powertech/Advanced Prototype dummy parse = 50,325 DPS at 199 s; sim at the same duration = 53,905 (+7.1%), and at fixed 120 s = 57,808. Use the sim for relative build/stat decisions, not as a guaranteed parse score.
 
 ### Healer model
 
-- Heals cannot miss and healer pieces cannot roll Accuracy: use **0 Accuracy Rating** (`Heal_NoAccuracy` preset; reference crit 38.11%, alacrity 15.94% → 1.3 s GCD).
+- Heals cannot miss and healer pieces cannot roll Accuracy: use **0 Accuracy Rating** (`heal_1.3` at IR 380: Crit 5,468 / Alac 5,770 / Acc 0 → crit 37.04%, alacrity 15.39%, GCD 1.3 s; with Zeal, 3,409 Alac / 7,829 Crit; `heal_1.2` + Zeal uses 8,815 Alac / 2,423 Crit for 1.2 s GCD).
 - HPS model ignores overheal, absorb shields and heal-triggered procs; ground/AoE heals tick on the dummy and count as healing done.
 - Rotation benchmark caveat: the engine does **not** apply healer tree passives (Bodyguard/Medicine/Corruption tree choices show no HPS sensitivity), so do not use the heal tree options to rank healers. Republic healers are numerically identical to their Imperial counterparts.
 

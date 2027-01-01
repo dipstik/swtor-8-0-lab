@@ -27,7 +27,7 @@ Tank/Heal/DPS build keys:
   dps_1.5             Accuracy 110% (2,862), no Alacrity, rest Critical
   dps_1.4 / dps_1.3   Accuracy 110% + Alacrity to 1.4 s / 1.3 s GCD, rest Critical
   dps_pvp_1.4         105% Accuracy + 1.4 s GCD, rest Critical
-  heal_1.5/1.4/1.3    0 Accuracy; Alacrity to GCD; rest Critical
+  heal_1.5/1.4/1.3/1.2  0 Accuracy; Alacrity to GCD; rest Critical (1.2 needs Zeal at IR<412)
 """
 from __future__ import annotations
 
@@ -55,6 +55,7 @@ BUILD_KEYS = (
     "heal_1.5",
     "heal_1.4",
     "heal_1.3",
+    "heal_1.2",
 )
 DEFAULT_BUILD_KEY = "dps_1.3"
 
@@ -198,11 +199,19 @@ def tank_defense_floor(ir):
     return N_CORE_TERT * full_piece_stats(ir, "tank")["Defense"]
 
 
-@lru_cache(maxsize=64)
-def _rating_for_gcd(gcd):
-    need = 1.5 / float(gcd) - 1.0
-    val = formulas.rating_for(need, *formulas._curve("alacrity"), level=85)
-    return int(math.ceil(val)) if val is not None else None
+@lru_cache(maxsize=128)
+def _rating_for_gcd(gcd, zeal=False):
+    """Minimum integer Alacrity Rating that reaches the target GCD after 0.1 s quantisation."""
+    target = float(gcd)
+    bonus = 0.05 if zeal else 0.0
+    lo, hi = 0, 60000
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if formulas.gcd_seconds(formulas.alacrity_pct(mid) + bonus) <= target + 1e-9:
+            hi = mid
+        else:
+            lo = mid + 1
+    return lo if lo < 60000 else None
 
 
 def _rating_for_accuracy(total_pct):
@@ -213,8 +222,8 @@ def _rating_for_accuracy(total_pct):
     return int(math.ceil(val)) if val is not None else None
 
 
-def alacrity_target(gcd):
-    return _rating_for_gcd(float(gcd))
+def alacrity_target(gcd, zeal=False):
+    return _rating_for_gcd(float(gcd), bool(zeal))
 
 
 def accuracy_target(total_pct=1.10):
@@ -260,11 +269,16 @@ def _gcd_from_key(key):
     return None
 
 
-def build(ir, key=DEFAULT_BUILD_KEY):
-    """Return a normalized-ready build dict for IR + build key."""
+def build(ir, key=DEFAULT_BUILD_KEY, zeal=False):
+    """Return a normalized-ready build dict for IR + build key.
+
+    zeal=True applies guild Zeal (+5% Alacrity), lowering the Alacrity rating needed
+    for the same GCD and moving the saved rating into Critical.
+    """
     ir = validate_ir(ir)
     if key not in BUILD_KEYS:
         raise ValueError(f"Unknown IR build key: {key!r} (choices: {', '.join(BUILD_KEYS)})")
+    use_zeal = bool(zeal or key == "tank_1.4_zeal")
 
     if key.startswith("tank"):
         b = _base_build(ir, "tank")
@@ -281,7 +295,7 @@ def build(ir, key=DEFAULT_BUILD_KEY):
             b["Defense Rating"] = floor
             b["Shield Rating"], b["Absorb Rating"] = _split_tank_tertiary(ir)
             b["Critical Rating"] = AUG_COUNT * AUG_UNITS
-        elif key == "tank_1.4_zeal":
+        elif key == "tank_1.4_zeal" or (key == "tank_1.4" and use_zeal):
             b["Alacrity Rating"] = 5 * AUG_UNITS
             b["Defense Rating"] = floor + (AUG_COUNT - 5) * AUG_UNITS
             b["Shield Rating"], b["Absorb Rating"] = _split_tank_tertiary(ir)
@@ -291,7 +305,7 @@ def build(ir, key=DEFAULT_BUILD_KEY):
             b["Mastery"] += dps_full["Mastery"] - tank_full["Mastery"]
             b["Endurance"] += dps_full["Endurance"] - tank_full["Endurance"]
             b["Power"] += dps_full["Power"]
-            need = _rating_for_gcd(1.4)
+            need = _rating_for_gcd(1.4, False)
             k_aug = max(0, int(math.ceil((need - dps_full["Tertiary"]) / AUG_UNITS)))
             k_aug = min(k_aug, AUG_COUNT)
             b["Alacrity Rating"] = dps_full["Tertiary"] + k_aug * AUG_UNITS
@@ -305,7 +319,7 @@ def build(ir, key=DEFAULT_BUILD_KEY):
     pool = tertiary_pool(ir, role)
     acc = 0 if role == "heal" else min(pool, accuracy_target(1.05 if "pvp" in key else 1.10))
     gcd = _gcd_from_key(key)
-    alac = 0 if (gcd is None or gcd >= 1.5) else min(max(0, pool - acc), alacrity_target(gcd))
+    alac = 0 if (gcd is None or gcd >= 1.5) else min(max(0, pool - acc), alacrity_target(gcd, use_zeal))
     crit = max(0, pool - acc - alac)
     b["Accuracy Rating"] = int(acc)
     b["Alacrity Rating"] = int(alac)
@@ -313,17 +327,21 @@ def build(ir, key=DEFAULT_BUILD_KEY):
     return b
 
 
-def build_info(ir, key=DEFAULT_BUILD_KEY):
+def build_info(ir, key=DEFAULT_BUILD_KEY, zeal=False):
     """Metadata + readable note for a generated build."""
     ir = validate_ir(ir)
-    b = build(ir, key)
+    use_zeal = bool(zeal or key == "tank_1.4_zeal")
+    b = build(ir, key, use_zeal)
     note = ""
     if key == "tank_1.4":
-        need = _rating_for_gcd(1.4)
-        dps_t = full_piece_stats(ir, "dps")["Tertiary"]
-        k = max(0, int(math.ceil((need - dps_t) / AUG_UNITS)))
-        note = (f"1.4 s GCD via one DPS piece swap + {k} alacrity augments "
-                f"(Defense below the {tank_defense_floor(ir):,} floor; no Zeal needed)")
+        if use_zeal:
+            note = "1.4 s GCD via 5 alacrity augments (735 rating) + guild Zeal +5%; 1.5 s without Zeal; Zeal is off in MM ops/PvP"
+        else:
+            need = _rating_for_gcd(1.4, False)
+            dps_t = full_piece_stats(ir, "dps")["Tertiary"]
+            k = max(0, int(math.ceil((need - dps_t) / AUG_UNITS)))
+            note = (f"1.4 s GCD via one DPS piece swap + {k} alacrity augments "
+                    f"(Defense below the {tank_defense_floor(ir):,} floor; no Zeal needed)")
     elif key == "tank_1.4_zeal":
         note = "1.4 s GCD only with guild Zeal +5% alacrity (5 augments = 735 rating); shows 1.5 s without Zeal; Zeal is off in MM ops/PvP"
     elif key == "tank_1.5":
@@ -343,13 +361,22 @@ def build_info(ir, key=DEFAULT_BUILD_KEY):
             targets.append(f"Alacrity {b['Alacrity Rating']:,}")
         targets.append(f"Crit {b['Critical Rating']:,}")
         note = f"{kind} build; " + " / ".join(targets)
+        gcd = _gcd_from_key(key)
+        if gcd is not None and gcd < 1.5:
+            need = alacrity_target(gcd, use_zeal)
+            if need is not None and b["Alacrity Rating"] < need:
+                note += (f"; {gcd:g} s GCD target needs {need:,} Alacrity at this IR — "
+                         f"pool only allows {b['Alacrity Rating']:,}, so this does not reach {gcd:g} s")
+    if use_zeal and key not in ("tank_1.4_zeal",):
+        note += " · Guild Zeal (+5% Alacrity) applied"
     return {"ir": ir, "key": key, "build": b, "note": note}
 
 
-def describe(ir, key=DEFAULT_BUILD_KEY):
+def describe(ir, key=DEFAULT_BUILD_KEY, zeal=False):
     ir = validate_ir(ir)
-    b = build(ir, key)
-    info = build_info(ir, key)
+    use_zeal = bool(zeal or key == "tank_1.4_zeal")
+    b = build(ir, key, use_zeal)
+    info = build_info(ir, key, use_zeal)
     scope = "" if ir <= LIVE_MAX_IR else " (PTS/future rating; live 8.0 cap is 380)"
     parts = [f"IR {ir}{scope} · {key} — {info['note']}"]
     if key.startswith("tank"):

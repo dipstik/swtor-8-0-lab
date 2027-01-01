@@ -12,11 +12,11 @@ Please find my errors — corrections and gearing assumptions of interest are we
 
 - **DPS**
   - **110% accuracy needs 2,862 Accuracy Rating** (with the +1% companion/legacy hidden bonus already in the sheet). 0 rating = 101%.
-  - Alacrity is quantised on the GCD: **1.4 s @ 2,182 · 1.3 s @ 5,770 · 1.2 s @ 14,376** rating without guild Zeal; with **+5% Zeal** those drop to **595 / 3,409 / 8,814**.
+  - Alacrity is quantised on the GCD: **1.4 s @ 2,182 · 1.3 s @ 5,770 · 1.2 s @ 14,376** rating without guild Zeal; with **+5% Zeal** those drop to **595 / 3,409 / 8,815**.
   - Mastery and Power are close on bonus damage (`0.20 × buffed Mastery` vs `0.23 × Power`); which one wins depends on your spec's crit/proc response. Use the manifold or gear picker per spec rather than a single universal split.
 - **Healers**
   - **Accuracy Rating should be 0.** Heals cannot miss, and healer gear cannot roll Accuracy. 0 rating gives 101% total (base 100% + companion 1%); the 110% target does not apply to heals.
-  - Example legacy `Heal_NoAccuracy` preset over its 11,903 tertiary blueprint budget: **Critical 5,824 / Alacrity 6,079 / Power 0 / Accuracy 0** → crit 38.11%, alacrity 15.94% (GCD 1.3 s), predicted **10,725.2 HPS vs 10,129.2** for a 2,910-Accuracy DPS build (**+5.9%**). The clean IR-380 item-page pool is **11,238** (`heal_1.3`: Crit 5,468 / Alac 5,770 / Acc 0).
+  - Example IR-380 clean build: **`heal_1.3` = Critical 5,468 / Alacrity 5,770 / Power 0 / Accuracy 0** → crit **37.04%**, alacrity **15.39%** (GCD 1.3 s). Tick **Guild Zeal (+5% Alacrity)**: the same 1.3 s GCD needs only **3,409** Alacrity, freeing **2,361** rating for Crit (**Crit 7,829**, crit **40.97%**). `heal_1.2` + Zeal uses **8,815** Alacrity / **2,423** Crit to reach **1.2 s GCD** at IR 380; without Zeal, 1.2 s needs 14,376 rating and is only reachable at IR 412 (pool 14,608 → Crit 232).
 - **Tanks**
   - You get **111% accuracy with 0 Accuracy Rating** in a tank stance: 100% base + 10% stance (Dark Charge / Soresu Form / Ion Gas Cylinder) + 1% companion/legacy → 110% PvE cap met.
   - The legacy `TANK_BUILD` template uses tank piece **Defense 987 + Shield/Absorb 810** (10-piece floor **9,870**; balanced 9,870 / 5,079 / 5,079). The IR-generated IR-380 default uses the 8.0 item-page anchors: **Defense ≈ 1,064 + tertiary ≈ 876** (floor **10,640**; `tank_1.5` = Def 12,698 / Shield 4,380 / Absorb 4,380; `tank_1.5_balanced` = 10,640 / 5,409 / 5,409).
@@ -185,7 +185,7 @@ cast_clock(alac) = round_to_0.01s(1.5 / (1 + alac))   # cast/channel quanta in t
 | ---: | ---: | ---: | ---: |
 | 1.4 s | 7.1429% | 2,182 | 595 |
 | 1.3 s | 15.3846% | 5,770 | 3,409 |
-| 1.2 s | 25.0000% | 14,376 | 8,814 |
+| 1.2 s | 25.0000% | 14,376 | 8,815 |
 | 1.1 s | 36.3636% | above 30% cap — unreachable | — |
 | 1.0 s | 50.0000% | above 30% cap — unreachable | — |
 
@@ -219,7 +219,7 @@ Current calibration file: **57 cases, 6 DPS specs + Corruption heal, 300 s** —
 - **Accuracy:** 2,862 rating for 110.00% total (101% at 0 + 9% from rating). Anything past 110% does nothing in the model. Accuracy is worth checking first on any DPS build because missing also breaks procs.
 - **Crit vs Power/Mastery:** crit chance comes from both crit rating and buffed Mastery, and crit rating also raises crit multiplier; the value of crit therefore depends on your rotation's hit/cast frequency and proc behaviour. The manifold's X/Y grid lets you trade any two stats with the third held constant (or pinned/remainder-constrained).
 - **Alacrity:** land on a quantum you can actually reach; the sheet's GCD table is the quick check. Do not treat fractional progress between GCD quanta as a gain for instant-heavy specs.
-- **Gear pool:** the workbench models 8.0 fixed-stat gear from item-page anchors over IR 352–412 (live 8.0 cap 380; 382–412 PTS/future). Clean IR-380 template = 10 tertiary pieces × 918 + 14 augments × 147 = **11,238** units (IR 352: 10 × 694 + 2,058 = 8,998; IR 412: 10 × 1,255 + 2,058 = 14,608). the Build tab's IR dropdown regenerates the default role/GCD builds (`tank_1.5`, `tank_1.5_balanced`, `tank_1.5_crit`, `tank_1.4`, `tank_1.4_zeal`, `dps_1.5/1.4/1.3`, `dps_pvp_1.4`, `heal_1.5/1.4/1.3`) from that budget (legacy preset builds removed). The legacy upstream SwtorSim blueprint (`L85_13gcd_yellow`, DEFAULT_BUILD) carries 11,903 tertiary (Crit 2,945 + Alac 6,048 + Acc 2,910) and is retained for calibration tests; the gear picker rescales its piece/augment chunks to whichever pool the active build carries using the same item-page 918 / 11,238 IR-380 baseline, and writes the chosen Critical / Alacrity / Accuracy (DPS) back to the Build tab.
+- **Gear pool:** the workbench models 8.0 fixed-stat gear from item-page anchors over IR 352–412 (live 8.0 cap 380; 382–412 PTS/future). Clean IR-380 template = 10 tertiary pieces × 918 + 14 augments × 147 = **11,238** units (IR 352: 10 × 694 + 2,058 = 8,998; IR 412: 10 × 1,255 + 2,058 = 14,608). the Build tab's IR dropdown regenerates the default role/GCD builds (`tank_1.5`, `tank_1.5_balanced`, `tank_1.5_crit`, `tank_1.4`, `tank_1.4_zeal`, `dps_1.5/1.4/1.3`, `dps_pvp_1.4`, `heal_1.5/1.4/1.3/1.2`) from that budget, with a **Guild Zeal (+5% Alacrity)** checkbox that lowers Alacrity targets and moves the saved rating into Crit (legacy preset builds removed). The legacy upstream SwtorSim blueprint (`L85_13gcd_yellow`, DEFAULT_BUILD) carries 11,903 tertiary (Crit 2,945 + Alac 6,048 + Acc 2,910) and is retained for calibration tests; the gear picker rescales its piece/augment chunks to whichever pool the active build carries using the same item-page 918 / 11,238 IR-380 baseline, and writes the chosen Critical / Alacrity / Accuracy (DPS) back to the Build tab.
 
 ---
 
@@ -279,7 +279,7 @@ Mean |error| **0.28%**, max **0.99%** on that panel.
 ### Healer stat findings
 
 - **Accuracy 0** is the first rule. A 2,910-Accuracy DPS build spends real tertiary budget on a stat that does nothing for heals.
-- Over a fixed 11,903 tertiary pool (Critical + Alacrity + Accuracy), the Heal gear-picker optimum is **Critical 5,824 / Alacrity 6,079 / Power 0 / Accuracy 0**, giving crit 38.11%, alacrity 15.94% (GCD 1.3 s) and **+5.9% predicted HPS** vs the same build with 2,910 Accuracy (10,725.2 vs 10,129.2). That is why there is a **`Heal_NoAccuracy`** preset: it simply moves the wasted Accuracy into Crit; Power on augments is an option the picker explores, not a requirement.
+- Over the IR-380 clean 11,238 tertiary pool, the heal defaults put all non-Alacrity budget into Crit: **`heal_1.3` = Critical 5,468 / Alacrity 5,770 / Accuracy 0** (crit **37.04%**, alacrity **15.39%**, GCD 1.3 s). With **Guild Zeal (+5% Alacrity)**, the same 1.3 s GCD needs only **3,409** Alacrity and moves **2,361** rating into Crit (Crit **7,829**, crit **40.97%**); `heal_1.2` + Zeal reaches **1.2 s GCD** with **8,815** Alacrity / **2,423** Crit. Any Accuracy Rating on a healer is dead budget; Power on augments is an option the picker explores, not a requirement.
 - Crit is strong for healers because it raises both chance and multiplier of every heal; alacrity is mostly a GCD/cast-clock question. Use the heal gear picker to check your own pool/slot mix rather than copying 5,824/6,079 blindly.
 
 ---
