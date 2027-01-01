@@ -1,6 +1,6 @@
 {
-  "_edition": "8.0.1",
-  "_note": "8.0 gearing (item rating 380): fixed-stat pieces, no mods/enhancements. Tank: 10 pieces x (Defense 987 + Shield/Absorb 810) + 14 augments x 147. Edit values for another item rating / patch; keep option order. '@DPS' resolves to the selected DPS tertiary stat.",
+  "_edition": "8.0.2",
+  "_note": "8.0 gearing (item rating 380): fixed-stat pieces, no mods/enhancements. Tank: 10 pieces x (Defense 1,064 + Shield/Absorb 876) + 14 augments x 147. DPS/heal: 10 tertiary pieces x 918 + 14 augments x 147 = 11,238. Edit values for another item rating / patch; keep option order. '@DPS' resolves to the selected DPS tertiary stat.",
   "groups": [
     {
       "key": "piece",
@@ -8,12 +8,12 @@
       "count": 10,
       "options": {
         "Shielder (Def+Shield)": {
-          "Defense Rating": 987,
-          "Shield Rating": 810
+          "Defense Rating": 1064,
+          "Shield Rating": 876
         },
         "Abs (Def+Absorb)": {
-          "Defense Rating": 987,
-          "Absorb Rating": 810
+          "Defense Rating": 1064,
+          "Absorb Rating": 876
         }
       }
     },

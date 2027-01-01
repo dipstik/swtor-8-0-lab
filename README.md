@@ -307,21 +307,21 @@ Accuracy 111.00%    +0.00%    +0.00%   111.00%
 
 | Group | Count | Values at IR 380 | Options |
 |---|---|---|---|
-| Tank pieces | 10 | Defense 987 + tertiary 810 | Shielder (Def+Shield) / Abs (Def+Absorb) |
+| Tank pieces | 10 | Defense 1,064 + tertiary 876 | Shielder (Def+Shield) / Abs (Def+Absorb) |
 | Augments | 14 | 147 points (Endurance 193) | Defense / Shield / Absorb / DPS tertiary (via `Aug DPS` count) / **Endurance** (old "B mod" style trade) |
 
-- Full-tank pool = 10×987 Defense + 10×810 tertiary + 14×147 augments = 20,028. Values derived from the 412 tank template (2394 M / 3586 E / 1476 Def / 1199 tert) scaled by the 412->380 budget ratio (m 2501->1690, p 1806->1208, t 1255->848). `gear_pool.json` is editable; the old 6.0 pool is kept as `gear_pool_6.0.json`.
+- Full-tank pool = 10×1,064 Defense + 10×876 tertiary + 14×147 augments = **21,458**. Values come from the 8.0 item-page anchors (IR 352 tank piece Def 793 / tert 661; IR 412 Def 1,476 / tert 1,199; 380 interpolated 1,064 / 876); DPS/heal tertiary chunks use 918 per piece (10×918 + 14×147 = **11,238** at IR 380). `gear_pool.json` is editable; the old 6.0 pool is kept as `gear_pool_6.0.json`.
 - **Endurance via augments + score mode:** each augment slot can instead be an Endurance augment (+193 End, 14 × 193 = up to 2,702 Endurance), trading Shield/Absorb (or Defense) for more health. `Score: DTPS (min)` picks the lowest damage taken (Endurance is irrelevant there because DTPS ignores health); `Score: TTL (max)` maximises time-to-live = health / DTPS, which is where the Endurance trade pays off. With the lab tank build + Darkness preset at 20k boss DPS: DTPS-optimal is 3,898 DTPS with Endurance +0; TTL-optimal takes all 14 Endurance augments (Defense 9,870 / Shield 4,050 / Absorb 4,050 / End +2,702) for 4,042 DTPS but **160.6 s TTL vs 156.9 s**. 7,480 attainable points (was 1,320 without Endurance). Picking applies the Endurance delta to the Build tab (tracked via `_gear_applied_endurance`, reset on preset load / Tank default); breakdown shows `Endurance +X`.
 - Tank tab right panel: `Aug DPS` spinner + `DPS tert` combo, **Compute attainable points** enumerates every deduplicated (Defense, Shield, Absorb) point and scores each with the closed-form DTPS model; click the scatter to pick the nearest attainable point (Build tab Defense/Shield/Absorb updated, DPS stats from non-tank augments applied), breakdown lists the slot choices; **Run DPS sim with picked build** runs the engine single fight.
 
 ### Ratings annotated with percentages
 
-`gear_pool.rating_text(stat, rating, digits=2, short=False)` prints `Defense 9,870 (16.35%)` (rating + the % that rating alone gives at L85; accuracy follows the sheet convention `100% base + rating bonus + 1% hidden`, e.g. Accuracy 3,800 -> 112.32%). Used in the picked-point slot breakdown (`Ratings: Defense ... Shield ... Absorb ...`), the DPS/heal tertiary breakdown, the GP picker note/status lines (1 decimal, short names), and the Build sheet Tank block now lists Defense/Shield/Absorb Rating with their from-rating %.
+`gear_pool.rating_text(stat, rating, digits=2, short=False)` prints `Defense 10,640 (17.4%)` (rating + the % that rating alone gives at L85; accuracy follows the sheet convention `100% base + rating bonus + 1% hidden`, e.g. Accuracy 3,800 -> 112.32%). Used in the picked-point slot breakdown (`Ratings: Defense ... Shield ... Absorb ...`), the DPS/heal tertiary breakdown, the GP picker note/status lines (1 decimal, short names), and the Build sheet Tank block now lists Defense/Shield/Absorb Rating with their from-rating %.
 
 ### Defense floor (8.0 tank pieces) and the melee sweep
 
-- `tank.defense_floor()` = piece count x piece Defense from `gear_pool.json` = 10 x 987 = **9,870** at IR 380. Tank pieces always carry Defense (Power is replaced; 380 customization only swaps Shield <-> Absorb), so Defense cannot be traded to zero.
-- `optimize_split`, `melee_sweep` and `tank_manifold` all keep Defense rating >= floor (`defense_floor_rating=0` disables it for comparison). Manifold x-axis starts at the floor; sweep header shows `Defense floor 9,870`; the DTPS output lists the floor.
+- `tank.defense_floor()` = piece count x piece Defense from `gear_pool.json` = 10 x 1,064 = **10,640** at IR 380. Tank pieces always carry Defense (Power is replaced; 380 customization only swaps Shield <-> Absorb), so Defense cannot be traded to zero.
+- `optimize_split`, `melee_sweep` and `tank_manifold` all keep Defense rating >= floor (`defense_floor_rating=0` disables it for comparison). Manifold x-axis starts at the floor; sweep header shows `Defense floor 10,640`; the DTPS output lists the floor.
 - Melee sweep (m = 1.0 -> 0.1, best D/S/A from pool): with the lab tank build + Darkness preset every m row lands at ~Def 9,871 / Shield 5,007 / Absorb 5,150 — the fixed pieces already take Defense past its half-value rating, so the flexible pool goes to Shield/Absorb regardless of m; only the color/squish changes with m. (Before the floor it returned Defense ~0, which is not attainable in 8.0 gear.)
 
 ### Ternary (triangle) plots

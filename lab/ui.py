@@ -789,7 +789,7 @@ class LabApp(tk.Tk):
             row=r + 1, column=0, columnspan=2, sticky="we", padx=4, pady=(4, 1))
         ttk.Button(prof, text="Melee sweep m = 1.0 -> 0.1 (best d/s/a from pool)", command=self._run_melee_sweep).grid(
             row=r + 2, column=0, columnspan=2, sticky="we", padx=4, pady=(1, 4))
-        ttk.Label(prof, text="8.0 gear (IR 380): 10 fixed-stat tank pieces x (Defense 987 + Shield/Absorb 810) + 14 augments x 147 (Aug DPS = its augment count). Tank ratings come from the Build tab; armor DR uses Armor Rating x (1 + armor multiplier).",
+        ttk.Label(prof, text="8.0 gear (IR 380): 10 fixed-stat tank pieces x (Defense 1,064 + Shield/Absorb 876) + 14 augments x 147 (Aug DPS = its augment count). Tank ratings come from the Build tab; armor DR uses Armor Rating x (1 + armor multiplier).",
                   foreground="#666", wraplength=320).grid(row=r + 3, column=0, columnspan=2, sticky="w", padx=4, pady=(0, 3))
 
         txt_frame = ttk.Frame(left)
@@ -1001,7 +1001,7 @@ class LabApp(tk.Tk):
         r2 = ttk.Frame(top); r2.pack(fill="x", padx=4, pady=(0, 2))
         ttk.Label(r2, textvariable=self.gp_note_var, foreground="#444", wraplength=1150, justify="left").pack(side="left")
         ttk.Label(top, textvariable=self.gp_uses_var, foreground="#1f5fa8").pack(fill="x", padx=4, pady=(0, 1))
-        ttk.Label(top, text=("Which stats trade (8.0 fixed-stat gear, IR 380): 10 tertiary pieces x 848 (DPS: Critical / Alacrity / Accuracy per piece when customized at 380; "
+        ttk.Label(top, text=("Which stats trade (8.0 fixed-stat gear, IR 380): 10 tertiary pieces x 918 (DPS: Critical / Alacrity / Accuracy per piece when customized at 380; "
                              "Heal: Critical / Alacrity only - healer gear cannot roll Accuracy) + 14 augments x 147 (Critical / Alacrity / Accuracy for DPS, Critical / Alacrity / Power for heals). "
                              "Power/Defense on the pieces are fixed; chunk sizes scale to your build's tertiary pool."),
                   foreground="#666", wraplength=1180, justify="left").pack(fill="x", padx=4, pady=(0, 4))

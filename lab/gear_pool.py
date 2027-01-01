@@ -3,17 +3,16 @@
 TANK (8.0 fixed-stat template, item rating 380 = ilvl 178):
   - Gear is fixed-stat in 8.0: no armoring/mod/enhancement slots. 10 pieces carry a tertiary
     (2 weapons + 5 armor + earpiece + 2 implants); waist/wrists have none.
-  - Tank pieces carry Defense + Shield-or-Absorb; at 380 each full-budget tank piece gives
-    ~987 Defense (replaces Power) + ~810 tertiary; at 380 the tertiary can be swapped
-    Shield <-> Absorb per piece.  Values derived from the 412 tank template
-    (2394 M / 3586 E / 1476 Def / 1199 tert) scaled by the 412->380 budget ratio
-    (m 2501->1690, e 3151->2118, p 1806->1208, t 1255->848).
+  - Tank pieces carry Defense + Shield-or-Absorb; at IR 380 each full-budget tank piece gives
+    **1,064 Defense** (replaces Power) + **876 tertiary**; the tertiary can be swapped
+    Shield <-> Absorb per piece.  Values come from the 8.0 item-page anchors
+    (352 Def 793 / tert 661; 412 Def 1,476 / tert 1,199; interpolated 380).
   - 14 augments (7.7/8.0 tier): 147 points into Defense / Shield / Absorb, a DPS tertiary
     (via the "Aug DPS" count) or 193 Endurance (the old "B mod" style endurance trade).
 
 DPS / HEAL tertiary pools (8.0):
   - pool = build Critical + Alacrity + Accuracy rating total.
-  - 10 tertiary pieces at 848 each + 14 augments at 147 each at IR 380 (10,538 units).
+  - 10 tertiary pieces at 918 each + 14 augments at 147 each at IR 380 (11,238 units).
     Options per piece: DPS = Critical / Alacrity / Accuracy; Heal = Critical / Alacrity
     (healer gear cannot roll Accuracy).
     Augments: DPS = Critical / Alacrity / Accuracy; Heal = Critical / Alacrity / Power.
@@ -27,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 POOL_PATH = ROOT / "gear_pool.json"
-EDITION = "8.0.1"
+EDITION = "8.0.2"
 
 DPS_STATS = ["Critical Rating", "Alacrity Rating", "Power"]
 DUTY_KEYS = ["augment_dps"]
@@ -35,12 +34,13 @@ DUTY_KEYS = ["augment_dps"]
 DEFAULT_POOL = {
     "_edition": EDITION,
     "_note": ("8.0 gearing (item rating 380): fixed-stat pieces, no mods/enhancements. Tank: 10 pieces "
-              "x (Defense 987 + Shield/Absorb 810) + 14 augments x 147. Edit values for another item "
-              "rating / patch; keep option order. '@DPS' resolves to the selected DPS tertiary stat."),
+              "x (Defense 1,064 + Shield/Absorb 876) + 14 augments x 147. DPS/heal: 10 tertiary pieces x 918 "
+              "+ 14 augments x 147 = 11,238. Edit values for another item rating / patch; keep option order. "
+              "'@DPS' resolves to the selected DPS tertiary stat."),
     "groups": [
         {"key": "piece", "label": "Tank pieces (10 tert)", "count": 10, "options": {
-            "Shielder (Def+Shield)": {"Defense Rating": 987, "Shield Rating": 810},
-            "Abs (Def+Absorb)": {"Defense Rating": 987, "Absorb Rating": 810}}},
+            "Shielder (Def+Shield)": {"Defense Rating": 1064, "Shield Rating": 876},
+            "Abs (Def+Absorb)": {"Defense Rating": 1064, "Absorb Rating": 876}}},
         {"key": "augment", "label": "Augments", "count": 14, "options": {
             "Defense": {"Defense Rating": 147},
             "Shield": {"Shield Rating": 147},
@@ -252,7 +252,7 @@ def rating_pct(stat, rating):
 
 
 def rating_text(stat, rating, digits=2, short=False):
-    """'Defense 9,870 (16.35%)' style text; plain number for stats without a rating curve."""
+    """'Defense 10,640 (16.35%)' style text; plain number for stats without a rating curve."""
     r = float(rating or 0.0)
     name = SHORT_NAMES.get(stat, stat.replace(" Rating", "")) if short else stat.replace(" Rating", "")
     pct = rating_pct(stat, r)
@@ -293,7 +293,7 @@ TERTIARY_ROLES = {
     "dps": {
         "stats": ["Critical Rating", "Alacrity Rating", "Accuracy Rating"],
         "groups": [
-            {"key": "piece", "label": "Gear pieces (10 tert)", "count": 10, "units": 848,
+            {"key": "piece", "label": "Gear pieces (10 tert)", "count": 10, "units": 918,
              "options": ["Critical Rating", "Alacrity Rating", "Accuracy Rating"]},
             {"key": "augment", "label": "Augments", "count": 14, "units": 147,
              "options": ["Critical Rating", "Alacrity Rating", "Accuracy Rating"]},
@@ -302,7 +302,7 @@ TERTIARY_ROLES = {
     "heal": {
         "stats": ["Critical Rating", "Alacrity Rating", "Power"],
         "groups": [
-            {"key": "piece", "label": "Gear pieces (10 tert)", "count": 10, "units": 848,
+            {"key": "piece", "label": "Gear pieces (10 tert)", "count": 10, "units": 918,
              "options": ["Critical Rating", "Alacrity Rating"]},
             {"key": "augment", "label": "Augments", "count": 14, "units": 147,
              "options": ["Critical Rating", "Alacrity Rating", "Power"]},
