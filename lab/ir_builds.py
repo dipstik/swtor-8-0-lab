@@ -20,9 +20,10 @@ reference is linear (352 -> 11,798; 380 -> 12,728; 412 -> 13,791).
 
 Tank/Heal/DPS build keys:
   tank_1.5            max Defense (10 pieces + 14 Defense augments), base 1.5 s GCD
-  tank_1.4            legal 1.4 s route: one DPS piece swap + alacrity augments (below floor)
-  tank_1.4_zeal       5 alac augments (735) + guild Zeal +5% = 1.4 s GCD (1.5 s without Zeal)
   tank_1.5_balanced   Defense floor; all 14 augments split Shield/Absorb
+  tank_1.5_crit       Defense floor; 14 Crit augments (2,058 Crit), base 1.5 s GCD
+  tank_1.4            legal 1.4 s route: one DPS piece swap + 9 alacrity augments (below floor)
+  tank_1.4_zeal       5 alac augments (735) + guild Zeal +5% = 1.4 s GCD (1.5 s without Zeal)
   dps_1.5             Accuracy 110% (2,862), no Alacrity, rest Critical
   dps_1.4 / dps_1.3   Accuracy 110% + Alacrity to 1.4 s / 1.3 s GCD, rest Critical
   dps_pvp_1.4         105% Accuracy + 1.4 s GCD, rest Critical
@@ -43,9 +44,10 @@ IR_DEFAULT = 380
 
 BUILD_KEYS = (
     "tank_1.5",
+    "tank_1.5_balanced",
+    "tank_1.5_crit",
     "tank_1.4",
     "tank_1.4_zeal",
-    "tank_1.5_balanced",
     "dps_1.5",
     "dps_1.4",
     "dps_1.3",
@@ -275,6 +277,10 @@ def build(ir, key=DEFAULT_BUILD_KEY):
             sh, ab = _split_tank_tertiary(ir)
             b["Shield Rating"] = sh + 7 * AUG_UNITS
             b["Absorb Rating"] = ab + 7 * AUG_UNITS
+        elif key == "tank_1.5_crit":
+            b["Defense Rating"] = floor
+            b["Shield Rating"], b["Absorb Rating"] = _split_tank_tertiary(ir)
+            b["Critical Rating"] = AUG_COUNT * AUG_UNITS
         elif key == "tank_1.4_zeal":
             b["Alacrity Rating"] = 5 * AUG_UNITS
             b["Defense Rating"] = floor + (AUG_COUNT - 5) * AUG_UNITS
@@ -324,6 +330,8 @@ def build_info(ir, key=DEFAULT_BUILD_KEY):
         note = "Base 1.5 s GCD; all 14 augments Defense, 10 tank pieces Defense + Shield/Absorb"
     elif key == "tank_1.5_balanced":
         note = "Base 1.5 s GCD; Defense floor, 14 augments split Shield/Absorb"
+    elif key == "tank_1.5_crit":
+        note = "Base 1.5 s GCD; Defense floor, Shield/Absorb pieces, 14 Crit augments (+2,058 Crit; DTPS cost vs balanced)"
     else:
         kind = "Heal" if key.startswith("heal") else ("DPS" if key.startswith("dps") else "Tank")
         if key == "dps_pvp_1.4":
@@ -346,6 +354,7 @@ def describe(ir, key=DEFAULT_BUILD_KEY):
     parts = [f"IR {ir}{scope} · {key} — {info['note']}"]
     if key.startswith("tank"):
         parts.append(f"Shield {b['Shield Rating']:,} / Absorb {b['Absorb Rating']:,} / Defense {b['Defense Rating']:,}; "
+                     f"Crit {b['Critical Rating']:,} / Alac {b['Alacrity Rating']:,}; "
                      f"Armor {b['Armor Rating']:,}; Accuracy 0 (111% in tank stance)")
         parts.append(f"Mastery {b['Mastery']:,} / End {b['Endurance']:,} / Power {b['Power']:,} / F-T {b['Force-Tech Power']:,}")
     else:

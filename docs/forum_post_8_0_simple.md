@@ -73,9 +73,9 @@
    Windows may show a SmartScreen prompt because the exe is unsigned: **More info → Run anyway**.
 2. **Build & Sheet**
    - Pick your discipline at the top.
-   - In **8.0 default build — item rating & GCD**, choose **Item rating** (**352–412**, step 2; live 8.0 range 352–380, 382–412 are PTS/future ratings) and a build: `tank_1.5`, `tank_1.4`, `tank_1.4_zeal`, `tank_1.5_balanced`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.4`, `heal_1.3`, etc. Selecting either dropdown loads the generated build immediately.
+   - In **8.0 default build — item rating & GCD**, choose **Item rating** (**352–412**, step 2; live 8.0 range 352–380, 382–412 are PTS/future ratings) and a build: `tank_1.5`, `tank_1.5_balanced`, `tank_1.5_crit`, `tank_1.4`, `tank_1.4_zeal`, `dps_1.5`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.5`, `heal_1.4`, `heal_1.3`. Selecting either dropdown loads the generated build immediately.
    - Builds are regenerated from the 8.0 item budget at that IR (10 tertiary pieces + 14 augments × 147; armor, Mastery, Endurance, Power and GCD targets scale with IR).
-   - Saved/legacy presets remain in **Saved / legacy presets** below the IR controls.
+   - Use **Save build...** next to the build selector to export the current build as JSON. Legacy preset builds have been removed.
    - Edit gear ratings on the left; the sheet and build analysis update automatically.
    - Use the discipline tree dropdowns and Tactical / Legendary / Relic dropdowns to change the loadout. The blue description lines explain the selected gear preset, tree option and item.
    - **Save build** writes a JSON you can keep/share.

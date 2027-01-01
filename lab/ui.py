@@ -573,18 +573,8 @@ class LabApp(tk.Tk):
         self.ir_build_combo.bind("<<ComboboxSelected>>", lambda e: self._load_ir_build())
         ttk.Label(ir_frame, textvariable=self.ir_desc_var, foreground="#1f5fa8", wraplength=340,
                   justify="left").pack(fill="x", padx=6, pady=(0, 4))
-
-        top = ttk.LabelFrame(left, text="Saved / legacy presets")
-        top.pack(fill="x", pady=(0, 6))
-        prow = ttk.Frame(top); prow.pack(fill="x", padx=4, pady=(4, 2))
-        self.preset_combo = ttk.Combobox(prow, textvariable=self.preset_var, state="readonly", width=24,
-                                         values=[p[0] for p in builds.list_presets()])
-        self.preset_combo.pack(side="left", padx=(0, 4))
-        self._preset_paths = {p[0]: p[1] for p in builds.list_presets()}
-        ttk.Button(prow, text="Load", command=self._load_preset).pack(side="left", padx=2)
-        ttk.Button(prow, text="Save...", command=self._save_build).pack(side="left", padx=2)
-        ttk.Label(top, textvariable=self.preset_desc_var, foreground="#1f5fa8", wraplength=360,
-                  justify="left").pack(fill="x", padx=6, pady=(0, 4))
+        save_row = ttk.Frame(ir_frame); save_row.pack(fill="x", padx=4, pady=(0, 4))
+        ttk.Button(save_row, text="Save build...", command=self._save_build).pack(side="left")
 
         grid = ttk.LabelFrame(left, text="Gear ratings (level 85)")
         grid.pack(fill="x")
@@ -1251,7 +1241,7 @@ class LabApp(tk.Tk):
             if acc > 0:
                 self.heal_build_note_var.set(
                     f"Heal note: current build has Accuracy Rating {acc:,} - wasted for healing (heals cannot miss). "
-                    "Load 'Lab: Heal_NoAccuracy' or press 'Heal default (0 accuracy)' on the Build tab.")
+                    "Press 'Heal default (0 accuracy)' on the Build tab, or pick a heal_* IR build.")
             else:
                 self.heal_build_note_var.set(
                     "Heal note: Accuracy Rating 0 (no wasted accuracy); heals cannot miss, healer gear cannot roll Accuracy.")
