@@ -170,8 +170,10 @@ TANK_PRESET_NOTES = {
 
 STAT_ORDER = ("Defense", "Shield", "Absorb", "Crit", "Alacrity", "Accuracy")
 
+DEFAULT_BOSS_DPS = 60000.0  # round 8.0 MM parse-mean pre-mitigation DPS (survey mean 55,803; per-boss 42k-69k)
+
 PROFILE_FIELDS = [
-    ("boss_dps", "Boss DPS (pre-mitigation)", 20000.0),
+    ("boss_dps", "Boss DPS (pre-mitigation)", DEFAULT_BOSS_DPS),
     ("melee_model", "Use melee fraction m (1/0)", 0.0),
     ("melee_fraction", "Melee fraction m (1.0-0.1)", 0.75),
     ("bland_fraction", "Bland fraction of melee", 0.75),
@@ -231,7 +233,7 @@ def _clamp01(x):
     return max(0.0, min(1.0, x))
 
 
-def profile_from_melee(m, bland_fraction=0.75, ft_ke_share=1.0, boss_dps=20000.0, base=None):
+def profile_from_melee(m, bland_fraction=0.75, ft_ke_share=1.0, boss_dps=DEFAULT_BOSS_DPS, base=None):
     """Builds the weight block from the dipstik-style melee fraction m (1.0 = all M/R, 0.1 = mostly F/T).
 
     kw = m (split named/bland by bland_fraction); non-melee = 1 - m split F/T K/E vs F/T I/E.
@@ -242,7 +244,7 @@ def profile_from_melee(m, bland_fraction=0.75, ft_ke_share=1.0, boss_dps=20000.0
     prof = dict(DEFAULT_PROFILE)
     prof.update(dict(base or {}))
     prof.update({
-        "boss_dps": _f(boss_dps, 20000.0),
+        "boss_dps": _f(boss_dps, DEFAULT_BOSS_DPS),
         "melee_model": 1.0,
         "melee_fraction": m,
         "bland_fraction": fb,
@@ -589,7 +591,7 @@ def dtps(build, profile=None):
     var_total += w["ef"] * var_ef
     sigma = math.sqrt(max(0.0, var_total))
 
-    boss_dps = _f(p.get("boss_dps"), 20000.0)
+    boss_dps = _f(p.get("boss_dps"), DEFAULT_BOSS_DPS)
     out_dtps = boss_dps * squish
     health = eff["sheet"]["health"] + ENDURANCE_PER_HP * eff["sheet"]["endurance"] * _f(p.get("endurance_pct"))
     schools = {
@@ -751,7 +753,7 @@ def melee_sweep(build, base_profile=None, m_values=None, bland_fraction=None, ft
     base = {**DEFAULT_PROFILE, **dict(base_profile or {})}
     bland = _f(bland_fraction if bland_fraction is not None else base.get("bland_fraction", 0.75), 0.75)
     ftk = _f(ft_ke_share if ft_ke_share is not None else base.get("ft_ke_share", 1.0), 1.0)
-    boss = _f(base.get("boss_dps", 20000.0), 20000.0)
+    boss = _f(base.get("boss_dps", DEFAULT_BOSS_DPS), DEFAULT_BOSS_DPS)
     pool_val = float(pool if pool is not None else _tank_rating_pool(build))
     floor = defense_floor() if defense_floor_rating is None else max(0.0, float(defense_floor_rating))
     rows = []

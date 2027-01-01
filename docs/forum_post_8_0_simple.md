@@ -53,7 +53,7 @@
 
 | Symbol | Meaning |
 |---|---|
-| `boss_dps` | Assumed incoming **pre-mitigation** boss DPS (sample tables use **20,000**). |
+| `boss_dps` | Assumed incoming **pre-mitigation** boss DPS. Default **60,000** (rounded from the 8.0 MM parse mean 55,803; per-boss 42k–69k). Tables scale linearly with it. |
 | `squish` | Fraction of incoming pre-mitigation damage that gets through all defenses; `DTPS = boss_dps × squish`. |
 | `DTPS` / `EHP` / `TTL` | Damage taken per second / Effective HP (`health / squish`) / Time to live (`health / DTPS`). |
 | `sigma` (σ) | Standard deviation of `squish` over hit outcomes; `sigma_dtps = boss_dps × sigma`. |
@@ -89,7 +89,7 @@
    - **Mute long CDs (keep resource CDs)** is on by default for the sustained model. Optional **Simulation grid** mode runs real engine fights per cell.
 5. **Tank**
    - Choose a class preset (`Generic`, `Assassin / Darkness`, `Juggernaut / Immortal`, `Powertech / Shield Tech`).
-   - The default fight is **20,000 incoming DPS, 75% bland melee/ranged kinetic/energy**; edit the profile fields for your own scenario.
+   - The default fight is **60,000 incoming pre-mitigation DPS, 75% bland melee/ranged kinetic/energy**; edit the profile fields for your own scenario.
    - Shows squish, DTPS, EHP, TTL and confidence band, plus a rating sweep. **Apply 8.0 build** overlays the Build-tab class build state.
 6. **Heal**
    - Pick a healer and heal rotation; start from **Heal default (0 accuracy)**.
@@ -115,10 +115,10 @@
 ### Tank model
 
 - **“No cooldowns, just perfect execution.”** Maintained rotational buffs/debuffs are always on; stacking/windowed effects are time-weighted; long-cooldown defensive cooldowns are **excluded**. Group raid cooldowns (Bloodthirst, Predation, Supercharged Celerity, Ballistic Shield, etc.) are not modeled.
-- Default fight: **20,000 pre-mitigation DPS, 75% bland melee/ranged kinetic/energy**, with the rest split as named attacks / Force-Tech according to the class profile. Change these fields to test other boss profiles.
+- Default fight: **60,000 pre-mitigation DPS** (rounded from the 8.0 MM parse mean 55,803; per-boss means 42k–69k), **75% bland melee/ranged kinetic/energy**, with the rest split as named attacks / Force-Tech according to the class profile. Change these fields to test other boss profiles.
 - Armor is `Build Armor Rating × armor_weight_mult × (1 + class armor multiplier)` — Darkness light multiplier 0.52967 (effective DR 33.18% at reference), Juggernaut/Powertech heavy 1.0 (effective DR 39.82%).
 - Tank accuracy: 110% cap is met with **0 Accuracy Rating** because of the +10% tank stance; the sheet shows 111% with companion/legacy base.
-- Reference sanity check (20k DPS / 75% bland, generic vs class presets): DTPS ~10,606 generic; Assassin/Darkness ~5,885; Juggernaut/Immortal ~5,681; Powertech/Shield Tech ~6,372. `Tank_Balanced_NoAlac` is the balanced reference variant.
+- Reference sanity check at the **60k** default (75% bland, legacy `TANK_BUILD`; generic vs class presets): DTPS ~30,540 generic; Assassin/Darkness ~16,404; Juggernaut/Immortal ~15,640; Powertech/Shield Tech ~17,205. `Tank_Balanced_NoAlac` is the balanced reference variant.
 
 ### DPS model
 

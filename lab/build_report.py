@@ -46,7 +46,7 @@ def _short_tank(key):
 
 @lru_cache(maxsize=1)
 def _tank_profiles():
-    base = tank.profile_from_melee(0.75, 0.75, 1.0, 20000.0)
+    base = tank.profile_from_melee(0.75, 0.75, 1.0, tank.DEFAULT_BOSS_DPS)
     out = []
     for key in tank.TANK_PRESETS:
         if key == "Custom (generic)":
@@ -75,7 +75,7 @@ def tank_variant_builds():
 @lru_cache(maxsize=1)
 def tank_variants_report():
     lines = ["=== TANK BUILD VARIANTS ===",
-             "Profile: 20,000 boss DPS, 75% bland melee/ranged K/E (m=0.75, bland=0.75, ftk=1.0), no cooldowns.",
+             "Profile: 60,000 boss DPS, 75% bland melee/ranged K/E (m=0.75, bland=0.75, ftk=1.0), no cooldowns.",
              "Crit% is the Build-sheet crit (no class buff); the Tank tab adds +5% class-buff crit.",
              ""]
     rows = tank_variant_builds()

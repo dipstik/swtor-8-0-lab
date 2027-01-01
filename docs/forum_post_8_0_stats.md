@@ -90,7 +90,7 @@ If you want to reproduce a number: the workbench (Build & Sheet, DPS Sim/Manifol
 
 | Symbol | Meaning |
 |---|---|
-| `boss_dps` | Assumed incoming **pre-mitigation** boss DPS (sample tables use **20,000**). |
+| `boss_dps` | Assumed incoming **pre-mitigation** boss DPS. Default **60,000** (rounded from the 8.0 MM parse mean 55,803; per-boss 42k–69k). Tables scale linearly with it. |
 | `squish` | Fraction of incoming pre-mitigation damage that gets through all defenses; `DTPS = boss_dps × squish`. |
 | `DTPS` / `EHP` / `TTL` | Damage taken per second / Effective HP (`health / squish`) / Time to live (`health / DTPS`). |
 | `sigma` (σ) | Standard deviation of `squish` over hit outcomes; `sigma_dtps = boss_dps × sigma`. |
@@ -317,7 +317,7 @@ sigma = sqrt( Σ_ij P_ij × (squish_ij − squish)^2 )
 
 - **No long cooldowns, just perfect execution.** Maintained short-CD buffs, stances and procs are treated as always on; long-DCDs (Saber Ward, Deflection, Energy Shield, Endure Pain, Overcharge Saber, Recklessness, etc.) and sub-40% effects are not included.
 - **Default boss profile: 75% bland M/R K/E.** For real fights, replace the weights with a parsed profile; the boss timer/parse table gives per-boss weights and swing timers.
-- **Default boss DPS for the sample tables: 20,000 pre-mitigation DPS** (scale linearly: DTPS = boss_dps × squish).
+- **Default boss DPS: 60,000 pre-mitigation DPS** (rounded from the 8.0 MM parse pooled mean 55,803; per-boss means 42k–69k; 20,000 is the normalized comparison scale; scale linearly: DTPS = boss_dps × squish).
 - Class presets model passives, stances and maintained actives from 8.0.0c data; **set bonuses, amps and tactical/legendary procs are not modelled** in the tank presets.
 - **Armor Rating (IR 380)** is derived from in-game piece armor anchors. Exact heavy scaling from the 306→352 screenshots: chest 1,867 → 2,145 (**+278 / 46 = 6.0435 armor per rating** → 2,314 at 380), wrists 1,167 → 1,341 (**+174 / 46 = 3.7826/rating** → 1,447); wrist/chest = **exact 5/8**. Head/chest/legs share the large-slot coefficient 1.0; hands, feet, wrists and waist all share 0.625 (5/8), verified in game; weight ratios heavy:medium:light = 1 : 0.750 : 0.530. Summing 7 slots gives **heavy 12,728 (reference Build-tab base), medium 9,547, light 6,742**; tank profiles apply `armor_weight_mult` (light 0.52967 for Assassin/Shadow, heavy 1.0 for Juggernaut/Powertech) before the class armor multiplier. Enter your real character-sheet armor rating on the Build tab if it differs.
 - Tank accuracy: 0 Accuracy Rating = **111%** effective in stance (100 + 10 stance + 1 companion/legacy), so the 110% cap is met for free. Do not put Accuracy Rating on tank gear.
@@ -397,15 +397,15 @@ Lab tank variants (same Mastery/Endurance/Power/F-T/HP/Armor; Accuracy always 0)
 
 Alacrity does not enter tank DTPS/EHP/TTL at all (it only changes how fast you press buttons); Crit does not enter them either. Those slots are for threat/damage or GCD comfort.
 
-### Tank results at the sample profile (20k boss, 75% bland M/R K/E, heavy armor 12,728 / light × 0.52967)
+### Tank results at the default profile (60k boss, 75% bland M/R K/E, heavy armor 12,728 / light × 0.52967)
 
 | Build | Generic | Assassin/Darkness | Juggernaut/Immortal | Powertech/Shield Tech |
 |---|---:|---:|---:|---:|
-| Tank_NoAlacrity / Tank_14GCD (same tank stats) | 10,606.3 DTPS · 53.03% taken · 1,153,134 EHP · 57.7 s TTL | 5,884.8 · 29.42% · 2,078,320 · 103.9 s | 5,680.9 · 28.40% · 2,152,894 · 107.6 s | 6,372.2 · 31.86% · 1,919,338 · 96.0 s |
-| Tank_Balanced_NoAlac (Def 9,870 / Shield+Absorb 5,079 each) | 10,595.1 · 52.98% · 1,154,354 · 57.7 s | 5,766.0 · 28.83% · 2,121,132 · 106.1 s | 5,638.7 · 28.19% · 2,169,010 · 108.5 s | 6,298.8 · 31.49% · 1,941,697 · 97.1 s |
-| Tank_NoAlac_CritAugs (Def 9,870 / Crit 3,058) | 10,811.7 · 54.06% · 1,131,223 · 56.6 s | 6,006.9 · 30.03% · 2,036,061 · 101.8 s | 5,800.5 · 29.00% · 2,108,499 · 105.4 s | 6,492.7 · 32.46% · 1,883,735 · 94.2 s |
+| Tank_NoAlacrity / Tank_14GCD (same tank stats) | 30,540.1 DTPS · 50.90% taken · 1,201,414 EHP · 20.0 s TTL | 16,403.8 · 27.34% · 2,236,758 · 37.3 s | 15,639.9 · 26.07% · 2,346,004 · 39.1 s | 17,204.5 · 28.67% · 2,132,662 · 35.5 s |
+| Tank_Balanced_NoAlac (Def 9,870 / Shield+Absorb 5,079 each) | 30,390.4 · 50.65% · 1,207,332 · 20.1 s | 15,888.3 · 26.48% · 2,309,332 · 38.5 s | 15,419.7 · 25.70% · 2,379,516 · 39.7 s | 16,875.6 · 28.13% · 2,174,224 · 36.2 s |
+| Tank_NoAlac_CritAugs (Def 9,870 / Crit 3,058) | 31,156.4 · 51.93% · 1,177,648 · 19.6 s | 16,766.6 · 27.94% · 2,188,352 · 36.5 s | 15,998.8 · 26.66% · 2,293,386 · 38.2 s | 17,565.8 · 29.28% · 2,088,796 · 34.8 s |
 
-Trade-off summary: moving 2,058 Defense into **Crit** raises DTPS by about **+1.9% to +2.1%** on this profile (and lowers EHP/TTL); moving the same 2,058 Defense into **Shield/Absorb** lowers DTPS by about **−0.1% to −2.0%** (biggest gain on the light-armor Assassin). Crit is not a mitigation stat for tanks — its value is threat/damage/solo play, which this model does not score. On the sample profile, `Defense 9,870 / Shield 5,079 / Absorb 5,079` is better than the reference 11,928/4,050/4,050 for every class, and better than the crit-augment version.
+Trade-off summary: moving 2,058 Defense into **Crit** raises DTPS by about **+2.0% to +2.3%** on this profile (and lowers EHP/TTL); moving the same 2,058 Defense into **Shield/Absorb** lowers DTPS by about **−0.5% to −3.1%** (biggest gain on the light-armor Assassin). Crit is not a mitigation stat for tanks — its value is threat/damage/solo play, which this model does not score. On the sample profile, `Defense 9,870 / Shield 5,079 / Absorb 5,079` is better than the reference 11,928/4,050/4,050 for every class, and better than the crit-augment version.
 
 ### 8.0 boss profiles from Master Mode tank parses
 
