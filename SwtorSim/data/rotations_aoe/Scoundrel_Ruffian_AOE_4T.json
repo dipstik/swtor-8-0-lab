@@ -1,0 +1,467 @@
+{
+ "pre_combat": [
+  {
+   "ability": "stealth"
+  }
+ ],
+ "sequence": [
+  {
+   "type": "optional",
+   "ability_id": "truculence",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "trick_move"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "optional",
+   "ability_id": "lacerating_blast",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "truculence"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "trick_move"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "sanguinary_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "point_blank_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "brutal_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blaster_whip"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "bushwhack"
+  }
+ ],
+ "_mirrored_from": "data/rotations/operative/lethality/Lethality_Rotation.json"
+}

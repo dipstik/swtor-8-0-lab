@@ -1,0 +1,461 @@
+{
+ "pre_combat": [
+  {
+   "ability": "stealth"
+  }
+ ],
+ "sequence": [
+  {
+   "type": "optional",
+   "ability_id": "experimental_stim",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "holotraverse"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "experimental_stim"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "holotraverse"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_grenade"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_dart"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lethal_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "corrosive_assault"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shiv"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "toxic_haze"
+  }
+ ]
+}

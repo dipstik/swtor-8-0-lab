@@ -1,0 +1,122 @@
+{
+ "pre_combat": [
+  {
+   "ability": "crouch"
+  }
+ ],
+ "weave": [
+  {
+   "ability_id": "cool_head",
+   "rules": {
+    "caster_energy": {
+     "value": 70,
+     "comparison": "lt"
+    }
+   }
+  }
+ ],
+ "sequence": [
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "optional",
+   "ability_id": "heart_beat_acquired",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "illegal_mods",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "hemorrhaging_blast"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "wounding_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "speed_shot",
+   "stop": {
+    "after_gcds": 1
+   }
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "wounding_shots"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "quickdraw"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "shrap_bomb"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dirty_blast",
+   "stop": {
+    "after_gcds": 1
+   }
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "optional",
+   "ability_id": "heart_beat_acquired",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "illegal_mods",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "hemorrhaging_blast"
+  }
+ ],
+ "_mirrored_from": "data/rotations/sniper/virulence/Virulence_Rotation.json"
+}

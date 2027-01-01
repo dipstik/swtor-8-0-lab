@@ -129,28 +129,45 @@ def _mirror_preset(spec_path, cls_folder, spec_folder):
         cfg_result, ctx = mirror_run_config_data(cfg_copy, mirror_index, root=ENGINE, source_label=src_cfg_path.name)
         mirrored = cfg_result.data
         warnings = list(cfg_result.warnings)
-        rot_rel = str(mirrored.get("rotation_path") or "")
         src_rot_rel = str(src_cfg.get("rotation_path") or "")
+        src_rot_file = None
         if src_rot_rel:
-            src_rot_file = ENGINE / src_rot_rel
-            if src_rot_file.is_file():
-                rot_data = json.loads(src_rot_file.read_text(encoding="utf-8"))
-                rot_res = mirror_rotation_data(
-                    rot_data,
-                    ctx["maps"],
-                    mirror_index,
-                    target_faction=ctx["target_faction"],
-                    source_label=src_rot_rel.replace("\\", "/"),
-                )
-                warnings.extend(rot_res.warnings)
-                tgt_cls = ctx["target_class_folder"]
-                tgt_spec = ctx["target_spec_folder"]
-                rot_dir = ENGINE / "data" / "rotations" / "custom" / tgt_cls / tgt_spec
-                rot_dir.mkdir(parents=True, exist_ok=True)
-                rot_name = Path(mirrored.get("rotation_path") or Path(src_rot_rel).name).name
-                out_file = rot_dir / rot_name
-                out_file.write_text(json.dumps(rot_res.data, indent=2), encoding="utf-8")
-                mirrored["rotation_path"] = out_file.relative_to(ENGINE).as_posix()
+            cand = ENGINE / src_rot_rel
+            if cand.is_file():
+                src_rot_file = cand
+        if src_rot_file is None:
+            # Some shipped configs omit rotation_path (e.g. Shieldtech.json) even though the
+            # rotation file exists next to the class folder. Locate it so Republic mirrors get one.
+            src_sp = str(src_cfg.get("spec_path") or "").replace("\\", "/")
+            src_cls = Path(src_sp).parent.name
+            src_stem = Path(src_sp).stem.replace("_", "").lower()
+            base = ENGINE / "data" / "rotations" / src_cls
+            if base.is_dir():
+                for c in sorted(base.glob("*/*.json")):
+                    if c.parent.name.replace("_", "").lower() == src_stem:
+                        src_rot_file = c
+                        break
+        if src_rot_file is not None and src_rot_file.is_file():
+            rel_label = src_rot_file.relative_to(ENGINE).as_posix()
+            rot_data = json.loads(src_rot_file.read_text(encoding="utf-8"))
+            rot_res = mirror_rotation_data(
+                rot_data,
+                ctx["maps"],
+                mirror_index,
+                target_faction=ctx["target_faction"],
+                source_label=rel_label,
+            )
+            warnings.extend(rot_res.warnings)
+            tgt_cls = ctx["target_class_folder"]
+            tgt_spec = ctx["target_spec_folder"]
+            rot_dir = ENGINE / "data" / "rotations" / "custom" / tgt_cls / tgt_spec
+            rot_dir.mkdir(parents=True, exist_ok=True)
+            rot_name = Path(mirrored.get("rotation_path") or "").name
+            if not rot_name:
+                rot_name = spec_folder.replace("_", " ").title() + "_Rotation.json"
+            out_file = rot_dir / rot_name
+            out_file.write_text(json.dumps(rot_res.data, indent=2), encoding="utf-8")
+            mirrored["rotation_path"] = out_file.relative_to(ENGINE).as_posix()
         cfg_dir = ENGINE / "data" / "run_config" / "custom"
         cfg_dir.mkdir(parents=True, exist_ok=True)
         cfg_file = cfg_dir / ("lab_" + spec_folder + ".json")

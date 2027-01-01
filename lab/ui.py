@@ -16,7 +16,7 @@ from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.ticker import FuncFormatter
 
-from lab import builds, codex, simcore, manifold, tank, gear_pool, heal_model, parse_ingest, parse_compare, parsely_fetch, hp_track, spec_builds, gear_targets, rotation_logic, loadout, sim_manifold, build_report, boss_table, descriptions, dist_info, ir_builds
+from lab import builds, codex, simcore, manifold, tank, gear_pool, heal_model, parse_ingest, parse_compare, parsely_fetch, hp_track, spec_builds, gear_targets, rotation_logic, loadout, sim_manifold, build_report, boss_table, descriptions, dist_info, ir_builds, rotation_guide, aoe_guide, aoe_rotations
 from lab.formulas import sheet_from_build, format_sheet
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -126,7 +126,8 @@ class LabApp(tk.Tk):
         super().__init__()
         self.title("SWTOR 8.0 Lab - Level 85")
         self.geometry("1360x880")
-        self.minsize(1180, 760)
+        self.minsize(1000, 640)
+        self.resizable(True, True)
         try:
             self.configure(bg=ttk.Style(self).lookup("TFrame", "background") or BG)
         except Exception:
@@ -179,6 +180,7 @@ class LabApp(tk.Tk):
         self.iter_var = tk.StringVar(value="10")
         self.duration_var = tk.StringVar(value="300")
         self.seed_var = tk.StringVar(value="42")
+        self.targets_var = tk.StringVar(value="1")
         self.status_var = tk.StringVar(value="Ready")
         self.debuff_vars = {did: tk.BooleanVar(value=True) for did, _label in simcore.TRAINING_DUMMY_DEBUFFS}
         self.debuff_mode_var = tk.StringVar(value="")
@@ -469,6 +471,21 @@ class LabApp(tk.Tk):
         self._update_preset_info()
         self._invalidate_manifold("Tree/loadout changed - press 'Compute manifold' (old grid used different choices).")
         self._invalidate_gear_picker("Tree/loadout changed - press 'Compute attainable points'")
+        if hasattr(self, "build_analysis_text"):
+            self._refresh_build_analysis()
+        if hasattr(self, "build_rotation_text"):
+            self._refresh_build_rotation_guide()
+        if hasattr(self, "build_aoe_text"):
+            self._refresh_build_aoe_guide()
+        # regenerate AOE rotations for the current loadout choices (same file paths refresh in place)
+        try:
+            spec = self._current_spec()
+            if spec and getattr(self, "_choice_spec_key", None) == spec.get("key"):
+                ch = (self._active_preset(spec) or {}).get("choices")
+                for _n in (2, 3, 4, 5):
+                    aoe_rotations.ensure_rotation(spec["key"], _n, choices=ch)
+        except Exception:
+            pass
         self.status_var.set("Tree/loadout changed - profile/grid will refit with the new selection")
 
     def _on_rotation_change(self, *_args):
@@ -476,8 +493,53 @@ class LabApp(tk.Tk):
         self.profile = None
         self._invalidate_manifold("Rotation/cooldown setting changed - press 'Compute manifold'.")
         self._invalidate_gear_picker("Rotation/cooldown setting changed - press 'Compute attainable points'")
+        label = self.rot_var.get()
+        if label.startswith("AOE ") and hasattr(self, "targets_var"):
+            try:
+                n = int(label.split()[1])
+                if str(n) != self.targets_var.get():
+                    self.targets_var.set(str(n))
+                    self._invalidate_manifold("Target count changed - press 'Compute manifold'/profile again.")
+                    self._invalidate_gear_picker("Target count changed - press 'Compute attainable points'")
+            except Exception:
+                pass
         self._update_gp_uses_label()
+        if hasattr(self, "build_rotation_text"):
+            self._refresh_build_rotation_guide()
+        if hasattr(self, "build_aoe_text"):
+            self._refresh_build_aoe_guide()
         self.status_var.set("Rotation changed - next run/manifold will use the new selection")
+
+    def _target_count(self):
+        try:
+            n = int(float(self.targets_var.get()))
+        except Exception:
+            n = 1
+        return max(1, min(5, n))
+
+    def _on_targets_change(self, apply_rotation=True):
+        self.profile_key = None
+        self.profile = None
+        self._invalidate_manifold("Target count changed - press 'Compute manifold'/profile again.")
+        self._invalidate_gear_picker("Target count changed - press 'Compute attainable points'")
+        if apply_rotation and hasattr(self, "rotation_map") and self.rotation_map:
+            n = self._target_count()
+            cur = self.rot_var.get()
+            if n > 1:
+                label = aoe_rotations.aoe_rotation_label(n)
+                if label in self.rotation_map and cur != label:
+                    self.rot_var.set(label)
+            elif cur.startswith("AOE "):
+                default = getattr(self, "_shipped_rot_label", "")
+                if default in self.rotation_map:
+                    self.rot_var.set(default)
+            if hasattr(self, "build_rotation_text"):
+                self._refresh_build_rotation_guide()
+            if hasattr(self, "build_aoe_text"):
+                self._refresh_build_aoe_guide()
+            if hasattr(self, "gp_uses_var"):
+                self._update_gp_uses_label()
+        self.status_var.set(f"Targets: {self._target_count()} (AOE rotation auto-selected when available; DPS = total across targets)")
 
     def _reset_choice_controls(self):
         spec = self._current_spec()
@@ -556,8 +618,10 @@ class LabApp(tk.Tk):
     # ---- Build tab
     def _build_tab_build(self):
         f = self.tab_build
-        left = ttk.Frame(f); left.pack(side="left", fill="y", padx=8, pady=8)
-        right = ttk.Frame(f); right.pack(side="left", fill="both", expand=True, padx=8, pady=8)
+        split = ttk.PanedWindow(f, orient="horizontal"); split.pack(fill="both", expand=True)
+        left = ttk.Frame(split, padding=8); right = ttk.Frame(split, padding=8)
+        split.add(left, weight=0); split.add(right, weight=1)
+        self.build_split = split
 
         ir_frame = ttk.LabelFrame(left, text="8.0 default build — item rating & GCD")
         ir_frame.pack(fill="x", pady=(0, 6))
@@ -614,7 +678,7 @@ class LabApp(tk.Tk):
         self.build_nb.add(ana_frame, text="  Build analysis  ")
         ana_bar = ttk.Frame(ana_frame); ana_bar.pack(fill="x", padx=4, pady=(4, 2))
         ttk.Button(ana_bar, text="Refresh analysis", command=self._refresh_build_analysis).pack(side="left")
-        ttk.Label(ana_bar, text="Tank build variants · defense→crit trade · alacrity/GCD limits · tank tree catalog · DPS/heal scan",
+        ttk.Label(ana_bar, text="Selected discipline bonuses, buff sources, tree/loadout catalogs",
                   foreground="#666").pack(side="left", padx=6)
         ana_wrap = ttk.Frame(ana_frame); ana_wrap.pack(fill="both", expand=True, padx=4, pady=(0, 4))
         self.build_analysis_text = tk.Text(ana_wrap, font=("Consolas", 9), wrap="none", state="disabled", bg="#fbfbfb")
@@ -625,6 +689,38 @@ class LabApp(tk.Tk):
         ay.grid(row=0, column=1, sticky="ns")
         ax.grid(row=1, column=0, sticky="ew")
         ana_wrap.rowconfigure(0, weight=1); ana_wrap.columnconfigure(0, weight=1)
+
+        rot_frame = ttk.Frame(self.build_nb)
+        self.build_nb.add(rot_frame, text="  Rotation guide  ")
+        rot_bar = ttk.Frame(rot_frame); rot_bar.pack(fill="x", padx=4, pady=(4, 2))
+        ttk.Button(rot_bar, text="Refresh guide", command=self._refresh_build_rotation_guide).pack(side="left")
+        ttk.Label(rot_bar, text="Opener guide · steady-state priority (proc/off-CD aware) · parse uses/order",
+                  foreground="#666").pack(side="left", padx=6)
+        rot_wrap = ttk.Frame(rot_frame); rot_wrap.pack(fill="both", expand=True, padx=4, pady=(0, 4))
+        self.build_rotation_text = tk.Text(rot_wrap, font=("Consolas", 9), wrap="none", state="disabled", bg="#fbfbfb")
+        ry = ttk.Scrollbar(rot_wrap, orient="vertical", command=self.build_rotation_text.yview)
+        rx = ttk.Scrollbar(rot_wrap, orient="horizontal", command=self.build_rotation_text.xview)
+        self.build_rotation_text.configure(yscrollcommand=ry.set, xscrollcommand=rx.set)
+        self.build_rotation_text.grid(row=0, column=0, sticky="nsew")
+        ry.grid(row=0, column=1, sticky="ns")
+        rx.grid(row=1, column=0, sticky="ew")
+        rot_wrap.rowconfigure(0, weight=1); rot_wrap.columnconfigure(0, weight=1)
+
+        aoe_frame = ttk.Frame(self.build_nb)
+        self.build_nb.add(aoe_frame, text="  AOE guide  ")
+        aoe_bar = ttk.Frame(aoe_frame); aoe_bar.pack(fill="x", padx=4, pady=(4, 2))
+        ttk.Button(aoe_bar, text="Refresh AOE guide", command=self._refresh_build_aoe_guide).pack(side="left")
+        ttk.Label(aoe_bar, text="Suggested AOE priorities for 2 / 3 / 4 / 5 targets from the current loadout",
+                  foreground="#666").pack(side="left", padx=6)
+        aoe_wrap = ttk.Frame(aoe_frame); aoe_wrap.pack(fill="both", expand=True, padx=4, pady=(0, 4))
+        self.build_aoe_text = tk.Text(aoe_wrap, font=("Consolas", 9), wrap="none", state="disabled", bg="#fbfbfb")
+        ay2 = ttk.Scrollbar(aoe_wrap, orient="vertical", command=self.build_aoe_text.yview)
+        ax2 = ttk.Scrollbar(aoe_wrap, orient="horizontal", command=self.build_aoe_text.xview)
+        self.build_aoe_text.configure(yscrollcommand=ay2.set, xscrollcommand=ax2.set)
+        self.build_aoe_text.grid(row=0, column=0, sticky="nsew")
+        ay2.grid(row=0, column=1, sticky="ns")
+        ax2.grid(row=1, column=0, sticky="ew")
+        aoe_wrap.rowconfigure(0, weight=1); aoe_wrap.columnconfigure(0, weight=1)
 
     # ---- DPS Sim tab
     def _build_tab_dps(self):
@@ -645,6 +741,11 @@ class LabApp(tk.Tk):
         ttk.Entry(top, textvariable=self.duration_var, width=6).pack(side="left", padx=(2, 10))
         ttk.Label(top, text="Seed:").pack(side="left")
         ttk.Entry(top, textvariable=self.seed_var, width=5).pack(side="left", padx=(2, 10))
+        ttk.Label(top, text="Targets:").pack(side="left")
+        tc = ttk.Combobox(top, textvariable=self.targets_var, values=["1", "2", "3", "4", "5"],
+                          state="readonly", width=3)
+        tc.pack(side="left", padx=(2, 10))
+        tc.bind("<<ComboboxSelected>>", lambda e: self._on_targets_change())
         ttk.Button(top, text="Run Single", command=lambda: self._run_dps(False)).pack(side="left", padx=3)
         ttk.Button(top, text="Run Monte Carlo", command=lambda: self._run_dps(True)).pack(side="left", padx=3)
         self.preset_info = ttk.Label(f, textvariable=self.preset_info_var, foreground="#666")
@@ -662,10 +763,12 @@ class LabApp(tk.Tk):
         ttk.Button(dbar, text="None", command=lambda: self._set_debuff_preset("none")).pack(side="left", padx=(0, 4))
         ttk.Label(dbar, textvariable=self.debuff_mode_var, foreground="#1f5fa8").pack(side="left", padx=8)
 
-        body = ttk.Frame(f); body.pack(fill="both", expand=True, padx=8, pady=6)
-        self.dps_text = tk.Text(body, font=MONO, width=52, state="disabled", bg="#fbfbfb")
-        self.dps_text.pack(side="left", fill="y")
-        plot = ttk.Frame(body); plot.pack(side="left", fill="both", expand=True)
+        body = ttk.PanedWindow(f, orient="horizontal"); body.pack(fill="both", expand=True, padx=8, pady=6)
+        text_pane = ttk.Frame(body); plot = ttk.Frame(body)
+        body.add(text_pane, weight=0); body.add(plot, weight=1)
+        self.dps_split = body
+        self.dps_text = tk.Text(text_pane, font=MONO, width=52, state="disabled", bg="#fbfbfb")
+        self.dps_text.pack(fill="both", expand=True)
         self.figures["dps"] = Figure(figsize=(6.4, 4.6), dpi=100)
         self.dps_canvas = FigureCanvasTkAgg(self.figures["dps"], master=plot)
         self.dps_canvas.get_tk_widget().pack(fill="both", expand=True)
@@ -711,7 +814,12 @@ class LabApp(tk.Tk):
                      state="readonly", width=16).pack(side="left", padx=(2, 10))
         ttk.Label(row4, text="Sims per grid point:").pack(side="left")
         ttk.Entry(row4, textvariable=self.man_sim_seeds_var, width=4).pack(side="left", padx=2)
-        ttk.Label(row4, text="  (simulation grid runs on demand with one shared pool; endless dummy; N x N x seeds fights)").pack(side="left")
+        ttk.Label(row4, text="  Targets:").pack(side="left")
+        mc = ttk.Combobox(row4, textvariable=self.targets_var, values=["1", "2", "3", "4", "5"],
+                          state="readonly", width=3)
+        mc.pack(side="left", padx=(2, 10))
+        mc.bind("<<ComboboxSelected>>", lambda e: self._on_targets_change())
+        ttk.Label(row4, text="(1-5; >1 scales primary-AOE damage in the sim/profile)").pack(side="left")
 
         self.man_info = tk.Text(f, font=MONO, height=9, state="disabled", bg="#fbfbfb")
         self.man_info.pack(fill="x", padx=8)
@@ -724,8 +832,10 @@ class LabApp(tk.Tk):
     # ---- Tank tab
     def _build_tab_tank(self):
         f = self.tab_tank
-        left = ttk.Frame(f); left.pack(side="left", fill="y", padx=8, pady=6)
-        right = ttk.Frame(f); right.pack(side="left", fill="both", expand=True, padx=8, pady=6)
+        split = ttk.PanedWindow(f, orient="horizontal"); split.pack(fill="both", expand=True)
+        left = ttk.Frame(split, padding=6); right = ttk.Frame(split, padding=6)
+        split.add(left, weight=0); split.add(right, weight=1)
+        self.tank_split = split
 
         cls = ttk.LabelFrame(left, text="Class tank assumptions (8.0 live data)")
         cls.pack(fill="x", pady=(0, 4))
@@ -860,8 +970,10 @@ class LabApp(tk.Tk):
         self._build_tab_parse_hp(page_hp)
         self._build_tab_parse_boss(page_boss)
 
-        body = ttk.Frame(page_cmp); body.pack(fill="both", expand=True, padx=2, pady=2)
-        left = ttk.Frame(body); left.pack(side="left", fill="both", padx=(0, 6))
+        body = ttk.PanedWindow(page_cmp, orient="horizontal"); body.pack(fill="both", expand=True, padx=2, pady=2)
+        left = ttk.Frame(body); right = ttk.Frame(body)
+        body.add(left, weight=0); body.add(right, weight=1)
+        self.parse_split = body
         self.parse_text = tk.Text(left, font=("Consolas", 9), width=72, height=24, wrap="none", state="disabled", bg="#fbfbfb")
         psb = ttk.Scrollbar(left, orient="vertical", command=self.parse_text.yview)
         phb = ttk.Scrollbar(left, orient="horizontal", command=self.parse_text.xview)
@@ -871,7 +983,6 @@ class LabApp(tk.Tk):
         phb.grid(row=1, column=0, sticky="ew")
         left.grid_rowconfigure(0, weight=1); left.grid_columnconfigure(0, weight=1)
 
-        right = ttk.Frame(body); right.pack(side="left", fill="both", expand=True)
         ctl = ttk.LabelFrame(right, text="Compare tank builds for this fight (closed-form model, fight profile from the parse)")
         ctl.pack(fill="x")
         c1 = ttk.Frame(ctl); c1.pack(fill="x", padx=4, pady=3)
@@ -999,13 +1110,14 @@ class LabApp(tk.Tk):
                              "Power/Defense on the pieces are fixed; chunk sizes scale to your build's tertiary pool."),
                   foreground="#666", wraplength=1180, justify="left").pack(fill="x", padx=4, pady=(0, 4))
         ttk.Label(f, textvariable=self.gp_sim_note_var, foreground="#1f5fa8").pack(fill="x", padx=10)
-        body = ttk.Frame(f); body.pack(fill="both", expand=True, padx=8, pady=4)
-        plot = ttk.Frame(body); plot.pack(side="left", fill="both", expand=True)
+        body = ttk.PanedWindow(f, orient="horizontal"); body.pack(fill="both", expand=True, padx=8, pady=4)
+        plot = ttk.Frame(body); side = ttk.Frame(body)
+        body.add(plot, weight=1); body.add(side, weight=0)
+        self.gp_split = body
         self.figures["gp"] = Figure(figsize=(6.6, 5.2), dpi=100)
         self.gp_canvas = FigureCanvasTkAgg(self.figures["gp"], master=plot)
         self.gp_canvas.get_tk_widget().pack(fill="both", expand=True)
         self.gp_canvas.mpl_connect("button_press_event", self._on_gp_click)
-        side = ttk.Frame(body); side.pack(side="left", fill="y", padx=(6, 0))
         pf = ttk.LabelFrame(side, text="Picked point: slot breakdown")
         pf.pack(fill="both", expand=True)
         self.gp_text = tk.Text(pf, font=MONO, width=58, height=18, wrap="word", state="disabled", bg="#fbfbfb")
@@ -1239,6 +1351,10 @@ class LabApp(tk.Tk):
         self._update_heal_build_note()
         if hasattr(self, "build_analysis_text"):
             self._refresh_build_analysis()
+        if hasattr(self, "build_rotation_text"):
+            self._refresh_build_rotation_guide()
+        if hasattr(self, "build_aoe_text"):
+            self._refresh_build_aoe_guide()
 
     def _update_heal_build_note(self):
         if not hasattr(self, "heal_build_note_var"):
@@ -1256,14 +1372,48 @@ class LabApp(tk.Tk):
             pass
 
     def _refresh_build_analysis(self):
-        """Updates the Build analysis sub-tab (tank variants, crit trade, catalogs, scan)."""
+        """Updates the spec-aware Build analysis sub-tab (bonuses, buff sources, catalogs)."""
         if not hasattr(self, "build_analysis_text"):
             return
         try:
-            txt = build_report.build_analysis_text(self.build, self.spec_var.get())
+            spec = self._current_spec()
+            choices = None
+            if spec and getattr(self, "_choice_spec_key", None) == spec.get("key"):
+                choices = (self._active_preset(spec) or {}).get("choices")
+            txt = build_report.build_analysis_text(self.build, self.spec_var.get(), choices=choices)
         except Exception:
             txt = traceback.format_exc()
         self._set_text(self.build_analysis_text, txt)
+
+    def _refresh_build_rotation_guide(self):
+        """Updates the Rotation guide sub-tab for the selected discipline/rotation."""
+        if not hasattr(self, "build_rotation_text"):
+            return
+        try:
+            spec = self._current_spec()
+            choices = None
+            if spec and getattr(self, "_choice_spec_key", None) == spec.get("key"):
+                choices = (self._active_preset(spec) or {}).get("choices")
+            rot = self._rotation_rel() if hasattr(self, "rotation_map") and getattr(self, "rotation_map", None) else None
+            txt = rotation_guide.rotation_guide_text(self.spec_var.get() or "", rot, choices, build=self.build)
+        except Exception:
+            txt = traceback.format_exc()
+        self._set_text(self.build_rotation_text, txt)
+
+    def _refresh_build_aoe_guide(self):
+        """Updates the AOE guide sub-tab for the selected discipline/loadout."""
+        if not hasattr(self, "build_aoe_text"):
+            return
+        try:
+            spec = self._current_spec()
+            choices = None
+            if spec and getattr(self, "_choice_spec_key", None) == spec.get("key"):
+                choices = (self._active_preset(spec) or {}).get("choices")
+            rot = self._rotation_rel() if hasattr(self, "rotation_map") and getattr(self, "rotation_map", None) else None
+            txt = aoe_guide.aoe_guide_text(self.spec_var.get() or "", rot, choices, build=self.build)
+        except Exception:
+            txt = traceback.format_exc()
+        self._set_text(self.build_aoe_text, txt)
 
     def _refresh_preset_list(self):
         """Rebuilds the Build-tab preset dropdown (after Save or new files in builds/)."""
@@ -1283,13 +1433,33 @@ class LabApp(tk.Tk):
         cls_folder = spec["path"].split("/")[-2]
         spec_folder = Path(spec["path"]).stem
         rot_files = codex.rotation_files_for(spec["path"], cls_folder, spec_folder)
-        self.rotation_map = {label: rel for label, rel in rot_files}
+        base_map = {label: rel for label, rel in rot_files}
+        # AOE 2-5 target rotations at the top of the rotation dropdown (built from the current loadout)
+        choices = None
+        if getattr(self, "_choice_spec_key", None) == spec.get("key"):
+            choices = (self._active_preset(spec) or {}).get("choices")
+        aoe_map = {}
+        for n in (2, 3, 4, 5):
+            try:
+                rel, _info = aoe_rotations.ensure_rotation(spec["key"], n, choices=choices)
+            except Exception:
+                rel = None
+            if rel:
+                aoe_map[aoe_rotations.aoe_rotation_label(n)] = rel
+        self._aoe_rotation_map = aoe_map
+        self.rotation_map = {**aoe_map, **base_map}
         labels = list(self.rotation_map.keys())
         self.rot_combo.configure(values=labels)
         try:
             preset = codex.ensure_preset(spec)
             default_rot = Path(preset.get("rotation_path", "")).name
-            if default_rot in labels:
+            if default_rot not in labels and base_map:
+                default_rot = next(iter(base_map), default_rot)
+            self._shipped_rot_label = default_rot
+            target_sel = aoe_rotations.aoe_rotation_label(self._target_count()) if self._target_count() > 1 else ""
+            if target_sel and target_sel in labels:
+                self.rot_var.set(target_sel)
+            elif default_rot in labels:
                 self.rot_var.set(default_rot)
             elif labels:
                 self.rot_var.set(labels[0])
@@ -1429,23 +1599,29 @@ class LabApp(tk.Tk):
         duration = int(self._parse_float(self.duration_var.get(), 300))
         seed = int(self._parse_float(self.seed_var.get(), 42))
         iterations = max(1, int(self._parse_float(self.iter_var.get(), 10)))
+        targets = self._target_count()
         if monte_carlo:
             def job():
-                self.queue.put(("progress", None, f"Monte Carlo: {iterations} iterations..."))
-                s = simcore.run_batch(preset, stats, rot, iterations=iterations, seed=seed, duration=duration)
-                single = simcore.run_single(preset, stats, rot, seed=seed, duration=duration)
+                self.queue.put(("progress", None, f"Monte Carlo: {iterations} iterations ({targets} target(s))..."))
+                s = simcore.run_batch(preset, stats, rot, iterations=iterations, seed=seed, duration=duration, targets=targets)
+                single = simcore.run_single(preset, stats, rot, seed=seed, duration=duration, targets=targets)
                 return s, single, duration
             self._start_job("DPS Monte Carlo", job, lambda res: self._show_dps_batch(*res))
         else:
             def job():
-                return simcore.run_single(preset, stats, rot, seed=seed, duration=duration)
+                return simcore.run_single(preset, stats, rot, seed=seed, duration=duration, targets=targets)
             self._start_job("DPS single run", job, self._show_dps_single)
 
     def _dps_breakdown_text(self, single):
         res = single
+        tgt_n = int(res.get("targets", 1) or 1)
+        tgt_line = f"Targets       {tgt_n}" + (f" (DPS = total across {tgt_n}; per target {res.get('dps_per_target', res['dps']/tgt_n):,.1f})" if tgt_n > 1 else "")
+        if tgt_n > 1 and not res.get("aoe_scaled"):
+            tgt_line += "  [no primary-AOE ability in this rotation: DPS unchanged; see AOE guide]"
         lines = [f"SPEC          {self.spec_var.get()}",
                  f"ROTATION      {Path(self._rotation_rel()).name}",
                  f"TARGET        {self._debuff_mode_text()}",
+                 tgt_line,
                  f"Fight length  {res['duration']:.1f}s   stalls: {res['stalls']}   permanent stall: {res['permanent_stall']}",
                  f"DPS           {res['dps']:,.1f}",
                  f"HPS           {res['hps']:,.1f}" if res["hps"] > 0 else "HPS           -",
@@ -1468,7 +1644,10 @@ class LabApp(tk.Tk):
             vals = [a.get("dps", a.get("hps", 0)) for a in top]
             ax.barh(names, vals, color="#3a6ea5")
             ax.set_xlabel("DPS" if single["dps"] > 0 else "HPS")
-            ax.set_title(f"Ability DPS (total {single['dps']:,.0f})" if single["dps"] > 0 else f"Ability HPS (total {single['hps']:,.0f})")
+            tgt_n = int(single.get("targets", 1) or 1)
+            ax.set_title((f"Ability DPS ({single['dps']:,.0f} total, {tgt_n} targets)" if tgt_n > 1
+                          else f"Ability DPS (total {single['dps']:,.0f})") if single["dps"] > 0
+                         else f"Ability HPS (total {single['hps']:,.0f})")
             ax.tick_params(axis="y", labelsize=8)
         else:
             ax.text(0.5, 0.5, "No damage or healing recorded", ha="center", va="center")
@@ -1479,17 +1658,21 @@ class LabApp(tk.Tk):
         self.last_dps_result = res
         self._set_text(self.dps_text, self._dps_breakdown_text(res))
         self._draw_ability_chart(res)
-        self.tank_dps_note_var.set(f"DPS sim with current build: {res['dps']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {res['duration']:.0f}s)")
-        self.gp_sim_note_var.set(f"DPS sim with current build: {res['dps']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {res['duration']:.0f}s)")
+        tgt_n = int(res.get("targets", 1) or 1)
+        tgt_tag = f", {tgt_n} targets" if tgt_n > 1 else ""
+        self.tank_dps_note_var.set(f"DPS sim with current build: {res['dps']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {res['duration']:.0f}s{tgt_tag})")
+        self.gp_sim_note_var.set(f"DPS sim with current build: {res['dps']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {res['duration']:.0f}s{tgt_tag})")
         self.status_var.set(f"DPS {res['dps']:,.1f}" + (f" | HPS {res['hps']:,.1f}" if res["hps"] > 0 else ""))
 
     def _show_dps_batch(self, summary, single, duration):
         self.last_dps_result = single
-        self.tank_dps_note_var.set(f"DPS MC with current build: avg {summary['dps_mean']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {summary['iterations']}x {duration}s)")
-        self.gp_sim_note_var.set(f"DPS MC with current build: avg {summary['dps_mean']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {summary['iterations']}x {duration}s)")
+        tgt_n = int(summary.get("targets", single.get("targets", 1)) or 1)
+        tgt_tag = f", {tgt_n} targets" if tgt_n > 1 else ""
+        self.tank_dps_note_var.set(f"DPS MC with current build: avg {summary['dps_mean']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {summary['iterations']}x {duration}s{tgt_tag})")
+        self.gp_sim_note_var.set(f"DPS MC with current build: avg {summary['dps_mean']:,.1f}  ({self.spec_var.get()}, {Path(self._rotation_rel()).name}, {summary['iterations']}x {duration}s{tgt_tag})")
         lines = [f"MONTE CARLO ({summary['iterations']} fights, {duration}s, seed base {self.seed_var.get()})",
                  f"Spec: {self.spec_var.get()} | Rotation: {Path(self._rotation_rel()).name}",
-                 f"Target: {self._debuff_mode_text()}",
+                 f"Target: {self._debuff_mode_text()} | Targets: {tgt_n}" + (" (total across targets)" if tgt_n > 1 else ""),
                  "=" * 78,
                  f"Average DPS    {summary['dps_mean']:,.1f}",
                  f"Median DPS     {summary['dps_median']:,.1f}",
@@ -1531,7 +1714,7 @@ class LabApp(tk.Tk):
         pl = json.dumps({k: p.get(k) for k in ("choices", "tactical_fqn", "legendary_fqns", "relic_fqns")},
                         sort_keys=True, default=str)
         return (spec["path"], rot, tuple(sorted(stats.items())), int(self._parse_float(self.duration_var.get(), 300)), pl,
-                tuple(self._selected_debuff_ids()))
+                tuple(self._selected_debuff_ids()), self._target_count())
 
     def _build_manifold_profile(self):
         spec = self._current_spec()
@@ -1541,11 +1724,12 @@ class LabApp(tk.Tk):
         rot = self._effective_rotation(spec, self._rotation_rel())
         stats = builds.engine_stats(self.build)
         duration = int(self._parse_float(self.duration_var.get(), 300))
+        targets = self._target_count()
         sig = self._profile_signature(spec, rot)
 
         def job():
-            self.queue.put(("progress", None, "Fitting closed-form model (3 reference fights)..."))
-            prof = manifold.build_profile(preset, stats, rot, duration=duration)
+            self.queue.put(("progress", None, f"Fitting closed-form model (3 reference fights, {targets} target(s))..."))
+            prof = manifold.build_profile(preset, stats, rot, duration=duration, targets=targets)
             return prof, sig
 
         self._start_job("Manifold profile", job, self._on_profile_built)
@@ -1555,7 +1739,7 @@ class LabApp(tk.Tk):
         self.profile = prof
         self.profile_key = sig
         self._set_man_info(
-            f"PROFILE  spec={self.spec_var.get()}  rot={Path(self._rotation_rel()).name} | target: {self._debuff_mode_text()}\n"
+            f"PROFILE  spec={self.spec_var.get()}  rot={Path(self._rotation_rel()).name} | targets: {prof.get('targets', self._target_count())} | debuffs: {self._debuff_mode_text()}\n"
             f"  DPS ref {prof['dps_ref']:,.1f} | ref+1000 Power {prof['dps_ref_plus']:,.1f} | alac-cal ({prof['alac_cal_rating']:,.0f} rating) {prof['dps_ref_alac']:,.1f}\n"
             f"  X term = 0.20*Mastery_buffed + 0.23*Power   A = {prof['A']:.4f}   B = {prof['B']:,.1f}\n"
             f"  choices {{{self._choices_text(spec)}}} | tactical {self.loadout_vars['tactical'].get()} | "
@@ -1613,7 +1797,7 @@ class LabApp(tk.Tk):
                         extra = f" | {pool_key} (pool remainder) = {int(round(best['stats'].get(pool_key, 0)))}"
                 base_info = (
                     f"PROFILE  DPS ref {self.profile['dps_ref']:,.1f}  A={self.profile['A']:.4f}  B={self.profile['B']:,.0f}  w={self.profile['w']:.3f}"
-                    f" | target: {self._debuff_mode_text()}\n"
+                    f" | targets: {self.profile.get('targets', self._target_count())} | debuffs: {self._debuff_mode_text()}\n"
                     f"GRID  {self.mx_var.get()} [{x_min:,.0f}..{x_max:,.0f}] x {self.my_var.get()} [{y_min:,.0f}..{y_max:,.0f}]  N={n}"
                     + ((f"  pool {pool_key}={pool_total:,.0f}"
                         + (f" pinned {pool_fixed:,.0f}" if pool_fixed is not None else "")) if pool_key else "") + "\n"
@@ -1665,9 +1849,11 @@ class LabApp(tk.Tk):
         rot = self._effective_rotation(spec, self._rotation_rel())
         stats = builds.engine_stats(self.build)
         duration = int(self._parse_float(self.duration_var.get(), 300))
+        targets = self._target_count()
         xstat = self.mx_var.get()
         ystat = self.my_var.get()
-        meta = {"n": n, "seeds": seeds, "duration": duration, "x_min": x_min, "x_max": x_max,
+        meta = {"n": n, "seeds": seeds, "duration": duration, "targets": targets,
+                "x_min": x_min, "x_max": x_max,
                 "y_min": y_min, "y_max": y_max, "pool_key": pool_key, "pool_total": pool_total,
                 "pool_fixed": pool_fixed, "spec_key": spec["key"], "rot_name": Path(rot).name,
                 "choices_text": self._choices_text(spec),
@@ -1679,6 +1865,7 @@ class LabApp(tk.Tk):
             return sim_manifold.grid_2d_sim(
                 preset, stats, rot, xstat, ystat, x_min, x_max, y_min, y_max, n=n, seeds=seeds,
                 duration=duration, seed0=42, pool_key=pool_key, pool_total=pool_total, fixed_value=pool_fixed,
+                targets=targets,
                 progress_cb=lambda done, total: self.queue.put(
                     ("progress", None, f"Simulation manifold: {done}/{total} fights ({100.0 * done / max(1, total):.0f}%)")))
 
@@ -1691,7 +1878,7 @@ class LabApp(tk.Tk):
         if best:
             stats_txt = ", ".join(f"{k}={int(round(best['stats'].get(k, 0)))}" for k in manifold.ENGINE_STATS)
             base_info = (
-                f"SIMULATION GRID  {meta['spec_key']}  rot={meta['rot_name']} | target: {meta.get('debuffs_text', '?')}\n"
+                f"SIMULATION GRID  {meta['spec_key']}  rot={meta['rot_name']} | targets: {meta.get('targets', res.get('targets', 1))} | debuffs: {meta.get('debuffs_text', '?')}\n"
                 f"  choices {{{meta['choices_text']}}} | tactical {meta['tactical']}\n"
                 f"  {res['duration']} s fights, {res['seeds']} sims/cell, endless dummy, one shared pool; "
                 f"{res['cells']} cells, {res['runs']} runs in {res['elapsed_s']} s; "
@@ -2279,7 +2466,8 @@ class LabApp(tk.Tk):
                 prof = have
                 if prof is None:
                     if role == "dps":
-                        prof = manifold.build_profile(preset, base_stats, rot, duration=duration)
+                        prof = manifold.build_profile(preset, base_stats, rot, duration=duration,
+                                                      targets=self._target_count())
                     else:
                         prof = heal_model.build_profile(preset, base_stats, rot, duration=duration)
                 enum = gear_pool.enumerate_tertiary(role, pool)

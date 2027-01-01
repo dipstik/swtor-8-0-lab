@@ -1,0 +1,84 @@
+{
+ "pre_combat": [
+  {
+   "ability": "stealth"
+  }
+ ],
+ "weave": [
+  {
+   "ability_id": "truculence",
+   "rules": {}
+  },
+  {
+   "ability_id": "cool_head",
+   "rules": {
+    "caster_energy": {
+     "value": 65,
+     "comparison": "lt"
+    }
+   }
+  }
+ ],
+ "sequence": [
+  {
+   "type": "fixed",
+   "ability_id": "back_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "vital_shot"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 1",
+   "pool": [
+    {
+     "ability_id": "bushwhack",
+     "rules": {}
+    },
+    {
+     "ability_id": "back_blast",
+     "rules": {}
+    },
+    {
+     "ability_id": "vital_shot",
+     "rules": {
+      "target_doesnt_have_debuff": "Vital Shot"
+     }
+    },
+    {
+     "ability_id": "blaster_whip",
+     "rules": {}
+    },
+    {
+     "ability_id": "thermal_grenade",
+     "rules": {
+      "ability_cooldown": {
+       "name": "Cool Head",
+       "value": 10,
+       "comparison": "lt"
+      }
+     }
+    },
+    {
+     "ability_id": "quick_shot",
+     "rules": {
+      "ability_cooldown": {
+       "name": "Cool Head",
+       "value": 10,
+       "comparison": "lt"
+      }
+     }
+    },
+    {
+     "ability_id": "lacerating_blast",
+     "rules": {}
+    }
+   ]
+  }
+ ],
+ "_mirrored_from": "data/rotations/operative/medic/Medicine_Rotation.json"
+}

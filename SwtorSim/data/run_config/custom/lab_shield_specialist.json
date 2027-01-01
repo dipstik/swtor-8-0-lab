@@ -12,7 +12,7 @@
     "min": 0,
     "max": 0
   },
-  "rotation_path": "",
+  "rotation_path": "data/rotations/custom/specialist/shield_specialist/Shield Specialist_Rotation.json",
   "choices": {
     "23": 1,
     "27": 1,

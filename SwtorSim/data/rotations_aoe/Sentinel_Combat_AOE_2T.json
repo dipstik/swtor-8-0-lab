@@ -1,0 +1,671 @@
+{
+ "pre_combat": [
+  {
+   "swap_tactical": "abl.itm.tactical.sow.war_kni.mar_sen.utl_regen_01"
+  },
+  {
+   "ability": "force_camouflage"
+  },
+  {
+   "swap_tactical": "abl.itm.tactical.sow.generic.offensive.damage_increase_on_damage_dealt_01"
+  },
+  {
+   "wait_until": {
+    "caster_does_not_have_buff": "Force Camouflage"
+   }
+  },
+  {
+   "ability": "introspection"
+  }
+ ],
+ "sequence": [
+  {
+   "type": "fixed",
+   "ability_id": "zen"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "enlightenment"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "twin_saber_throw"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "precision"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "dispatch"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lance"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zen"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "precision",
+   "rules": {},
+   "lead_time": 1.05
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "twin_saber_throw"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "precision",
+   "rules": {},
+   "lead_time": 1.25
+  },
+  {
+   "type": "fixed",
+   "ability_id": "lance"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_barrage"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "optional",
+   "ability_id": "zen",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "precision",
+   "rules": {},
+   "lead_time": 0.1
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 43",
+   "pool": [
+    {
+     "ability_id": "clashing_blast",
+     "rules": {
+      "caster_buff_stacks": [
+       "Centering",
+       30
+      ]
+     }
+    },
+    {
+     "ability_id": "clashing_blast",
+     "rules": {
+      "ability_cooldown": {
+       "name": "Enlightenment",
+       "value": 19.1,
+       "comparison": "lt"
+      }
+     }
+    },
+    {
+     "ability_id": "dispatch",
+     "rules": {}
+    }
+   ]
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 45",
+   "pool": [
+    {
+     "ability_id": "clashing_blast",
+     "rules": {}
+    },
+    {
+     "ability_id": "dispatch",
+     "rules": {}
+    }
+   ]
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 46",
+   "pool": [
+    {
+     "ability_id": "lance",
+     "rules": {
+      "caster_buff_stacks": [
+       "Centering",
+       30
+      ],
+      "caster_energy": {
+       "value": 8,
+       "comparison": "gte"
+      }
+     }
+    },
+    {
+     "ability_id": "lance",
+     "rules": {
+      "ability_cooldown": {
+       "name": "Enlightenment",
+       "value": 1.1,
+       "comparison": "lt"
+      },
+      "caster_energy": {
+       "value": 8,
+       "comparison": "gte"
+      }
+     }
+    },
+    {
+     "ability_id": "blade_rush",
+     "rules": {}
+    }
+   ]
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "precision",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   },
+   "lead_time": 0.8
+  },
+  {
+   "type": "optional",
+   "ability_id": "lance",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "clashing_blast",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "twin_saber_throw",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "zealous_strike",
+   "rules": {
+    "caster_buff_stacks": [
+     "Centering",
+     30,
+     "lt"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "ability_cooldown": {
+     "name": "Blade Barrage",
+     "value": 1.4,
+     "comparison": "lt"
+    }
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_barrage",
+   "rules": {
+    "caster_does_not_have_buff": "Enlightenment"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "ability_cooldown": {
+     "name": "Blade Barrage",
+     "value": 14.2,
+     "comparison": "gt"
+    }
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "zen",
+   "rules": {
+    "ability_cooldown": {
+     "name": "Blade Barrage",
+     "value": 12.5,
+     "comparison": "gt"
+    }
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "precision",
+   "rules": {
+    "caster_has_buff": "Zen"
+   },
+   "lead_time": 1.05
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "clashing_blast",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "dispatch",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "zealous_strike",
+   "rules": {
+    "caster_has_buff": "Zen"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_does_not_have_buff": "Hyper"
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "optional",
+   "ability_id": "blade_rush",
+   "rules": {
+    "caster_buff_stacks": [
+     "Hyper",
+     1,
+     "lte"
+    ]
+   }
+  },
+  {
+   "type": "optional",
+   "ability_id": "enlightenment",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zen"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "precision",
+   "lead_time": 0.1
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "twin_saber_throw"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "precision",
+   "lead_time": 0.5
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 97",
+   "pool": [
+    {
+     "ability_id": "dispatch",
+     "rules": {
+      "target_hp_pct": {
+       "pct": 0.3,
+       "comparison": "lte"
+      }
+     }
+    },
+    {
+     "ability_id": "lance",
+     "rules": {}
+    }
+   ]
+  },
+  {
+   "type": "fixed",
+   "ability_id": "clashing_blast"
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 92",
+   "pool": [
+    {
+     "ability_id": "blade_rush",
+     "rules": {
+      "caster_energy": {
+       "value": 3,
+       "comparison": "gte"
+      }
+     }
+    },
+    {
+     "ability_id": "strike",
+     "rules": {}
+    }
+   ]
+  },
+  {
+   "type": "fixed",
+   "ability_id": "zealous_strike"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_barrage"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blade_rush"
+  }
+ ],
+ "_mirrored_from": "data/rotations/marauder/carnage/Carnage_Rotation.json"
+}

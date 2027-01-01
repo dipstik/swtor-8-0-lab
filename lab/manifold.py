@@ -182,7 +182,7 @@ def fit_time_blend(samples, ref_gcd, ref_cast):
     return w, rms, pred
 
 
-def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None, power_step=1000):
+def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None, power_step=1000, targets=1):
     """Fits A, B and the clock blend w from reference fights at the reference build.
 
     Fights: reference; reference + power_step Power (gives A, B); then one fight per Alacrity
@@ -191,6 +191,18 @@ def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None,
     """
     if run_fn is None:
         from lab.simcore import run_single as run_fn
+    try:
+        targets = max(1, int(targets))
+    except (TypeError, ValueError):
+        targets = 1
+
+    def _run(pr, st, rot, seed=42, duration=None):
+        if targets > 1:
+            try:
+                return run_fn(pr, st, rot, seed=seed, duration=duration, targets=targets)
+            except TypeError:
+                return run_fn(pr, st, rot, seed=seed, duration=duration)
+        return run_fn(pr, st, rot, seed=seed, duration=duration)
 
     # analytical fights must span the requested duration: a 10M parse dummy dies at ~180-230 s
     preset = dict(preset or {})
@@ -198,14 +210,14 @@ def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None,
 
     ref_stats = {k: float(stats.get(k, 0) or 0) for k in ENGINE_STATS}
     sheet_ref = sheet_from_build(ref_stats)
-    res1 = run_fn(preset, ref_stats, rotation_path, seed=42, duration=duration)
+    res1 = _run(preset, ref_stats, rotation_path, seed=42, duration=duration)
     dps1 = res1["dps"]
 
     # Power step -> bonus damage slope
     stats2 = dict(ref_stats)
     stats2["Power"] = ref_stats["Power"] + power_step
     sheet2 = sheet_from_build(stats2)
-    res2 = run_fn(preset, stats2, rotation_path, seed=42, duration=duration)
+    res2 = _run(preset, stats2, rotation_path, seed=42, duration=duration)
     dps2 = res2["dps"]
     x1, x2 = _x_term(sheet_ref), _x_term(sheet2)
     A = (dps2 - dps1) / (x2 - x1) if x2 != x1 else 0.0
@@ -219,7 +231,7 @@ def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None,
         stats_k = dict(ref_stats)
         stats_k["Alacrity Rating"] = float(target)
         sheet_k = sheet_from_build(stats_k)
-        res_k = run_fn(preset, stats_k, rotation_path, seed=42, duration=duration)
+        res_k = _run(preset, stats_k, rotation_path, seed=42, duration=duration)
         dps_k = float(res_k["dps"])
         if res_k.get("permanent_stall") or dps_k <= 0.0:
             # rotation deadlocks at this alacrity (e.g. Marksmanship stalls from ~7,000 rating):
@@ -255,6 +267,7 @@ def build_profile(preset, stats, rotation_path=None, run_fn=None, duration=None,
         "reference_result": res1,
         "n_ref_fights": 2 + len(panel),
         "level": LEVEL,
+        "targets": targets,
     }
 
 

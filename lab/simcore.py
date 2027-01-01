@@ -11,6 +11,8 @@ import os
 import statistics
 import sys
 import uuid
+import re
+from functools import lru_cache
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
@@ -72,6 +74,118 @@ def endless_preset(preset):
     return p
 
 
+def _norm_ab_name(name):
+    return re.sub(r"[^a-z0-9]+", " ", str(name or "").lower()).strip()
+
+
+def _resolve_rotation_path(rot):
+    if not rot:
+        return None
+    p = Path(rot)
+    if not p.is_absolute():
+        p = ENGINE / rot
+    return p if p.exists() else None
+
+
+def _collect_rotation_ids(obj, out):
+    if isinstance(obj, dict):
+        for k in ("ability_id", "ability"):
+            v = obj.get(k)
+            if isinstance(v, str) and v:
+                out.add(v)
+        for v in obj.values():
+            _collect_rotation_ids(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            _collect_rotation_ids(v, out)
+
+
+@lru_cache(maxsize=1)
+def _mirror_slug_aliases():
+    """both-direction slug alias map from SwtorSim/data/mirrors_live.json."""
+    p = ENGINE / "data" / "mirrors_live.json"
+    if not p.exists():
+        return {}
+    try:
+        with open(p, encoding="utf-8") as fh:
+            rows = json.load(fh)
+    except Exception:
+        return {}
+    out = {}
+    def slug(n):
+        return re.sub(r"[^a-z0-9]+", "_", str(n or "").lower()).strip("_")
+    for rec in rows if isinstance(rows, list) else []:
+        rn = slug(rec.get("rep_name")); inn = slug(rec.get("imp_name"))
+        if rn and inn and rn != inn:
+            out.setdefault(rn, inn)
+            out.setdefault(inn, rn)
+    return out
+
+
+@lru_cache(maxsize=4096)
+def _mirror_alias_slug(slug):
+    if not slug:
+        return slug
+    return _mirror_slug_aliases().get(slug, slug)
+
+
+@lru_cache(maxsize=64)
+def _aoe_scaling_map_cached(path_str, mtime_ns, size):
+    """normalized ability name -> (cap, display_name) for primary-AOE rotation abilities."""
+    try:
+        with open(path_str, encoding="utf-8") as fh:
+            doc = json.load(fh)
+    except Exception:
+        return {}
+    ids = set()
+    _collect_rotation_ids(doc, ids)
+    if not ids:
+        return {}
+    try:
+        from lab import aoe_guide
+    except Exception:
+        return {}
+    out = {}
+    try:
+        from lab import aoe_guide, rotation_logic as _RL
+    except Exception:
+        return {}
+    for aid in ids:
+        aid_key = str(aid)
+        slug = _norm_ab_name(aid_key).replace(" ", "_")
+        cand = [aid_key]
+        alias = _mirror_alias_slug(slug)
+        if alias and alias != slug:
+            cand.append(alias)
+        m = None
+        for c in cand:
+            if _RL.blueprint_any(c) is None:
+                continue
+            m = aoe_guide._abil_meta(c)
+            if m and m.get("is_aoe") and m.get("damaging"):
+                break
+            m = None
+        if m is None:
+            continue
+        cap = int(m.get("cap") or 8)
+        keys = {_norm_ab_name(m.get("name")), _norm_ab_name(aid_key.replace("_", " "))}
+        for key in keys:
+            if key:
+                out[key] = (cap, m.get("name") or aid)
+    return out
+
+
+def _aoe_scaling_map(rot):
+    p = _resolve_rotation_path(rot)
+    if p is None:
+        return {}
+    try:
+        st = p.stat()
+    except OSError:
+        return {}
+    return _aoe_scaling_map_cached(str(p), st.st_mtime_ns, st.st_size)
+
+
 def _build_config_dict(preset, stats_path_rel, rotation_path, seed, duration):
     cfg = {k: v for k, v in dict(preset).items() if not str(k).startswith("_")}
     # some vendored run configs (Arsenal, Lightning, Carnage) pin stats via stats_override, which the
@@ -91,8 +205,16 @@ def _build_config_dict(preset, stats_path_rel, rotation_path, seed, duration):
     return cfg
 
 
-def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbose=False):
-    """Runs one level-85 fight through the engine and returns a metrics summary."""
+def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbose=False, targets=1):
+    """Runs one level-85 fight through the engine and returns a metrics summary.
+
+    targets > 1 scales primary-AOE ability damage by min(targets, blueprint max_targets) in the
+    summary (single-target rotation/proc/resource execution, total damage across targets).
+    """
+    try:
+        targets = max(1, int(targets))
+    except (TypeError, ValueError):
+        targets = 1
     prev_cwd = os.getcwd()
     os.chdir(ENGINE)
     tmp_dir = WORK / "tmp"
@@ -102,7 +224,9 @@ def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbos
     cfg_file = tmp_dir / f"cfg_{tag}.json"
     try:
         _write_json(stats_file, {k: v for k, v in dict(stats).items() if not str(k).startswith("_")})
-        rot = rotation_path or preset.get("rotation_path") or ""
+        rot_src = rotation_path or preset.get("rotation_path") or ""
+        aoe_map = _aoe_scaling_map(rot_src) if targets > 1 else {}
+        rot = rot_src
         if rot and Path(rot).is_absolute():
             rot = _rel_from_engine(rot)
         cfg_dict = _build_config_dict(preset, _rel_from_engine(stats_file), rot, seed, duration)
@@ -141,7 +265,7 @@ def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbos
         else:
             with contextlib.redirect_stdout(sink), contextlib.redirect_stderr(sink):
                 sim.run_timed(duration=float(cfg.duration), target=target)
-        return _summarize(sim, player)
+        return _summarize(sim, player, targets=targets, aoe_map=aoe_map)
     finally:
         os.chdir(prev_cwd)
         for f in (stats_file, cfg_file):
@@ -151,7 +275,7 @@ def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbos
                 pass
 
 
-def _summarize(sim, player=None):
+def _summarize(sim, player=None, targets=1, aoe_map=None):
     tracker = sim.tracker
     now = float(getattr(sim, "current_time", 0.0) or 0.0)
     try:
@@ -162,15 +286,37 @@ def _summarize(sim, player=None):
         duration = max(now, 1e-9)
     total_damage = float(getattr(tracker, "total_damage", 0.0) or 0.0)
     total_healing = float(getattr(tracker, "total_healing", 0.0) or 0.0)
-    abilities = []
+    try:
+        targets = max(1, int(targets))
+    except (TypeError, ValueError):
+        targets = 1
+    rows = []
+    total_scaled = 0.0
     for name, row in (getattr(tracker, "breakdown", {}) or {}).items():
         hits = row.get("hit_count", 0) or 0
         dmg = float(row.get("total_damage", 0.0) or 0.0)
+        factor = 1
+        if targets > 1 and aoe_map:
+            info = aoe_map.get(_norm_ab_name(name))
+            if info is None and "(" in str(name):
+                info = aoe_map.get(_norm_ab_name(str(name).split("(", 1)[0]))
+            if info is not None:
+                cap, _nm = info
+                factor = max(1, min(targets, int(cap or 8)))
+        scaled = dmg * factor
+        total_scaled += scaled
+        rows.append((name, row, hits, dmg, factor, scaled))
+    if not rows:
+        total_scaled = total_damage
+    abilities = []
+    for name, row, hits, dmg, factor, scaled in rows:
         abilities.append({
             "name": name,
-            "damage": dmg,
-            "dps": dmg / duration if duration > 0 else 0.0,
-            "share": dmg / total_damage if total_damage > 0 else 0.0,
+            "damage": scaled,
+            "single_target_damage": dmg,
+            "target_factor": factor,
+            "dps": scaled / duration if duration > 0 else 0.0,
+            "share": scaled / total_scaled if total_scaled > 0 else 0.0,
             "hits": hits,
             "crit_pct": (row.get("crit_count", 0) / hits * 100.0) if hits else 0.0,
         })
@@ -195,11 +341,20 @@ def _summarize(sim, player=None):
                 player_stats[key] = float(player.stats.get(key, 0.0))
             except Exception:
                 pass
+    dps_scaled = total_scaled / duration if duration > 0 else 0.0
+    dps_single = total_damage / duration if duration > 0 else 0.0
+    aoe_names = sorted({name for name, _row, _hits, _dmg, factor, _scaled in rows if factor > 1})
     return {
-        "dps": total_damage / duration if duration > 0 else 0.0,
+        "dps": dps_scaled,
+        "aoe_scaled": bool(aoe_names),
+        "aoe_abilities_scaled": aoe_names,
+        "dps_single_target": dps_single,
+        "dps_per_target": dps_scaled / targets if targets > 0 else 0.0,
+        "targets": targets,
         "hps": total_healing / duration if duration > 0 else 0.0,
         "duration": duration,
-        "total_damage": total_damage,
+        "total_damage": total_scaled,
+        "single_target_total_damage": total_damage,
         "total_healing": total_healing,
         "abilities": abilities,
         "heals": heals,
@@ -211,18 +366,26 @@ def _summarize(sim, player=None):
 
 
 def _task(payload):
-    preset, stats, rotation_path, seed, duration = payload
+    if len(payload) >= 6:
+        preset, stats, rotation_path, seed, duration, targets = payload[:6]
+    else:
+        preset, stats, rotation_path, seed, duration = payload[:5]
+        targets = 1
     try:
-        res = run_single(preset, stats, rotation_path, seed=seed, duration=duration)
+        res = run_single(preset, stats, rotation_path, seed=seed, duration=duration, targets=targets)
         return {"ok": True, **{k: res[k] for k in ("dps", "hps", "duration", "total_damage", "total_healing", "permanent_stall")}}
     except Exception as exc:  # pragma: no cover - surfaced to the UI
         return {"ok": False, "error": f"{type(exc).__name__}: {exc}"}
 
 
-def run_batch(preset, stats, rotation_path=None, iterations=20, seed=42, duration=None, workers=None, progress_cb=None):
+def run_batch(preset, stats, rotation_path=None, iterations=20, seed=42, duration=None, workers=None, progress_cb=None, targets=1):
     """Monte Carlo: seeds seed..seed+N-1, parallel over processes with a sequential fallback."""
     iterations = max(1, int(iterations))
-    tasks = [(preset, stats, rotation_path, int(seed) + i, duration) for i in range(iterations)]
+    try:
+        targets = max(1, int(targets))
+    except (TypeError, ValueError):
+        targets = 1
+    tasks = [(preset, stats, rotation_path, int(seed) + i, duration, targets) for i in range(iterations)]
     results = []
     errors = []
     workers = workers or min(len(tasks), max(1, (os.cpu_count() or 4)))
@@ -255,6 +418,7 @@ def run_batch(preset, stats, rotation_path=None, iterations=20, seed=42, duratio
     hps_vals = [r["hps"] for r in results]
     return {
         "iterations": len(results),
+        "targets": targets,
         "failed": len(errors),
         "dps_mean": statistics.mean(dps_vals),
         "dps_median": statistics.median(dps_vals),

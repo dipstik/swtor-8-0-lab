@@ -127,10 +127,25 @@ def run_pyinstaller():
     return PYI_OUT / APP_NAME
 
 
+def _portable_running():
+    """True if the portable exe is running (would lock OUT_DIR during replace)."""
+    if os.name == "nt":
+        try:
+            r = subprocess.run(["tasklist", "/FI", "IMAGENAME eq SWTOR 8.0 Lab.exe", "/NH"],
+                               capture_output=True, text=True, timeout=10)
+            return "SWTOR 8.0 Lab.exe" in (r.stdout or "")
+        except Exception:
+            return False
+    return False
+
+
 def package():
     built = PYI_OUT / APP_NAME
     if not built.is_dir():
         raise SystemExit(f"Missing PyInstaller output: {built}")
+    if _portable_running():
+        raise SystemExit("SWTOR 8.0 Lab.exe is running; close the portable app before rebuilding "
+                         f"{OUT_DIR.name} (staged build is ready at {built}).")
     if OUT_DIR.exists():
         shutil.rmtree(OUT_DIR)
     shutil.copytree(built, OUT_DIR)

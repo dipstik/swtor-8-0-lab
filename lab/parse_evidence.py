@@ -44,7 +44,8 @@ def extract_parse(html_text):
     tables = re.findall(r"<table[\s\S]*?</table>", html_text or "", re.I)
     parsed = [(_table_rows(t), t) for t in tables]
     out = {"player": None, "spec": None, "gear": None, "duration_s": None, "apm": None,
-           "dps": None, "hits": None, "crit_pct": None, "abilities": []}
+           "dps": None, "hits": None, "crit_pct": None, "abilities": [],
+           "usages": [], "timeline": []}
     for rows, _ in parsed:
         if not rows: continue
         hdr = rows[0]
@@ -71,6 +72,53 @@ def extract_parse(html_text):
                 out["crit_pct"] = _pct(r[hl.index("crit %")]) if "crit %" in hl else None
             except Exception:
                 pass
+            continue
+        # Parsely Usage table: Action, Usages, First Usage, Last Usage, Avg Time, Min Time, Max Time
+        if "action" in hl and "usages" in hl and len(rows) > 1:
+            if not out["usages"]:
+                i_act = hl.index("action"); i_use = hl.index("usages")
+                def _tcol(name):
+                    return hl.index(name) if name in hl else None
+                cols = {k: _tcol(k) for k in ("first usage", "last usage", "avg time", "min time", "max time")}
+                def _num(x):
+                    try:
+                        return float(str(x).replace(",", "").strip())
+                    except Exception:
+                        return None
+                for r in rows[1:]:
+                    if len(r) <= max(i_act, i_use):
+                        continue
+                    act = r[i_act].strip()
+                    if not act:
+                        continue
+                    uses = _num(r[i_use])
+                    if uses is None:
+                        continue
+                    item = {"name": act, "uses": int(round(uses)), "first": None, "last": None,
+                            "avg_gap": None, "min_gap": None, "max_gap": None}
+                    for key, field in (("first usage", "first"), ("last usage", "last"),
+                                       ("avg time", "avg_gap"), ("min time", "min_gap"), ("max time", "max_gap")):
+                        ci = cols[key]
+                        if ci is not None and len(r) > ci:
+                            item[field] = _num(r[ci])
+                    out["usages"].append(item)
+            continue
+        # Ability action timeline: Timestamp, Elapsed Time, Target, Action
+        if ("elapsed time" in hl and "action" in hl and "timestamp" in hl
+                and "source" not in hl and "effect" not in hl and len(rows) > 1):
+            if not out["timeline"]:
+                i_el = hl.index("elapsed time"); i_act = hl.index("action")
+                for r in rows[1:]:
+                    if len(r) <= max(i_el, i_act):
+                        continue
+                    raw_t = r[i_el].strip(); act = r[i_act].strip()
+                    if not act:
+                        continue
+                    m = re.search(r"-?\d+(?:\.\d+)?", raw_t)
+                    if not m:
+                        continue
+                    out["timeline"].append({"t": float(m.group(0)), "action": act,
+                                            "precast": "pre-cast" in raw_t.lower()})
             continue
         # Damage Done by ability: '%', Hits, Action, Type, Damage, DPS
         if "action" in hl and "damage" in hl and "%" in hl and "hits" in hl:

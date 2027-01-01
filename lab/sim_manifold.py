@@ -12,9 +12,13 @@ from lab import manifold, simcore
 
 
 def _run_cell_task(args):
-    preset, stats, rot, seed, duration = args
+    if len(args) >= 6:
+        preset, stats, rot, seed, duration, targets = args[:6]
+    else:
+        preset, stats, rot, seed, duration = args[:5]
+        targets = 1
     try:
-        r = simcore.run_single(preset, stats, rot, seed=seed, duration=duration)
+        r = simcore.run_single(preset, stats, rot, seed=seed, duration=duration, targets=targets)
         return {"ok": True, "dps": float(r.get("dps", 0.0)), "hps": float(r.get("hps", 0.0)),
                 "stall": bool(r.get("permanent_stall"))}
     except Exception as e:
@@ -41,11 +45,15 @@ def _cell_stats(base, stat_x, x, stat_y, y, pool_key, pool_total, fixed_value):
 
 def grid_2d_sim(preset, base_stats, rotation_path, stat_x, stat_y, x_min, x_max, y_min, y_max,
                 n=21, seeds=3, duration=300, seed0=42, workers=None, progress_cb=None,
-                pool_key=None, pool_total=None, fixed_value=None):
+                pool_key=None, pool_total=None, fixed_value=None, targets=1):
     """Direct simulation grid: mean DPS over `seeds` fights per valid cell."""
     n = max(2, int(n))
     seeds = max(1, int(seeds))
     duration = int(duration or 300)
+    try:
+        targets = max(1, int(targets))
+    except (TypeError, ValueError):
+        targets = 1
     # analytical grid: keep target alive for the whole duration
     preset = dict(preset or {})
     preset["dummy_hp"] = int(max(float(preset.get("dummy_hp") or 0.0), 10**12))
@@ -62,7 +70,7 @@ def grid_2d_sim(preset, base_stats, rotation_path, stat_x, stat_y, x_min, x_max,
             cell_stats[(i, j)] = st
             for k in range(seeds):
                 task_meta.append((i, j))
-                tasks.append((preset, st, rotation_path, int(seed0) + k, duration))
+                tasks.append((preset, st, rotation_path, int(seed0) + k, duration, targets))
     total = len(tasks)
     sums = {}
     counts = {}
@@ -104,6 +112,6 @@ def grid_2d_sim(preset, base_stats, rotation_path, stat_x, stat_y, x_min, x_max,
             best = {"dps": val, "x": xs[i], "y": ys[j], "stats": dict(cell_stats[(i, j)])}
     return {"xs": xs, "ys": ys, "z": z, "z_se": z_se, "best": best, "stat_x": stat_x, "stat_y": stat_y,
             "pool_key": pool_key, "pool_total": pool_total, "pool_fixed": fixed_value,
-            "kind": "dps_sim", "seeds": seeds, "duration": duration,
+            "kind": "dps_sim", "seeds": seeds, "duration": duration, "targets": targets,
             "cells": len(cell_stats), "runs": total, "stalls": sum(stalls.values()),
             "failed": len(failures), "errors": failures[:3], "elapsed_s": round(time.time() - t0, 1)}

@@ -34,6 +34,7 @@ COPY_DIRS = [
     "SwtorSim/data/builds",
     "SwtorSim/data/run_config",
     "SwtorSim/data/rotations",
+    "SwtorSim/data/rotations_aoe",
     "SwtorSim/data/extractor/live",
     "docs/spec_data_8_0_0c",
     "docs/build_catalog",

@@ -11,7 +11,7 @@ from functools import lru_cache
 import json
 from pathlib import Path
 
-from lab import builds, formulas, manifold, tank
+from lab import builds, formulas, manifold, spec_builds, tank
 
 ROOT = Path(__file__).resolve().parents[1]
 TANK_CAT = ROOT / "docs" / "build_catalog"
@@ -312,25 +312,187 @@ def dps_heal_catalog_report(spec_key=None):
     return "\n".join(lines)
 
 
-def build_analysis_text(build, spec_key=None):
-    """Full text for the Build tab's 'Build analysis' sub-tab."""
+_BONUS_LABELS = {
+    "mastery": "Mastery", "endurance": "Endurance", "power": "Power",
+    "force_damage_bonus": "Force damage", "tech_damage_bonus": "Tech damage",
+    "melee_damage_bonus": "M/R damage", "ranged_damage_bonus": "Ranged damage",
+    "force_critical_chance": "Force crit chance", "tech_critical_chance": "Tech crit chance",
+    "melee_critical_chance": "M/R crit chance", "ranged_critical_chance": "Ranged crit chance",
+    "force_critical_damage": "Force crit damage", "tech_critical_damage": "Tech crit damage",
+    "melee_critical_damage": "M/R crit damage", "ranged_critical_damage": "Ranged crit damage",
+    "damage_reduction_kinetic": "K/E DR", "damage_reduction_energy": "K/E DR",
+    "damage_reduction_internal": "I/E DR", "damage_reduction_elemental": "I/E DR",
+    "melee_defense": "M/R defense", "ranged_defense": "M/R defense",
+    "force_defense": "F/T resist", "tech_defense": "F/T resist",
+    "melee_glance_chance": "Shield chance (M/R)", "ranged_glance_chance": "Shield chance (M/R)",
+    "force_glance_chance": "Shield chance (F/T)", "tech_glance_chance": "Shield chance (F/T)",
+    "melee_glance_absorb": "Absorb (M/R)", "ranged_glance_absorb": "Absorb (M/R)",
+    "force_glance_absorb": "Absorb (F/T)", "tech_glance_absorb": "Absorb (F/T)",
+    "rtg_armor": "Armor rating", "damage_done_modifier_percentage": "Damage done",
+    "healing_done_modifier_percentage": "Healing done",
+    "healing_power_force": "Healing power", "healing_power_tech": "Healing power",
+    "accuracy": "Accuracy", "melee_accuracy": "M/R accuracy", "ranged_accuracy": "Ranged accuracy",
+    "force_accuracy": "Force accuracy", "tech_accuracy": "Tech accuracy",
+    "force_force_max": "Force max", "force_force_regen_rate": "Force regen",
+    "force_force_regen_rate_modifier_percentage": "Force regen rate",
+    "abl_time_cooldown": "Ability cooldown", "abl_cost_force": "Force cost",
+    "abl_cast_while_moving": "Cast while moving", "abl_time_casting": "Cast time",
+    "abl_range_max": "Ability range", "eff_time_duration": "Effect duration",
+    "eff_time_tick": "Effect tick interval", "instant_reduction_percentage": "Alacrity (instant)",
+    "spell_casting_reduction_percentage": "Alacrity (cast)",
+    "spell_channeling_reduction_percentage": "Alacrity (channel)",
+}
+
+
+def _bonus_label(stat):
+    key = str(stat or "")
+    if key in _BONUS_LABELS:
+        return _BONUS_LABELS[key]
+    if key.startswith("tag."):
+        return key
+    return key.replace("_", " ").strip().capitalize()
+
+
+def _bonus_value(stat, value):
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return str(value)
+    key = str(stat or "").lower()
+    pct_words = ("mastery", "endurance", "power", "damage", "crit", "dr", "defense", "resist",
+                 "shield chance", "absorb", "healing power", "accuracy", "alacrity", "armor", "regen")
+    pct = any(w in key for w in pct_words)
+    if pct:
+        return f"{v * 100:+.2f}%"
+    return f"{v:+g}"
+
+
+def _trigger_label(trig):
+    s = str(trig or "").replace("_", " ")
+    return s.strip()
+
+
+def spec_bonus_report(spec_key, choices=None):
+    """Readable always-on bonuses and triggered buff sources for the selected discipline."""
+    cur = norm_spec(spec_key)
+    lines = ["=== SELECTED DISCIPLINE: STAT BONUSES & BUFF SOURCES ===",
+             f"Discipline: {cur}"]
+    try:
+        keys = spec_builds.spec_keys()
+    except Exception as exc:
+        lines.append(f"(discipline data files are missing from this build: {exc})")
+        return "\n".join(lines)
+    if not cur or cur not in keys:
+        lines.append("(no discipline data for this selection)")
+        return "\n".join(lines)
+    try:
+        r = spec_builds.resolve_build(cur, choices)
+    except Exception as exc:
+        lines.append(f"(could not resolve discipline data: {exc})")
+        return "\n".join(lines)
+    picked = r.get("choices") or {}
+    if picked:
+        parts = []
+        for lv in sorted(picked, key=lambda x: int(x)):
+            o = picked[lv]
+            parts.append(f"L{lv}: {o.get('name') or o.get('fqn')}")
+        lines.append("Tree choices: " + "; ".join(parts))
+    lines.append("")
+    lines.append("Always-on bonuses (class passives + selected tree talents):")
+    grouped = {}
+    for src in r.get("sources") or []:
+        entry = src.get("entry") or "?"
+        origin = src.get("origin") or "passive"
+        stat = src.get("stat")
+        try:
+            val = float(src.get("value") or 0.0)
+        except (TypeError, ValueError):
+            continue
+        key = (entry, origin)
+        bucket = grouped.setdefault(key, {})
+        label = _bonus_label(stat)
+        # collapse categories that share a display label (e.g. kinetic+energy DR) without double-counting
+        if label not in bucket or abs(val) > abs(bucket[label]):
+            bucket[label] = val
+    if not grouped:
+        lines.append("  (none resolved)")
+    for (entry, origin), stats in sorted(grouped.items(), key=lambda kv: (kv[0][0].lower(), kv[0][1])):
+        parts = [f"{label} {_bonus_value(label, val)}"
+                 for label, val in sorted(stats.items(), key=lambda kv: kv[0].lower())
+                 if abs(val) > 1e-12]
+        if parts:
+            lines.append(f"  {entry} ({origin}): " + "; ".join(parts))
+    lines.append("")
+    lines.append("Triggered / maintained buffs (not counted in always-on totals above):")
+    bg = {}
+    for b in r.get("buffs") or []:
+        entry = b.get("entry") or "?"
+        stat = b.get("stat")
+        try:
+            val = float(b.get("value") or 0.0)
+        except (TypeError, ValueError):
+            continue
+        info = bg.setdefault(entry, {"stats": {}, "dur": set(), "stacks": set(),
+                                     "triggers": set(), "kinds": set(), "ability": set()})
+        label = _bonus_label(stat)
+        if label not in info["stats"] or abs(val) > abs(info["stats"][label]):
+            info["stats"][label] = val
+        if b.get("duration"):
+            info["dur"].add(float(b["duration"]))
+        if b.get("max_stack"):
+            info["stacks"].add(int(b["max_stack"]))
+        if b.get("kind"):
+            info["kinds"].add(str(b["kind"]))
+        for t in b.get("trigger") or []:
+            info["triggers"].add(_trigger_label(t))
+        ab = b.get("ability_spec")
+        if ab:
+            info["ability"].add(str(ab).split(".")[-1].replace("_", " "))
+    if not bg:
+        lines.append("  (none resolved)")
+    for entry in sorted(bg, key=lambda x: x.lower()):
+        info = bg[entry]
+        parts = [f"{label} {_bonus_value(label, val)}"
+                 for label, val in sorted(info["stats"].items(), key=lambda kv: kv[0].lower())
+                 if abs(val) > 1e-12]
+        extras = []
+        if info["dur"]:
+            extras.append("duration " + "/".join(f"{d:g}s" for d in sorted(info["dur"])))
+        if info["stacks"]:
+            extras.append("max " + "/".join(f"{n}" for n in sorted(info["stacks"])) + " stacks")
+        if info["kinds"]:
+            extras.append("kind " + "/".join(sorted(info["kinds"])))
+        if info["ability"]:
+            extras.append("from " + ", ".join(sorted(info["ability"])[:3]))
+        if info["triggers"]:
+            extras.append("trigger: " + ", ".join(sorted(info["triggers"])[:4]))
+        lines.append(f"  {entry}: " + "; ".join(parts) + (" — " + ", ".join(extras) if extras else ""))
+    act = len(r.get("actives") or [])
+    if act:
+        lines.append(f"  ({act} active/cooldown/utility entries also resolved and listed in the tree descriptions; not all are always-on.)")
+    return "\n".join(lines)
+
+
+def build_analysis_text(build, spec_key=None, choices=None):
+    """Spec-aware text for the Build tab's 'Build analysis' sub-tab."""
     b = builds.normalize_build(build or {})
     s = formulas.sheet_from_build(b)
     cur = norm_spec(spec_key)
     lines = [
         "BUILD ANALYSIS",
-        f"Current build: Def {b.get('Defense Rating',0):,} / Shield {b.get('Shield Rating',0):,} / Absorb {b.get('Absorb Rating',0):,} | "
-        f"Crit {b.get('Critical Rating',0):,} ({s['crit_chance']*100:.2f}%) | Alac {b.get('Alacrity Rating',0):,} ({s['alacrity']*100:.2f}% -> GCD {s['gcd']:.1f} s)",
+        f"Current build: Mastery {s.get('mastery_eff',0):,.0f} / Power {s.get('power',0):,.0f} / F-T {s.get('ft_power',0):,.0f} | "
+        f"Crit {b.get('Critical Rating',0):,} ({s['crit_chance']*100:.2f}%) | Alac {b.get('Alacrity Rating',0):,} ({s['alacrity']*100:.2f}% -> GCD {s['gcd']:.1f} s) | "
+        f"Acc {s.get('accuracy_total',1.0)*100:.2f}% | Def {b.get('Defense Rating',0):,} / Shield {b.get('Shield Rating',0):,} / Absorb {b.get('Absorb Rating',0):,}",
         f"Current discipline: {cur or '(none selected - pick one in the Discipline box)'}",
         "",
-        tank_variants_report(),
-        "",
-        crit_trade_report(),
-        "",
-        alacrity_report(),
-        "",
-        tank_catalog_report(spec_key),
-        "",
-        dps_heal_catalog_report(spec_key),
     ]
+    if cur:
+        lines.append(spec_bonus_report(cur, choices))
+        lines.append("")
+        if spec_builds.tank_preset_for_spec(cur):
+            lines.append(tank_catalog_report(cur))
+        else:
+            lines.append(dps_heal_catalog_report(cur))
+    else:
+        lines.append("Pick a discipline above to see its stat bonuses and buff sources.")
     return "\n".join(lines)

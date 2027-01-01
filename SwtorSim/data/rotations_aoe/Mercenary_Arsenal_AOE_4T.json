@@ -1,0 +1,127 @@
+{
+ "pre_combat": [
+  {
+   "ability": "recharge_and_reload"
+  }
+ ],
+ "weave": [
+  {
+   "ability_id": "explosive_ventilation",
+   "rules": {
+    "caster_energy": {
+     "value": 85,
+     "comparison": "gte"
+    }
+   }
+  },
+  {
+   "ability_id": "high_velocity_supercharged_gas",
+   "rules": {}
+  }
+ ],
+ "sequence": [
+  {
+   "type": "fixed",
+   "ability_id": "fusion_missile"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "electro_net"
+  },
+  {
+   "type": "optional",
+   "ability_id": "high_velocity_supercharged_gas",
+   "rules": {}
+  },
+  {
+   "type": "fixed",
+   "ability_id": "priming_shot"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "heatseeker_missiles"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blazing_bolts"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "tracer_missile"
+  },
+  {
+   "type": "fixed",
+   "ability_id": "blazing_bolts"
+  },
+  {
+   "type": "loop_anchor"
+  },
+  {
+   "type": "priority_block",
+   "name": "Priority Window 11",
+   "pool": [
+    {
+     "ability_id": "death_from_above",
+     "rules": {}
+    },
+    {
+     "ability_id": "fusion_missile",
+     "rules": {}
+    },
+    {
+     "ability_id": "electro_net",
+     "rules": {}
+    },
+    {
+     "ability_id": "priming_shot",
+     "rules": {}
+    },
+    {
+     "ability_id": "rail_shot",
+     "rules": {
+      "caster_buff_stacks": [
+       "Tracer Lock",
+       4,
+       "gt"
+      ]
+     }
+    },
+    {
+     "ability_id": "heatseeker_missiles",
+     "rules": {}
+    },
+    {
+     "ability_id": "blazing_bolts",
+     "rules": {}
+    },
+    {
+     "ability_id": "tracer_missile",
+     "rules": {
+      "ability_cooldown": {
+       "name": "Explosive Ventilation",
+       "value": 15,
+       "comparison": "lt"
+      }
+     }
+    },
+    {
+     "ability_id": "tracer_missile",
+     "rules": {
+      "caster_energy": {
+       "value": 25,
+       "comparison": "lt"
+      }
+     }
+    },
+    {
+     "ability_id": "sweeping_blasters",
+     "rules": {}
+    },
+    {
+     "ability_id": "missile_blast",
+     "rules": {}
+    }
+   ]
+  }
+ ]
+}
