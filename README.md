@@ -9,8 +9,9 @@ Built on the [SwtorSim](https://github.com/Rasoubar/SwtorSim) discrete-event eng
 
 ## Download
 
-- Windows portable build: **paste Google Drive / GitHub Release link here**
-- Source archive: `SWTOR-8.0-Lab-Source.zip` (build it locally with `python tools/build_dist.py`)
+- Release page: **https://github.com/dipstik/swtor-8-0-lab/releases/tag/v1.0**
+- Windows portable build: **[SWTOR-8.0-Lab-Windows.zip](https://github.com/dipstik/swtor-8-0-lab/releases/download/v1.0/SWTOR-8.0-Lab-Windows.zip)** (48.8 MB)
+- Source archive: **[SWTOR-8.0-Lab-Source.zip](https://github.com/dipstik/swtor-8-0-lab/releases/download/v1.0/SWTOR-8.0-Lab-Source.zip)** (6.2 MB; or rebuild locally with `python tools/build_dist.py`)
 
 The Windows portable build is a one-folder PyInstaller app: extract the whole folder and
 double-click `SWTOR 8.0 Lab.exe`. No Python or install is required. The exe is unsigned, so

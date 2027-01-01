@@ -2,9 +2,10 @@
 
 **TL;DR:** a free, portable desktop workbench for 8.0 theorycrafting: level-85 character sheet, tank DTPS/EHP/TTL, healer HPS, DPS simulation + closed-form DPS manifold, gear-budget picker, and parse comparison. Download the zip, extract it, double-click the exe. No install and no game client needed.
 
-- Windows portable build: **[Google Drive link — paste here]**
-- Source / Git repository: **[GitHub link — paste here]**
-- Full equations, calibration tables and data provenance: **[detailed write-up link — paste here]** (also in `docs/forum_post_8_0_stats.md` in the source build)
+- Windows portable build: **[SWTOR-8.0-Lab-Windows.zip (48.8 MB)](https://github.com/dipstik/swtor-8-0-lab/releases/download/v1.0/SWTOR-8.0-Lab-Windows.zip)**
+- Source build: **[SWTOR-8.0-Lab-Source.zip (6.2 MB)](https://github.com/dipstik/swtor-8-0-lab/releases/download/v1.0/SWTOR-8.0-Lab-Source.zip)**
+- Git repository / release page: **[github.com/dipstik/swtor-8-0-lab](https://github.com/dipstik/swtor-8-0-lab)**
+- Full equations, calibration tables and data provenance: **[detailed write-up](https://github.com/dipstik/swtor-8-0-lab/blob/main/docs/forum_post_8_0_stats.md)**
 
 ---
 
