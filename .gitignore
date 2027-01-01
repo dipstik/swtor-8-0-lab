@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+work/
+dist/
+build/
+*.log
+.env*
+*creds*
+*.cookie*
+.DS_Store

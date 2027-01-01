@@ -1,0 +1,28 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.madness.mods.tier1.unrelenting_affliction",
+  "name": "Unrelenting Affliction",
+  "icon": "forcehorrors.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Unrelenting Affliction",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

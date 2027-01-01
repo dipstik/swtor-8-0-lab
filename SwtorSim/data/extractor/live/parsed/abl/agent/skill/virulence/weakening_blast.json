@@ -1,0 +1,367 @@
+{
+  "fqn": "abl.agent.skill.virulence.weakening_blast",
+  "name": "Weakening Blast",
+  "icon": "defensivecommand.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 5.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.weakening_blast",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.agent.rifle_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Weakening Blast",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.17000000178813934,
+              "amp": -0.8899999856948853,
+              "shp_min": 0.017000000923871994,
+              "shp_max": 0.017000000923871994,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.weakening_blast_initial_dmg",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.weakening_blast",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.rifle_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Weakening Blast",
+      "icon": "damagevulnerability.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.17000000178813934,
+              "amp": -0.8899999856948853,
+              "shp_min": 0.017000000923871994,
+              "shp_max": 0.017000000923871994,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.poison_effect"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3440827149844743",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "ability_spec": "tal.agent.skill.virulence.devouring_microbes",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3440827149844743"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_death"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "3440827149844753",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.vir_dir.dmg_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3440827149844753"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.agent.recently_hit_by_corrosive_grenade"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 2,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.damage_vulnerability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.weakening_blast",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.rifle_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Weakening Blast",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.agent.skill.virulence.weakening_blast"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.weakening_blast",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.rifle_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Weakening Blast_4",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3440827149844761",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.weakening_blast"
+                ]
+              },
+              {
+                "id": "3440827149844763",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.recently_hit_by_corrosive_grenade"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3440827149844761"
+                },
+                {
+                  "condition": "3440827149844763"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.1
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.weakening_blast",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.rifle_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.1,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

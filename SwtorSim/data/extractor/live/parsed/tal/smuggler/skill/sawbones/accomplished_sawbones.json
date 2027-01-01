@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.sawbones.accomplished_sawbones",
+  "name": "Accomplished Sawbones",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sawbones.underworld_medicine"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.kolto_pack"
+      }
+    }
+  ],
+  "icon": "accomplishedsawbones.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.combat_medic.quick_thinking",
+  "name": "Quick Thinking",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.medical_probe"
+      }
+    }
+  ],
+  "icon": "auraofleadership.png"
+}

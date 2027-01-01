@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.utility.forced_march_healer",
+  "name": "Frontline Medic",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.successive_treatment"
+      }
+    }
+  ],
+  "icon": "abl_tr_co_forced_march.png"
+}

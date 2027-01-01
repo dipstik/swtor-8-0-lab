@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.saboteur.independent_anarchy",
+  "name": "Independent Anarchy",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.independent_anarchy"
+      }
+    }
+  ],
+  "icon": "explosive.png"
+}

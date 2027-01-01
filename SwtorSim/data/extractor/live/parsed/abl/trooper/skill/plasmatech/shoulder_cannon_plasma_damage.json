@@ -1,0 +1,388 @@
+{
+  "fqn": "abl.trooper.skill.plasmatech.shoulder_cannon_plasma_damage",
+  "name": "Personal Heavy Ordnance",
+  "icon": "powerloaders.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 1.0,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shoulder Cannon",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989643896389939",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 1.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4989643896389939"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 0.75
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989643896389943",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 3.0,
+                  "min": 1.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4989643896389943"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 1.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.9600000381469727,
+              "amp": 0.0,
+              "shp_min": 0.15600000321865082,
+              "shp_max": 0.23600000143051147,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4989643896389933",
+            "type": "in_range",
+            "negated": false,
+            "floats": {
+              "max": 1.0,
+              "min": 0.0
+            },
+            "ints": {
+              "range_check_type": 2
+            }
+          },
+          {
+            "id": "4989643896389935",
+            "type": "in_range",
+            "negated": false,
+            "floats": {
+              "max": 2.0,
+              "min": 0.0
+            },
+            "ints": {
+              "range_check_type": 2
+            }
+          },
+          {
+            "id": "4989643896389937",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.utility.efficient_tools",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "4989643896389933"
+            },
+            {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4989643896389935"
+                },
+                {
+                  "condition": "4989643896389937"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.trooper.shoulder_cannon_damage"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.trooper.shoulder_cannon_charges"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Burning (Shoulder Cannon)",
+      "icon": "explosiveprobe.png",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989643896389955",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.incinerate_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989643896389955"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.32600000500679016,
+              "amp": 0.0,
+              "shp_min": 0.032600000500679016,
+              "shp_max": 0.032600000500679016,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989643896389957",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.incinerate_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989643896389957"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.6520000100135803,
+              "amp": 0.0,
+              "shp_min": 0.06499999761581421,
+              "shp_max": 0.06499999761581421,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.elemental_dot",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.burn",
+        "tag.abl.dispel_type.purge_only"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

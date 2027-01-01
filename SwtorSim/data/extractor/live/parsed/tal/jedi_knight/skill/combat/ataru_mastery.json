@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.combat.ataru_mastery",
+  "name": "Ataru Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.combat.ataru_form"
+      }
+    }
+  ],
+  "icon": "duelwield.png"
+}

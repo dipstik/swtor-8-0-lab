@@ -1,0 +1,315 @@
+{
+  "fqn": "abl.sith_warrior.endure_pain",
+  "name": "Endure Pain",
+  "icon": "regenerate.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Endure Pain",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_health_max",
+              "amount_percent": 0.30000001192092896,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.30000001192092896,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "2211074933785001",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 33.0,
+                  "health": 0.0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2211074933785001"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_current": 0.9998999834060669,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 10.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "2211074933785002",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "floats": {
+                  "health_percent": 33.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "2211074933785003",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lt",
+                "floats": {
+                  "health_percent": 100.0,
+                  "health": 0.0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2211074933785002"
+                },
+                {
+                  "condition": "2211074933785003"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.23000000417232513
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 10.0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "2211074933785005",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.vengeance.deafening_defense",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2211074933785005"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.through_power"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 10.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Endure Pain",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical",
+                "tag.abl.dispel_type.mental",
+                "tag.abl.dispel_type.force"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_cleanse",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.mods.shell_shield",
+  "name": "Shell Shield",
+  "icon": "merc_comm_uti_supercharged_defense.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

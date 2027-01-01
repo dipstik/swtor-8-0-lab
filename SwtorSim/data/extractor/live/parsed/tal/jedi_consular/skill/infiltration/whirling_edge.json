@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.jedi_consular.skill.infiltration.whirling_edge",
+  "name": "Whirling Edge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.whirling_blow"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.whirling_blow"
+      }
+    }
+  ],
+  "icon": "abl_sijc_assh_whirling_edge.png"
+}

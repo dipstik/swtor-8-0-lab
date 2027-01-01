@@ -1,0 +1,229 @@
+{
+  "fqn": "abl.jedi_knight.transcendence",
+  "name": "Transcendence",
+  "icon": "promulgator.png",
+  "type": "active",
+  "cooldown": 30.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2528567506239777",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "2528567506239777"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Transcendence",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2528567506239779",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 4.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 1
+                }
+              },
+              {
+                "id": "2528567506239792",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.debuff.scripted_hindered",
+                  "tag.abl.debuff.hindered"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2528567506239792"
+                },
+                {
+                  "condition": "2528567506239779"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "raid_members"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Transcendence",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.transcendence",
+        "tag.abl.jedi_knight.zen_states",
+        "tag.abl.buff.sprint",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Transcendence",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

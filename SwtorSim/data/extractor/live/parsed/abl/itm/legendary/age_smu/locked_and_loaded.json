@@ -1,0 +1,66 @@
+{
+  "fqn": "abl.itm.legendary.age_smu.locked_and_loaded",
+  "name": "Locked and Loaded",
+  "icon": "shieldprobe.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Locked and Loaded_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_damage_bonus",
+              "amount_percent": 0.05000000074505806,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_damage_bonus",
+              "amount_percent": 0.05000000074505806,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

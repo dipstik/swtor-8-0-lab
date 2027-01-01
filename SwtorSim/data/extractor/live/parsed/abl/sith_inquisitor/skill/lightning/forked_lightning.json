@@ -1,0 +1,397 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.forked_lightning",
+  "name": "Forked Lightning",
+  "icon": "forkedlightning.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Forked Lightning_1",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.lightning_strike",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.lightning.chain_lightning",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.lightning.lightning_flash",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.lightning.lightning_bolt",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.lightning.mods.tier1.halted_offensive",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Strike (Forked Lightning)",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.35499998927116394,
+              "amp": 0.0,
+              "shp_min": 0.030500000342726707,
+              "shp_max": 0.04050000011920929,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.forked_lightning",
+        "tag.abl.sith_inquisitor.lightning_strike",
+        "tag.abl.sith_inquisitor.force_attack",
+        "tag.abl.sith_inquisitor.direct_damage"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Chain Lightning (Forked Lightning)",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.4950000047683716,
+              "amp": 0.0,
+              "shp_min": 0.04450000077486038,
+              "shp_max": 0.054499998688697815,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.chain_lightning",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.sith_inquisitor.forked_lightning",
+        "tag.abl.sith_inquisitor.force_attack",
+        "tag.abl.sith_inquisitor.direct_damage"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Flash (Forked Lightning)",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.5024999976158142,
+              "amp": 0.0,
+              "shp_min": 0.045249998569488525,
+              "shp_max": 0.05525000020861626,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.forked_lightning",
+        "tag.abl.sith_inquisitor.lightning_flash",
+        "tag.abl.sith_inquisitor.force_attack",
+        "tag.abl.sith_inquisitor.direct_damage"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Bolt (Forked Lightning)",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.36500000953674316,
+              "amp": 0.0,
+              "shp_min": 0.03150000050663948,
+              "shp_max": 0.04149999842047691,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.forked_lightning",
+        "tag.abl.sith_inquisitor.lightning_bolt",
+        "tag.abl.sith_inquisitor.force_attack",
+        "tag.abl.sith_inquisitor.direct_damage"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Halted Offensive (Forked Lightning)",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.4950000047683716,
+              "amp": 0.0,
+              "shp_min": 0.04450000077486038,
+              "shp_max": 0.054499998688697815,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.chain_lightning",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.sith_inquisitor.forked_lightning",
+        "tag.abl.sith_inquisitor.force_attack",
+        "tag.abl.sith_inquisitor.direct_damage"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

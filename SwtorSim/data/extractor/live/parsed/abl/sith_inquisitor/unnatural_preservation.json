@@ -1,0 +1,66 @@
+{
+  "fqn": "abl.sith_inquisitor.unnatural_preservation",
+  "name": "Unnatural Preservation",
+  "icon": "prioritymedevac2.png",
+  "type": "active",
+  "cooldown": 40.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.sith_inquisitor.healing_ability",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unnatural Preservation",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.16599999368190765,
+                "standard_health_percent_min": 0.12600000202655792,
+                "healing_power_coefficient": 2.9200000762939453,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_heal",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.sith_inquisitor.healing_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.utility.riot_screen",
+  "name": "Riot Screen",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.scrambling_field"
+      }
+    }
+  ],
+  "icon": "bioelectricshieldenhancer.png"
+}

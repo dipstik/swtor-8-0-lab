@@ -1,0 +1,34 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.madness.pestilence",
+  "name": "Pestilence",
+  "icon": "abl_si_so_pestilence.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Pestilence",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

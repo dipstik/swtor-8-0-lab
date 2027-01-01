@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.watchman.hastened_melt",
+  "name": "Hastened Melt",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.watchman.force_melt"
+      }
+    }
+  ],
+  "icon": "sithescape.png"
+}

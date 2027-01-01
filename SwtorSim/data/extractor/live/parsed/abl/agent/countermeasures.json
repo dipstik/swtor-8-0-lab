@@ -1,0 +1,235 @@
+{
+  "fqn": "abl.agent.countermeasures",
+  "name": "Countermeasures",
+  "icon": "abl_ag_sn_countermeasures.png",
+  "type": "active",
+  "cooldown": 45.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Countermeasures",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "enemies_list"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3469564776022273",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.agent.skill.utility.curative_agent",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3469564776022273"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Countermeasures",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.009999999776482582,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 1.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_ignore_scoreboard_stats"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.heal_over_time",
+        "tag.abl.agent.heal_over_time",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Curative Agent",
+      "icon": "abl_ag_op_curative_counteragent.png",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.curative_counteragent",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Countermeasures",
+      "icon": "hustle.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3469564776022304",
+            "type": "is_discipline",
+            "negated": false,
+            "actor": "target",
+            "disciplines": [
+              "dis.sniper.marksmanship",
+              "dis.sniper.virulence",
+              "dis.sniper.engineering"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3469564776022304"
+        }
+      },
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

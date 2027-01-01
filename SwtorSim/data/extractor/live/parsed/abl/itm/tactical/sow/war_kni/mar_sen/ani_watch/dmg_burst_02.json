@@ -1,0 +1,616 @@
+{
+  "fqn": "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_burst_02",
+  "name": "Bloodbound Ravager",
+  "icon": "frenzy.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Bloodbound Ravager_1",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.ravage",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.blade_barrage",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bloodbound Ravager",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296591",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 5,
+                "tags": [
+                  "tag.abl.sith_warrior.bleed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296591"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296593",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 4,
+                "tags": [
+                  "tag.abl.sith_warrior.bleed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296593"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296599",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.bleed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296599"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296597",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 2,
+                "tags": [
+                  "tag.abl.sith_warrior.bleed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296597"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296595",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 3,
+                "tags": [
+                  "tag.abl.sith_warrior.bleed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296595"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bloodbound Ravager_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_warrior.ravage"
+              ],
+              "floats": {
+                "amount": 0.05000000074505806,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            },
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 5
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 5,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bloodbound Ravager",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296615",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 5,
+                "tags": [
+                  "tag.abl.jedi_knight.burn"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296615"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296617",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 4,
+                "tags": [
+                  "tag.abl.jedi_knight.burn"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296617"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296619",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.burn"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296619"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296621",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 2,
+                "tags": [
+                  "tag.abl.jedi_knight.burn"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296621"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "4302676762296623",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 3,
+                "tags": [
+                  "tag.abl.jedi_knight.burn"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4302676762296623"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bloodbound Ravager_5",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.jedi_knight.blade_barrage"
+              ],
+              "floats": {
+                "amount": 0.05000000074505806,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            },
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 5
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 5,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

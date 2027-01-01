@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.utility.pillbox_sniper",
+  "name": "Pillbox Sniper",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.entrench"
+      }
+    },
+    {
+      "name": "STAT_eff_action_ballistic_impulse_momentum_modifier_fixed",
+      "value": 0.6000000238418579,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.cover_pulse"
+      }
+    }
+  ],
+  "icon": "childoftheempire.png"
+}

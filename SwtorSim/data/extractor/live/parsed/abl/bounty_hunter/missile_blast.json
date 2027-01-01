@@ -1,0 +1,265 @@
+{
+  "fqn": "abl.bounty_hunter.missile_blast",
+  "name": "Missile Blast",
+  "icon": "missileBlast.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.bounty_hunter.missile_blast_radiation_trigger",
+    "tag.abl.bounty_hunter.aoe_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.bounty_hunter.heat_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Missile Blast_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.440000057220459,
+              "amp": 0.0,
+              "shp_min": 0.12399999797344208,
+              "shp_max": 0.164000004529953,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.bounty_hunter.missile_blast_dd",
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.bounty_hunter.missile_blast_radiation_trigger",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Missile Blast",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "814261374812485",
+                "type": "if_primary_target",
+                "negated": true
+              },
+              {
+                "id": "814261374812508",
+                "type": "if_toughness",
+                "negated": false,
+                "actor": "target",
+                "comparison": "lte",
+                "ints": {
+                  "toughness": 3
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "814261374812485"
+                },
+                {
+                  "condition": "814261374812508"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 7,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.7200000286102295,
+              "amp": 0.0,
+              "shp_min": 0.06199999898672104,
+              "shp_max": 0.0820000022649765,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.missile_blast_aoe",
+        "tag.abl.bounty_hunter.missile_blast_radiation_trigger",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Thrown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.5,
+                "pitch": 65.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814261374812488",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "814261374812488"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.debuff.physics",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.bounty_hunter.missile_blast_radiation_trigger",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

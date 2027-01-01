@@ -1,0 +1,77 @@
+{
+  "fqn": "abl.itm.potion.biochem.adrenal.alacrity.artifact.grade11",
+  "name": "Advanced Kyrprax Efficacy Adrenal",
+  "icon": "6_0_adrenals_red.png",
+  "type": "active",
+  "cooldown": 180.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.itm.adrenal_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4258816556269828",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.doing_pvp"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4258816556269828"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Advanced Kyrprax Efficacy Adrenal",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_spell_haste",
+              "amount_percent": 0.0,
+              "amount_min": 1005.0,
+              "amount_max": 1005.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.adrenals",
+        "tag.abl.itm.adrenal_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.itm.adrenals",
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

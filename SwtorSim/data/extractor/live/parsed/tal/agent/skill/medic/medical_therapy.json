@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.medic.medical_therapy",
+  "name": "Medical Therapy",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.medic.recuperative_nano_tech"
+      }
+    }
+  ],
+  "icon": "medicalcrate.png"
+}

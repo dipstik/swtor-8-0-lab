@@ -1,0 +1,707 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.hatred.leeching_strike",
+  "name": "Leeching Strike",
+  "icon": "abl_si_as_leeching_strike.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 25.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_inquisitor.melee_ability",
+    "tag.abl.sith_inquisitor.leeching_strike"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Leeching Strike",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3410053709169049",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              },
+              {
+                "id": "3410053709169075",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.hatred.leeching_hunger",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3410053709169079",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.hatred.leeching_hunger",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3410053709169075"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "3410053709169079"
+                    },
+                    {
+                      "condition": "3410053709169049"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.8600000143051147,
+              "amp": 0.23999999463558197,
+              "shp_min": 0.1860000044107437,
+              "shp_max": 0.1860000044107437,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.5
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3410053709169095",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.hatred.leeching_hunger",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3410053709169095"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Leeching Strike",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3410053709169017",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 3,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3410053709169017"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.1389999389648438,
+              "amp": 0.2759999930858612,
+              "shp_min": 0.21389999985694885,
+              "shp_max": 0.21389999985694885,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.5
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3410053709169057",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 2,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              },
+              {
+                "id": "3410053709169059",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 3,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3410053709169059"
+                },
+                {
+                  "condition": "3410053709169057"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.0460000038146973,
+              "amp": 0.2639999985694885,
+              "shp_min": 0.2046000063419342,
+              "shp_max": 0.2046000063419342,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.5
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3410053709169061",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              },
+              {
+                "id": "3410053709169063",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 2,
+                "tags": [
+                  "tag.abl.sith_inquisitor.sinister_succor_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3410053709169063"
+                },
+                {
+                  "condition": "3410053709169061"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.9529999494552612,
+              "amp": 0.25200000405311584,
+              "shp_min": 0.19529999792575836,
+              "shp_max": 0.19529999792575836,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.5
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Force)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3410053709168963",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_inquisitor.skill.utility.hand_of_darkness",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3410053709168967",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3410053709168963"
+            },
+            {
+              "condition": "3410053709168967"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.force",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Force)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3410053709169087",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_inquisitor.skill.utility.hand_of_darkness",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3410053709169089",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3410053709169087"
+            },
+            {
+              "condition": "3410053709169089"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.force",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Leeching Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 12.0,
+              "max": 12.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Leeching Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 8.0,
+              "max": 8.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ]
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Leeching Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 4.0,
+              "max": 4.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.melee_ability",
+        "tag.abl.sith_inquisitor.leeching_strike"
+      ]
+    }
+  ]
+}

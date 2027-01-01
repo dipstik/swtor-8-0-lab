@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.bounty_hunter.skill.bodyguard.peacekeeper",
+  "name": "Peacekeeper",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.kolto_missile"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.progressive_scan"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.kolto_pods"
+      }
+    }
+  ],
+  "icon": "merc_pass_peacekeeper.png"
+}

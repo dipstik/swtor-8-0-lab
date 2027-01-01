@@ -1,0 +1,309 @@
+{
+  "fqn": "abl.jedi_knight.inspiration",
+  "name": "Inspiration",
+  "icon": "twilekvisionary.png",
+  "type": "active",
+  "cooldown": 300.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2528576096174596",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 30,
+        "tags": [
+          "tag.abl.jedi_knight.centering_stacks"
+        ]
+      },
+      {
+        "id": "2528576096174607",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_warrior.bloodthirst_lockout",
+          "tag.abl.jedi_knight.inspiration_lockout"
+        ]
+      },
+      {
+        "id": "2528576096174671",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.in_arena"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "2528576096174596"
+        },
+        {
+          "condition": "2528576096174607"
+        },
+        {
+          "condition": "2528576096174671"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Inspiration",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc",
+                "tag.abl.jedi_knight.centering_stacks"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2528576096174598",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 4.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2528576096174598"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "raid_members"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Inspiration",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "2528576096174609",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.sith_warrior.bloodthirst_lockout",
+              "tag.abl.jedi_knight.inspiration_lockout"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "2528576096174609"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.inspiration",
+        "tag.abl.jedi_knight.zen_states",
+        "tag.abl.sith_warrior.bloodthirst",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.sith_warrior.bloodthirst",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Inspiration",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Depressed",
+      "icon": "auraofleadership.png",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.inspiration_lockout",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.jedi_knight.inspiration_lockout",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 300.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

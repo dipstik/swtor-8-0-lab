@@ -1,0 +1,1212 @@
+{
+  "fqn": "abl.trooper.skill.tactics.assault_plastique",
+  "name": "Assault Plastique",
+  "icon": "security.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Assault Plastique_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 3.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910725",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          },
+          {
+            "id": "3393277566910727",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 2
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3393277566910725"
+            },
+            {
+              "condition": "3393277566910727"
+            }
+          ]
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.stun",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "duration": 3.3,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Knockdown",
+      "icon": "knockdown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.5,
+                "pitch": 20.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 3,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910737",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393277566910737"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Assault Plastique",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.4800000190734863,
+              "amp": 0.0,
+              "shp_min": 0.2280000001192093,
+              "shp_max": 0.2680000066757202,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 3.4
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910770",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.trooper.skill.assault_specialist.pre_emptive_strike",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910770"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 9,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.trooper.charged_bolts",
+                "tag.abl.trooper.mag_bolt"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910772",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.trooper.skill.tactics.flame_detonation",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910772"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.trooper.ion_squall",
+                "tag.abl.trooper.explosive_surge"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910786",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.assault_specialist.mods.heavy_shrapnel",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910786"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 8,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 3.4
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910806",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_02",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910806"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 10,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.trooper.tactical_surge"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910820",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_02",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910820"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.stockstrike"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 12,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.trooper.cell_burst_dmg"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910822",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_02",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910822"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 11,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.trooper.high_impact_round"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.direct_tech_attack",
+        "tag.abl.trooper.assault_plastique_rigged",
+        "tag.abl.trooper.assault_plastique_dd",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.4,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Susceptible (Tech)",
+      "icon": "cbt_st_susceptible.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_tech_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910754",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.tactics.havoc_training",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393277566910754"
+        }
+      },
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.tech_vulnerability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.tech_vulnerability",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Burning (Assault Plastique)",
+      "icon": "decoyarsenal.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.05000000074505806,
+              "amp": 0.0,
+              "shp_min": 0.004999999888241291,
+              "shp_max": 0.004999999888241291,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910768",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.trooper.skill.assault_specialist.pre_emptive_strike",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393277566910768"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.elemental_dot",
+        "tag.abl.trooper.pre_emptive_strike_burn",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.burn",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.dispel_type.purge_only",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Assault Plastique",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910782",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910782"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.4800000190734863,
+              "amp": 0.0,
+              "shp_min": 0.2280000001192093,
+              "shp_max": 0.2680000066757202,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910776",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.trooper.skill.tactics.flame_detonation",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393277566910776"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ]
+    },
+    {
+      "number": 8,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Assault Plastique",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393277566910790",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3393277566910790"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.6200000047683716,
+              "amp": 0.0,
+              "shp_min": 0.05700000002980232,
+              "shp_max": 0.06700000166893005,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.direct_tech_attack",
+        "tag.abl.trooper.assault_plastique_dd",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ]
+    },
+    {
+      "number": 9,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Magnetic Resonance",
+      "icon": "mercom_heavy_shrapnel_rep.png",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.5680000185966492,
+              "amp": 0.0,
+              "shp_min": 0.03680000081658363,
+              "shp_max": 0.07680000364780426,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.charged_bolts"
+              ],
+              "intervals": {
+                "interval_61": 3.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.charged_bolts"
+              ],
+              "intervals": {
+                "interval_61": 3.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393277566910804",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.bou_tro.merc_com.io_aspec.dmg_burst_02",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393277566910804"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 10,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 11,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Powered Detonator",
+      "icon": "manda_warhead_imp.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.trooper.shoulder_cannon_damage"
+              ],
+              "floats": {
+                "amount": 0.20000000298023224,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.shoulder_cannon_damage"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 12,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Powered Detonator",
+      "icon": "stockStrike.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.stockstrike"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.stockstrike"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 1,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

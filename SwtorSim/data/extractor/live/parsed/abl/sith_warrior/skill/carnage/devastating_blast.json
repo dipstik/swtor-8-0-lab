@@ -1,0 +1,270 @@
+{
+  "fqn": "abl.sith_warrior.skill.carnage.devastating_blast",
+  "name": "Devastating Blast",
+  "icon": "abl_sw_ma_devastating_blast.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 4.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.devastating_blast",
+    "tag.abl.sith_warrior.rage_spender",
+    "tag.abl.sith_warrior.force_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Devastating Blast_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.5
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 2.4725000858306885,
+              "amp": 0.0,
+              "shp_min": 0.22425000369548798,
+              "shp_max": 0.27024999260902405,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.execute",
+        "tag.abl.sith_warrior.ferocity_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.devastating_blast",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned (Force)",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3361602183102727",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3361602183102727"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.stun",
+        "tag.abl.dispel_type.force",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.devastating_blast",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Devastating Blast",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3361602183102765",
+                "type": "if_primary_target",
+                "negated": true
+              },
+              {
+                "id": "3361602183102767",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.war_kni.mar_sen.car_comb.dmg_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "3361602183102769",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.sith_warrior.furious_focus",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3361602183102765"
+                },
+                {
+                  "condition": "3361602183102767"
+                },
+                {
+                  "condition": "3361602183102769"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 2.4725000858306885,
+              "amp": 0.0,
+              "shp_min": 0.22425000369548798,
+              "shp_max": 0.27024999260902405,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.devastating_blast",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    }
+  ]
+}

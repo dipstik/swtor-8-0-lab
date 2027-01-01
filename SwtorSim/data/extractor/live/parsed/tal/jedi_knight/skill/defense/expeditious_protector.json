@@ -1,0 +1,15 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.expeditious_protector",
+  "name": "Expeditious Protector",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_rtg_armor",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null,
+      "enum_type": "modStatType_PercentOfCurrent"
+    }
+  ],
+  "icon": "hustle.png"
+}

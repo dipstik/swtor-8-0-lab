@@ -1,0 +1,147 @@
+{
+  "fqn": "abl.jedi_knight.skill.focus.mods.special.intense_focus",
+  "name": "Intense Focus",
+  "icon": "sw_jk_blade_barrage.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Intense Focus_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.combat_focus",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Focused Speed",
+      "icon": "forcespeed.png",
+      "branches": [],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Intense Focus_3",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4456294857572691",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.jedi_knight.skill.focus.mods.passive.focused_meditation",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4456294857572691"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_knight.focus_spender"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

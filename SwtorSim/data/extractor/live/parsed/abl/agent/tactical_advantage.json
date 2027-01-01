@@ -1,0 +1,457 @@
+{
+  "fqn": "abl.agent.tactical_advantage",
+  "name": "Tactical Advantage",
+  "icon": "iachisssecretpolice.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Tactical Advantage_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_kill"
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.agent.ta_builder"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.agent.ta_granter"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 1,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Advantage",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2278063538700626",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.medic.tactical_medicine",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2278063538700626"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.agent.ta_tactic_heal"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2278063538700638",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.medic.tactical_medicine",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2278063538700640",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2278063538700638"
+                },
+                {
+                  "condition": "2278063538700640"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.agent.skill.medic.kolto_waves",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.agent.tactic"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "2278063538700577",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.quickening"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2278063538700577"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.agent.kolto_infusion",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "conditions": {
+            "list": [
+              {
+                "id": "2278063538700636",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.setbonus.sow.age_smu.ope_sco.dmg_sust_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "2278063538700642",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.lethality.mods.passive.tactical_offense",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "2278063538700646",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.medic.mods.passive.tactical_effectiveness",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "2278063538700636"
+                },
+                {
+                  "condition": "2278063538700642"
+                },
+                {
+                  "condition": "2278063538700646"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "conditions": {
+            "list": [
+              {
+                "id": "2278063538700662",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.lethality.mods.passive.tactical_offense",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2278063538700662"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 2
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.finishing_move"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 2,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.agent.finishing_move",
+        "is_multi_target": false
+      },
+      "duration": 24.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Medicine",
+      "icon": "abl_ag_op_tactical_med.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tactical_medicine"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

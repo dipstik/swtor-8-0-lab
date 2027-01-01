@@ -1,0 +1,221 @@
+{
+  "fqn": "abl.jedi_knight.skill.combat.mods.tier2.lance_leap",
+  "name": "Driving Lance",
+  "icon": "abl_jk_se_lance.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.lance_instant",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4584001415151951",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "4584001415151951"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Driving Lance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.4000000953674316,
+              "amp": 0.6000000238418579,
+              "shp_min": 0.23999999463558197,
+              "shp_max": 0.23999999463558197,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.6000000238418579,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.precision_benefit",
+        "tag.abl.jedi_knight.force_clarity_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Hindered",
+      "icon": "damagevulnerability.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.debuff.hindered",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Driving Lance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_aiRunBackSpeed",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_aiRunSpeed",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_aiWalkSpeed",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_aiTurnSpeed",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.sprint",
+        "tag.abl.sith_warrior.gore_speed_buff",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

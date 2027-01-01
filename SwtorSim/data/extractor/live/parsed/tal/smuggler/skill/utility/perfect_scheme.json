@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.utility.perfect_scheme",
+  "name": "Perfect Scheme",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -45.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.bag_of_tricks"
+      }
+    }
+  ],
+  "icon": "gun_uti_perfect_shame.png"
+}

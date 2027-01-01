@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.sawbones.prolonged_prescription",
+  "name": "Prolonged Prescription",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.slow_release_hot"
+      }
+    }
+  ],
+  "icon": "scound_pass_prolonged_prescription.png"
+}

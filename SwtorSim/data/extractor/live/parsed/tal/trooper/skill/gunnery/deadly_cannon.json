@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.trooper.skill.gunnery.deadly_cannon",
+  "name": "Deadly Cannon",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.demolition_round"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.high_impact_round"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.vortex_bolt"
+      }
+    }
+  ],
+  "icon": "deadlycannon.png"
+}

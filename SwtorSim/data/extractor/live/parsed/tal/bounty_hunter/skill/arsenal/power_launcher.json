@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.power_launcher",
+  "name": "Power Launcher",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.electro_net"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.heatseeker_missiles"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rail_shot"
+      }
+    }
+  ],
+  "icon": "powerednet.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.valiance",
+  "name": "Valiance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_mend"
+      }
+    }
+  ],
+  "icon": "lightarmors.png"
+}

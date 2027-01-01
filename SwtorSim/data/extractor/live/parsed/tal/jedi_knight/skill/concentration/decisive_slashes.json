@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.jedi_knight.skill.concentration.decisive_slashes",
+  "name": "Decisive Slashes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.slash"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.dispatch"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.cyclone_slash"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.focus.concentrated_slice"
+      }
+    }
+  ],
+  "icon": "slash.png"
+}

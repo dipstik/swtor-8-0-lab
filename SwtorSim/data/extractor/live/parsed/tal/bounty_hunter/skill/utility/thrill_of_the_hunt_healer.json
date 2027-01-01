@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.thrill_of_the_hunt_healer",
+  "name": "Mobile Protection",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.progressive_scan"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_thrill_hunt.png"
+}

@@ -1,0 +1,230 @@
+{
+  "fqn": "abl.trooper.skill.combat_medic.supercharged_cell_support",
+  "name": "Supercharged Kolto Cell",
+  "icon": "bodyguardhealproc.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "4056549366432052",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 10,
+        "tags": [
+          "tag.abl.trooper.supercharge"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4056549366432052"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Supercharged Kolto Cell",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.supercharge"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "energy_recovery",
+              "min": 10.0,
+              "max": 10.0,
+              "percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4056549366432103",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.one_man_army",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4056549366432103"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.adrenaline_rush"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Supercharged Kolto Cell",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.skill.combat_medic.advanced_medical_probe"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.combat_medic.advanced_medical_probe"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.combat_medic.advanced_medical_probe"
+              ],
+              "floats": {
+                "amount": -5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.supercharged_cell_csc",
+        "tag.abl.trooper.supercharged"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

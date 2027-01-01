@@ -1,0 +1,148 @@
+{
+  "fqn": "dis.operative.lethality",
+  "tab_name": "Operative",
+  "package_name": "Lethality",
+  "active_abilities": [
+    "abl.agent.recuperate",
+    "abl.agent.rifle_shot_optimize",
+    "abl.agent.escape",
+    "abl.agent.exfiltrate",
+    "abl.agent.toxic_haze",
+    "abl.agent.noxious_knives",
+    "abl.agent.kolto_probe",
+    "abl.agent.tactical_superiority",
+    "abl.agent.toxin_scan",
+    "abl.agent.distraction",
+    "abl.agent.shield_probe",
+    "abl.agent.cloaking_screen",
+    "abl.agent.evasion",
+    "abl.agent.shiv",
+    "abl.agent.overload_shot",
+    "abl.agent.corrosive_dart",
+    "abl.agent.adrenaline_probe",
+    "abl.agent.fragmentation_grenade",
+    "abl.agent.kolto_infusion",
+    "abl.agent.coordination_passive",
+    "abl.agent.stealth",
+    "abl.agent.diagnostic_scan",
+    "abl.agent.tactical_advantage",
+    "abl.agent.sleep_dart",
+    "tal.agent.preparedness",
+    "tal.agent.skirmisher",
+    "tal.agent.imperial_brew",
+    "tal.agent.imperial_education",
+    "tal.agent.medical_doctor",
+    "abl.agent.skill.lethality.toxic_blast",
+    "abl.agent.stim_boost_plus",
+    "abl.agent.skill.lethality.lethal_purpose",
+    "abl.agent.skill.lethality.corrosive_shots",
+    "abl.agent.skill.lethality.corrosive_assault",
+    "abl.agent.skill.lethality.lethal_strike",
+    "abl.agent.skill.lethality.fatality",
+    "abl.agent.skill.lethality.corrosive_grenade",
+    "abl.agent.skill.lethality.combat_stims_plus",
+    "abl.agent.skill.lethality.combat_stims",
+    "abl.agent.skill.lethality.quickening",
+    "tal.agent.skill.lethality.cut_down",
+    "tal.agent.skill.lethality.augmented_toxins",
+    "tal.agent.skill.lethality.lethal_dose",
+    "tal.agent.skill.lethality.adhesive_corrosives",
+    "tal.agent.skill.lethality.license_to_kill",
+    "tal.agent.skill.lethality.toxic_regulators",
+    "tal.agent.skill.lethality.acidic_compounds",
+    "tal.agent.skill.lethality.lethal_injectors",
+    "tal.agent.skill.lethality.corrosive_microbes",
+    "tal.agent.skill.lethality.lethal_proliferation",
+    "tal.agent.skill.lethality.devouring_microbes"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.agent.skill.lethality.mods.tier2.corrosive_return"
+      ],
+      "2": [
+        "abl.agent.skill.lethality.mods.tier2.penetrating_strategies"
+      ],
+      "3": [
+        "abl.agent.skill.lethality.mods.tier2.corrosive_impair"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.agent.skill.mods.tier1.curbing_strategies"
+      ],
+      "2": [
+        "abl.agent.skill.lethality.mods.tier1.sly_countermeasures"
+      ],
+      "3": [
+        "abl.agent.debilitate"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.agent.skill.lethality.mods.tier3.critical_grenade"
+      ],
+      "2": [
+        "abl.agent.skill.lethality.mods.tier3.corrosive_refund"
+      ],
+      "3": [
+        "abl.agent.skill.lethality.mods.tier3.corrosive_defense"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.agent.skill.lethality.mods.passive.tactical_stims"
+      ],
+      "2": [
+        "abl.agent.tactical_overdrive"
+      ],
+      "3": [
+        "abl.agent.skill.lethality.mods.passive.tactical_offense"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.agent.skill.utility.infiltrator"
+      ],
+      "2": [
+        "abl.agent.skill.utility.advanced_cloaking"
+      ],
+      "3": [
+        "tal.agent.skill.utility.chem_resistant_inlays"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.agent.skill.utility.med_shield"
+      ],
+      "2": [
+        "abl.agent.skill.utility.endorphin_rush"
+      ],
+      "3": [
+        "tal.agent.skill.utility.evasive_screen"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.agent.infiltrate"
+      ],
+      "2": [
+        "abl.agent.flash_bang"
+      ],
+      "3": [
+        "abl.agent.holotraverse"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.agent.skill.utility.evasive_imperative"
+      ],
+      "2": [
+        "tal.agent.skill.utility.jarring_strike"
+      ],
+      "3": [
+        "tal.agent.skill.utility.blow_for_blow"
+      ]
+    }
+  }
+}

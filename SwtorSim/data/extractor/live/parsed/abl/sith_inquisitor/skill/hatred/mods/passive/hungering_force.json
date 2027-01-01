@@ -1,0 +1,120 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.hatred.mods.passive.hungering_force",
+  "name": "Hungering Force",
+  "icon": "sinshad_hunger_force_imp.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Hungering Force_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.periodic_damage"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.periodic_damage"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 134,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.periodic_damage"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 392,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 2.0,
+              "max": 2.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_healing_taken",
+              "ints": {
+                "actor": 2,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

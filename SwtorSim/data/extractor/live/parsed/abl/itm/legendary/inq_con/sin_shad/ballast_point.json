@@ -1,0 +1,116 @@
+{
+  "fqn": "abl.itm.legendary.inq_con.sin_shad.ballast_point",
+  "name": "Ballast Point",
+  "icon": "obfuscate.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Ballast Point_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.deflection",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_consular.deflection",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ballistic Immunity",
+      "icon": "absorbtionfield.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.knockdown",
+                "tag.abl.debuff.physics",
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.pvp.quesh.grapple.ballistic_immunity",
+        "tag.abl.utility.force_leap_immunity"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

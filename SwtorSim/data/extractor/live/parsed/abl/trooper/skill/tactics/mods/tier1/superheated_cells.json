@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.tactics.mods.tier1.superheated_cells",
+  "name": "Superheated Cells",
+  "icon": "van_pass_cell_burn.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

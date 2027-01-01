@@ -1,0 +1,143 @@
+{
+  "fqn": "abl.trooper.high_impact_round",
+  "name": "High Impact Bolt",
+  "icon": "highimpactround.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.trooper.high_impact_round"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2021194429628674",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.debuff.knockdown",
+          "tag.abl.debuff.lift",
+          "tag.abl.debuff.damage_over_time",
+          "tag.abl.debuff.blind",
+          "tag.abl.debuff.stun",
+          "tag.abl.debuff.fear",
+          "tag.abl.debuff.sleep",
+          "tag.abl.trooper.gravity_vortex_crushing"
+        ]
+      },
+      {
+        "id": "2021194429628680",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "abl.trooper.skill.tactics.high_friction_bolts",
+        "ints": {
+          "rank": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "2021194429628674"
+        },
+        {
+          "condition": "2021194429628680"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "High Impact Bolt_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 8.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.9700000286102295,
+              "amp": 0.3100000023841858,
+              "shp_min": 0.19699999690055847,
+              "shp_max": 0.19699999690055847,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.high_impact_round"
+      ]
+    }
+  ]
+}

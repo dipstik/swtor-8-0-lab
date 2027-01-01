@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.concussion",
+  "name": "Concussion",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_received_modifier_percentage",
+      "value": -0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.debuff.damage_over_time"
+      }
+    }
+  ],
+  "icon": "forcedetect.png"
+}

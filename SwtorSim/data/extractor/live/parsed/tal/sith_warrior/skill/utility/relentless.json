@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.relentless",
+  "name": "Relentless",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": 28.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.predation"
+      }
+    }
+  ],
+  "icon": "abl_sw_ma_relentless.png"
+}

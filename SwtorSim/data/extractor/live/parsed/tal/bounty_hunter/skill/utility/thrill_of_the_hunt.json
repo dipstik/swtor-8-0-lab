@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.thrill_of_the_hunt",
+  "name": "Thrill of the Hunt",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.unload"
+      }
+    },
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.blazing_bolts"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_thrill_hunt.png"
+}

@@ -1,0 +1,760 @@
+{
+  "fqn": "abl.bounty_hunter.jet_charge",
+  "name": "Jet Charge",
+  "icon": "jetcharge.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "min_range": 1.0,
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "814257079845198",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.root"
+        ]
+      },
+      {
+        "id": "814257079845200",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.cover_bonuses"
+        ]
+      },
+      {
+        "id": "814257079845202",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.utility.force_leap_immunity"
+        ]
+      },
+      {
+        "id": "814257079845204",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "814257079845198"
+        },
+        {
+          "condition": "814257079845200"
+        },
+        {
+          "condition": "814257079845202"
+        },
+        {
+          "condition": "814257079845204"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Jet Charge",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "814257079845252",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.battering_ram"
+                ]
+              },
+              {
+                "id": "814257079845261",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 1.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "814257079845252"
+                },
+                {
+                  "condition": "814257079845261"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.3200000524520874,
+              "amp": 0.0,
+              "shp_min": 0.10199999809265137,
+              "shp_max": 0.16200000047683716,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "814257079845206",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.force_leap_limiter"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "814257079845206"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.8799999952316284,
+              "amp": 0.0,
+              "shp_min": 0.06800000369548798,
+              "shp_max": 0.1080000028014183,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "actions": [
+            {
+              "action_type": "teleport_to_target"
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.8799999952316284,
+              "amp": 0.0,
+              "shp_min": 0.06800000369548798,
+              "shp_max": 0.1080000028014183,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.teleport_to_target",
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Jet Charge",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 1.0
+              },
+              "duration": 1.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845267",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "814257079845267"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.interrupt",
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Tech)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845220",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          },
+          {
+            "id": "814257079845269",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "814257079845220"
+            },
+            {
+              "condition": "814257079845269"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.tech",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845234",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          },
+          {
+            "id": "814257079845297",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "814257079845234"
+            },
+            {
+              "condition": "814257079845297"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Battering Ram",
+      "icon": "abl_bh_pt_battering_ram.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.jet_charge"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.jet_charge"
+              ],
+              "floats": {
+                "amount": -10.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 72,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.bounty_hunter.battering_ram_lockout"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 2,
+                "ability_spec": 0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "cooldown",
+              "ints": {
+                "timer_spec": "abl.bounty_hunter.jet_charge"
+              },
+              "bools": {
+                "ignore_alacrity": false
+              },
+              "intervals": {
+                "18": 9.0
+              },
+              "duration": 9.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 6.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845279",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.bounty_hunter.skill.utility.battering_ram",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "814257079845291",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "814257079845279"
+            },
+            {
+              "condition": "814257079845291"
+            }
+          ]
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.battering_ram",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Jet Charge_6",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845293",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "814257079845293"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Battering Ram Lockout",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 0
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814257079845295",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.battering_ram"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "814257079845295"
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.battering_ram_lockout",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

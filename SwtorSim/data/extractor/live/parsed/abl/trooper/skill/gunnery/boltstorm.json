@@ -1,0 +1,726 @@
+{
+  "fqn": "abl.trooper.skill.gunnery.boltstorm",
+  "name": "Boltstorm",
+  "icon": "abl_tr_co_boltstorm.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.trooper.boltstorm",
+    "tag.abl.trooper.mag_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.trooper.full_auto",
+    "tag.abl.trooper.energy_cell_cost_channel"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3393522380046667",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 4.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      },
+      {
+        "id": "3393522380046669",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.trooper.reserve_powercell"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "3393522380046667"
+        },
+        {
+          "condition": "3393522380046669"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Boltstorm_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393522380046711",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.blowback_buff"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3393522380046711"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.blowback_buff"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393522380046671",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3393522380046671"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393522380046673",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              },
+              {
+                "id": "3393522380046675",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 4.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393522380046673"
+                },
+                {
+                  "condition": "3393522380046675"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3393522380046679",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3393522380046679"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.curtain_of_fire_buff",
+                "tag.abl.trooper.reserve_powercell"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Boltstorm",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.201200008392334,
+              "amp": -0.25,
+              "shp_min": 0.12011999636888504,
+              "shp_max": 0.12011999636888504,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393522380046689",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393522380046689"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.stun",
+        "tag.abl.trooper.full_auto_stagger",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393522380046697",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.gunnery.cover_fire",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393522380046697"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Boltstorm",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "spend_energy",
+              "floats": {
+                "amount": 4.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unshakable",
+      "icon": "unleash.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Vortex Bolts",
+      "icon": "abl_tr_co_vortex_bolt.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.gunnery.vortex_bolt"
+              ],
+              "floats": {
+                "amount": 0.25,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_decreased"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.vortex_bolt"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3393522380046717",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.bou_tro.merc_com.ars_gun.dmg_burst_01",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3393522380046717"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 4
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.boltstorm",
+        "tag.abl.trooper.mag_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.full_auto",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 4,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

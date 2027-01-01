@@ -1,0 +1,351 @@
+{
+  "fqn": "abl.agent.skill.virulence.viral_targeting_plus",
+  "name": "Targeted Outbreak",
+  "icon": "abl_ag_sn_virul_viral_target_plus.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "max_charges": 1,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Targeted Outbreak",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.marksmanship.ambush"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 122,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.engineering.explosive_probe"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 135,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.virulence.cull"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 122,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.takedown"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 122,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.agent.explosive_probe",
+                "tag.abl.agent.ambush"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.agent.takedown"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "5000175156199691",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.itm.setbonus.rdps1.medium.laze"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "5000175156199691"
+        }
+      },
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Targeted Outbreak",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.marksmanship.ambush"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 122,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.engineering.explosive_probe"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 135,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.virulence.cull"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 122,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.agent.explosive_probe",
+                "tag.abl.agent.ambush"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "5000175156199694",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.itm.setbonus.rdps1.medium.laze"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "5000175156199694"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 2,
+            "max_stack_charge": 2
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.laze_target_stacks",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "initial": 2,
+        "max": 2,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 40.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

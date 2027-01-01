@@ -1,0 +1,28 @@
+{
+  "fqn": "tal.jedi_consular.skill.balance.telekinetic_balance",
+  "name": "Telekinetic Balance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "cc_stay.png"
+}

@@ -1,0 +1,128 @@
+{
+    "weave": [
+        {
+            "ability_id": "recklessness",
+            "rules": {
+                "ability_cooldown": {
+                    "name": "Thundering Blast",
+                    "value": 0.5,
+                    "comparison": "lt"
+                }
+            }
+        },
+        {
+            "ability_id": "polarity_shift",
+            "rules": {}
+        },
+        {
+            "ability_id": "force_speed",
+            "rules": {
+                "ability_cooldown": {
+                    "name": "Thundering Blast",
+                    "value": 0.5,
+                    "comparison": "lt"
+                }
+            }
+        }
+    ],
+    "sequence": [
+        {
+            "type": "fixed",
+            "ability_id": "halted_offensive"
+        },
+        {
+            "type": "fixed",
+            "ability_id": "lightning_flash"
+        },
+        {
+            "type": "optional",
+            "ability_id": "polarity_shift",
+            "rules": {},
+            "lead_time": 0.1
+        },
+        {
+            "type": "fixed",
+            "ability_id": "affliction"
+        },
+        {
+            "type": "fixed",
+            "ability_id": "crushing_darkness"
+        },
+        {
+            "type": "optional",
+            "ability_id": "force_speed",
+            "rules": {}
+        },
+        {
+            "type": "optional",
+            "ability_id": "recklessness",
+            "rules": {},
+            "lead_time": 0.1
+        },
+        {
+            "type": "fixed",
+            "ability_id": "thundering_blast"
+        },
+        {
+            "type": "fixed",
+            "ability_id": "halted_offensive"
+        },
+        {
+            "type": "fixed",
+            "ability_id": "lightning_torrent"
+        },
+        {
+            "type": "fixed",
+            "ability_id": "shock"
+        },
+        {
+            "type": "loop_anchor"
+        },
+        {
+            "type": "priority_block",
+            "name": "Priority Window 11",
+            "pool": [
+                {
+                    "ability_id": "affliction",
+                    "rules": {
+                        "target_doesnt_have_debuff": "Affliction"
+                    }
+                },
+                {
+                    "ability_id": "lightning_torrent",
+                    "rules": {}
+                },
+                {
+                    "ability_id": "thundering_blast",
+                    "rules": {}
+                },
+                {
+                    "ability_id": "crushing_darkness",
+                    "rules": {
+                        "caster_has_buff": "Force Flash"
+                    }
+                },
+                {
+                    "ability_id": "lightning_flash",
+                    "rules": {}
+                },
+                {
+                    "ability_id": "halted_offensive",
+                    "rules": {
+                        "caster_has_buff": "Lightning Storm"
+                    }
+                },
+                {
+                    "ability_id": "shock",
+                    "rules": {
+                        "target_has_debuff": "Crushed (Crushing Darkness)"
+                    }
+                },
+                {
+                    "ability_id": "lightning_bolt",
+                    "rules": {}
+                }
+            ]
+        }
+    ]
+}

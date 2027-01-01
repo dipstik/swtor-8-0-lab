@@ -1,0 +1,68 @@
+{
+  "fqn": "abl.trooper.skill.assault_specialist.mag_bolt",
+  "name": "Mag Bolt",
+  "icon": "abl_tr_co_mag_bolt.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.mag_bolt",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.trooper.assault_cannon_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Mag Bolt",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.200000047683716,
+              "amp": 0.4699999988079071,
+              "shp_min": 0.2199999988079071,
+              "shp_max": 0.2199999988079071,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.mag_bolt",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.trooper.assault_cannon_ability"
+      ]
+    }
+  ]
+}

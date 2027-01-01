@@ -1,0 +1,153 @@
+{
+  "fqn": "dis.commando.combat_medic",
+  "tab_name": "Commando",
+  "package_name": "Combat Medic",
+  "active_abilities": [
+    "abl.trooper.disabling_shot",
+    "abl.trooper.skill.utility.hunter_killer_droid",
+    "abl.trooper.hold_the_line",
+    "abl.trooper.charged_bolts",
+    "abl.trooper.mortar_volley",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.medical_probe",
+    "abl.trooper.concussion_charge",
+    "abl.trooper.full_auto",
+    "abl.trooper.plasma_grenade",
+    "abl.trooper.explosive_round",
+    "abl.trooper.tech_override",
+    "abl.trooper.supercharge",
+    "abl.trooper.med_shot",
+    "abl.trooper.field_aid",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.skill.utility.smoke_screen",
+    "abl.trooper.hail_of_bolts",
+    "abl.trooper.concussive_round",
+    "abl.trooper.tenacity",
+    "abl.trooper.bacta_infusion",
+    "abl.trooper.high_impact_round",
+    "abl.trooper.target_lock",
+    "abl.trooper.electro_net",
+    "tal.trooper.skill.mass_accelerator",
+    "tal.trooper.skill.extra_rounds",
+    "tal.trooper.skill.special_munitions",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.frontline_physician",
+    "abl.trooper.skill.combat_medic.preventative_medicine",
+    "abl.trooper.skill.combat_medic.supercharged_cell_support_recharge",
+    "abl.trooper.skill.combat_medic.successive_treatment",
+    "abl.trooper.skill.combat_medic.emergency_response",
+    "abl.trooper.skill.combat_medic.running_restoration",
+    "abl.trooper.skill.combat_medic.field_triage",
+    "abl.trooper.skill.combat_medic.psych_aid",
+    "abl.trooper.skill.combat_medic.med_boosters",
+    "abl.trooper.skill.combat_medic.trauma_probe",
+    "abl.trooper.skill.combat_medic.combat_support_cell",
+    "abl.trooper.skill.combat_medic.kolto_residue",
+    "abl.trooper.emergency_medical_probe",
+    "abl.trooper.skill.combat_medic.recharge_cells_plus",
+    "abl.trooper.skill.combat_medic.kolto_pods",
+    "abl.trooper.skill.combat_medic.supercharged_cell_support",
+    "abl.trooper.skill.combat_medic.kolto_bomb",
+    "abl.trooper.skill.combat_medic.advanced_medical_probe",
+    "tal.trooper.skill.combat_medic.frontline_medic",
+    "tal.trooper.skill.combat_medic.treated_wound_dressings",
+    "tal.trooper.skill.combat_medic.probe_medic",
+    "tal.trooper.skill.combat_medic.steady_hands",
+    "tal.trooper.skill.combat_medic.potent_medicine",
+    "tal.trooper.skill.combat_medic.field_medicine",
+    "tal.trooper.skill.combat_medic.quick_thinking"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.trooper.skill.combat_medic.mods.residual_globules"
+      ],
+      "2": [
+        "abl.trooper.skill.combat_medic.mods.integrated_probes"
+      ],
+      "3": [
+        "tal.trooper.skill.combat_medic.mods.critical_probes"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.skill.utility.charged_barrier"
+      ],
+      "2": [
+        "abl.trooper.sticky_grenade"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.trooper.skill.combat_medic.mods.trauma_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.combat_medic.mods.efficient_probes"
+      ],
+      "3": [
+        "abl.trooper.skill.combat_medic.mods.neighborly_probes"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.diversion"
+      ],
+      "2": [
+        "abl.trooper.supercharged_celerity"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.overclock"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.reflexive_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.cell_capacitor"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.tenacious_defense"
+      ]
+    },
+    "64": {
+      "1": [
+        "tal.trooper.skill.utility.combat_shield"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.forced_march_healer"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.adrenal_surge"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.propulsion_round"
+      ],
+      "2": [
+        "abl.trooper.echoing_deterrence"
+      ],
+      "3": [
+        "abl.trooper.cryo_grenade"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.trooper.skill.utility.concussive_force"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.trauma_stabilizers"
+      ]
+    }
+  }
+}

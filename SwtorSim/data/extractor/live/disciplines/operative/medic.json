@@ -1,0 +1,151 @@
+{
+  "fqn": "dis.operative.medic",
+  "tab_name": "Operative",
+  "package_name": "Medicine",
+  "active_abilities": [
+    "abl.agent.recuperate",
+    "abl.agent.rifle_shot_optimize",
+    "abl.agent.backstab",
+    "abl.agent.escape",
+    "abl.agent.exfiltrate",
+    "abl.agent.noxious_knives",
+    "abl.agent.kolto_probe",
+    "abl.agent.tactical_superiority",
+    "abl.agent.toxin_scan",
+    "abl.agent.distraction",
+    "abl.agent.shield_probe",
+    "abl.agent.cloaking_screen",
+    "abl.agent.evasion",
+    "abl.agent.shiv",
+    "abl.agent.overload_shot",
+    "abl.agent.corrosive_dart",
+    "abl.agent.adrenaline_probe",
+    "abl.agent.fragmentation_grenade",
+    "abl.agent.kolto_infusion",
+    "abl.agent.coordination_passive",
+    "abl.agent.stealth",
+    "abl.agent.diagnostic_scan",
+    "abl.agent.tactical_advantage",
+    "abl.agent.sleep_dart",
+    "tal.agent.preparedness",
+    "tal.agent.skirmisher",
+    "tal.agent.imperial_brew",
+    "tal.agent.imperial_education",
+    "tal.agent.medical_doctor",
+    "abl.agent.skill.medic.surgical_probe",
+    "abl.agent.skill.medic.medical_stims",
+    "abl.agent.stim_boost_plus",
+    "abl.agent.skill.utility.revitalizers_stim",
+    "abl.agent.skill.medic.incisive_action",
+    "abl.agent.skill.medic.curative_jolt",
+    "abl.agent.skill.medic.medical_engineering",
+    "abl.agent.skill.medic.kolto_injection",
+    "abl.agent.skill.medic.toxic_haze_ranged",
+    "abl.agent.resuscitation_probe",
+    "abl.agent.skill.medic.tox_screen",
+    "abl.agent.skill.medic.tactical_probe",
+    "abl.agent.skill.medic.patient_studies",
+    "abl.agent.skill.medic.kolto_waves",
+    "abl.agent.skill.medic.surgical_precision",
+    "abl.agent.skill.medic.recuperative_nano_tech",
+    "tal.agent.skill.medic.enduring_kolto",
+    "tal.agent.skill.medic.prognosis_critical",
+    "tal.agent.skill.medic.surgical_steadiness",
+    "tal.agent.skill.medic.tactical_medicine",
+    "tal.agent.skill.medic.surprise_surgery",
+    "tal.agent.skill.medic.durable_meds",
+    "tal.agent.skill.medic.accomplished_doctor",
+    "tal.agent.skill.medic.medical_therapy",
+    "tal.agent.skill.medic.medical_consult"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.agent.skill.medic.mods.tier2.kolto_stim"
+      ],
+      "2": [
+        "abl.agent.skill.medic.mods.tier2.kolto_burst"
+      ],
+      "3": [
+        "abl.agent.skill.medic.mods.tier2.defensive_injection"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.agent.skill.mods.tier1.curbing_strategies"
+      ],
+      "2": [
+        "abl.agent.skill.medic.mods.tier1.clever_countermeasures"
+      ],
+      "3": [
+        "abl.agent.debilitate"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.agent.skill.medic.mods.tier3.nanotech_stim"
+      ],
+      "2": [
+        "abl.agent.skill.medic.mods.tier3.nano_mark"
+      ],
+      "3": [
+        "abl.agent.skill.medic.mods.tier3.critical_nanotech"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.agent.skill.medic.mods.passive.stim_burst"
+      ],
+      "2": [
+        "abl.agent.tactical_overdrive"
+      ],
+      "3": [
+        "abl.agent.skill.medic.mods.passive.tactical_effectiveness"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.agent.skill.utility.infiltrator"
+      ],
+      "2": [
+        "abl.agent.skill.utility.advanced_cloaking"
+      ],
+      "3": [
+        "tal.agent.skill.utility.chem_resistant_inlays"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.agent.skill.utility.med_shield"
+      ],
+      "2": [
+        "abl.agent.skill.utility.endorphin_rush"
+      ],
+      "3": [
+        "tal.agent.skill.utility.evasive_screen"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.agent.infiltrate"
+      ],
+      "2": [
+        "abl.agent.flash_bang"
+      ],
+      "3": [
+        "abl.agent.holotraverse"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.agent.skill.utility.evasive_imperative"
+      ],
+      "2": [
+        "tal.agent.skill.utility.jarring_strike"
+      ],
+      "3": [
+        "tal.agent.skill.utility.blow_for_blow"
+      ]
+    }
+  }
+}

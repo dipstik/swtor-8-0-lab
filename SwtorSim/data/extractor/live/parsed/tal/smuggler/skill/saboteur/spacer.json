@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.saboteur.spacer",
+  "name": "Spacer",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.xs_freighter_flyby"
+      }
+    },
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.xs_freighter_flyby"
+      }
+    }
+  ],
+  "icon": "smuggler.png"
+}

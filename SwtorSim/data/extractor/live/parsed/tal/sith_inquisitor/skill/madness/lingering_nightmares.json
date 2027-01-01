@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.madness.lingering_nightmares",
+  "name": "Lingering Nightmares",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.crushing_darkness_dot"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.demolish_dot"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.finish_them_madness_charges"
+      }
+    }
+  ],
+  "icon": "dark_embrace.png"
+}

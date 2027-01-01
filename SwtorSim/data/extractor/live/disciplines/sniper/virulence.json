@@ -1,0 +1,146 @@
+{
+  "fqn": "dis.sniper.virulence",
+  "tab_name": "Sniper",
+  "package_name": "Virulence",
+  "active_abilities": [
+    "abl.agent.recuperate",
+    "abl.agent.rifle_shot_optimize",
+    "abl.agent.spotter",
+    "abl.agent.escape",
+    "abl.agent.countermeasures",
+    "abl.agent.suppressive_fire",
+    "abl.agent.imperial_preparation",
+    "abl.agent.cover_pulse",
+    "abl.agent.series_of_shots",
+    "abl.agent.distraction",
+    "abl.agent.diversion",
+    "abl.agent.shield_probe",
+    "abl.state.take_cover",
+    "abl.agent.leg_shot",
+    "abl.agent.covered_escape",
+    "abl.agent.corrosive_dart",
+    "abl.agent.adrenaline_probe",
+    "abl.agent.fragmentation_grenade",
+    "abl.state.take_cover_wrapper",
+    "abl.state.take_portable_cover",
+    "abl.agent.entrench",
+    "abl.agent.coordination_passive",
+    "tal.agent.hold_position",
+    "tal.agent.imperial_targeting",
+    "tal.agent.energy_tanks",
+    "tal.agent.steady_shots",
+    "abl.agent.skill.virulence.cull",
+    "abl.agent.skill.virulence.lethal_takedown",
+    "abl.agent.skill.virulence.corrosive_mine",
+    "abl.agent.skill.virulence.toxic_surge",
+    "abl.agent.skill.lethality.lethal_purpose",
+    "abl.agent.skill.virulence.weakening_blast",
+    "abl.agent.skill.virulence.viral_targeting_plus",
+    "abl.agent.takedown",
+    "abl.agent.skill.lethality.corrosive_grenade",
+    "abl.agent.skill.virulence.lethal_shot",
+    "abl.agent.skill.virulence.exploited_weakness",
+    "abl.agent.skill.virulence.lingering_laze",
+    "tal.agent.skill.virulence.razor_rounds",
+    "tal.agent.skill.virulence.devouring_microbes",
+    "tal.agent.skill.virulence.decay",
+    "tal.agent.skill.virulence.targeted_demolition",
+    "tal.agent.skill.lethality.lethal_dose",
+    "tal.agent.skill.lethality.adhesive_corrosives",
+    "tal.agent.skill.lethality.toxic_regulators",
+    "tal.agent.skill.lethality.lethal_injectors",
+    "tal.agent.skill.virulence.caustic_substances",
+    "tal.agent.skill.virulence.corrosive_dispersion",
+    "tal.agent.skill.lethality.corrosive_microbes"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.agent.skill.virulence.mods.tier2.corrosive_technologies"
+      ],
+      "2": [
+        "abl.agent.skill.virulence.mods.tier2.critical_grenade"
+      ],
+      "3": [
+        "abl.agent.skill.virulence.mods.tier2.corrosive_refund"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.agent.maim"
+      ],
+      "2": [
+        "abl.agent.skill.mods.tier1.shatter_snipe"
+      ],
+      "3": [
+        "abl.agent.skill.virulence.mods.tier1.evasive_maneuvers"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.agent.skill.virulence.mods.tier3.corrosive_impair"
+      ],
+      "2": [
+        "abl.agent.skill.virulence.mods.tier3.winnow"
+      ],
+      "3": [
+        "abl.agent.skill.virulence.mods.tier3.corrosive_sighting"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.agent.skill.virulence.mods.passive.focused_laze"
+      ],
+      "2": [
+        "abl.agent.target_acquired"
+      ],
+      "3": [
+        "abl.agent.skill.virulence.mods.passive.critical_compounds"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.agent.skill.utility.snap_shot"
+      ],
+      "2": [
+        "abl.agent.skill.utility.ballistic_damper"
+      ],
+      "3": [
+        "tal.agent.skill.utility.pillbox_sniper"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.agent.skill.utility.vital_regulators"
+      ],
+      "2": [
+        "tal.agent.skill.utility.imperial_efficiency"
+      ],
+      "3": [
+        "tal.agent.skill.utility.over_prepared"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.agent.hololocate"
+      ],
+      "2": [
+        "abl.agent.orbital_strike"
+      ],
+      "3": [
+        "abl.agent.ballistic_shield"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.agent.skill.utility.augmented_shields"
+      ],
+      "2": [
+        "tal.agent.skill.utility.calculated_pursuit"
+      ],
+      "3": [
+        "tal.agent.skill.utility.seek_cover"
+      ]
+    }
+  }
+}

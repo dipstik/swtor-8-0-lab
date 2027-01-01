@@ -1,0 +1,340 @@
+{
+  "fqn": "abl.trooper.skill.plasmatech.pulse_generator",
+  "name": "Pulse Generator",
+  "icon": "demolition.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Pulse Generator_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.trooper.ion_pulse",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.trooper.explosive_surge",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.trooper.skill.plasmatech.plasma_flare",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Pulse Generator",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.ion_wave"
+              ],
+              "floats": {
+                "amount": 0.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3391495155482906",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 1
+              }
+            ],
+            "logic": {
+              "condition": "3391495155482906"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.ion_squall_damage"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3391495155482908",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 2
+              }
+            ],
+            "logic": {
+              "condition": "3391495155482908"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.trooper.ion_squall_damage"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.trooper.ion_wave",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        },
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 2
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.pulse_generator"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 2,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 30.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Pulse Generator_5",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.pulse_generator"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.3
+            }
+          ]
+        }
+      ],
+      "duration": 0.3,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

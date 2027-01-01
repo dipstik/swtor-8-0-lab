@@ -1,0 +1,195 @@
+{
+  "fqn": "abl.companion.buff_controller",
+  "name": null,
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "2530899673481542",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 1,
+        "ability_spec": "abl.companion.buff_controller",
+        "strings": {
+          "tag": ""
+        }
+      }
+    ],
+    "logic": {
+      "condition": "2530899673481542"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2530899673481604",
+                "type": "if_faction",
+                "negated": false,
+                "actor": "target",
+                "strings": {
+                  "factions": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2530899673481604"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "master",
+              "pet": 2
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2530899673481606",
+                "type": "if_faction",
+                "negated": false,
+                "actor": "target",
+                "strings": {
+                  "factions": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2530899673481606"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "master",
+              "pet": 2
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.companion.buff_controller_empire",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.companion.buff_controller_republic",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

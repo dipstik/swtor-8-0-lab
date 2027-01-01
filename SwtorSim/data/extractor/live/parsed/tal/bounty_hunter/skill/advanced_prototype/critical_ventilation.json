@@ -1,0 +1,29 @@
+{
+  "fqn": "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation",
+  "name": "Critical Ventilation",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.vent_heat"
+      }
+    }
+  ],
+  "icon": "vent.png"
+}

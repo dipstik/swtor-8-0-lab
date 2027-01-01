@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.beacon_of_might",
+  "name": "Beacon of Might",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.warding_call"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.guardian_slash"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.hilt_bash"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.blade_barrage"
+      }
+    }
+  ],
+  "icon": "unleashedpalm.png"
+}

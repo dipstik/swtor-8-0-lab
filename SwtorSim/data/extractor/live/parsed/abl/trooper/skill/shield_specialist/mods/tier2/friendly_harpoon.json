@@ -1,0 +1,573 @@
+{
+  "fqn": "abl.trooper.skill.shield_specialist.mods.tier2.friendly_harpoon",
+  "name": "Extraction Plan",
+  "icon": "grapple.png",
+  "type": "active",
+  "cooldown": 45.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "any",
+  "min_range": 1.0,
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4553258039247177",
+        "type": "is_target_caster",
+        "negated": true
+      },
+      {
+        "id": "4553258039247179",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.cover_bonuses"
+        ]
+      },
+      {
+        "id": "4553258039247181",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.pull_blocker"
+        ]
+      },
+      {
+        "id": "4553258039247183",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.utility.friendly_pull_immunity"
+        ]
+      },
+      {
+        "id": "4553258039247185",
+        "type": "is_party_member",
+        "negated": false
+      },
+      {
+        "id": "4553258039247193",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.knockdown",
+          "tag.abl.debuff.lift",
+          "tag.abl.debuff.scripted_stun",
+          "tag.abl.debuff.banish",
+          "tag.abl.debuff.blind",
+          "tag.abl.debuff.stun",
+          "tag.abl.debuff.fear",
+          "tag.abl.debuff.sleep"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "4553258039247181"
+        },
+        {
+          "condition": "4553258039247177"
+        },
+        {
+          "condition": "4553258039247193"
+        },
+        {
+          "op": "or",
+          "operands": [
+            {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4553258039247185"
+                },
+                {
+                  "condition": "4553258039247183"
+                }
+              ]
+            },
+            {
+              "condition": "4553258039247179"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Extraction Plan_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 6.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4553258039247195",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.bounty_hunter.skill.utility.reel_and_rattle",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "4553258039247197",
+                "type": "if_spell_hit",
+                "negated": false,
+                "ints": {
+                  "spell_type": 2
+                }
+              },
+              {
+                "id": "4553258039247255",
+                "type": "is_party_member",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4553258039247195"
+                },
+                {
+                  "condition": "4553258039247197"
+                },
+                {
+                  "condition": "4553258039247255"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.309999942779541,
+              "amp": 0.0,
+              "shp_min": 0.11100000143051147,
+              "shp_max": 0.1509999930858612,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4553258039247199",
+                "type": "if_spell_hit",
+                "negated": false,
+                "ints": {
+                  "spell_type": 2
+                }
+              },
+              {
+                "id": "4553258039247253",
+                "type": "is_party_member",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4553258039247199"
+                },
+                {
+                  "condition": "4553258039247253"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            3,
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4553258039247251",
+                "type": "is_party_member",
+                "negated": false
+              }
+            ],
+            "logic": {
+              "condition": "4553258039247251"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Extraction Plan",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ballistic_to_caster",
+              "floats": {
+                "height": 0.0
+              },
+              "ints": {
+                "knockdown": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.physics",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Tech)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4553258039247209",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.utility.defensive_measures",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "4553258039247213",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4553258039247209"
+            },
+            {
+              "condition": "4553258039247213"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.tech",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4553258039247221",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.bounty_hunter.skill.utility.adaptable_assailant",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "4553258039247223",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4553258039247221"
+            },
+            {
+              "condition": "4553258039247223"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Extraction Plan",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Extraction Plan",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ballistic_to_caster",
+              "floats": {
+                "height": 0.0
+              },
+              "ints": {
+                "knockdown": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

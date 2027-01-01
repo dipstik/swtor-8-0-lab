@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.bounty_hunter.skill.advanced_prototype.power_loaders",
+  "name": "Power Loaders",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.shoulder_cannon"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.shoulder_cannon_damage"
+      }
+    },
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.shoulder_cannon"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rocket_punch"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.advanced_prototype.thermal_detonator"
+      }
+    }
+  ],
+  "icon": "powerloaders.png"
+}

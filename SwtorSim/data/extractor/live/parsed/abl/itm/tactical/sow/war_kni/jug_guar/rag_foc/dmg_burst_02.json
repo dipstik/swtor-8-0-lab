@@ -1,0 +1,110 @@
+{
+  "fqn": "abl.itm.tactical.sow.war_kni.jug_guar.rag_foc.dmg_burst_02",
+  "name": "Unknowing Rage",
+  "icon": "abl_sw_ju_Retaliation.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Unknowing Rage_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_warrior.furious_focus"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.rage.force_crush",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.jedi_knight.force_clarity"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.skill.focus.force_exhaustion",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

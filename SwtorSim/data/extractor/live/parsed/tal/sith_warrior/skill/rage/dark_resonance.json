@@ -1,0 +1,20 @@
+{
+  "fqn": "tal.sith_warrior.skill.rage.dark_resonance",
+  "name": "Dark Resonance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "doom_aura.png"
+}

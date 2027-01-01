@@ -1,0 +1,125 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.madness.fulminating_current",
+  "name": "Fulminating Current",
+  "icon": "sorc_pass_fulminating_current.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Fulminating Current_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_inquisitor.force_lightning"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Fulminating Current",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.debuff.damage_over_time"
+              ],
+              "floats": {
+                "amount": 0.029999999329447746,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 4
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 4,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

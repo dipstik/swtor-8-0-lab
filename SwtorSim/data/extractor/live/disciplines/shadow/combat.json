@@ -1,0 +1,145 @@
+{
+  "fqn": "dis.shadow.combat",
+  "tab_name": "Shadow",
+  "package_name": "Kinetic Combat",
+  "active_abilities": [
+    "abl.jedi_consular.force_stun",
+    "abl.jedi_consular.force_synergy",
+    "abl.jedi_consular.mind_snap",
+    "abl.jedi_consular.meditation",
+    "abl.jedi_consular.force_speed",
+    "abl.jedi_consular.force_of_will",
+    "abl.jedi_consular.mass_mind_control",
+    "abl.jedi_consular.shadow_strike",
+    "abl.jedi_consular.force_valor_passive",
+    "abl.jedi_consular.mind_control",
+    "abl.jedi_consular.force_slow",
+    "abl.jedi_consular.shadow_stride",
+    "abl.jedi_consular.project",
+    "abl.jedi_consular.shadows_training",
+    "abl.jedi_consular.force_cloak",
+    "abl.jedi_consular.double_strike",
+    "abl.jedi_consular.whirling_blow",
+    "abl.jedi_consular.deflection",
+    "abl.flurry.jedi_consular.saber_strike_optimize",
+    "abl.jedi_consular.mind_maze",
+    "abl.jedi_consular.stealth",
+    "tal.jedi_consular.skill.utility.containment",
+    "tal.jedi_consular.skill.applied_force",
+    "abl.jedi_consular.skill.combat.shadowsight",
+    "abl.jedi_consular.skill.combat.force_pull",
+    "abl.jedi_consular.force_potency",
+    "abl.jedi_consular.skill.combat.rapid_recovery",
+    "abl.jedi_consular.skill.combat.particle_acceleration",
+    "abl.jedi_consular.skill.combat.kinetic_ward",
+    "abl.jedi_consular.skill.combat.mental_fortitude",
+    "abl.jedi_consular.skill.combat.pulsating_force",
+    "abl.jedi_consular.skill.combat.shadow_wrap",
+    "abl.jedi_consular.skill.combat.redirected_retribution",
+    "abl.jedi_consular.combat_technique",
+    "abl.jedi_consular.skill.combat.harnessed_shadows",
+    "abl.jedi_consular.guard",
+    "abl.jedi_consular.skill.combat.cascading_debris",
+    "abl.jedi_consular.skill.combat.spinning_strike_plus",
+    "abl.jedi_consular.skill.combat.double_bladed_saber_tactics",
+    "abl.jedi_consular.skill.combat.force_breach_combat",
+    "abl.jedi_consular.resilience",
+    "abl.jedi_consular.skill.combat.slow_time",
+    "tal.jedi_consular.skill.combat.bombardment",
+    "tal.jedi_consular.skill.combat.one_with_the_force",
+    "tal.jedi_consular.skill.combat.psychokinesis",
+    "tal.jedi_consular.skill.combat.kinetic_bastion",
+    "tal.jedi_consular.skill.combat.kinetic_bulwark",
+    "tal.jedi_consular.skill.combat.elusiveness"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_consular.skill.combat.mods.tier2.chained_cascade"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.combat.mods.tier2.antagonizing_debris"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.combat.mods.tier2.kinetic_cascade"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_consular.skill.combat.mods.tier1.energized_project"
+      ],
+      "2": [
+        "abl.jedi_consular.spinning_kick"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_consular.skill.combat.mods.tier3.gloom_ward"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.combat.mods.tier3.dusk_ward"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.combat.mods.tier3.twilight_ward"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_consular.skill.combat.mods.passive.potent_defense"
+      ],
+      "2": [
+        "abl.jedi_consular.battle_readiness"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.combat.mods.passive.light_forces"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_consular.skill.utility.intangible_spirit"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.sturdiness"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.fade"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_consular.skill.utility.kinetic_surge"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_consular.cleaving_cut"
+      ],
+      "2": [
+        "abl.jedi_consular.force_wave"
+      ],
+      "3": [
+        "abl.jedi_consular.force_lift"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_consular.skill.utility.stalkers_swiftness"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.celerity"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.cloak_of_resilience"
+      ]
+    }
+  }
+}

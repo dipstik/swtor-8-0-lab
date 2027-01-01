@@ -1,0 +1,82 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.cure_mind",
+  "name": "Cure Mind",
+  "icon": "cyborgveteran.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [
+    "tag.abl.bounty_hunter.healing_ability",
+    "tag.abl.bounty_hunter.direct_heal"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Cure Mind_1",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.05400000140070915,
+                "standard_health_percent_min": 0.014000000432133675,
+                "healing_power_coefficient": 0.6700000166893005,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.cure",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.direct_heal"
+      ]
+    }
+  ]
+}

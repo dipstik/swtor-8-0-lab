@@ -1,0 +1,703 @@
+{
+  "fqn": "abl.jedi_consular.skill.seer.healing_trance",
+  "name": "Healing Trance",
+  "icon": "rejuvinate.png",
+  "type": "active",
+  "cooldown": 9.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.jedi_consular.healing_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "812964294689037",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 15.0
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      },
+      {
+        "id": "812964294689039",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "16140965043505677718",
+        "ints": {
+          "rank": 1
+        }
+      },
+      {
+        "id": "812964294689041",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 13.5
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      },
+      {
+        "id": "812964294689063",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.exp.seasons.02_uprisings.force_focus"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "812964294689037"
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "812964294689039"
+            },
+            {
+              "condition": "812964294689041"
+            }
+          ]
+        },
+        {
+          "condition": "812964294689063"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Healing Trance_1",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.jedi_consular.conveyance"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "812964294689047",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 15.0
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              },
+              {
+                "id": "812964294689049",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "16140965043505677718",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "812964294689051",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 13.5
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              },
+              {
+                "id": "812964294689065",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "812964294689047"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "812964294689049"
+                    },
+                    {
+                      "condition": "812964294689051"
+                    }
+                  ]
+                },
+                {
+                  "condition": "812964294689065"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.05000000074505806,
+                "standard_health_percent_min": 0.05000000074505806,
+                "healing_power_coefficient": 1.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.jedi_consular.conveyance_healing_trance"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_heal",
+        "tag.abl.jedi_consular.healing_trance",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.healing_ability"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Healing Trance",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "812964294689059",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_consular.skill.inner_strength",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "812964294689067",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "812964294689059"
+                },
+                {
+                  "condition": "812964294689067"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 13.5,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "812964294689069",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_consular.skill.inner_strength",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "812964294689071",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "812964294689069"
+                },
+                {
+                  "condition": "812964294689071"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 15.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.healing_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Resurging Power",
+      "icon": "sorcsage_corrupted_defense_rep.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.benevolence"
+              ],
+              "floats": {
+                "amount": 0.05000000074505806,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 83,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.deliverance"
+              ],
+              "floats": {
+                "amount": 0.05000000074505806,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 83,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.jedi_consular.skill.seer.mods.tier1.keeper_of_peace"
+              ],
+              "floats": {
+                "amount": 0.05000000074505806,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 83,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "812964294689077",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.jedi_consular.skill.seer.mods.tier3.resurging_power",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "812964294689077"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 3
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.healing_ability"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 3,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Defense",
+      "icon": "jkforcesensitiveorphan.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "812964294689083",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.jedi_consular.skill.seer.mods.passive.force_defense",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "812964294689083"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 3
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.healing_ability"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 3,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 30.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

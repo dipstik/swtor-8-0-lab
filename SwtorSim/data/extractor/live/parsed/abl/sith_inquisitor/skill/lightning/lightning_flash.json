@@ -1,0 +1,143 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.lightning_flash",
+  "name": "Lightning Flash",
+  "icon": "abl_si_so_lightning_flash.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 50.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.lightning_flash",
+    "tag.abl.sith_inquisitor.force_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Flash",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 2.319999933242798,
+              "amp": 0.0,
+              "shp_min": 0.21015499532222748,
+              "shp_max": 0.2541550099849701,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.lightning_flash",
+        "tag.abl.sith_inquisitor.force_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Flash",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_inquisitor.crushing_darkness"
+              ],
+              "floats": {
+                "amount": -0.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 62,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.crushing_darkness",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.lightning_flash",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

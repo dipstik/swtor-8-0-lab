@@ -1,0 +1,458 @@
+{
+  "fqn": "abl.jedi_knight.force_leap",
+  "name": "Force Leap",
+  "icon": "forceLeap.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "max_charges": 1,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "min_range": 1.0,
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.force_leap",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "812105301230787",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.root"
+        ]
+      },
+      {
+        "id": "812105301230788",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.utility.force_leap_immunity"
+        ]
+      },
+      {
+        "id": "812105301230789",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      },
+      {
+        "id": "812105301230798",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.cover_bonuses"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "812105301230787"
+        },
+        {
+          "condition": "812105301230789"
+        },
+        {
+          "condition": "812105301230788"
+        },
+        {
+          "condition": "812105301230798"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Leap",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "812105301230790",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.force_leap_limiter"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "812105301230790"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.9599999785423279,
+              "amp": -0.36000001430511475,
+              "shp_min": 0.09600000083446503,
+              "shp_max": 0.09600000083446503,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "teleport_to_target"
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.9599999785423279,
+              "amp": -0.36000001430511475,
+              "shp_min": 0.09600000083446503,
+              "shp_max": 0.09600000083446503,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 3.0,
+                "amount_min": 3.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "812105301230818",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_knight.skill.utility.intercessor",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "812105301230820",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.intercessor"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "812105301230818"
+                },
+                {
+                  "condition": "812105301230820"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.jedi_knight.intercessor"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.buff.teleport_to_target",
+        "tag.abl.jedi_knight.force_clarity_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_leap",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Leap",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 1.0
+              },
+              "duration": 1.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.interrupt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_leap",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Physical)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "812105301230810",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "812105301230810"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.force_leap_root",
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_leap",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "812105301230808",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "812105301230808"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_leap",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

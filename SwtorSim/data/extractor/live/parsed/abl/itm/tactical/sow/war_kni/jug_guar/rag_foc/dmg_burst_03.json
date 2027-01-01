@@ -1,0 +1,252 @@
+{
+  "fqn": "abl.itm.tactical.sow.war_kni.jug_guar.rag_foc.dmg_burst_03",
+  "name": "Impulse Driver",
+  "icon": "introspection_old.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Impulse Driver_1",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.force_push",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.force_push",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Impulse Driver",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4286961476960523",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.sith_warrior.force_crush_debuff"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4286961476960523"
+        }
+      }
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Joiner's Pressure",
+      "icon": "Red_Bursting_Shadow_6_0.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Impulse Driver",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4286961476960529",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.jedi_knight.exhaustion_move_debuff"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4286961476960529"
+        }
+      }
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Joiner's Pressure",
+      "icon": "Blue_Bursting_Shadow_6_0.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

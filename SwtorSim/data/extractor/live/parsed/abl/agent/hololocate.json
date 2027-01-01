@@ -1,0 +1,587 @@
+{
+  "fqn": "abl.agent.hololocate",
+  "name": "Hololocate",
+  "icon": "energycollectormodule.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "cast",
+    "duration": 0.5
+  },
+  "target_rule": "ground_self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "4311283876757804",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.utility.phase_walk_blocker"
+        ]
+      },
+      {
+        "id": "4311283876757806",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_inquisitor.phase_walk"
+        ]
+      },
+      {
+        "id": "4311283876757808",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_inquisitor.phase_walk"
+        ]
+      },
+      {
+        "id": "4311283876757810",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_inquisitor.phase_walk_range"
+        ]
+      },
+      {
+        "id": "4311283876757812",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "4311283876757804"
+        },
+        {
+          "condition": "4311283876757812"
+        },
+        {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "4311283876757808"
+            },
+            {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4311283876757806"
+                },
+                {
+                  "condition": "4311283876757810"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate_2",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4311283876757818",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.utility.phase_walk_blocker"
+                ]
+              },
+              {
+                "id": "4311283876757820",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.debuff.hindered"
+                ]
+              },
+              {
+                "id": "4311283876757822",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 6.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 3
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4311283876757818"
+                },
+                {
+                  "condition": "4311283876757820"
+                },
+                {
+                  "condition": "4311283876757822"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.phase_walk_duration"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.assassins_shelter_ground"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4311283876757824",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 0.0,
+                  "min": 6.0
+                },
+                "ints": {
+                  "range_check_type": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4311283876757824"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.phase_walk"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ability_deactivate",
+              "ints": {
+                "ability_spec": "16141085011603438878"
+              }
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.phase_walk"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 600.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.phase_walk_duration"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 600.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate_4",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "teleport_to_target"
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 8,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_modal_user_deactivated"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.phase_walking_currently"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate_5",
+      "branches": [],
+      "tags": [
+        "tag.abl.sith_inquisitor.phase_walk_range"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.1,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate_6",
+      "branches": [],
+      "tags": [
+        "tag.abl.utility.recently_phase_walked"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hololocate",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "cooldown",
+              "ints": {
+                "timer_spec": "abl.agent.hololocate"
+              },
+              "bools": {
+                "ignore_alacrity": true
+              },
+              "intervals": {
+                "18": 120.0
+              },
+              "duration": 120.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Holodefense",
+      "icon": "portablebunker.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4311283876757839",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.utl_def_01",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4311283876757839"
+        }
+      },
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

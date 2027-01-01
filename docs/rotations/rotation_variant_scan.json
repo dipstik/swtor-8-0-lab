@@ -1,0 +1,556 @@
+{
+ "generated": "2026-12-23 22:50:37",
+ "iterations": 16,
+ "duration": 120,
+ "seed": 9100,
+ "cases": [
+  {
+   "spec": "Guardian/Vigilance",
+   "level": 39,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "overhead_slash",
+   "replacement": "leaping_strike",
+   "replacement_name": "Leaping Strike",
+   "notes": [
+    "replace fixed -> leaping_strike",
+    "replace priority option -> leaping_strike"
+   ],
+   "variant_path": "research/rotation_variants/Guardian_Vigilance_L39c1.json",
+   "baseline": {
+    "dps_mean": 46959.6,
+    "dps_se": 203.7,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 972.0,
+    "dps_se": 22.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 44844.9,
+    "dps_se": 196.2,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -4.5
+  },
+  {
+   "spec": "Juggernaut/Vengeance",
+   "level": 39,
+   "col": 3,
+   "status": "evaluated",
+   "missing": "impale",
+   "replacement": "skewering_strike",
+   "replacement_name": "Skewering Strike",
+   "notes": [
+    "replace fixed -> skewering_strike",
+    "replace priority option -> skewering_strike"
+   ],
+   "variant_path": "research/rotation_variants/Juggernaut_Vengeance_L39c3.json",
+   "baseline": {
+    "dps_mean": 46201.6,
+    "dps_se": 147.3,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 972.0,
+    "dps_se": 22.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 44844.9,
+    "dps_se": 196.2,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -2.94
+  },
+  {
+   "spec": "Marauder/Carnage",
+   "level": 23,
+   "col": 2,
+   "status": "evaluated",
+   "missing": "gore",
+   "replacement": "driving_gore",
+   "replacement_name": "Driving Gore",
+   "notes": [
+    "replace fixed -> driving_gore",
+    "replace fixed -> driving_gore",
+    "replace priority option -> driving_gore",
+    "replace priority option -> driving_gore",
+    "replace optional -> driving_gore",
+    "replace priority option -> driving_gore"
+   ],
+   "variant_path": "research/rotation_variants/Marauder_Carnage_L23c2.json",
+   "baseline": {
+    "dps_mean": 48705.8,
+    "dps_se": 91.1,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 2045.2,
+    "dps_se": 21.2,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 48705.8,
+    "dps_se": 91.1,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": 0.0
+  },
+  {
+   "spec": "Operative/Lethality",
+   "level": 68,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "holotraverse",
+   "replacement": null,
+   "replacement_name": null,
+   "notes": [
+    "drop fixed step (holotraverse)",
+    "drop fixed step (holotraverse)"
+   ],
+   "variant_path": "research/rotation_variants/Operative_Lethality_L68c1.json",
+   "baseline": {
+    "dps_mean": 49817.8,
+    "dps_se": 147.0,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 16894.9,
+    "dps_se": 82.8,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 31624.2,
+    "dps_se": 80.4,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "delta_pct": -36.52
+  },
+  {
+   "spec": "Operative/Lethality",
+   "level": 68,
+   "col": 2,
+   "status": "evaluated",
+   "missing": "holotraverse",
+   "replacement": null,
+   "replacement_name": null,
+   "notes": [
+    "drop fixed step (holotraverse)",
+    "drop fixed step (holotraverse)"
+   ],
+   "variant_path": "research/rotation_variants/Operative_Lethality_L68c2.json",
+   "baseline": {
+    "dps_mean": 49817.8,
+    "dps_se": 147.0,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 16894.9,
+    "dps_se": 82.8,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 31624.2,
+    "dps_se": 80.4,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "delta_pct": -36.52
+  },
+  {
+   "spec": "Powertech/Pyrotech",
+   "level": 39,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "incendiary_missile",
+   "replacement": "mandalorian_warhead",
+   "replacement_name": "Mandalorian Warhead",
+   "notes": [
+    "replace fixed -> mandalorian_warhead",
+    "replace fixed -> mandalorian_warhead",
+    "replace fixed -> mandalorian_warhead",
+    "replace priority option -> mandalorian_warhead"
+   ],
+   "variant_path": "research/rotation_variants/Powertech_Pyrotech_L39c1.json",
+   "baseline": {
+    "dps_mean": 49463.5,
+    "dps_se": 150.2,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 816.6,
+    "dps_se": 17.1,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 42697.1,
+    "dps_se": 159.8,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -13.68
+  },
+  {
+   "spec": "Powertech/Shield Tech",
+   "level": 23,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "heavy_flamethrower",
+   "replacement": "firestorm",
+   "replacement_name": "Firestorm",
+   "notes": [
+    "replace fixed -> firestorm",
+    "replace fixed -> firestorm",
+    "replace priority option -> firestorm",
+    "replace priority option -> firestorm"
+   ],
+   "variant_path": "research/rotation_variants/Powertech_Shield_Tech_L23c1.json",
+   "baseline": {
+    "dps_mean": 32189.6,
+    "dps_se": 164.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 31365.9,
+    "dps_se": 183.2,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -2.56
+  },
+  {
+   "spec": "Powertech/Shield Tech",
+   "level": 23,
+   "col": 2,
+   "status": "evaluated",
+   "missing": "heavy_flamethrower",
+   "replacement": "firestorm",
+   "replacement_name": "Firestorm",
+   "notes": [
+    "replace fixed -> firestorm",
+    "replace fixed -> firestorm",
+    "replace priority option -> firestorm",
+    "replace priority option -> firestorm"
+   ],
+   "variant_path": "research/rotation_variants/Powertech_Shield_Tech_L23c2.json",
+   "baseline": {
+    "dps_mean": 32189.6,
+    "dps_se": 164.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 32003.6,
+    "dps_se": 189.2,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -0.58
+  },
+  {
+   "spec": "Sage/Telekinetics",
+   "level": 23,
+   "col": 2,
+   "status": "evaluated",
+   "missing": "power_of_the_force",
+   "replacement": "telekinetic_wave",
+   "replacement_name": "Telekinetic Wave",
+   "notes": [
+    "replace fixed -> telekinetic_wave",
+    "replace fixed -> telekinetic_wave",
+    "replace priority option -> telekinetic_wave"
+   ],
+   "variant_path": "research/rotation_variants/Sage_Telekinetics_L23c2.json",
+   "baseline": {
+    "dps_mean": 49425.9,
+    "dps_se": 399.1,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 46923.4,
+    "dps_se": 357.5,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -5.06
+  },
+  {
+   "spec": "Sage/Telekinetics",
+   "level": 23,
+   "col": 3,
+   "status": "evaluated",
+   "missing": "power_of_the_force",
+   "replacement": "telekinetic_wave",
+   "replacement_name": "Telekinetic Wave",
+   "notes": [
+    "replace fixed -> telekinetic_wave",
+    "replace fixed -> telekinetic_wave",
+    "replace priority option -> telekinetic_wave"
+   ],
+   "variant_path": "research/rotation_variants/Sage_Telekinetics_L23c3.json",
+   "baseline": {
+    "dps_mean": 49425.9,
+    "dps_se": 399.1,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 46923.4,
+    "dps_se": 357.5,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -5.06
+  },
+  {
+   "spec": "Scoundrel/Ruffian",
+   "level": 68,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "trick_move",
+   "replacement": null,
+   "replacement_name": null,
+   "notes": [
+    "drop fixed step (trick_move)",
+    "drop fixed step (trick_move)"
+   ],
+   "variant_path": "research/rotation_variants/Scoundrel_Ruffian_L68c1.json",
+   "baseline": {
+    "dps_mean": 38998.7,
+    "dps_se": 149.3,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 16774.0,
+    "dps_se": 109.3,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 31349.4,
+    "dps_se": 155.1,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "delta_pct": -19.61
+  },
+  {
+   "spec": "Scoundrel/Ruffian",
+   "level": 68,
+   "col": 2,
+   "status": "evaluated",
+   "missing": "trick_move",
+   "replacement": null,
+   "replacement_name": null,
+   "notes": [
+    "drop fixed step (trick_move)",
+    "drop fixed step (trick_move)"
+   ],
+   "variant_path": "research/rotation_variants/Scoundrel_Ruffian_L68c2.json",
+   "baseline": {
+    "dps_mean": 38998.7,
+    "dps_se": 149.3,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 16774.0,
+    "dps_se": 109.3,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 31349.4,
+    "dps_se": 155.1,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "delta_pct": -19.61
+  },
+  {
+   "spec": "Sentinel/Combat",
+   "level": 23,
+   "col": 3,
+   "status": "evaluated",
+   "missing": "lance",
+   "replacement": "driving_lance",
+   "replacement_name": "Driving Lance",
+   "notes": [
+    "replace fixed -> driving_lance",
+    "replace fixed -> driving_lance",
+    "replace priority option -> driving_lance",
+    "replace priority option -> driving_lance",
+    "replace optional -> driving_lance",
+    "replace priority option -> driving_lance"
+   ],
+   "variant_path": "research/rotation_variants/Sentinel_Combat_L23c3.json",
+   "baseline": {
+    "dps_mean": 48703.5,
+    "dps_se": 90.3,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 2045.2,
+    "dps_se": 21.2,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 48703.5,
+    "dps_se": 90.3,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": 0.0
+  },
+  {
+   "spec": "Sorcerer/Lightning",
+   "level": 23,
+   "col": 1,
+   "status": "evaluated",
+   "missing": "halted_offensive",
+   "replacement": "chain_lightning",
+   "replacement_name": "Chain Lightning",
+   "notes": [
+    "replace fixed -> chain_lightning",
+    "replace fixed -> chain_lightning",
+    "replace priority option -> chain_lightning"
+   ],
+   "variant_path": "research/rotation_variants/Sorcerer_Lightning_L23c1.json",
+   "baseline": {
+    "dps_mean": 50313.1,
+    "dps_se": 302.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 47717.8,
+    "dps_se": 279.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -5.16
+  },
+  {
+   "spec": "Sorcerer/Lightning",
+   "level": 23,
+   "col": 3,
+   "status": "evaluated",
+   "missing": "halted_offensive",
+   "replacement": "chain_lightning",
+   "replacement_name": "Chain Lightning",
+   "notes": [
+    "replace fixed -> chain_lightning",
+    "replace fixed -> chain_lightning",
+    "replace priority option -> chain_lightning"
+   ],
+   "variant_path": "research/rotation_variants/Sorcerer_Lightning_L23c3.json",
+   "baseline": {
+    "dps_mean": 50313.1,
+    "dps_se": 302.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 0.0,
+    "dps_se": 0.0,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 47717.8,
+    "dps_se": 279.6,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -5.16
+  },
+  {
+   "spec": "Vanguard/Plasmatech",
+   "level": 39,
+   "col": 3,
+   "status": "evaluated",
+   "missing": "incendiary_round",
+   "replacement": "armor_piercing_round",
+   "replacement_name": "Armor Piercing Round",
+   "notes": [
+    "replace fixed -> armor_piercing_round",
+    "replace fixed -> armor_piercing_round",
+    "replace fixed -> armor_piercing_round",
+    "replace priority option -> armor_piercing_round"
+   ],
+   "variant_path": "research/rotation_variants/Vanguard_Plasmatech_L39c3.json",
+   "baseline": {
+    "dps_mean": 50082.3,
+    "dps_se": 207.9,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "broken": {
+    "dps_mean": 816.6,
+    "dps_se": 17.1,
+    "stalls": 16,
+    "iterations": 16
+   },
+   "adapted": {
+    "dps_mean": 42464.4,
+    "dps_se": 213.4,
+    "stalls": 0,
+    "iterations": 16
+   },
+   "delta_pct": -15.21
+  }
+ ]
+}

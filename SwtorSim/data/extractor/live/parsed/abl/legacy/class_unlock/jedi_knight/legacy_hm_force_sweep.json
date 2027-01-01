@@ -1,0 +1,175 @@
+{
+  "fqn": "abl.legacy.class_unlock.jedi_knight.legacy_hm_force_sweep",
+  "name": "Legacy Force Sweep",
+  "icon": "legacyforcesweep.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "max_range": 0.5,
+  "tags": [
+    "tag.abl.utility.heroic_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Legacy Force Sweep_1",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 5,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 0.6
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.heroic_ability"
+      ],
+      "duration": 0.6,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Legacy Force Sweep",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.heroic_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Legacy Force Sweep",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3685601631011121",
+                "type": "is_class",
+                "negated": false,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "3685601631011121"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 2.8399999141693115,
+              "amp": 0.0,
+              "shp_min": 0.2639999985694885,
+              "shp_max": 0.2939999997615814,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3685601631011123",
+                "type": "is_class",
+                "negated": false,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "3685601631011123"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.8399999141693115,
+              "amp": 0.0,
+              "shp_min": 0.2639999985694885,
+              "shp_max": 0.2939999997615814,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.heroic_ability"
+      ]
+    }
+  ]
+}

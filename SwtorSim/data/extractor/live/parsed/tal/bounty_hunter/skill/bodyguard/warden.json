@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.bodyguard.warden",
+  "name": "Warden",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.healing_ability"
+      }
+    }
+  ],
+  "icon": "souterrimpirate.png"
+}

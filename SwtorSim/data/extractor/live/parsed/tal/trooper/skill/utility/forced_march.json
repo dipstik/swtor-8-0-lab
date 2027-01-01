@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.utility.forced_march",
+  "name": "Forced March",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.full_auto"
+      }
+    },
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.boltstorm"
+      }
+    }
+  ],
+  "icon": "abl_tr_co_forced_march.png"
+}

@@ -1,0 +1,60 @@
+{
+  "fqn": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+  "name": "Rabid",
+  "icon": "abl_mar_carn_frenzy_plus.png",
+  "type": "active",
+  "cooldown": 120.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4964445323264260",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 30,
+        "tags": [
+          "tag.abl.sith_warrior.fury_stacks"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4964445323264260"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Rabid_1",
+      "branches": [],
+      "tags": [
+        "tag.abl.sith_warrior.frenzy_carnage",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.sith_warrior.frenzy_carnage",
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

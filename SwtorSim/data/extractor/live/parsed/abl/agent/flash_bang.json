@@ -1,0 +1,435 @@
+{
+  "fqn": "abl.agent.flash_bang",
+  "name": "Flash Bang",
+  "icon": "flashbang.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Flash Bang_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "814819720561189",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 1.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "814819720561189"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.5
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "814819720561188",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 2.0,
+                  "min": 1.0
+                },
+                "ints": {
+                  "range_check_type": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "814819720561188"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.5
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "814819720561187",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 10.0,
+                  "min": 2.0
+                },
+                "ints": {
+                  "range_check_type": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "814819720561187"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.5
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "814819720561222",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.preparedness",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "814819720561222"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "814819720561226",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.preparedness",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "814819720561226"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Blinded (Tech)",
+      "icon": "blinded.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "mark_as_neutralized"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 8.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814819720561224",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 2
+            }
+          }
+        ],
+        "logic": {
+          "condition": "814819720561224"
+        }
+      },
+      "tags": [
+        "tag.abl.agent.aoe_abilities",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.blind",
+        "tag.abl.agent.flash_grenade_sleep",
+        "tag.abl.debuff.sleep",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Flash Powder",
+      "icon": "drugmedicinecolorvariant1.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.20000000298023224,
+              "amount_max": -0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.20000000298023224,
+              "amount_max": -0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.20000000298023224,
+              "amount_max": -0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.20000000298023224,
+              "amount_max": -0.20000000298023224
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.accuracy_reduced",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

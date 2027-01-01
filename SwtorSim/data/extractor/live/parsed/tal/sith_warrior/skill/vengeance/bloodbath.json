@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.vengeance.bloodbath",
+  "name": "Bloodbath",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_bleeding_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.sweeping_slash"
+      }
+    }
+  ],
+  "icon": "abl_sw_ju_bloodbath.png"
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.jedi_consular.skill.telekinetics.mods.special.preservation_armor",
+  "name": "Preservation Armor",
+  "icon": "abl_sw_ju_aegis_strike.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

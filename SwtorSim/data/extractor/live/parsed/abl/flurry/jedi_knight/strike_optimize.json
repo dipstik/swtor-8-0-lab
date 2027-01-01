@@ -1,0 +1,377 @@
+{
+  "fqn": "abl.flurry.jedi_knight.strike_optimize",
+  "name": "Strike",
+  "icon": "sweep.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.jedi_knight.direct_damage",
+    "tag.abl.jedi_knight.melee_damage",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.33000001311302185,
+              "amp": -0.6700000166893005,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.6700000166893005,
+              "amp": -0.33000001311302185,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 2,
+              "flurry_max": 2,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "947362411315941",
+            "type": "is_not_dual_wielding",
+            "negated": false,
+            "actor": "caster",
+            "ints": {
+              "weapon_mode": 2
+            }
+          },
+          {
+            "id": "947362411315942",
+            "type": "has_melee_weapon",
+            "negated": false,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "947362411315941"
+            },
+            {
+              "condition": "947362411315942"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.33000001311302185,
+              "amp": -0.6700000166893005,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.0,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.6700000166893005,
+              "amp": -0.33000001311302185,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 2,
+              "flurry_max": 2,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "947362411315944",
+            "type": "is_dual_wielding",
+            "negated": false,
+            "actor": "caster",
+            "ints": {
+              "weapon_mode": 2
+            }
+          },
+          {
+            "id": "947362411315945",
+            "type": "has_melee_weapon",
+            "negated": false,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "947362411315944"
+            },
+            {
+              "condition": "947362411315945"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "947362411315951",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.soresu_form"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "947362411315951"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.0,
+              "amp": -1.0,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "947362411315947",
+            "type": "is_not_dual_wielding",
+            "negated": false,
+            "actor": "target",
+            "ints": {
+              "weapon_mode": 2
+            }
+          },
+          {
+            "id": "947362411315948",
+            "type": "has_melee_weapon",
+            "negated": true,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "947362411315947"
+            },
+            {
+              "condition": "947362411315948"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    }
+  ]
+}

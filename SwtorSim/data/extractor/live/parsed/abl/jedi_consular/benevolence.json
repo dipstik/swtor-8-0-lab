@@ -1,0 +1,71 @@
+{
+  "fqn": "abl.jedi_consular.benevolence",
+  "name": "Benevolence",
+  "icon": "sharedbenevolence.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 85.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.cast_time_attack",
+    "tag.abl.jedi_consular.force_heal_cast",
+    "tag.abl.jedi_consular.benevolence",
+    "tag.abl.jedi_consular.healing_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Benevolence",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1080000028014183,
+                "standard_health_percent_min": 0.06800000369548798,
+                "healing_power_coefficient": 1.7599999904632568,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_heal",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.force_heal_cast",
+        "tag.abl.jedi_consular.benevolence",
+        "tag.abl.jedi_consular.healing_ability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.deception.dominating_slashes",
+  "name": "Dominating Slashes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.lacerate"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.deception.voltaic_slash"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.deception.reaping_strike"
+      }
+    }
+  ],
+  "icon": "abl_si_as_dominating_slashes.png"
+}

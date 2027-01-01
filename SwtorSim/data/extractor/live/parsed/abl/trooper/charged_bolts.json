@@ -1,0 +1,70 @@
+{
+  "fqn": "abl.trooper.charged_bolts",
+  "name": "Charged Bolts",
+  "icon": "burst.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.trooper.curtain_proc",
+    "tag.abl.trooper.charged_bolts",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.trooper.tech_master_cast"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Charged Bolts",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.4199999570846558,
+              "amp": -0.05000000074505806,
+              "shp_min": 0.1420000046491623,
+              "shp_max": 0.1420000046491623,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.trooper.charged_bolts",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast"
+      ]
+    }
+  ]
+}

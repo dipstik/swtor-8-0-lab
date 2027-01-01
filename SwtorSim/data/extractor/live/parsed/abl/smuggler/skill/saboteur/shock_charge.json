@@ -1,0 +1,234 @@
+{
+  "fqn": "abl.smuggler.skill.saboteur.shock_charge",
+  "name": "Shock Charge",
+  "icon": "abl_sm_gu_ShockCharge.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.5,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.tech_attack",
+    "tag.abl.smuggler.damage_over_time"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shock Charge",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 2,
+              "coeff": 0.5199999809265137,
+              "amp": 0.0,
+              "shp_min": 0.052000001072883606,
+              "shp_max": 0.052000001072883606,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.shock",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.smuggler.shock_charge",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.tech_attack",
+        "tag.abl.smuggler.damage_over_time"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shock Charge",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 2,
+              "coeff": 0.4000000059604645,
+              "amp": 0.0,
+              "shp_min": 0.03999999910593033,
+              "shp_max": 0.03999999910593033,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "1957100632670500",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.smuggler.skill.saboteur.sow_chaos",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "1957100632670500"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.smuggler.sabotage_notification"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 18.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "1957100632670502",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.smuggler.skill.saboteur.repeated_shocks",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "1957100632670502"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 2,
+              "coeff": 0.4000000059604645,
+              "amp": 0.0,
+              "shp_min": 0.03999999910593033,
+              "shp_max": 0.03999999910593033,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "reset_timer"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.smuggler.speed_shot"
+              ],
+              "intervals": {
+                "interval_61": 0.25
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.shock",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.smuggler.shock_charge",
+        "tag.abl.dispel_type.purge_only",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.tech_attack",
+        "tag.abl.smuggler.damage_over_time"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": true
+      },
+      "duration": 18.0,
+      "tick_interval": 2.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

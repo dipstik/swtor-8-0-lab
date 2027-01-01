@@ -1,0 +1,137 @@
+{
+  "fqn": "abl.smuggler.skill.sawbones.bootlegged_remedy",
+  "name": "Bootlegged Remedy",
+  "icon": "abl_sm_sc_panacean_punch.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Bootlegged Remedy_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 18.0
+              },
+              "ints": {
+                "ability_spec": "abl.smuggler.kolto_pack",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bootlegged Remedy",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.smuggler.emergency_medpac"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 135,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_healing_dealt",
+              "tags": [
+                "tag.abl.smuggler.emergency_medpac"
+              ],
+              "ints": {
+                "actor": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

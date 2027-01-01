@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.jedi_consular.skill.force_studies",
+  "name": "Force Studies",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_force_max",
+      "value": 500.0,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "jcjedischolar.png"
+}

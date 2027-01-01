@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.corruption.sustaining_darkness",
+  "name": "Sustaining Darkness",
+  "icon": "abl_si_so_forbidding_fervor.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

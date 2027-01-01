@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.ruffian.sharpened_materials",
+  "name": "Sharpened Materials",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.ruffian.sanguinary_shot"
+      }
+    }
+  ],
+  "icon": "scound_pass_sharpened_materials.png"
+}

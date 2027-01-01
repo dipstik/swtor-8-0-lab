@@ -1,0 +1,46 @@
+{
+  "fqn": "tal.bounty_hunter.skill.bodyguard.empowered_scans",
+  "name": "Empowered Scans",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rapid_scan"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.emergency_scan"
+      }
+    },
+    {
+      "name": "STAT_abl_time_channeling",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.progressive_scan"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.progressive_scan"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "abl_bh_me_kolto_shot.png"
+}

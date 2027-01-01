@@ -1,0 +1,268 @@
+{
+  "fqn": "abl.jedi_knight.zen",
+  "name": "Zen",
+  "icon": "jkmiralukansurvivor.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "2528563211272512",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 30,
+        "tags": [
+          "tag.abl.jedi_knight.centering_stacks"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "2528563211272512"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Zen",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2528563211272550",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.valorous_call_concentration"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2528563211272550"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.skill.concentration.zen_shiicho_valorous_buff",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc",
+                "tag.abl.jedi_knight.centering_stacks"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Zen_2",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 4.0,
+                "amount_min": 4.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 1,
+              "delay": 1.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 2,
+              "delay": 2.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "2528563211272544",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.jedi_knight.skill.concentration.mods.passive.criticality",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2528563211272544"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 6,
+            "max_stack_charge": 6
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.zen_states",
+        "tag.abl.jedi_knight.zen_shiicho"
+      ],
+      "stack_charge": {
+        "initial": 6,
+        "max": 6,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

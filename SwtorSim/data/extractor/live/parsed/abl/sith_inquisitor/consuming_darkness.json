@@ -1,0 +1,523 @@
+{
+  "fqn": "abl.sith_inquisitor.consuming_darkness",
+  "name": "Consuming Darkness",
+  "icon": "consumption.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.force_surge_activator"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3613119762923893",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.knockdown",
+          "tag.abl.debuff.lift",
+          "tag.abl.debuff.scripted_stun",
+          "tag.abl.debuff.banish",
+          "tag.abl.debuff.blind",
+          "tag.abl.debuff.stun",
+          "tag.abl.debuff.fear",
+          "tag.abl.debuff.sleep"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "3613119762923893"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Consuming Darkness",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 40.0,
+              "max": 40.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3613119762923963",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_surge"
+                ]
+              },
+              {
+                "id": "3613119762923967",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.reverse_corruptions_fot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3613119762923963"
+                },
+                {
+                  "condition": "3613119762923967"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.reverse_corruptions_fot"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3613119762923973",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_surge"
+                ]
+              },
+              {
+                "id": "3613119762923975",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.reverse_corruptions_fot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3613119762923973"
+                },
+                {
+                  "condition": "3613119762923975"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            3,
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3613119762923997",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_surge"
+                ]
+              },
+              {
+                "id": "3613119762924009",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.weary"
+                ]
+              },
+              {
+                "id": "3613119762924039",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.corruption.reverse_corruptions",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3613119762923997"
+                },
+                {
+                  "condition": "3613119762924009"
+                },
+                {
+                  "condition": "3613119762924039"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "run_if_none_ran": [
+            3,
+            4,
+            5
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3613119762923969",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_surge"
+                ]
+              },
+              {
+                "id": "3613119762923971",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.weary"
+                ]
+              },
+              {
+                "id": "3613119762923985",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.corruption.reverse_corruptions",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3613119762923969"
+                },
+                {
+                  "condition": "3613119762923971"
+                },
+                {
+                  "condition": "3613119762923985"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_inquisitor.weary"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "3613119762924037",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_surge"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3613119762924037"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_inquisitor.force_surge"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_surge_activator"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reverse Corruptions",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_force_regen_rate",
+              "amount_percent": 0.0,
+              "amount_min": 2.0,
+              "amount_max": 2.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3613119762923989",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_inquisitor.skill.corruption.reverse_corruptions",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3613119762923991",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.sith_inquisitor.weary"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3613119762923989"
+            },
+            {
+              "condition": "3613119762923991"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.sith_inquisitor.reverse_corruptions_fot",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_surge_activator"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Weary",
+      "icon": "sorcererhaste.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_force_regen_rate",
+              "amount_percent": 0.0,
+              "amount_min": -2.0,
+              "amount_max": -2.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 4
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.weary",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_surge_activator"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 4,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

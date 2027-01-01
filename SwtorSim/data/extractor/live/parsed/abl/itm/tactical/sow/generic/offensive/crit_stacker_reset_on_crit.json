@@ -1,0 +1,230 @@
+{
+  "fqn": "abl.itm.tactical.sow.generic.offensive.crit_stacker_reset_on_crit",
+  "name": "Luck Always Changes",
+  "icon": "6_0_Cognitive_Accelerator.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Luck Always Changes_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4294877101687096",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.world_design.polymorph_abilities.is_polymorphed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4294877101687096"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4294877101687098",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.world_design.polymorph_abilities.is_polymorphed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4294877101687098"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.itm.tactical.sow.generic.offensive.crit_stacker_reset_on_crit"
+              ],
+              "floats": {
+                "amount_max": -100.0,
+                "amount_min": -100.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            },
+            {
+              "trigger": "on_healing_dealt",
+              "ints": {
+                "actor": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Luck Always Changes_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 100
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.tactical.sow.generic.offensive.crit_stacker_reset_on_crit"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 100,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.itm.tactical.sow.generic.offensive.crit_stacker_reset_on_crit",
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

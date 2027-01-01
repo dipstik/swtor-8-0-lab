@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.mods.tracing_residue",
+  "name": "Tracing Residue",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      },
+      "requires_tag": "tag.abl.bounty_hunter.tracing_residue"
+    }
+  ],
+  "icon": "spvp_communicationjammed1.png"
+}

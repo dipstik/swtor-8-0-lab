@@ -1,0 +1,80 @@
+{
+  "fqn": "tal.trooper.skill.tactics.riot_augs",
+  "name": "Riot Augs",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.stockstrike"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.high_impact_round"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.tactical_surge"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.explosive_surge"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.gut"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.assault_plastique"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.cell_burst_dmg"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.ion_pulse"
+      }
+    }
+  ],
+  "icon": "weaponcharge.png"
+}

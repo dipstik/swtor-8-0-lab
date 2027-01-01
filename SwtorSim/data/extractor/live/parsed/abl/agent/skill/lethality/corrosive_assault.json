@@ -1,0 +1,82 @@
+{
+  "fqn": "abl.agent.skill.lethality.corrosive_assault",
+  "name": "Corrosive Assault",
+  "icon": "abl_ag_op_corrosive_assault.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.tactic",
+    "tag.abl.agent.rifle_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3440822854877441",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.agent.finishing_move"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "3440822854877441"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Corrosive Assault",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.5499999523162842,
+              "amp": 0.029999999329447746,
+              "shp_min": 0.1550000011920929,
+              "shp_max": 0.1550000011920929,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.corrosive_assault_tick",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.tactic",
+        "tag.abl.agent.rifle_ability"
+      ]
+    }
+  ]
+}

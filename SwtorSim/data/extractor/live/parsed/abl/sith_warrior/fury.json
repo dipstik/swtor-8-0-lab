@@ -1,0 +1,1471 @@
+{
+  "fqn": "abl.sith_warrior.fury",
+  "name": "Fury",
+  "icon": "brooding.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Fury_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085073",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085073"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.sith_warrior.rage_spender"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085114",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085114"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_kill"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.frenzy",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085102",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.utility.brooding",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2515454971085126",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2515454971085102"
+                },
+                {
+                  "condition": "2515454971085126"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.player.rest_ability"
+              ],
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085108",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.utility.brazen",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2515454971085116",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2515454971085108"
+                },
+                {
+                  "condition": "2515454971085116"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 1.5
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              },
+              "effResults": [
+                "effResultOk",
+                "effResultCrit",
+                "effResultParry",
+                "effResultDeflect",
+                "effResultResisted"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085083",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.short_fuse",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2515454971085120",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2515454971085083"
+                },
+                {
+                  "condition": "2515454971085120"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.sith_warrior.rage_spender"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085124",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.fury.cruelty",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085124"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_warrior.ravage"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085137",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.berserk_ataru",
+                  "tag.abl.sith_warrior.berserk_shiicho",
+                  "tag.abl.sith_warrior.berserk_juyo"
+                ]
+              },
+              {
+                "id": "2515454971085139",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.utility.interloper",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2515454971085139"
+                },
+                {
+                  "condition": "2515454971085137"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.force_charge",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085149",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.annihilation.mods.tier2.juyo_rend",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085149"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 9.0,
+                "amount_min": 9.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 10.0,
+                "amount_min": 10.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_warrior.force_gash_initial_hit"
+              ],
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085151",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.annihilation.mods.passive.bleeding_center",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085151"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_warrior.bleed",
+                "tag.abl.sith_warrior.periodic_damage"
+              ],
+              "intervals": {
+                "interval_61": 2.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085155",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.fury.mods.tier3.furious_discovery",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085155"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 3.0,
+                "amount_min": 3.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 3.0,
+                "amount_min": 3.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_warrior.obliterate"
+              ],
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085161",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085161"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085163",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.annihilation.frenzy_juyo",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085163"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.annihilation.frenzy_juyo",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085165",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.fury.frenzy_shiicho",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085165"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 30.0,
+                "amount_min": 30.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.fury.frenzy_shiicho",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Fury",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085077",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 30
+              },
+              {
+                "id": "2515454971085173",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_warrior.skill.fury.frenzy_shiicho",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2515454971085077"
+                },
+                {
+                  "condition": "2515454971085173"
+                }
+              ]
+            }
+          },
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "2515454971085167",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 30
+              }
+            ],
+            "logic": {
+              "condition": "2515454971085167"
+            }
+          },
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 60.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_discipline_utilities_changed"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "2515454971085147",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.world_design.polymorph_abilities.is_polymorphed_block_cc_summon"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "2515454971085147"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 30
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.fury_stacks"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 30,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.sith_warrior.fury_stacks",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 60.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Fury_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_ignore_alacrity",
+          "bools": {
+            "ignore_alacrity": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.build_fury"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 7.5,
+      "tick_interval": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Fury_4",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "2515454971085135",
+            "type": "has_ability",
+            "negated": true,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_warrior.skill.utility.relentless",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "2515454971085145",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.world_design.polymorph_abilities.is_polymorphed_block_cc_summon"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "2515454971085135"
+            },
+            {
+              "condition": "2515454971085145"
+            }
+          ]
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 30
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.predation_effect_proc"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 30,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.sith_warrior.predation_effect_proc",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 60.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

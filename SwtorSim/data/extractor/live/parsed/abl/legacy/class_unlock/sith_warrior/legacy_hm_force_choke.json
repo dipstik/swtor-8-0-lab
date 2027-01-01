@@ -1,0 +1,259 @@
+{
+  "fqn": "abl.legacy.class_unlock.sith_warrior.legacy_hm_force_choke",
+  "name": "Legacy Force Choke",
+  "icon": "legacyforcechoke.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.heroic_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Crushed",
+      "icon": "crushed.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.force_choke_stun"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.utility.heroic_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "sw_choke",
+        "is_multi_target": false
+      },
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3685691825324311",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3685691825324311"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": false
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.stun",
+        "tag.abl.sith_warrior.force_choke_stun",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.utility.heroic_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Legacy Force Choke",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3685691825324317",
+                "type": "is_class",
+                "negated": false,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "3685691825324317"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 2.690000057220459,
+              "amp": 0.0,
+              "shp_min": 0.2590000033378601,
+              "shp_max": 0.27900001406669617,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3685691825324319",
+                "type": "is_class",
+                "negated": false,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "3685691825324319"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.690000057220459,
+              "amp": 0.0,
+              "shp_min": 0.2590000033378601,
+              "shp_max": 0.27900001406669617,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.heroic_ability"
+      ]
+    }
+  ]
+}

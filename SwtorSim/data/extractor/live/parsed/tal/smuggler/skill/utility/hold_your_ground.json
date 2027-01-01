@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.smuggler.skill.utility.hold_your_ground",
+  "name": "Hold Your Ground",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.defense_screen"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.pulse_detonator"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.escape"
+      }
+    }
+  ],
+  "icon": "cover.png"
+}

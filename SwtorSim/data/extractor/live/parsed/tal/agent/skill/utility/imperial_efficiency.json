@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.utility.imperial_efficiency",
+  "name": "Ruthless Efficiency",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.suppressive_fire"
+      }
+    }
+  ],
+  "icon": "abl_ag_sn_imp_efficiency.png"
+}

@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.sith_warrior.skill.immortal.pillar_of_strength",
+  "name": "Pillar of Strength",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.immortal.invincible"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.immortal.crushing_blow"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.immortal.backhand"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.ravage"
+      }
+    }
+  ],
+  "icon": "bravado.png"
+}

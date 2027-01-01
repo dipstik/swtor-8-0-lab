@@ -1,0 +1,198 @@
+{
+  "fqn": "abl.itm.legendary.inq_con.sorc_sage.unmatched_haste",
+  "name": "Unmatched Haste",
+  "icon": "energyrebounder.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Unmatched Haste_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.polarity_shift"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_speed",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.jedi_consular.mental_alacrity"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_consular.force_speed",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_inquisitor.polarity_shift"
+              ],
+              "floats": {
+                "amount": 5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 65,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.surging_speed"
+              ],
+              "floats": {
+                "amount": 5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 65,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.jedi_consular.mental_alacrity"
+              ],
+              "floats": {
+                "amount": 5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 65,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.metaphysical_alacrity"
+              ],
+              "floats": {
+                "amount": 5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 65,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

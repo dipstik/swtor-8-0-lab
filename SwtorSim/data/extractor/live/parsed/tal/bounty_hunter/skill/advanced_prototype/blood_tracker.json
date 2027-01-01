@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.bounty_hunter.skill.advanced_prototype.blood_tracker",
+  "name": "Blood Tracker",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_bleeding_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "swwarhardenednoble.png"
+}

@@ -1,0 +1,7 @@
+{
+  "fqn": "tal.agent.skill.utility.evasive_screen",
+  "name": "Evasive Screen",
+  "tags": [],
+  "stat_changes": [],
+  "icon": "abl_ag_op_evasive_screen.png"
+}

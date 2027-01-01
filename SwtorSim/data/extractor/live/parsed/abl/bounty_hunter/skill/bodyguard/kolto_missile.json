@@ -1,0 +1,436 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.kolto_missile",
+  "name": "Kolto Missile",
+  "icon": "sonicmissle.png",
+  "type": "active",
+  "cooldown": 6.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "ground",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.bounty_hunter.healing_ability",
+    "tag.abl.bounty_hunter.aoe_ability",
+    "tag.abl.bounty_hunter.kolto_missile",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Kolto Missile_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "985514605805880",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "985514605805884",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "985514605805880"
+                },
+                {
+                  "condition": "985514605805884"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "985514605805886",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.kolto_residue",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "985514605805886"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "985514605805892",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.kolto_pods",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "985514605805892"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.kolto_missile",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Missile",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.06300000101327896,
+                "standard_health_percent_min": 0.023000000044703484,
+                "healing_power_coefficient": 0.8600000143051147,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.kolto_missile_direct_heal",
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.kolto_missile",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Missile",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.kolto_missile",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Tech)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "985514605805904",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 2
+            }
+          }
+        ],
+        "logic": {
+          "condition": "985514605805904"
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.kolto_residue_slow",
+        "tag.abl.dispel_type.tech",
+        "tag.abl.debuff.snare",
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.kolto_missile",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Pods",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "985514605805914",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "985514605805918",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "985514605805914"
+                },
+                {
+                  "condition": "985514605805918"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.007499999832361937,
+                "standard_health_percent_min": 0.007499999832361937,
+                "healing_power_coefficient": 0.15000000596046448,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.kolto_pods",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.kolto_missile",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "duration": 3.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

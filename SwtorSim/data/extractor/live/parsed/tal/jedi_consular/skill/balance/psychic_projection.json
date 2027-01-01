@@ -1,0 +1,66 @@
+{
+  "fqn": "tal.jedi_consular.skill.balance.psychic_projection",
+  "name": "Psychic Projection",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_channeling",
+      "value": -0.33000001311302185,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": -0.33000001311302185,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.telekinetic_throw"
+      }
+    },
+    {
+      "name": "STAT_abl_time_channeling",
+      "value": -0.33000001311302185,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": -0.33000001311302185,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.telekinetic_throw"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.telekinetic_throw"
+      }
+    }
+  ],
+  "icon": "forceactivate.png"
+}

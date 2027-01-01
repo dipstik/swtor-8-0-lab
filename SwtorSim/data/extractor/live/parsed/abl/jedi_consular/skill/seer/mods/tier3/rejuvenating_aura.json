@@ -1,0 +1,34 @@
+{
+  "fqn": "abl.jedi_consular.skill.seer.mods.tier3.rejuvenating_aura",
+  "name": "Rejuvenating Aura",
+  "icon": "salvation.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Rejuvenating Aura",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    }
+  ]
+}

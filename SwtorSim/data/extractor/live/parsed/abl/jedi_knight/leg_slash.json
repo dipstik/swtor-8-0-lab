@@ -1,0 +1,566 @@
+{
+  "fqn": "abl.jedi_knight.leg_slash",
+  "name": "Leg Slash",
+  "icon": "legslash.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "1501804034523871",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "1501804034523871"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Leg Slash_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "1501804034523895",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 0.4000000059604645,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "1501804034523895"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.25,
+              "amp": -0.8299999833106995,
+              "shp_min": 0.02500000037252903,
+              "shp_max": 0.02500000037252903,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": -0.8299999833106995,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "1501804034523899",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_knight.skill.utility.reining_reach",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "1501804034523901",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 1.0,
+                  "min": 0.4000000059604645
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "1501804034523899"
+                },
+                {
+                  "condition": "1501804034523901"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Leg Slash_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.25,
+              "amp": -0.8299999833106995,
+              "shp_min": 0.02500000037252903,
+              "shp_max": 0.02500000037252903,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": -0.8299999833106995,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "1501804034523891",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_knight.skill.utility.reining_reach",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "1501804034523893",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.just_pursuit_immobilize_lockout"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "1501804034523891"
+                },
+                {
+                  "condition": "1501804034523893"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_refresh"
+            },
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.jedi_knight.leg_slash_slow",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Trauma (Physical)",
+      "icon": "trauma.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_received_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": -0.20000000298023224,
+              "amount_max": -0.20000000298023224
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.physical",
+        "tag.abl.jedi_knight.leg_slash_trauma",
+        "tag.abl.debuff.trauma",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.debuff.trauma",
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Physical)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "1501804034523913",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "1501804034523913"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Leg Slash_6",
+      "branches": [],
+      "tags": [
+        "tag.abl.jedi_knight.just_pursuit_immobilize_lockout",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "1501804034523911",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "1501804034523911"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

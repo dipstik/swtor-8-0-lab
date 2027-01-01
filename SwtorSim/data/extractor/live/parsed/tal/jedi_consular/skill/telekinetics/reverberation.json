@@ -1,0 +1,62 @@
+{
+  "fqn": "tal.jedi_consular.skill.telekinetics.reverberation",
+  "name": "Reverberation",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.telekinetic_gust"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.telekinetic_wave"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.turbulence"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.mind_blast"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.telekinetics.mods.tier1.power_of_the_force"
+      }
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": -0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.telekinetics.telekinetic_throw"
+      }
+    }
+  ],
+  "icon": "energyrebounder.png"
+}

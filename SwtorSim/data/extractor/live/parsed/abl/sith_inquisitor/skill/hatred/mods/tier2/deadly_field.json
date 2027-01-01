@@ -1,0 +1,101 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.hatred.mods.tier2.deadly_field",
+  "name": "Deadly Field",
+  "icon": "upgrade_cooldown.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Deadly Field_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_inquisitor.skill.madness.death_field"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 422,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.madness.death_field"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_kill"
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.recklessness",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

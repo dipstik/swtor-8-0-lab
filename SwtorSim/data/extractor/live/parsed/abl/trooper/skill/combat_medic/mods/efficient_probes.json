@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.combat_medic.mods.efficient_probes",
+  "name": "Efficient Probes",
+  "icon": "6_0_batteries_green.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

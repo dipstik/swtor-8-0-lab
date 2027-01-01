@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.jedi_consular.skill.jedi_healer",
+  "name": "Force Healer",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.player.res_player"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "twilekvisionary.png"
+}

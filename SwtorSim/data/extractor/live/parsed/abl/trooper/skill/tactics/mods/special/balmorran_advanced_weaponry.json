@@ -1,0 +1,260 @@
+{
+  "fqn": "abl.trooper.skill.tactics.mods.special.balmorran_advanced_weaponry",
+  "name": "Balmorran Advanced Weaponry",
+  "icon": "armament2.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Balmorran Advanced Weaponry",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Power Yield",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": 0.4000000059604645,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4543706031980821",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.power_focus",
+                "ints": {
+                  "rank": 0
+                }
+              },
+              {
+                "id": "4543706031980823",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.ion_cell_dmg"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4543706031980821"
+                },
+                {
+                  "condition": "4543706031980823"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": 0.4000000059604645,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 5,
+            "max_stack_charge": 5
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.power_yield",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "initial": 5,
+        "max": 5,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Balmorran Advanced Weaponry_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.power_yield"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 30.0
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 30.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

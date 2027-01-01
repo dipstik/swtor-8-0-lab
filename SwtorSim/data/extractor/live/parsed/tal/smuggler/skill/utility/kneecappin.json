@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.utility.kneecappin",
+  "name": "Kneecappin'",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 5.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.flourish_shot_duration"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.itm.tactical.sow.age_smu.sni_gun.utl_heal_01"
+      }
+    }
+  ],
+  "icon": "disable.png"
+}

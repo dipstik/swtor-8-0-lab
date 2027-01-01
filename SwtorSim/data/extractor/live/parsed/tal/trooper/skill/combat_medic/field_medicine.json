@@ -1,0 +1,46 @@
+{
+  "fqn": "tal.trooper.skill.combat_medic.field_medicine",
+  "name": "Field Medicine",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.medical_probe"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.bacta_infusion"
+      }
+    },
+    {
+      "name": "STAT_abl_time_channeling",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.successive_treatment"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.successive_treatment"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "firstaidbox.png"
+}

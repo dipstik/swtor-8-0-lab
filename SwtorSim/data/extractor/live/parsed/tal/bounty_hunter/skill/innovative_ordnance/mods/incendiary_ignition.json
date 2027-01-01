@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.bounty_hunter.skill.innovative_ordnance.mods.incendiary_ignition",
+  "name": "Incendiary Ignition",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.combustible_gas_cylinder"
+      },
+      "requires_tag": "tag.abl.bounty_hunter.inc_missile_dot"
+    }
+  ],
+  "icon": "burned.png"
+}

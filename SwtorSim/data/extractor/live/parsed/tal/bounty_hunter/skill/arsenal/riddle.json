@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.riddle",
+  "name": "Riddle",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.blazing_bolts"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.priming_shot"
+      }
+    }
+  ],
+  "icon": "unload.png"
+}

@@ -1,0 +1,136 @@
+{
+  "fqn": "abl.sith_warrior.battering_assault",
+  "name": "Battering Assault",
+  "icon": "batteringAssault.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.battering_assault",
+    "tag.abl.sith_warrior.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "807720139620709",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "807720139620709"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Battering Assault",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.5,
+              "amp": -0.6650000214576721,
+              "shp_min": 0.03999999910593033,
+              "shp_max": 0.05999999865889549,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": -0.33000001311302185,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.5,
+              "amp": -0.6650000214576721,
+              "shp_min": 0.03999999910593033,
+              "shp_max": 0.05999999865889549,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 6.0,
+                "amount_min": 6.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.melee_damage",
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.battering_assault",
+        "tag.abl.sith_warrior.melee_ability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "fqn": "abl.sith_warrior.skill.annihilation.annihilate",
+  "name": "Annihilate",
+  "icon": "execute.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 4.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.annihilate",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "808123866546446",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "808123866546446"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Annihilate",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 3.200000047683716,
+              "amp": 1.1299999952316284,
+              "shp_min": 0.3199999928474426,
+              "shp_max": 0.3199999928474426,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 1.1299999952316284,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "808123866546457",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.annihilation.swift_demise",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "808123866546457"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.melee_damage",
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.furious_focus_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.annihilate",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Annihilator",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_warrior.skill.annihilation.annihilate"
+              ],
+              "floats": {
+                "amount": -1.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 3
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.annihilation_stacks",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.annihilate",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 3,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 30.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Annihilate_3",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "808123866546471",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "808123866546471"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 7,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 3.200000047683716,
+              "amp": 1.1299999952316284,
+              "shp_min": 0.3199999928474426,
+              "shp_max": 0.3199999928474426,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 1.1299999952316284,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.75
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "808123866546469",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.sith_warrior.force_gash_dot"
+            ]
+          },
+          {
+            "id": "808123866546477",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_aoe_02",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "808123866546469"
+            },
+            {
+              "condition": "808123866546477"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.annihilate",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ],
+      "duration": 0.75,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

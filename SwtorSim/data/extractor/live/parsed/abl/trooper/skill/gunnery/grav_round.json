@@ -1,0 +1,500 @@
+{
+  "fqn": "abl.trooper.skill.gunnery.grav_round",
+  "name": "Grav Round",
+  "icon": "sonicgrenade.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.trooper.curtain_proc",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.trooper.tech_master_cast",
+    "tag.abl.trooper.round_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Grav Round_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 4.0
+              },
+              "ints": {
+                "slot": 2,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "1202535008305455",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.gunnery.mods.grav_trio",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "1202535008305457",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "1202535008305455"
+                },
+                {
+                  "condition": "1202535008305457"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 2,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.5,
+              "amp": 0.0,
+              "shp_min": 0.12999999523162842,
+              "shp_max": 0.17000000178813934,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.grav_dmg",
+        "tag.abl.trooper.direct_tech_attack",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast",
+        "tag.abl.trooper.round_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Gravity Vortex",
+      "icon": "spaceupgradejammingfield.png",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "1202535008305465",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.gunnery.mods.thermonuclear_plasma",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "1202535008305465"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.trooper.recently_hit_by_plasma_grenade"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 2,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gravity_vortex_crushing",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast",
+        "tag.abl.trooper.round_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.trooper.gravity_vortex_crushing",
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sundered (Physical)",
+      "icon": "armorReduced.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": -0.20000000298023224,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "tag.abl.debuff.armor_reduced",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast",
+        "tag.abl.trooper.round_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Grav Round_4",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "1202535008305447",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.gravity_vortex_crushing"
+                ]
+              },
+              {
+                "id": "1202535008305449",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.recently_hit_by_plasma_grenade"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "1202535008305447"
+                },
+                {
+                  "condition": "1202535008305449"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.1
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast",
+        "tag.abl.trooper.round_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.1,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Grav Round_5",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 4.0
+              },
+              "ints": {
+                "slot": 2,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.75,
+              "amp": 0.0,
+              "shp_min": 0.06499999761581421,
+              "shp_max": 0.08500000089406967,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.grav_dmg",
+        "tag.abl.trooper.direct_tech_attack",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.trooper.curtain_proc",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.tech_master_cast",
+        "tag.abl.trooper.round_ability"
+      ]
+    }
+  ]
+}

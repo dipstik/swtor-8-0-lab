@@ -1,0 +1,334 @@
+{
+  "fqn": "abl.jedi_consular.skill.combat.mods.tier3.twilight_ward",
+  "name": "Twilight Ward",
+  "icon": "upgrade_damageDirect_force.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Twilight Ward_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4543959435051277",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 2,
+                "tags": [
+                  "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+                ]
+              },
+              {
+                "id": "4543959435051279",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4543959435051277"
+                },
+                {
+                  "condition": "4543959435051279"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              },
+              "effResults": [
+                "effResultGlance"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Potency",
+      "icon": "agonizingsaber.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.direct_heal"
+              ],
+              "floats": {
+                "amount": 0.6000000238418579,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.direct_damage"
+              ],
+              "floats": {
+                "amount": 0.6000000238418579,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 60,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4543959435051287",
+                "type": "is_channeling",
+                "negated": true,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "4543959435051287"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.direct_damage"
+              ],
+              "excluded_tags": [
+                "tag.abl.debuff.damage_over_time",
+                "tag.abl.sith_inquisitor.forked_darkness",
+                "tag.abl.sith_inquisitor.forked_lightning"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 3
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            },
+            {
+              "trigger": "on_healing_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.direct_heal"
+              ],
+              "ints": {
+                "actor": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 1,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4543959435051285",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.sith_inquisitor.recklessness"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4543959435051285"
+        }
+      },
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

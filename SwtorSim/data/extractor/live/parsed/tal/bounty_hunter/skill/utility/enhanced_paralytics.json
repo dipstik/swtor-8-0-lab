@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.enhanced_paralytics",
+  "name": "Enhanced Paralytics",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.electro_stun"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.carbonize_stun"
+      }
+    }
+  ],
+  "icon": "abl_bh_pt_enhanced_paralytics.png"
+}

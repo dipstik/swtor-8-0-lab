@@ -1,0 +1,325 @@
+{
+  "fqn": "abl.sith_warrior.saber_ward",
+  "name": "Saber Ward",
+  "icon": "lightsaberReflection.png",
+  "type": "active",
+  "cooldown": 180.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Saber Ward",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.5,
+              "amount_max": 0.5
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.5,
+              "amount_max": 0.5
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.25,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 1,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 3
+              }
+            },
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 2
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "807793154064665",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.utility.blood_ward",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "807793154064665"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.029999999329447746,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              },
+              "effResults": [
+                "effResultOk",
+                "effResultCrit",
+                "effResultGlance",
+                "effResultParry",
+                "effResultDodge",
+                "effResultMiss",
+                "effResultResisted"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.unflinching_determination"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 12.0
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Blood Ward",
+      "icon": "mara_uti_unflinching_determination.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.lift",
+                "tag.abl.debuff.banish",
+                "tag.abl.debuff.deafen",
+                "tag.abl.debuff.blind",
+                "tag.abl.debuff.stun",
+                "tag.abl.debuff.fear",
+                "tag.abl.debuff.sleep"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "807793154064678",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_warrior.skill.utility.blood_ward",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "807793154064678"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.unflinching_determination",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Nimble Master",
+      "icon": "forcespeed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "807793154064687",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.setbonus.sow.war_kni.utl_move_01",
+            "strings": {
+              "tag": ""
+            }
+          },
+          {
+            "id": "807793154064690",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.legendary.war_kni.nimble_master",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "807793154064687"
+            },
+            {
+              "condition": "807793154064690"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.nimble_master_buff",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

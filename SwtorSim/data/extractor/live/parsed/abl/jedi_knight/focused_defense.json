@@ -1,0 +1,183 @@
+{
+  "fqn": "abl.jedi_knight.focused_defense",
+  "name": "Focused Defense",
+  "icon": "coolhead.png",
+  "type": "active",
+  "cooldown": 120.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2793700132389230",
+        "type": "if_health",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 70.0,
+          "health": 0.0
+        }
+      }
+    ],
+    "logic": {
+      "condition": "2793700132389230"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Focused Defense",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.13600000739097595,
+                "standard_health_percent_min": 0.13600000739097595,
+                "healing_power_coefficient": 2.7200000286102295,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 12,
+            "max_stack_charge": 12
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "initial": 12,
+        "max": 12,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "True Harmony",
+      "icon": "abl_jk_gu_true_harmony.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "2793700132389237",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.jedi_knight.skill.utility.true_harmony",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "2793700132389237"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.true_harmony",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.medic.prognosis_critical",
+  "name": "Prognosis: Critical",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.diagnostic_scan"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.medic.kolto_waves"
+      }
+    }
+  ],
+  "icon": "emergencystimpak.png"
+}

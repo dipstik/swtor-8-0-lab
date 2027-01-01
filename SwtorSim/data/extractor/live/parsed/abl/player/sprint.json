@@ -1,0 +1,413 @@
+{
+  "fqn": "abl.player.sprint",
+  "name": "Sprint",
+  "icon": "sprint.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.buff.sprint"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "810670782153213",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.revive_stealth"
+        ]
+      },
+      {
+        "id": "810670782153216",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.utility.sprint_blocker"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "810670782153213"
+        },
+        {
+          "condition": "810670782153216"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Sprint_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_dismount"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "810670782153282",
+                "type": "eff_condition_enum[97]",
+                "negated": true,
+                "actor": "caster"
+              }
+            ],
+            "logic": {
+              "condition": "810670782153282"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_exit_combat"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "ability_deactivate",
+              "ints": {
+                "ability_spec": "16141085011603438878"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.sprint"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Sprint_2",
+      "branches": [],
+      "tags": [
+        "tag.abl.buff.sprint"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Sprint",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "810670782153240",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.gld.perk.faster_sprint_3",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "810670782153266",
+                "type": "passes_conditional",
+                "negated": true,
+                "actor": "target"
+              },
+              {
+                "id": "810670782153268",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.pvp.doing_pvp"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "810670782153240"
+                },
+                {
+                  "condition": "810670782153266"
+                },
+                {
+                  "condition": "810670782153268"
+                }
+              ]
+            }
+          },
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "810670782153238",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.gld.perk.faster_sprint_2",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "810670782153262",
+                "type": "passes_conditional",
+                "negated": true,
+                "actor": "target"
+              },
+              {
+                "id": "810670782153264",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.pvp.doing_pvp"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "810670782153238"
+                },
+                {
+                  "condition": "810670782153262"
+                },
+                {
+                  "condition": "810670782153264"
+                }
+              ]
+            }
+          },
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "810670782153234",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.gld.perk.faster_sprint_1",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "810670782153258",
+                "type": "passes_conditional",
+                "negated": true,
+                "actor": "target"
+              },
+              {
+                "id": "810670782153260",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.pvp.doing_pvp"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "810670782153234"
+                },
+                {
+                  "condition": "810670782153258"
+                },
+                {
+                  "condition": "810670782153260"
+                }
+              ]
+            }
+          },
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_enter_combat"
+            },
+            {
+              "trigger": "on_mount"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "810670782153214",
+            "type": "is_not_in_combat",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "810670782153214"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.sprint"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

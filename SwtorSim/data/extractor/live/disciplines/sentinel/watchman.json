@@ -1,0 +1,145 @@
+{
+  "fqn": "dis.sentinel.watchman",
+  "tab_name": "Sentinel",
+  "package_name": "Watchman",
+  "active_abilities": [
+    "abl.jedi_knight.blade_barrage",
+    "abl.player.dual_wield",
+    "abl.jedi_knight.zealous_strike",
+    "abl.jedi_knight.force_kick",
+    "abl.jedi_knight.blade_storm",
+    "abl.jedi_knight.saber_ward",
+    "abl.jedi_knight.haste",
+    "abl.jedi_knight.force_camouflage",
+    "abl.jedi_knight.cyclone_slash",
+    "abl.jedi_knight.sweep",
+    "abl.jedi_knight.dispatch",
+    "abl.jedi_knight.inspiration",
+    "abl.flurry.jedi_knight.strike_optimize",
+    "abl.jedi_knight.centering",
+    "abl.jedi_knight.introspection",
+    "abl.jedi_knight.force_leap",
+    "abl.jedi_knight.rebuke",
+    "abl.jedi_knight.dual_saber_throw",
+    "abl.jedi_knight.slash",
+    "abl.jedi_knight.resolute",
+    "abl.jedi_knight.force_might_passive",
+    "abl.jedi_knight.focused_slash",
+    "tal.jedi_knight.skill.valor",
+    "tal.jedi_knight.skill.utility.jedi_enforcer",
+    "tal.jedi_knight.skill.utility.contemplation",
+    "abl.jedi_knight.skill.watchman.force_melt",
+    "abl.jedi_knight.skill.watchman.overload_saber",
+    "abl.jedi_knight.skill.watchman.merciless_zeal",
+    "abl.jedi_knight.skill.watchman.plasma_blades",
+    "abl.jedi_knight.skill.watchman.smoldering_burns",
+    "abl.jedi_knight.skill.watchman.blazing_ward",
+    "abl.jedi_knight.skill.watchman.valorous_juyo",
+    "abl.jedi_knight.skill.watchman.burning_focus",
+    "abl.jedi_knight.skill.watchman.vicious_saber",
+    "abl.jedi_knight.skill.watchman.merciless_slash",
+    "abl.jedi_knight.skill.watchman.juyo_form",
+    "abl.jedi_knight.skill.watchman.mind_sear",
+    "abl.jedi_knight.skill.watchman.zen_juyo",
+    "tal.jedi_knight.skill.watchman.searing_saber",
+    "tal.jedi_knight.skill.watchman.juyo_mastery",
+    "tal.jedi_knight.skill.watchman.focused_melt",
+    "tal.jedi_knight.skill.watchman.inexhaustible_zeal",
+    "tal.jedi_knight.skill.watchman.repelling_blows",
+    "tal.jedi_knight.skill.watchman.hastened_melt",
+    "tal.jedi_knight.skill.watchman.burning_sweep",
+    "tal.jedi_knight.skill.watchman.accelerating_victory"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_knight.skill.watchman.mods.tier2.critical_melt"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.watchman.mods.tier2.juyo_melt"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.watchman.mods.tier2.melting_center"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_knight.skill.mods.tier1.snaring_slash"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.mods.tier1.debilitating_slashes"
+      ],
+      "3": [
+        "abl.jedi_knight.transcendence"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_knight.skill.watchman.mods.tier3.force_lash"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.watchman.mods.tier3.flaming_wave",
+        "abl.jedi_knight.skill.watchman.cauterize"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.watchman.mods.tier3.cauterizing_focus",
+        "abl.jedi_knight.skill.watchman.cauterize"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_knight.force_clarity"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.watchman.mods.passive.burning_center"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.watchman.mods.passive.burning_zen"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_knight.skill.utility.adamant"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.steel_self"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.intercessor"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_knight.skill.utility.jedi_adjudicator"
+      ],
+      "2": [
+        "tal.jedi_knight.skill.utility.trailblazer"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.zealous_ward"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_knight.guarded_by_the_force"
+      ],
+      "2": [
+        "abl.jedi_knight.force_stasis"
+      ],
+      "3": [
+        "abl.jedi_knight.blade_blitz"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_knight.skill.utility.inspired_focus"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.incisor"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.stoic"
+      ]
+    }
+  }
+}

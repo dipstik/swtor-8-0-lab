@@ -1,0 +1,4769 @@
+{
+ "source": "docs/parses/8_0_mm_tank_survey.jsonl",
+ "patch": "8.0.0c",
+ "n_parses": 21,
+ "n_bosses": 7,
+ "reference_build": "8.0 tank build (380)",
+ "pre_mitigation_method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+ "method": "Pooled sums of Parsely Damage Received rows; timers are means of per-parse activation cadence; amounts are recorded damage taken (post-mitigation); avg hit = damage / landed rolls (rolls minus avoided outcomes from log cadence); pre-mitigation columns are model estimates (see pre_mitigation_method).",
+ "overall": {
+  "n_parses": 21,
+  "n_bosses": 7,
+  "mean_duration_s": 354.2942857142857,
+  "sum_duration_s": 7440.18,
+  "mean_dtps": 18782.685714285715,
+  "post_dps_pooled": 18884.067320951912,
+  "total_hits": 7798.0,
+  "total_damage": 140500860.0,
+  "pre_damage": 415184681.9794669,
+  "pre_dps": 55803.04266556278,
+  "pre_dps_mean": 55484.50474299162,
+  "effective_mitigation_pct": 66.15943070680326,
+  "basic_kw_share": 0.1608880778588808,
+  "pre_fractions": {
+   "damage_bucket": {
+    "kw": 0.7838890643775511,
+    "kf": 0.05451731539144585,
+    "ef": 0.15635360503442086,
+    "ew": 0.0,
+    "god": 0.005240015196582222
+   }
+  },
+  "pre_mitigation": {
+   "reference_build": "8.0 tank build (380)",
+   "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit)."
+  },
+  "fractions": {
+   "hits_bucket": {
+    "kw": 0.8359835855347525,
+    "kf": 0.015003847140292383,
+    "ef": 0.14170300076942804,
+    "ew": 0.0,
+    "god": 0.007309566555527058
+   },
+   "damage_bucket": {
+    "kw": 0.6050271222539136,
+    "kf": 0.06288143004960967,
+    "ef": 0.32802871811603146,
+    "ew": 0.0,
+    "god": 0.004062729580445273
+   },
+   "hits_delivery": {
+    "melee": 0.7855860477045397,
+    "ranged": 0.05039753783021288,
+    "force": 0.06642728904847396,
+    "tech": 0.08668889458835599,
+    "god": 0.00718132854578097,
+    "untyped": 0.0037189022826365735
+   },
+   "damage_delivery": {
+    "melee": 0.5717376605381632,
+    "ranged": 0.033289461715750354,
+    "force": 0.14422531648560727,
+    "tech": 0.24565938599948783,
+    "god": 0.004049334644642032,
+    "untyped": 0.0010388406163492523
+   },
+   "melee_plus_ranged_hits": 0.8359835855347525,
+   "melee_plus_ranged_damage": 0.6050271222539136,
+   "melee_share_of_mr_hits": 0.9397146801656696,
+   "ranged_share_of_mr_hits": 0.06028531983433042
+  }
+ },
+ "bosses": {
+  "aivela-and-esne": {
+   "boss": "aivela-and-esne",
+   "name": "Codex (7)",
+   "n_parses": 2,
+   "mean_duration_s": 557.86,
+   "sum_duration_s": 1115.72,
+   "mean_dtps": 16470.65,
+   "post_dps_pooled": 16470.648549815367,
+   "total_hits": 1625.0,
+   "total_damage": 18376632.0,
+   "pre_damage": 59469588.816587225,
+   "pre_dps": 53301.535167055554,
+   "pre_dps_mean": 53301.535167055554,
+   "effective_mitigation_pct": 69.09911037610135,
+   "basic_kw_share": 0.34527687296416937,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.1340391982023865,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.05181654754940587,
+     "kw": 0.8141442542482076
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 557.86,
+      "post_damage": 8527420.0,
+      "post_dtps": 15285.95,
+      "pre_damage": 28420812.48126429,
+      "pre_dps": 50946.13788632325,
+      "effective_mitigation_pct": 69.995861287845,
+      "model_squish": 0.3598358912298133,
+      "swing_action": "Polarized Ranged Attack (Negative)",
+      "swing_s": 2.182,
+      "swing_hits": 5.0
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 557.86,
+      "post_damage": 9849212.0,
+      "post_dtps": 17655.35,
+      "pre_damage": 31048776.33532293,
+      "pre_dps": 55656.932447787854,
+      "effective_mitigation_pct": 68.27826032939356,
+      "model_squish": 0.3928836991378575,
+      "swing_action": "Polarized Ranged Attack (Positive)",
+      "swing_s": 2.995,
+      "swing_hits": 5.0
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.048615384615384616,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.00676923076923077,
+     "kw": 0.9446153846153846
+    },
+    "damage_bucket": {
+     "ef": 0.28906521064360435,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.06535201880301025,
+     "kw": 0.6455827705533854
+    },
+    "hits_delivery": {
+     "melee": 0.9224615384615384,
+     "ranged": 0.022153846153846152,
+     "force": 0.03569230769230769,
+     "tech": 0.019692307692307693,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.6159542727960161,
+     "ranged": 0.02962849775736925,
+     "force": 0.1921931069850014,
+     "tech": 0.16222412246161322,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.9446153846153846,
+    "melee_plus_ranged_damage": 0.6455827705533854,
+    "melee_share_of_mr_hits": 0.9765472312703583,
+    "ranged_share_of_mr_hits": 0.023452768729641693
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "ef": 0.03841387856257745,
+      "kw": 0.9541511771995044,
+      "kf": 0.007434944237918215
+     },
+     "damage": {
+      "ef": 0.24942045777034555,
+      "kw": 0.6855440449749162,
+      "kf": 0.06503549725473824
+     }
+    },
+    {
+     "hits": {
+      "ef": 0.05867970660146699,
+      "kf": 0.006112469437652812,
+      "kw": 0.9352078239608802
+     },
+     "damage": {
+      "ef": 0.3233895259844138,
+      "kf": 0.06562606226772254,
+      "kw": 0.6109844117478637
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 557.86,
+     "dtps": 15285.95
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "380",
+     "duration_s": 557.86,
+     "dtps": 17655.35
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Ranged Attack",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 530.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 530.0,
+     "hits_share": 0.3261538461538461,
+     "activations": 106.0,
+     "hits_per_activation": 5.0,
+     "timer_median_s": 2.1455,
+     "timer_regular_s": 1.819,
+     "timer_min_s": 0.365,
+     "timer_max_s": 100.256,
+     "timer_parses": 2,
+     "damage": 4222782.0,
+     "damage_share": 0.22979085612641098,
+     "dtps": 3784.805,
+     "avg_hit": 17306.483606557376,
+     "min_hit": 0.0,
+     "max_hit": 65766.0,
+     "absorbed": 165452.0,
+     "avoided_pct": 53.9622641509434,
+     "shielded_pct": 27.92452830188679,
+     "absorbed_pct": 0.9433962264150944,
+     "pre_damage": 19089333.691435274,
+     "pre_damage_share": 0.3209932012529888,
+     "pre_dps": 17109.43040497192,
+     "pre_avg_hit": 36017.61073855712,
+     "pre_gross_factor": 4.520558648643306,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 19089333.691435274
+      }
+     ]
+    },
+    {
+     "action": "Pulse Fire",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 584.0,
+       "share_hits": 0.948051948051948
+      },
+      {
+       "type": "Energy (Ranged)",
+       "hits": 32.0,
+       "share_hits": 0.05194805194805195
+      }
+     ],
+     "type_text": "Energy (Melee) / Energy (Ranged)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 4,
+     "hits": 616.0,
+     "hits_share": 0.3790769230769231,
+     "activations": 590.0,
+     "hits_per_activation": 1.0440677966101695,
+     "timer_median_s": 1.3845,
+     "timer_regular_s": 1.0474999999999999,
+     "timer_min_s": 0.051,
+     "timer_max_s": 121.903,
+     "timer_parses": 2,
+     "damage": 3299352.0,
+     "damage_share": 0.1795406252897702,
+     "dtps": 2957.1499999999996,
+     "avg_hit": 10028.425531914894,
+     "min_hit": 0.0,
+     "max_hit": 49410.0,
+     "absorbed": 240511.0,
+     "avoided_pct": 46.59090909090909,
+     "shielded_pct": 32.62987012987013,
+     "absorbed_pct": 1.948051948051948,
+     "pre_damage": 12660082.594674218,
+     "pre_damage_share": 0.21288330467055583,
+     "pre_dps": 11347.006950376634,
+     "pre_avg_hit": 20552.082134211392,
+     "pre_gross_factor": 3.8371421402366943,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 10613340.704224313
+      },
+      {
+       "type": "Energy (Ranged)",
+       "pre_damage": 2046741.8904499053
+      }
+     ]
+    },
+    {
+     "action": "Polarized Ranged Attack (Positive)",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 205.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 205.0,
+     "hits_share": 0.12615384615384614,
+     "activations": 41.0,
+     "hits_per_activation": 5.0,
+     "timer_median_s": 2.609,
+     "timer_regular_s": 1.835,
+     "timer_min_s": 0.789,
+     "timer_max_s": 77.819,
+     "timer_parses": 2,
+     "damage": 2233949.0,
+     "damage_share": 0.1215646588558774,
+     "dtps": 2002.25,
+     "avg_hit": 25677.574712643684,
+     "min_hit": 4581.0,
+     "max_hit": 100527.0,
+     "absorbed": 10077.0,
+     "avoided_pct": 57.5609756097561,
+     "shielded_pct": 27.317073170731707,
+     "absorbed_pct": 0.0,
+     "pre_damage": 8536217.500969157,
+     "pre_damage_share": 0.1435392050094054,
+     "pre_dps": 7650.859983660019,
+     "pre_avg_hit": 41640.085370581255,
+     "pre_gross_factor": 3.8211335625697616,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 8536217.500969157
+      }
+     ]
+    },
+    {
+     "action": "Polarized Ranged Attack (Negative)",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 180.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 180.0,
+     "hits_share": 0.11076923076923077,
+     "activations": 36.0,
+     "hits_per_activation": 5.0,
+     "timer_median_s": 2.1475,
+     "timer_regular_s": 1.845,
+     "timer_min_s": 0.859,
+     "timer_max_s": 85.573,
+     "timer_parses": 2,
+     "damage": 2095175.0,
+     "damage_share": 0.11401300303559433,
+     "dtps": 1877.865,
+     "avg_hit": 23023.9010989011,
+     "min_hit": 3598.0,
+     "max_hit": 56004.0,
+     "absorbed": 115406.0,
+     "avoided_pct": 49.44444444444444,
+     "shielded_pct": 35.0,
+     "absorbed_pct": 2.7777777777777777,
+     "pre_damage": 8083360.940486764,
+     "pre_damage_share": 0.13592427829654266,
+     "pre_dps": 7244.972699679815,
+     "pre_avg_hit": 44907.56078048202,
+     "pre_gross_factor": 3.8580839025316567,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 8083360.940486764
+      }
+     ]
+    },
+    {
+     "action": "Radiance",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 43.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 4,
+     "hits": 43.0,
+     "hits_share": 0.02646153846153846,
+     "activations": 43.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 7.7165,
+     "timer_regular_s": 3.4415,
+     "timer_min_s": 0.221,
+     "timer_max_s": 51.162,
+     "timer_parses": 2,
+     "damage": 2038017.0,
+     "damage_share": 0.11090263983084604,
+     "dtps": 1826.6399999999999,
+     "avg_hit": 50950.425,
+     "min_hit": 24133.0,
+     "max_hit": 110529.0,
+     "absorbed": 90330.0,
+     "avoided_pct": 6.976744186046512,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 11.627906976744185,
+     "pre_damage": 3058248.7995198085,
+     "pre_damage_share": 0.05142542365564168,
+     "pre_dps": 2741.0540274619157,
+     "pre_avg_hit": 71122.06510511182,
+     "pre_gross_factor": 1.5006002400960388,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 3058248.7995198085
+      }
+     ]
+    },
+    {
+     "action": "Charge Fire",
+     "types": [
+      {
+       "type": "Energy (Tech)",
+       "hits": 11.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Tech)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 2,
+     "rows": 4,
+     "hits": 11.0,
+     "hits_share": 0.00676923076923077,
+     "activations": 11.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 9.7805,
+     "timer_regular_s": 7.631500000000001,
+     "timer_min_s": 4.319,
+     "timer_max_s": 25.12,
+     "timer_parses": 2,
+     "damage": 1200950.0,
+     "damage_share": 0.06535201880301025,
+     "dtps": 1076.39,
+     "avg_hit": 109177.27272727272,
+     "min_hit": 38875.0,
+     "max_hit": 193641.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 72.72727272727273,
+     "absorbed_pct": 0.0,
+     "pre_damage": 3081508.7766583078,
+     "pre_damage_share": 0.05181654754940587,
+     "pre_dps": 2761.9015314400635,
+     "pre_avg_hit": 280137.1615143916,
+     "pre_gross_factor": 2.565892648868236,
+     "pre_types": [
+      {
+       "type": "Energy (Tech)",
+       "pre_damage": 3081508.7766583078
+      }
+     ]
+    },
+    {
+     "action": "Polarized Energy Burst",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 6.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 3,
+     "hits": 6.0,
+     "hits_share": 0.0036923076923076922,
+     "activations": 6.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 48.757,
+     "timer_regular_s": 18.795,
+     "timer_min_s": 12.188,
+     "timer_max_s": 79.093,
+     "timer_parses": 2,
+     "damage": 896774.0,
+     "damage_share": 0.04879969300141614,
+     "dtps": 803.765,
+     "avg_hit": 224193.5,
+     "min_hit": 214322.0,
+     "max_hit": 247314.0,
+     "absorbed": 35895.0,
+     "avoided_pct": 33.333333333333336,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 16.666666666666668,
+     "pre_damage": 1345699.279711885,
+     "pre_damage_share": 0.022628360250853848,
+     "pre_dps": 1206.1263396836885,
+     "pre_avg_hit": 224283.21328531415,
+     "pre_gross_factor": 1.5006002400960385,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 1345699.279711885
+      }
+     ]
+    },
+    {
+     "action": "Purification",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 4.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 4.0,
+     "hits_share": 0.0024615384615384616,
+     "activations": 4.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 53.8215,
+     "timer_regular_s": 53.8215,
+     "timer_min_s": 0.467,
+     "timer_max_s": 107.176,
+     "timer_parses": 2,
+     "damage": 890952.0,
+     "damage_share": 0.04848287760238111,
+     "dtps": 798.545,
+     "avg_hit": 222738.0,
+     "min_hit": 211251.0,
+     "max_hit": 243995.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 1336962.7851140457,
+     "pre_damage_share": 0.022481453322931683,
+     "pre_dps": 1198.295974898761,
+     "pre_avg_hit": 334240.69627851143,
+     "pre_gross_factor": 1.5006002400960385,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 1336962.7851140457
+      }
+     ]
+    },
+    {
+     "action": "Overdrive Energy Burst",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 2.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 2.0,
+     "hits_share": 0.0012307692307692308,
+     "activations": 2.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 12.87,
+     "timer_regular_s": 12.87,
+     "timer_min_s": 12.87,
+     "timer_max_s": 12.87,
+     "timer_parses": 1,
+     "damage": 572290.0,
+     "damage_share": 0.031142268071755477,
+     "dtps": 1025.87,
+     "avg_hit": 572290.0,
+     "min_hit": 572290.0,
+     "max_hit": 572290.0,
+     "absorbed": 0.0,
+     "avoided_pct": 50.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 858778.5114045619,
+     "pre_damage_share": 0.014440633078078923,
+     "pre_dps": 769.7079118457694,
+     "pre_avg_hit": 429389.25570228096,
+     "pre_gross_factor": 1.5006002400960385,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 858778.5114045619
+      }
+     ]
+    },
+    {
+     "action": "Destructive Interference",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 10.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 3,
+     "hits": 10.0,
+     "hits_share": 0.006153846153846154,
+     "activations": 8.0,
+     "hits_per_activation": 1.25,
+     "timer_median_s": 51.245,
+     "timer_regular_s": 44.180499999999995,
+     "timer_min_s": 3.177,
+     "timer_max_s": 95.855,
+     "timer_parses": 2,
+     "damage": 394942.0,
+     "damage_share": 0.02149153337782462,
+     "dtps": 353.985,
+     "avg_hit": 43882.444444444445,
+     "min_hit": 26674.0,
+     "max_hit": 52763.0,
+     "absorbed": 0.0,
+     "avoided_pct": 10.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 592650.0600240098,
+     "pre_damage_share": 0.00996559875084773,
+     "pre_dps": 531.1817122790752,
+     "pre_avg_hit": 59265.00600240098,
+     "pre_gross_factor": 1.500600240096039,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 592650.0600240098
+      }
+     ]
+    },
+    {
+     "action": "Polarized Charge Fire (Negative)",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 1.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 1.0,
+     "hits_share": 0.0006153846153846154,
+     "activations": 1.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 1,
+     "damage": 207951.0,
+     "damage_share": 0.011316056173949611,
+     "dtps": 372.77,
+     "avg_hit": 207951.0,
+     "min_hit": 207951.0,
+     "max_hit": 207951.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 312051.32052821136,
+     "pre_damage_share": 0.005247241938911375,
+     "pre_dps": 279.6860507369334,
+     "pre_avg_hit": 312051.32052821136,
+     "pre_gross_factor": 1.5006002400960388,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 312051.32052821136
+      }
+     ]
+    },
+    {
+     "action": "Super Energy Burst",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 7.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 4,
+     "hits": 7.0,
+     "hits_share": 0.0043076923076923075,
+     "activations": 6.0,
+     "hits_per_activation": 1.1666666666666667,
+     "timer_median_s": 30.054499999999997,
+     "timer_regular_s": 0.993,
+     "timer_min_s": 0.079,
+     "timer_max_s": 60.07,
+     "timer_parses": 2,
+     "damage": 204580.0,
+     "damage_share": 0.01113261668405832,
+     "dtps": 183.36,
+     "avg_hit": 204579.9999999999,
+     "min_hit": 0.0,
+     "max_hit": 204580.0,
+     "absorbed": 0.0,
+     "avoided_pct": 85.71428571428571,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 306992.7971188476,
+     "pre_damage_share": 0.005162181263194161,
+     "pre_dps": 275.15218613885884,
+     "pre_avg_hit": 43856.11387412109,
+     "pre_gross_factor": 1.5006002400960388,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 306992.7971188476
+      }
+     ]
+    },
+    {
+     "action": "Residual Burn",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 6.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 6.0,
+     "hits_share": 0.0036923076923076922,
+     "activations": 6.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.9435000000000002,
+     "timer_regular_s": 2.9435000000000002,
+     "timer_min_s": 2.806,
+     "timer_max_s": 3.025,
+     "timer_parses": 2,
+     "damage": 106539.0,
+     "damage_share": 0.0057975259013730044,
+     "dtps": 95.49,
+     "avg_hit": 21307.8,
+     "min_hit": 20631.0,
+     "max_hit": 21554.0,
+     "absorbed": 0.0,
+     "avoided_pct": 16.666666666666668,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 159872.44897959186,
+     "pre_damage_share": 0.0026883059419270834,
+     "pre_dps": 143.29083370343085,
+     "pre_avg_hit": 26645.40816326531,
+     "pre_gross_factor": 1.5006002400960388,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 159872.44897959186
+      }
+     ]
+    },
+    {
+     "action": "Polarized Pulse Fire (Negative)",
+     "types": [
+      {
+       "type": "Energy (Ranged)",
+       "hits": 4.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Ranged)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 4.0,
+     "hits_share": 0.0024615384615384616,
+     "activations": 4.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.599,
+     "timer_regular_s": 1.568,
+     "timer_min_s": 1.537,
+     "timer_max_s": 10.553,
+     "timer_parses": 1,
+     "damage": 12379.0,
+     "damage_share": 0.0006736272457325151,
+     "dtps": 22.19,
+     "avg_hit": 6189.5,
+     "min_hit": 2991.0,
+     "max_hit": 9388.0,
+     "absorbed": 0.0,
+     "avoided_pct": 50.0,
+     "shielded_pct": 50.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 47829.30996253914,
+     "pre_damage_share": 0.0008042650187148867,
+     "pre_dps": 42.868560178664126,
+     "pre_avg_hit": 11957.327490634785,
+     "pre_gross_factor": 3.863745856897903,
+     "pre_types": [
+      {
+       "type": "Energy (Ranged)",
+       "pre_damage": 47829.30996253914
+      }
+     ]
+    }
+   ]
+  },
+  "encounter-one": {
+   "boss": "encounter-one",
+   "name": "Crimson Stalker (19)",
+   "n_parses": 3,
+   "mean_duration_s": 364.29033333333336,
+   "sum_duration_s": 1092.871,
+   "mean_dtps": 12501.013333333334,
+   "post_dps_pooled": 12798.903072732279,
+   "total_hits": 1417.0,
+   "total_damage": 13987550.0,
+   "pre_damage": 51069080.4327559,
+   "pre_dps": 46729.28500505174,
+   "pre_dps_mean": 45475.40270383583,
+   "effective_mitigation_pct": 72.61053090936736,
+   "basic_kw_share": 0.0,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.004968909370079859,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.060020048984852956,
+     "kw": 0.9350110416450671
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 329.932,
+      "post_damage": 2716147.0,
+      "post_dtps": 8232.44,
+      "pre_damage": 9989262.964821406,
+      "pre_dps": 30276.732674676616,
+      "effective_mitigation_pct": 72.80933528764541,
+      "model_squish": 0.2780319999455858,
+      "swing_action": "High-Energy Cleaning Solution",
+      "swing_s": 0.615,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "380",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 329.932,
+      "post_damage": 4490760.0,
+      "post_dtps": 13611.17,
+      "pre_damage": 15632033.935916051,
+      "pre_dps": 47379.56286724553,
+      "effective_mitigation_pct": 71.27206850746364,
+      "model_squish": 0.29100236434176796,
+      "swing_action": "High-Energy Cleaning Solution",
+      "swing_s": 0.618,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "376",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 433.007,
+      "post_damage": 6780643.0,
+      "post_dtps": 15659.43,
+      "pre_damage": 25447783.532018445,
+      "pre_dps": 58769.91256958535,
+      "effective_mitigation_pct": 73.35468139506696,
+      "model_squish": 0.2744352472327142,
+      "swing_action": "High-Energy Cleaning Solution",
+      "swing_s": 0.694,
+      "swing_hits": 3.0
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.009174311926605505,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.011291460832745237,
+     "kw": 0.9795342272406493
+    },
+    "damage_bucket": {
+     "ef": 0.012436059209797285,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.08427251377117508,
+     "kw": 0.9032914270190276
+    },
+    "hits_delivery": {
+     "melee": 0.8270995059985886,
+     "ranged": 0.1524347212420607,
+     "force": 0.020465772759350742,
+     "tech": 0.0,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.7083369853905794,
+     "ranged": 0.19495444162844816,
+     "force": 0.09670857298097237,
+     "tech": 0.0,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.9795342272406493,
+    "melee_plus_ranged_damage": 0.9032914270190276,
+    "melee_share_of_mr_hits": 0.8443804034582133,
+    "ranged_share_of_mr_hits": 0.15561959654178675
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "ef": 0.002777777777777778,
+      "kf": 0.011111111111111112,
+      "kw": 0.9861111111111112
+     },
+     "damage": {
+      "ef": 0.0,
+      "kf": 0.16503930015569848,
+      "kw": 0.8349606998443015
+     }
+    },
+    {
+     "hits": {
+      "kw": 0.9820359281437125,
+      "ef": 0.005988023952095809,
+      "kf": 0.011976047904191617
+     },
+     "damage": {
+      "kw": 0.9424075212213523,
+      "ef": 0.007409213585228336,
+      "kf": 0.050183265193419375
+     }
+    },
+    {
+     "hits": {
+      "ef": 0.013831258644536652,
+      "kf": 0.011065006915629323,
+      "kw": 0.975103734439834
+     },
+     "damage": {
+      "ef": 0.02074685247402053,
+      "kf": 0.07449647474435685,
+      "kw": 0.9047566727816226
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 329.932,
+     "dtps": 8232.44
+    },
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "380",
+     "duration_s": 329.932,
+     "dtps": 13611.17
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "376",
+     "duration_s": 433.007,
+     "dtps": 15659.43
+    }
+   ],
+   "abilities": [
+    {
+     "action": "High-Energy Cleaning Solution",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 510.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 510.0,
+     "hits_share": 0.35991531404375443,
+     "activations": 170.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 0.6423333333333333,
+     "timer_regular_s": 0.5846666666666667,
+     "timer_min_s": 0.46,
+     "timer_max_s": 214.797,
+     "timer_parses": 3,
+     "damage": 4647394.0,
+     "damage_share": 0.3322521814041773,
+     "dtps": 4189.303333333333,
+     "avg_hit": 51637.71111111114,
+     "min_hit": 4535.0,
+     "max_hit": 186570.0,
+     "absorbed": 548929.0,
+     "avoided_pct": 82.3529411764706,
+     "shielded_pct": 6.470588235294118,
+     "absorbed_pct": 2.7450980392156863,
+     "pre_damage": 17537949.860638678,
+     "pre_damage_share": 0.34341620628417996,
+     "pre_dps": 16047.593778807084,
+     "pre_avg_hit": 34388.136981644464,
+     "pre_gross_factor": 3.7737170252056695,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 17537949.860638678
+      }
+     ]
+    },
+    {
+     "action": "Containment Taser",
+     "types": [
+      {
+       "type": "Energy (Ranged)",
+       "hits": 216.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Ranged)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 216.0,
+     "hits_share": 0.1524347212420607,
+     "activations": 54.0,
+     "hits_per_activation": 4.0,
+     "timer_median_s": 3.093,
+     "timer_regular_s": 3.058,
+     "timer_min_s": 2.914,
+     "timer_max_s": 154.405,
+     "timer_parses": 3,
+     "damage": 2726935.0,
+     "damage_share": 0.19495444162844816,
+     "dtps": 2479.57,
+     "avg_hit": 35414.74025974026,
+     "min_hit": 3343.0,
+     "max_hit": 65189.0,
+     "absorbed": 0.0,
+     "avoided_pct": 64.35185185185185,
+     "shielded_pct": 18.51851851851852,
+     "absorbed_pct": 0.0,
+     "pre_damage": 10311211.499159724,
+     "pre_damage_share": 0.20190713072926358,
+     "pre_dps": 9434.975856399999,
+     "pre_avg_hit": 47737.09027388761,
+     "pre_gross_factor": 3.7812457939627175,
+     "pre_types": [
+      {
+       "type": "Energy (Ranged)",
+       "pre_damage": 10311211.499159724
+      }
+     ]
+    },
+    {
+     "action": "Maul",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 399.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 6,
+     "hits": 399.0,
+     "hits_share": 0.28158080451658435,
+     "activations": 131.0,
+     "hits_per_activation": 3.045801526717557,
+     "timer_median_s": 1.5173333333333334,
+     "timer_regular_s": 0.951,
+     "timer_min_s": 0.079,
+     "timer_max_s": 64.63,
+     "timer_parses": 3,
+     "damage": 2410908.0,
+     "damage_share": 0.17236099245400374,
+     "dtps": 2236.4733333333334,
+     "avg_hit": 14882.148148148148,
+     "min_hit": 1451.0,
+     "max_hit": 62498.0,
+     "absorbed": 135253.0,
+     "avoided_pct": 59.3984962406015,
+     "shielded_pct": 19.29824561403509,
+     "absorbed_pct": 2.0050125313283207,
+     "pre_damage": 8936569.483709903,
+     "pre_damage_share": 0.17498982570240199,
+     "pre_dps": 8177.149438231871,
+     "pre_avg_hit": 22397.417252405772,
+     "pre_gross_factor": 3.7067235596339234,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 8936569.483709903
+      }
+     ]
+    },
+    {
+     "action": "Envenomed Bite",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 170.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 170.0,
+     "hits_share": 0.11997177134791814,
+     "activations": 158.0,
+     "hits_per_activation": 1.0759493670886076,
+     "timer_median_s": 1.4113333333333333,
+     "timer_regular_s": 1.0103333333333333,
+     "timer_min_s": 0.073,
+     "timer_max_s": 141.265,
+     "timer_parses": 3,
+     "damage": 1972474.0,
+     "damage_share": 0.1410164038734446,
+     "dtps": 1624.75,
+     "avg_hit": 20983.76595744681,
+     "min_hit": 1187.0,
+     "max_hit": 41350.0,
+     "absorbed": 4792.0,
+     "avoided_pct": 44.705882352941174,
+     "shielded_pct": 31.176470588235293,
+     "absorbed_pct": 0.5882352941176471,
+     "pre_damage": 7597918.447279088,
+     "pre_damage_share": 0.14877727154855436,
+     "pre_dps": 6952.255524466371,
+     "pre_avg_hit": 44693.637925171104,
+     "pre_gross_factor": 3.8519739409893807,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 7597918.447279088
+      }
+     ]
+    },
+    {
+     "action": "Trample",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 7.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 7.0,
+     "hits_share": 0.004940014114326041,
+     "activations": 7.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 59.07,
+     "timer_regular_s": 59.07,
+     "timer_min_s": 3.001,
+     "timer_max_s": 170.453,
+     "timer_parses": 3,
+     "damage": 874990.0,
+     "damage_share": 0.0625549149064704,
+     "dtps": 820.2633333333333,
+     "avg_hit": 124998.57142857143,
+     "min_hit": 50886.0,
+     "max_hit": 193318.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 42.857142857142854,
+     "absorbed_pct": 0.0,
+     "pre_damage": 2274393.557881656,
+     "pre_damage_share": 0.044535627792954176,
+     "pre_dps": 2081.118044015859,
+     "pre_avg_hit": 324913.3654116652,
+     "pre_gross_factor": 2.599336629997664,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 2274393.557881656
+      }
+     ]
+    },
+    {
+     "action": "The Horns",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 6.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 6.0,
+     "hits_share": 0.004234297812279464,
+     "activations": 3.0,
+     "hits_per_activation": 2.0,
+     "timer_median_s": 171.656,
+     "timer_regular_s": 171.656,
+     "timer_min_s": 171.656,
+     "timer_max_s": 171.656,
+     "timer_parses": 2,
+     "damage": 302494.0,
+     "damage_share": 0.021625945930488184,
+     "dtps": 367.685,
+     "avg_hit": 100831.33333333333,
+     "min_hit": 50970.0,
+     "max_hit": 172083.0,
+     "absorbed": 0.0,
+     "avoided_pct": 50.0,
+     "shielded_pct": 33.333333333333336,
+     "absorbed_pct": 0.0,
+     "pre_damage": 1161414.634663328,
+     "pre_damage_share": 0.022742031476219657,
+     "pre_dps": 1062.7188704461257,
+     "pre_avg_hit": 193569.10577722135,
+     "pre_gross_factor": 3.8394633766730184,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 1161414.634663328
+      }
+     ]
+    },
+    {
+     "action": "Devour",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 12.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 12.0,
+     "hits_share": 0.008468595624558928,
+     "activations": 4.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 23.886,
+     "timer_regular_s": 0.428,
+     "timer_min_s": 0.428,
+     "timer_max_s": 47.344,
+     "timer_parses": 2,
+     "damage": 282661.0,
+     "damage_share": 0.020208042151770682,
+     "dtps": 355.535,
+     "avg_hit": 40380.142857142855,
+     "min_hit": 15866.0,
+     "max_hit": 68271.0,
+     "absorbed": 0.0,
+     "avoided_pct": 41.666666666666664,
+     "shielded_pct": 33.333333333333336,
+     "absorbed_pct": 0.0,
+     "pre_damage": 1073585.5274147054,
+     "pre_damage_share": 0.021022221632291296,
+     "pre_dps": 982.353386094704,
+     "pre_avg_hit": 89465.46061789211,
+     "pre_gross_factor": 3.79813814928379,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 1073585.5274147054
+      }
+     ]
+    },
+    {
+     "action": "Bite",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 42.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 42.0,
+     "hits_share": 0.029640084685956247,
+     "activations": 13.0,
+     "hits_per_activation": 3.230769230769231,
+     "timer_median_s": 1.3795,
+     "timer_regular_s": 0.8865,
+     "timer_min_s": 0.097,
+     "timer_max_s": 102.077,
+     "timer_parses": 2,
+     "damage": 222112.0,
+     "damage_share": 0.01587926405982463,
+     "dtps": 323.755,
+     "avg_hit": 10096.000000000002,
+     "min_hit": 6024.0,
+     "max_hit": 19083.0,
+     "absorbed": 0.0,
+     "avoided_pct": 47.61904761904762,
+     "shielded_pct": 42.857142857142854,
+     "absorbed_pct": 0.0,
+     "pre_damage": 864346.8137527113,
+     "pre_damage_share": 0.016925051448514354,
+     "pre_dps": 790.895552862791,
+     "pre_avg_hit": 20579.68604173122,
+     "pre_gross_factor": 3.8914908413445075,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 864346.8137527113
+      }
+     ]
+    },
+    {
+     "action": "Pounce",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 4.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 4.0,
+     "hits_share": 0.0028228652081863093,
+     "activations": 4.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 36.728,
+     "timer_regular_s": 18.662,
+     "timer_min_s": 0.596,
+     "timer_max_s": 74.517,
+     "timer_parses": 1,
+     "damage": 220120.0,
+     "damage_share": 0.015736851700262018,
+     "dtps": 508.35,
+     "avg_hit": 55030.0,
+     "min_hit": 35267.0,
+     "max_hit": 76703.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 50.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 574345.2071046205,
+     "pre_damage_share": 0.011246437222633705,
+     "pre_dps": 525.5379702678729,
+     "pre_avg_hit": 143586.30177615513,
+     "pre_gross_factor": 2.60923681221434,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 574345.2071046205
+      }
+     ]
+    },
+    {
+     "action": "Ruinous Corrosion",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 11.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 11.0,
+     "hits_share": 0.0077628793225123505,
+     "activations": 10.0,
+     "hits_per_activation": 1.1,
+     "timer_median_s": 113.553,
+     "timer_regular_s": 113.101,
+     "timer_min_s": 0.811,
+     "timer_max_s": 225.005,
+     "timer_parses": 2,
+     "damage": 173950.0,
+     "damage_share": 0.012436059209797285,
+     "dtps": 212.865,
+     "avg_hit": 15813.636363636364,
+     "min_hit": 14322.0,
+     "max_hit": 18951.0,
+     "absorbed": 14322.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 9.090909090909092,
+     "pre_damage": 253757.63228368276,
+     "pre_damage_share": 0.004968909370079859,
+     "pre_dps": 232.19358211873381,
+     "pre_avg_hit": 23068.87566215298,
+     "pre_gross_factor": 1.4587963913980038,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 253757.63228368276
+      }
+     ]
+    },
+    {
+     "action": "Maim",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 33.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 33.0,
+     "hits_share": 0.02328863796753705,
+     "activations": 9.0,
+     "hits_per_activation": 3.6666666666666665,
+     "timer_median_s": 66.345,
+     "timer_regular_s": 57.55466666666666,
+     "timer_min_s": 2.021,
+     "timer_max_s": 217.406,
+     "timer_parses": 3,
+     "damage": 69856.0,
+     "damage_share": 0.00499415551687036,
+     "dtps": 61.586666666666666,
+     "avg_hit": 4366.0,
+     "min_hit": 604.0,
+     "max_hit": 7791.0,
+     "absorbed": 0.0,
+     "avoided_pct": 51.515151515151516,
+     "shielded_pct": 24.242424242424242,
+     "absorbed_pct": 0.0,
+     "pre_damage": 267157.82466867595,
+     "pre_damage_share": 0.005231302823641992,
+     "pre_dps": 244.45504059369856,
+     "pre_avg_hit": 8095.691656626544,
+     "pre_gross_factor": 3.8244077054036296,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 267157.82466867595
+      }
+     ]
+    },
+    {
+     "action": "Photosensitivity",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 2.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 2.0,
+     "hits_share": 0.0014114326040931546,
+     "activations": 2.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 14.669,
+     "timer_regular_s": 14.669,
+     "timer_min_s": 14.669,
+     "timer_max_s": 14.669,
+     "timer_parses": 1,
+     "damage": 50617.0,
+     "damage_share": 0.0036187180742874915,
+     "dtps": 153.42,
+     "avg_hit": 25308.5,
+     "min_hit": 21987.0,
+     "max_hit": 28630.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 130299.9263059899,
+     "pre_damage_share": 0.002551444537513447,
+     "pre_dps": 119.22717896804828,
+     "pre_avg_hit": 65149.96315299495,
+     "pre_gross_factor": 2.5742324971055157,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 130299.9263059899
+      }
+     ]
+    },
+    {
+     "action": "Dismember",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 3.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 3.0,
+     "hits_share": 0.002117148906139732,
+     "activations": 3.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.069,
+     "timer_regular_s": 1.069,
+     "timer_min_s": 1.069,
+     "timer_max_s": 1.069,
+     "timer_parses": 2,
+     "damage": 33039.0,
+     "damage_share": 0.0023620290901551736,
+     "dtps": 42.875,
+     "avg_hit": 11013.0,
+     "min_hit": 2473.0,
+     "max_hit": 17479.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 33.333333333333336,
+     "absorbed_pct": 0.0,
+     "pre_damage": 86130.01789313815,
+     "pre_damage_share": 0.0016865394317516246,
+     "pre_dps": 78.81078177857967,
+     "pre_avg_hit": 28710.005964379383,
+     "pre_gross_factor": 2.606919637190537,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 86130.01789313815
+      }
+     ]
+    },
+    {
+     "action": "Power Surge",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 2.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 2.0,
+     "hits_share": 0.0014114326040931546,
+     "activations": 2.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 2,
+     "damage": 0.0,
+     "damage_share": 0.0,
+     "dtps": 0.0,
+     "avg_hit": 0.0,
+     "min_hit": 0.0,
+     "max_hit": 0.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 0.0,
+     "pre_damage_share": 0.0,
+     "pre_dps": 0.0,
+     "pre_avg_hit": 0.0,
+     "pre_gross_factor": null,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  "encounter-two": {
+   "boss": "encounter-two",
+   "name": "Crimson Stalker (5)",
+   "n_parses": 3,
+   "mean_duration_s": 270.951,
+   "sum_duration_s": 812.8530000000001,
+   "mean_dtps": 14124.76,
+   "post_dps_pooled": 14219.86386222355,
+   "total_hits": 861.0,
+   "total_damage": 11558659.0,
+   "pre_damage": 34697836.00636491,
+   "pre_dps": 42686.483295706494,
+   "pre_dps_mean": 42412.69070140048,
+   "effective_mitigation_pct": 66.68766606113505,
+   "basic_kw_share": 0.0,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.1344397327865301,
+     "ew": 0.0,
+     "god": 0.04647130174621441,
+     "kf": 0.011969499841918621,
+     "kw": 0.8071194656253367
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 281.676,
+      "post_damage": 2503335.0,
+      "post_dtps": 8887.29,
+      "pre_damage": 7565433.546063271,
+      "pre_dps": 26858.6373921217,
+      "effective_mitigation_pct": 66.91088508334558,
+      "model_squish": 0.40053384627742333,
+      "swing_action": "Maul",
+      "swing_s": 1.391,
+      "swing_hits": 2.95
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "376",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 249.501,
+      "post_damage": 2924666.0,
+      "post_dtps": 11722.06,
+      "pre_damage": 8856220.74262304,
+      "pre_dps": 35495.73245246729,
+      "effective_mitigation_pct": 66.97613931499893,
+      "model_squish": 0.3976722191474005,
+      "swing_action": "Maul",
+      "swing_s": 1.643,
+      "swing_hits": 3.2
+     },
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "380",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 281.676,
+      "post_damage": 6130658.0,
+      "post_dtps": 21764.93,
+      "pre_damage": 18276181.717678595,
+      "pre_dps": 64883.70225961245,
+      "effective_mitigation_pct": 66.4554768895201,
+      "model_squish": 0.4063169453949813,
+      "swing_action": "Maul",
+      "swing_s": 1.413,
+      "swing_hits": 3.12
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.08826945412311266,
+     "ew": 0.0,
+     "god": 0.0023228803716608595,
+     "kf": 0.003484320557491289,
+     "kw": 0.9059233449477352
+    },
+    "damage_bucket": {
+     "ef": 0.28822850470802885,
+     "ew": 0.0,
+     "god": 0.03633016598205726,
+     "kf": 0.01398821437677156,
+     "kw": 0.6614531149331423
+    },
+    "hits_delivery": {
+     "melee": 0.7804878048780488,
+     "ranged": 0.1254355400696864,
+     "force": 0.004645760743321719,
+     "tech": 0.08710801393728224,
+     "god": 0.0023228803716608595,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.5465186748739624,
+     "ranged": 0.11493444005917988,
+     "force": 0.015780377291171925,
+     "tech": 0.2864363417936285,
+     "god": 0.03633016598205726,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.9059233449477352,
+    "melee_plus_ranged_damage": 0.6614531149331423,
+    "melee_share_of_mr_hits": 0.8615384615384616,
+    "ranged_share_of_mr_hits": 0.13846153846153847
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "kw": 0.8616071428571429,
+      "kf": 0.008928571428571428,
+      "god": 0.004464285714285714,
+      "ef": 0.125
+     },
+     "damage": {
+      "kw": 0.5513496995008659,
+      "kf": 0.027127412032348846,
+      "god": 0.08387371246756826,
+      "ef": 0.33764917599921707
+     }
+    },
+    {
+     "hits": {
+      "kw": 0.9438596491228071,
+      "kf": 0.0035087719298245615,
+      "god": 0.0035087719298245615,
+      "ef": 0.04912280701754386
+     },
+     "damage": {
+      "kw": 0.5694144220228908,
+      "kf": 0.03206383224614366,
+      "god": 0.07179076174852103,
+      "ef": 0.3267309839824445
+     }
+    },
+    {
+     "hits": {
+      "ef": 0.09659090909090909,
+      "kw": 0.9034090909090909
+     },
+     "damage": {
+      "ef": 0.24968070311539153,
+      "kw": 0.7503192968846085
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 281.676,
+     "dtps": 8887.29
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "376",
+     "duration_s": 249.501,
+     "dtps": 11722.06
+    },
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "380",
+     "duration_s": 281.676,
+     "dtps": 21764.93
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Maul",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 481.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 7,
+     "hits": 481.0,
+     "hits_share": 0.5586527293844367,
+     "activations": 155.0,
+     "hits_per_activation": 3.1032258064516127,
+     "timer_median_s": 1.4823333333333333,
+     "timer_regular_s": 0.7096666666666667,
+     "timer_min_s": 0.08,
+     "timer_max_s": 149.237,
+     "timer_parses": 3,
+     "damage": 4259484.0,
+     "damage_share": 0.3685102225093759,
+     "dtps": 5197.610000000001,
+     "avg_hit": 15377.198555956678,
+     "min_hit": 0.0,
+     "max_hit": 123080.0,
+     "absorbed": 46462.0,
+     "avoided_pct": 42.41164241164241,
+     "shielded_pct": 28.066528066528065,
+     "absorbed_pct": 1.0395010395010396,
+     "pre_damage": 15598550.846305761,
+     "pre_damage_share": 0.44955399649258787,
+     "pre_dps": 19189.87916179895,
+     "pre_avg_hit": 32429.419638889318,
+     "pre_gross_factor": 3.6620752293718586,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 15598550.846305761
+      }
+     ]
+    },
+    {
+     "action": "Sanitizing Fire",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 75.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 75.0,
+     "hits_share": 0.08710801393728224,
+     "activations": 75.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.0136666666666667,
+     "timer_regular_s": 1.0136666666666665,
+     "timer_min_s": 0.845,
+     "timer_max_s": 18.822,
+     "timer_parses": 3,
+     "damage": 3310820.0,
+     "damage_share": 0.2864363417936285,
+     "dtps": 4063.8266666666664,
+     "avg_hit": 47982.89855072464,
+     "min_hit": 24014.0,
+     "max_hit": 97259.0,
+     "absorbed": 275567.0,
+     "avoided_pct": 8.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 4.0,
+     "pre_damage": 4638210.108658848,
+     "pre_damage_share": 0.13367433369066656,
+     "pre_dps": 5706.087212151334,
+     "pre_avg_hit": 61842.801448784645,
+     "pre_gross_factor": 1.4009248792319873,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 4638210.108658848
+      }
+     ]
+    },
+    {
+     "action": "Devour",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 90.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 5,
+     "hits": 90.0,
+     "hits_share": 0.10452961672473868,
+     "activations": 44.0,
+     "hits_per_activation": 2.0454545454545454,
+     "timer_median_s": 1.7733333333333334,
+     "timer_regular_s": 1.7053333333333334,
+     "timer_min_s": 0.096,
+     "timer_max_s": 141.567,
+     "timer_parses": 3,
+     "damage": 1566841.0,
+     "damage_share": 0.13555560381182627,
+     "dtps": 1901.5166666666667,
+     "avg_hit": 50543.25806451613,
+     "min_hit": 0.0,
+     "max_hit": 70649.0,
+     "absorbed": 0.0,
+     "avoided_pct": 65.55555555555556,
+     "shielded_pct": 14.444444444444445,
+     "absorbed_pct": 0.0,
+     "pre_damage": 5782912.553794869,
+     "pre_damage_share": 0.16666493416863407,
+     "pre_dps": 7114.339928369421,
+     "pre_avg_hit": 64254.583931054105,
+     "pre_gross_factor": 3.690810078236955,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 5782912.553794869
+      }
+     ]
+    },
+    {
+     "action": "Containment Taser",
+     "types": [
+      {
+       "type": "Energy (Ranged)",
+       "hits": 108.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Ranged)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 108.0,
+     "hits_share": 0.1254355400696864,
+     "activations": 27.0,
+     "hits_per_activation": 4.0,
+     "timer_median_s": 3.079,
+     "timer_regular_s": 3.062333333333333,
+     "timer_min_s": 2.93,
+     "timer_max_s": 8.152,
+     "timer_parses": 3,
+     "damage": 1328488.0,
+     "damage_share": 0.11493444005917988,
+     "dtps": 1615.1533333333334,
+     "avg_hit": 36902.44444444445,
+     "min_hit": 10443.0,
+     "max_hit": 66589.0,
+     "absorbed": 0.0,
+     "avoided_pct": 66.66666666666667,
+     "shielded_pct": 19.444444444444443,
+     "absorbed_pct": 0.0,
+     "pre_damage": 4848645.800611549,
+     "pre_damage_share": 0.13973914107272056,
+     "pre_dps": 5964.972511157059,
+     "pre_avg_hit": 44894.86852418101,
+     "pre_gross_factor": 3.6497475329935605,
+     "pre_types": [
+      {
+       "type": "Energy (Ranged)",
+       "pre_damage": 4848645.800611549
+      }
+     ]
+    },
+    {
+     "action": "Turret Shot",
+     "types": [
+      {
+       "type": "God (God)",
+       "hits": 2.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "God (God)",
+     "bucket": "god",
+     "bucket_mix": {
+      "god": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 2.0,
+     "hits_share": 0.0023228803716608595,
+     "activations": 2.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 2,
+     "damage": 419928.0,
+     "damage_share": 0.03633016598205726,
+     "dtps": 793.4749999999999,
+     "avg_hit": 209964.0,
+     "min_hit": 209964.0,
+     "max_hit": 209964.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 1612453.606992447,
+     "pre_damage_share": 0.04647130174621441,
+     "pre_dps": 1983.6964457195174,
+     "pre_avg_hit": 806226.8034962235,
+     "pre_gross_factor": 3.839833511917393,
+     "pre_types": [
+      {
+       "type": "God (God)",
+       "pre_damage": 1612453.606992447
+      }
+     ]
+    },
+    {
+     "action": "Maim",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 54.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 54.0,
+     "hits_share": 0.0627177700348432,
+     "activations": 14.0,
+     "hits_per_activation": 3.857142857142857,
+     "timer_median_s": 1.1219999999999999,
+     "timer_regular_s": 0.7090000000000001,
+     "timer_min_s": 0.407,
+     "timer_max_s": 4.121,
+     "timer_parses": 3,
+     "damage": 225759.0,
+     "damage_share": 0.019531590991653962,
+     "dtps": 273.98,
+     "avg_hit": 5643.975,
+     "min_hit": 2239.0,
+     "max_hit": 7264.0,
+     "absorbed": 0.0,
+     "avoided_pct": 25.925925925925927,
+     "shielded_pct": 22.22222222222222,
+     "absorbed_pct": 0.0,
+     "pre_damage": 816675.7564645126,
+     "pre_damage_share": 0.02353679221709109,
+     "pre_dps": 1004.7028878093732,
+     "pre_avg_hit": 15123.625119713195,
+     "pre_gross_factor": 3.617467106359049,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 816675.7564645126
+      }
+     ]
+    },
+    {
+     "action": "Envenomed Bite",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 31.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 31.0,
+     "hits_share": 0.036004645760743324,
+     "activations": 23.0,
+     "hits_per_activation": 1.3478260869565217,
+     "timer_median_s": 1.194,
+     "timer_regular_s": 1.1243333333333334,
+     "timer_min_s": 0.111,
+     "timer_max_s": 78.911,
+     "timer_parses": 3,
+     "damage": 207871.0,
+     "damage_share": 0.017984006622221486,
+     "dtps": 245.99333333333334,
+     "avg_hit": 23096.77777777778,
+     "min_hit": 0.0,
+     "max_hit": 34534.0,
+     "absorbed": 0.0,
+     "avoided_pct": 70.96774193548387,
+     "shielded_pct": 16.129032258064516,
+     "absorbed_pct": 0.0,
+     "pre_damage": 738805.5953179167,
+     "pre_damage_share": 0.0212925553968954,
+     "pre_dps": 908.9043102724805,
+     "pre_avg_hit": 23832.438558642476,
+     "pre_gross_factor": 3.5541542366078804,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 738805.5953179167
+      }
+     ]
+    },
+    {
+     "action": "Pounce",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 3.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 2,
+     "rows": 3,
+     "hits": 3.0,
+     "hits_share": 0.003484320557491289,
+     "activations": 3.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 94.165,
+     "timer_regular_s": 94.165,
+     "timer_min_s": 94.165,
+     "timer_max_s": 94.165,
+     "timer_parses": 2,
+     "damage": 161685.0,
+     "damage_share": 0.01398821437677156,
+     "dtps": 308.47,
+     "avg_hit": 53895.0,
+     "min_hit": 27310.0,
+     "max_hit": 93776.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 100.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 415315.7425931031,
+     "pre_damage_share": 0.011969499841918621,
+     "pre_dps": 510.93585506002074,
+     "pre_avg_hit": 138438.5808643677,
+     "pre_gross_factor": 2.5686720635377625,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 415315.7425931031
+      }
+     ]
+    },
+    {
+     "action": "Claw",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 16.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 16.0,
+     "hits_share": 0.018583042973286876,
+     "activations": 16.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 0.3645,
+     "timer_regular_s": 0.3385,
+     "timer_min_s": 0.3,
+     "timer_max_s": 1.285,
+     "timer_parses": 2,
+     "damage": 57068.0,
+     "damage_share": 0.0049372509388848655,
+     "dtps": 101.3,
+     "avg_hit": 28534.0,
+     "min_hit": 0.0,
+     "max_hit": 28534.0,
+     "absorbed": 0.0,
+     "avoided_pct": 87.5,
+     "shielded_pct": 12.5,
+     "absorbed_pct": 0.0,
+     "pre_damage": 219708.30331820506,
+     "pre_damage_share": 0.0063320462774076785,
+     "pre_dps": 270.29278764820333,
+     "pre_avg_hit": 13731.768957387816,
+     "pre_gross_factor": 3.849938727802009,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 219708.30331820506
+      }
+     ]
+    },
+    {
+     "action": "Ruinous Corrosion",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 1.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 1.0,
+     "hits_share": 0.0011614401858304297,
+     "activations": 1.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 1,
+     "damage": 20715.0,
+     "damage_share": 0.0017921629144003642,
+     "dtps": 73.54,
+     "avg_hit": 20715.0,
+     "min_hit": 20715.0,
+     "max_hit": 20715.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 26557.69230769231,
+     "pre_damage_share": 0.0007653990958635176,
+     "pre_dps": 32.67219572012689,
+     "pre_avg_hit": 26557.69230769231,
+     "pre_gross_factor": 1.2820512820512822,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 26557.69230769231
+      }
+     ]
+    }
+   ]
+  },
+  "mutant-trandoshan-squad": {
+   "boss": "mutant-trandoshan-squad",
+   "name": "Titax",
+   "n_parses": 2,
+   "mean_duration_s": 395.367,
+   "sum_duration_s": 790.734,
+   "mean_dtps": 25942.035,
+   "post_dps_pooled": 25942.033604220887,
+   "total_hits": 847.0,
+   "total_damage": 20513248.0,
+   "pre_damage": 38781922.34116872,
+   "pre_dps": 49045.47210714186,
+   "pre_dps_mean": 49045.47210714187,
+   "effective_mitigation_pct": 47.106159876390954,
+   "basic_kw_share": 0.0,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.5386182697365022,
+     "ew": 0.0,
+     "god": 0.00017210382941022345,
+     "kf": 0.0008976940865133697,
+     "kw": 0.46031193234757434
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 395.367,
+      "post_damage": 6861211.0,
+      "post_dtps": 17354.03,
+      "pre_damage": 17260680.1420276,
+      "pre_dps": 43657.36174750953,
+      "effective_mitigation_pct": 60.24947485531693,
+      "model_squish": 0.48636888373437515,
+      "swing_action": "Frigid Claws",
+      "swing_s": 2.098,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "380",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 395.367,
+      "post_damage": 13652037.0,
+      "post_dtps": 34530.04,
+      "pre_damage": 21521242.19914112,
+      "pre_dps": 54433.582466774205,
+      "effective_mitigation_pct": 36.56482802584308,
+      "model_squish": 0.7152596575286293,
+      "swing_action": "Envenomed Strike",
+      "swing_s": 8.207,
+      "swing_hits": 1.0
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.4557260920897285,
+     "ew": 0.0,
+     "god": 0.0011806375442739079,
+     "kf": 0.0011806375442739079,
+     "kw": 0.5419126328217237
+    },
+    "damage_bucket": {
+     "ef": 0.7629231119323473,
+     "ew": 0.0,
+     "god": 9.174558802194563e-05,
+     "kf": 0.0006742471986883793,
+     "kw": 0.23631089528094235
+    },
+    "hits_delivery": {
+     "melee": 0.5419126328217237,
+     "ranged": 0.0,
+     "force": 0.03778040141676505,
+     "tech": 0.4203069657615112,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.23631089528094235,
+     "ranged": 0.0,
+     "force": 0.07386631312603445,
+     "tech": 0.6898227915930232,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.5419126328217237,
+    "melee_plus_ranged_damage": 0.23631089528094235,
+    "melee_share_of_mr_hits": 1.0,
+    "ranged_share_of_mr_hits": 0.0
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "kf": 0.0027472527472527475,
+      "ef": 0.44505494505494503,
+      "kw": 0.5521978021978022
+     },
+     "damage": {
+      "kf": 0.00201582490321315,
+      "ef": 0.5498524968842964,
+      "kw": 0.4481316782124905
+     }
+    },
+    {
+     "hits": {
+      "god": 0.002070393374741201,
+      "ef": 0.463768115942029,
+      "kw": 0.5341614906832298
+     },
+     "damage": {
+      "god": 0.0001378548856848249,
+      "ef": 0.8700076772425975,
+      "kw": 0.12985446787171762
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 395.367,
+     "dtps": 17354.03
+    },
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "380",
+     "duration_s": 395.367,
+     "dtps": 34530.04
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Radiation Burns",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 124.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 124.0,
+     "hits_share": 0.14639905548996457,
+     "activations": 124.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.001,
+     "timer_regular_s": 1.001,
+     "timer_min_s": 0.983,
+     "timer_max_s": 12.002,
+     "timer_parses": 2,
+     "damage": 4532545.0,
+     "damage_share": 0.2209569640068701,
+     "dtps": 5732.075000000001,
+     "avg_hit": 41968.00925925926,
+     "min_hit": 23809.0,
+     "max_hit": 49082.0,
+     "absorbed": 141111.0,
+     "avoided_pct": 12.903225806451612,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 2.4193548387096775,
+     "pre_damage": 6134834.412226429,
+     "pre_damage_share": 0.15818799177249737,
+     "pre_dps": 7758.404738162807,
+     "pre_avg_hit": 49474.47106634217,
+     "pre_gross_factor": 1.353507667817182,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 6134834.412226429
+      }
+     ]
+    },
+    {
+     "action": "Tx-1Ch E. Gas",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 18.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 18.0,
+     "hits_share": 0.021251475796930343,
+     "activations": 18.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 8.293,
+     "timer_regular_s": 7.655,
+     "timer_min_s": 6.101,
+     "timer_max_s": 42.809,
+     "timer_parses": 1,
+     "damage": 3816505.0,
+     "damage_share": 0.18605074145254813,
+     "dtps": 9653.07,
+     "avg_hit": 212028.05555555556,
+     "min_hit": 143565.0,
+     "max_hit": 251704.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 4892955.128205128,
+     "pre_damage_share": 0.1261658740162821,
+     "pre_dps": 6187.864854938738,
+     "pre_avg_hit": 271830.84045584046,
+     "pre_gross_factor": 1.282051282051282,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 4892955.128205128
+      }
+     ]
+    },
+    {
+     "action": "Frigid Claws",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 201.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 201.0,
+     "hits_share": 0.23730814639905548,
+     "activations": 67.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 2.098,
+     "timer_regular_s": 2.067,
+     "timer_min_s": 1.991,
+     "timer_max_s": 66.411,
+     "timer_parses": 1,
+     "damage": 3074726.0,
+     "damage_share": 0.14988976879721827,
+     "dtps": 7776.89,
+     "avg_hit": 33420.934782608696,
+     "min_hit": 7762.0,
+     "max_hit": 81440.0,
+     "absorbed": 55043.0,
+     "avoided_pct": 54.22885572139303,
+     "shielded_pct": 31.34328358208955,
+     "absorbed_pct": 1.492537313432836,
+     "pre_damage": 11564620.341479033,
+     "pre_damage_share": 0.298196160565323,
+     "pre_dps": 14625.171475463345,
+     "pre_avg_hit": 57535.4245844728,
+     "pre_gross_factor": 3.761187286762799,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 11564620.341479033
+      }
+     ]
+    },
+    {
+     "action": "Caustic Plume",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 152.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 152.0,
+     "hits_share": 0.179456906729634,
+     "activations": 236.0,
+     "hits_per_activation": 1.055084745762712,
+     "timer_median_s": 1.6059999999999999,
+     "timer_regular_s": 1.138,
+     "timer_min_s": 0.091,
+     "timer_max_s": 33.326,
+     "timer_parses": 2,
+     "damage": 1715712.0,
+     "damage_share": 0.08363921695871858,
+     "dtps": 2169.77,
+     "avg_hit": 11710.863157894737,
+     "min_hit": 4967.0,
+     "max_hit": 15732.0,
+     "absorbed": 25958.0,
+     "avoided_pct": 3.6144578313253013,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.8032128514056225,
+     "pre_damage": 2367028.9992920244,
+     "pre_damage_share": 0.061034339104416156,
+     "pre_dps": 2993.4579761234804,
+     "pre_avg_hit": 15572.559205868582,
+     "pre_gross_factor": 1.3796190731847913,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 2367028.9992920244
+      }
+     ]
+    },
+    {
+     "action": "Scorching Flames",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 21.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 21.0,
+     "hits_share": 0.024793388429752067,
+     "activations": 21.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 0.515,
+     "timer_regular_s": 0.517,
+     "timer_min_s": 0.493,
+     "timer_max_s": 25.603,
+     "timer_parses": 2,
+     "damage": 1458436.0,
+     "damage_share": 0.07109727333282374,
+     "dtps": 1844.405,
+     "avg_hit": 132585.09090909094,
+     "min_hit": 123746.0,
+     "max_hit": 143192.0,
+     "absorbed": 0.0,
+     "avoided_pct": 47.61904761904762,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 2032057.0997629822,
+     "pre_damage_share": 0.05239701843262845,
+     "pre_dps": 2569.8365060348765,
+     "pre_avg_hit": 96764.62379823725,
+     "pre_gross_factor": 1.3933124934950742,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 2032057.0997629822
+      }
+     ]
+    },
+    {
+     "action": "Ayhis & Eru",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 15.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 15.0,
+     "hits_share": 0.01770956316410862,
+     "activations": 15.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 0.597,
+     "timer_regular_s": 0.535,
+     "timer_min_s": 0.499,
+     "timer_max_s": 28.401,
+     "timer_parses": 1,
+     "damage": 1370167.0,
+     "damage_share": 0.06679424925784547,
+     "dtps": 3465.56,
+     "avg_hit": 91344.46666666666,
+     "min_hit": 68791.0,
+     "max_hit": 99983.0,
+     "absorbed": 298506.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 20.0,
+     "pre_damage": 1756624.358974359,
+     "pre_damage_share": 0.04529492745411501,
+     "pre_dps": 2221.5111010458118,
+     "pre_avg_hit": 117108.2905982906,
+     "pre_gross_factor": 1.2820512820512822,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 1756624.358974359
+      }
+     ]
+    },
+    {
+     "action": "Envenomed Strike",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 30.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 30.0,
+     "hits_share": 0.03541912632821724,
+     "activations": 30.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 8.207,
+     "timer_regular_s": 7.537,
+     "timer_min_s": 6.099,
+     "timer_max_s": 15.406,
+     "timer_parses": 1,
+     "damage": 1269444.0,
+     "damage_share": 0.06188410533524481,
+     "dtps": 3210.8,
+     "avg_hit": 105787.0,
+     "min_hit": 24086.0,
+     "max_hit": 196020.0,
+     "absorbed": 0.0,
+     "avoided_pct": 60.0,
+     "shielded_pct": 26.666666666666668,
+     "absorbed_pct": 0.0,
+     "pre_damage": 4502086.078000834,
+     "pre_damage_share": 0.11608723359289676,
+     "pre_dps": 5693.55317717568,
+     "pre_avg_hit": 150069.53593336113,
+     "pre_gross_factor": 3.5465023096732384,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 4502086.078000834
+      }
+     ]
+    },
+    {
+     "action": "The Fires of Greus",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 24.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 24.0,
+     "hits_share": 0.02833530106257379,
+     "activations": 24.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.008,
+     "timer_regular_s": 1.993,
+     "timer_min_s": 1.894,
+     "timer_max_s": 103.159,
+     "timer_parses": 2,
+     "damage": 1148539.0,
+     "damage_share": 0.05599010941611977,
+     "dtps": 1452.5,
+     "avg_hit": 49936.47826086957,
+     "min_hit": 33444.0,
+     "max_hit": 100332.0,
+     "absorbed": 96748.0,
+     "avoided_pct": 4.166666666666667,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 8.333333333333334,
+     "pre_damage": 1480775.459414535,
+     "pre_damage_share": 0.03818210573441912,
+     "pre_dps": 1872.6594017893942,
+     "pre_avg_hit": 61698.97747560562,
+     "pre_gross_factor": 1.289268766158167,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 1480775.459414535
+      }
+     ]
+    },
+    {
+     "action": "Electrical Overload",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 21.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 21.0,
+     "hits_share": 0.024793388429752067,
+     "activations": 21.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.0339999999999998,
+     "timer_regular_s": 1.0434999999999999,
+     "timer_min_s": 0.996,
+     "timer_max_s": 17.907,
+     "timer_parses": 2,
+     "damage": 911285.0,
+     "damage_share": 0.044424217949297934,
+     "dtps": 1152.455,
+     "avg_hit": 45564.25,
+     "min_hit": 31176.0,
+     "max_hit": 63807.0,
+     "absorbed": 0.0,
+     "avoided_pct": 4.761904761904762,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 1305362.6573706407,
+     "pre_damage_share": 0.03365904985026853,
+     "pre_dps": 1650.8239905842427,
+     "pre_avg_hit": 62160.12654145908,
+     "pre_gross_factor": 1.4324417250044066,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 1305362.6573706407
+      }
+     ]
+    },
+    {
+     "action": "Pummel",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 228.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 228.0,
+     "hits_share": 0.269185360094451,
+     "activations": 76.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 2.106,
+     "timer_regular_s": 2.062,
+     "timer_min_s": 1.964,
+     "timer_max_s": 9.801,
+     "timer_parses": 1,
+     "damage": 503334.0,
+     "damage_share": 0.024537021148479266,
+     "dtps": 1273.08,
+     "avg_hit": 3544.605633802817,
+     "min_hit": 738.0,
+     "max_hit": 8228.0,
+     "absorbed": 17049.0,
+     "avoided_pct": 37.719298245614034,
+     "shielded_pct": 36.8421052631579,
+     "absorbed_pct": 0.8771929824561403,
+     "pre_damage": 1785075.1935370697,
+     "pre_damage_share": 0.04602853818935463,
+     "pre_dps": 2257.4913858985065,
+     "pre_avg_hit": 7829.277164636271,
+     "pre_gross_factor": 3.5465023096732384,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 1785075.1935370697
+      }
+     ]
+    },
+    {
+     "action": "Venom of Hissyphis (Any)",
+     "types": [
+      {
+       "type": "Internal (Force)",
+       "hits": 8.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 8.0,
+     "hits_share": 0.009445100354191263,
+     "activations": 8.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 16.597,
+     "timer_regular_s": 15.056,
+     "timer_min_s": 6.202,
+     "timer_max_s": 41.222,
+     "timer_parses": 1,
+     "damage": 366699.0,
+     "damage_share": 0.017876203709914686,
+     "dtps": 927.49,
+     "avg_hit": 45837.375,
+     "min_hit": 39154.0,
+     "max_hit": 56634.0,
+     "absorbed": 45621.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 12.5,
+     "pre_damage": 470126.92307692306,
+     "pre_damage_share": 0.012122321295503773,
+     "pre_dps": 594.5449709724421,
+     "pre_avg_hit": 58765.86538461538,
+     "pre_gross_factor": 1.282051282051282,
+     "pre_types": [
+      {
+       "type": "Internal (Force)",
+       "pre_damage": 470126.92307692306
+      }
+     ]
+    },
+    {
+     "action": "Crush the Weak",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 3.0,
+       "share_hits": 0.75
+      },
+      {
+       "type": "Kinetic (Tech)",
+       "hits": 1.0,
+       "share_hits": 0.25
+      }
+     ],
+     "type_text": "Elemental (Tech) / Kinetic (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "kf": 0.25,
+      "ef": 0.75
+     },
+     "parses": 2,
+     "rows": 3,
+     "hits": 4.0,
+     "hits_share": 0.004722550177095631,
+     "activations": 4.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 196.351,
+     "timer_regular_s": 196.351,
+     "timer_min_s": 72.863,
+     "timer_max_s": 319.839,
+     "timer_parses": 2,
+     "damage": 343974.0,
+     "damage_share": 0.016768383046897303,
+     "dtps": 435.005,
+     "avg_hit": 85993.5,
+     "min_hit": 13831.0,
+     "max_hit": 135684.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 25.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 483701.1724819564,
+     "pre_damage_share": 0.012472336162885003,
+     "pre_dps": 611.7116153876732,
+     "pre_avg_hit": 120925.2931204891,
+     "pre_gross_factor": 1.4062143431827883,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 448886.8701326685
+      },
+      {
+       "type": "Kinetic (Tech)",
+       "pre_damage": 34814.30234928789
+      }
+     ]
+    },
+    {
+     "action": "Rampant Mutation",
+     "types": [
+      {
+       "type": "God (Tech)",
+       "hits": 1.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "God (Tech)",
+     "bucket": "god",
+     "bucket_mix": {
+      "god": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 1.0,
+     "hits_share": 0.0011806375442739079,
+     "activations": 1.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 1,
+     "damage": 1882.0,
+     "damage_share": 9.174558802194563e-05,
+     "dtps": 4.76,
+     "avg_hit": 1882.0,
+     "min_hit": 1882.0,
+     "max_hit": 1882.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 100.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 6674.517346805034,
+     "pre_damage_share": 0.00017210382941022345,
+     "pre_dps": 8.440913564871416,
+     "pre_avg_hit": 6674.517346805034,
+     "pre_gross_factor": 3.5465023096732384,
+     "pre_types": [
+      {
+       "type": "God (Tech)",
+       "pre_damage": 6674.517346805034
+      }
+     ]
+    }
+   ]
+  },
+  "nefra": {
+   "boss": "nefra",
+   "name": "Nefra, Who Bars the Way",
+   "n_parses": 4,
+   "mean_duration_s": 305.382,
+   "sum_duration_s": 1221.528,
+   "mean_dtps": 23056.965,
+   "post_dps_pooled": 23070.491220831613,
+   "total_hits": 1381.0,
+   "total_damage": 28181251.0,
+   "pre_damage": 79603963.90801263,
+   "pre_dps": 65167.5310823924,
+   "pre_dps_mean": 65314.418787657196,
+   "effective_mitigation_pct": 64.59818127579024,
+   "basic_kw_share": 0.0,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.19789396317474847,
+     "ew": 0.0,
+     "god": 0.006990178520058619,
+     "kf": 0.0,
+     "kw": 0.7951158583051928
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 282.932,
+      "post_damage": 6281340.0,
+      "post_dtps": 22200.88,
+      "pre_damage": 17522555.55135081,
+      "pre_dps": 61932.03862182718,
+      "effective_mitigation_pct": 64.15283157989033,
+      "model_squish": 0.4372353649934442,
+      "swing_action": "Twin Attack",
+      "swing_s": 3.108,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "359",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 327.832,
+      "post_damage": 7311985.0,
+      "post_dtps": 22304.06,
+      "pre_damage": 19208945.66349506,
+      "pre_dps": 58593.870224673185,
+      "effective_mitigation_pct": 61.93448027761463,
+      "model_squish": 0.4841878377397435,
+      "swing_action": "Twin Attack",
+      "swing_s": 3.105,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "364",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 282.932,
+      "post_damage": 6661660.0,
+      "post_dtps": 23545.09,
+      "pre_damage": 20567163.385707073,
+      "pre_dps": 72692.9558540818,
+      "effective_mitigation_pct": 67.61021500597673,
+      "model_squish": 0.3852391963055114,
+      "swing_action": "Twin Attack",
+      "swing_s": 3.108,
+      "swing_hits": 3.0
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "352",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 327.832,
+      "post_damage": 7926266.0,
+      "post_dtps": 24177.83,
+      "pre_damage": 22305299.307459686,
+      "pre_dps": 68038.81045004663,
+      "effective_mitigation_pct": 64.46465079556599,
+      "model_squish": 0.43295467612655547,
+      "swing_action": "Twin Attack",
+      "swing_s": 3.102,
+      "swing_hits": 2.95
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.2664735698769008,
+     "ew": 0.0,
+     "god": 0.0391020999275887,
+     "kf": 0.0,
+     "kw": 0.6944243301955105
+    },
+    "damage_bucket": {
+     "ef": 0.3878569833539327,
+     "ew": 0.0,
+     "god": 0.005287451575517354,
+     "kf": 0.0,
+     "kw": 0.6068555650705499
+    },
+    "hits_delivery": {
+     "melee": 0.6944243301955105,
+     "ranged": 0.0,
+     "force": 0.2664735698769008,
+     "tech": 0.0,
+     "god": 0.0391020999275887,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.6068555650705499,
+     "ranged": 0.0,
+     "force": 0.3878569833539327,
+     "tech": 0.0,
+     "god": 0.005287451575517354,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.6944243301955105,
+    "melee_plus_ranged_damage": 0.6068555650705499,
+    "melee_share_of_mr_hits": 1.0,
+    "ranged_share_of_mr_hits": 0.0
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "god": 0.037037037037037035,
+      "ef": 0.26851851851851855,
+      "kw": 0.6944444444444444
+     },
+     "damage": {
+      "god": 0.008795097861284375,
+      "ef": 0.4265440176777567,
+      "kw": 0.564660884460959
+     }
+    },
+    {
+     "hits": {
+      "god": 0.042134831460674156,
+      "ef": 0.25,
+      "kw": 0.7078651685393258
+     },
+     "damage": {
+      "god": 0.0018249490391460048,
+      "ef": 0.40603789531843953,
+      "kw": 0.5921371556424144
+     }
+    },
+    {
+     "hits": {
+      "god": 0.038834951456310676,
+      "ef": 0.23300970873786409,
+      "kw": 0.7281553398058253
+     },
+     "damage": {
+      "god": 0.006687672442003945,
+      "ef": 0.29799569476676985,
+      "kw": 0.6953166327912262
+     }
+    },
+    {
+     "hits": {
+      "god": 0.03826530612244898,
+      "ef": 0.30612244897959184,
+      "kw": 0.6556122448979592
+     },
+     "damage": {
+      "god": 0.0045250815453329474,
+      "ef": 0.41595096606649334,
+      "kw": 0.5795239523881737
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "380",
+     "duration_s": 282.932,
+     "dtps": 22200.88
+    },
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "359",
+     "duration_s": 327.832,
+     "dtps": 22304.06
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "364",
+     "duration_s": 282.932,
+     "dtps": 23545.09
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "352",
+     "duration_s": 327.832,
+     "dtps": 24177.83
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Twin Attack",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 959.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 959.0,
+     "hits_share": 0.6944243301955105,
+     "activations": 321.0,
+     "hits_per_activation": 2.987538940809969,
+     "timer_median_s": 3.10575,
+     "timer_regular_s": 3.138,
+     "timer_min_s": 2.859,
+     "timer_max_s": 13.297,
+     "timer_parses": 4,
+     "damage": 17101949.0,
+     "damage_share": 0.6068555650705499,
+     "dtps": 14031.4875,
+     "avg_hit": 39045.545662100456,
+     "min_hit": 0.0,
+     "max_hit": 186392.0,
+     "absorbed": 1390998.0,
+     "avoided_pct": 54.3274244004171,
+     "shielded_pct": 27.00729927007299,
+     "absorbed_pct": 2.9197080291970803,
+     "pre_damage": 63294374.08721505,
+     "pre_damage_share": 0.7951158583051928,
+     "pre_dps": 51815.73741020676,
+     "pre_avg_hit": 66000.39008051621,
+     "pre_gross_factor": 3.701003557384895,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 63294374.08721505
+      }
+     ]
+    },
+    {
+     "action": "Voice of the Masters (Any)",
+     "types": [
+      {
+       "type": "Internal (Force)",
+       "hits": 368.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 368.0,
+     "hits_share": 0.2664735698769008,
+     "activations": 368.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.004,
+     "timer_regular_s": 1.006,
+     "timer_min_s": 0.883,
+     "timer_max_s": 32.736,
+     "timer_parses": 4,
+     "damage": 10930295.0,
+     "damage_share": 0.3878569833539327,
+     "dtps": 8899.7675,
+     "avg_hit": 30876.5395480226,
+     "min_hit": 14097.0,
+     "max_hit": 91876.0,
+     "absorbed": 752997.0,
+     "avoided_pct": 3.8043478260869565,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 8.967391304347826,
+     "pre_damage": 15753143.902176257,
+     "pre_damage_share": 0.19789396317474847,
+     "pre_dps": 12896.260996208239,
+     "pre_avg_hit": 42807.45625591374,
+     "pre_gross_factor": 1.4412368469630743,
+     "pre_types": [
+      {
+       "type": "Internal (Force)",
+       "pre_damage": 15753143.902176257
+      }
+     ]
+    },
+    {
+     "action": "Nightmare Twin Attack",
+     "types": [
+      {
+       "type": "God (God)",
+       "hits": 54.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "God (God)",
+     "bucket": "god",
+     "bucket_mix": {
+      "god": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 54.0,
+     "hits_share": 0.0391020999275887,
+     "activations": 18.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 56.444250000000004,
+     "timer_regular_s": 56.403,
+     "timer_min_s": 54.237,
+     "timer_max_s": 57.748,
+     "timer_parses": 4,
+     "damage": 149007.0,
+     "damage_share": 0.005287451575517354,
+     "dtps": 125.7075,
+     "avg_hit": 5731.038461538462,
+     "min_hit": 0.0,
+     "max_hit": 12998.0,
+     "absorbed": 23477.0,
+     "avoided_pct": 51.851851851851855,
+     "shielded_pct": 24.074074074074073,
+     "absorbed_pct": 3.7037037037037037,
+     "pre_damage": 556445.9186213114,
+     "pre_damage_share": 0.006990178520058619,
+     "pre_dps": 455.53267597739176,
+     "pre_avg_hit": 10304.554048542805,
+     "pre_gross_factor": 3.7343609268108975,
+     "pre_types": [
+      {
+       "type": "God (God)",
+       "pre_damage": 556445.9186213114
+      }
+     ]
+    }
+   ]
+  },
+  "the-pack-leader": {
+   "boss": "the-pack-leader",
+   "name": "Red",
+   "n_parses": 3,
+   "mean_duration_s": 287.7013333333333,
+   "sum_duration_s": 863.104,
+   "mean_dtps": 17135.023333333334,
+   "post_dps_pooled": 17017.11381247219,
+   "total_hits": 321.0,
+   "total_damage": 14687539.0,
+   "pre_damage": 45724143.8404611,
+   "pre_dps": 52976.40126851584,
+   "pre_dps_mean": 53424.37294203499,
+   "effective_mitigation_pct": 67.87793544861728,
+   "basic_kw_share": 0.0,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.11176958297492967,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.00415646004232752,
+     "kw": 0.8840739569827426
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "380",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 317.938,
+      "post_damage": 4895018.0,
+      "post_dtps": 15396.14,
+      "pre_damage": 14908663.993623132,
+      "pre_dps": 46891.73358838243,
+      "effective_mitigation_pct": 67.16662202532875,
+      "model_squish": 0.39211606037199753,
+      "swing_action": "Envenomed Bite",
+      "swing_s": 1.044,
+      "swing_hits": 1.02
+     },
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 317.938,
+      "post_damage": 5644033.0,
+      "post_dtps": 17751.99,
+      "pre_damage": 17707420.187339325,
+      "pre_dps": 55694.56997068399,
+      "effective_mitigation_pct": 68.126170044604,
+      "model_squish": 0.3718675341546609,
+      "swing_action": "Eviscerate",
+      "swing_s": 3.095,
+      "swing_hits": 1.0
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "376",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 227.228,
+      "post_damage": 4148488.0,
+      "post_dtps": 18256.94,
+      "pre_damage": 13108059.659498638,
+      "pre_dps": 57686.81526703855,
+      "effective_mitigation_pct": 68.35162405601476,
+      "model_squish": 0.3690400254802582,
+      "swing_action": "Eviscerate",
+      "swing_s": 3.089,
+      "swing_hits": 1.0
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.2523364485981308,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.003115264797507788,
+     "kw": 0.7445482866043613
+    },
+    "damage_bucket": {
+     "ef": 0.24261082813124785,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.005199986192377089,
+     "kw": 0.752189185676375
+    },
+    "hits_delivery": {
+     "melee": 0.7445482866043613,
+     "ranged": 0.0,
+     "force": 0.08411214953271028,
+     "tech": 0.17133956386292834,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "damage_delivery": {
+     "melee": 0.752189185676375,
+     "ranged": 0.0,
+     "force": 0.18732001324387973,
+     "tech": 0.06049080107974522,
+     "god": 0.0,
+     "untyped": 0.0
+    },
+    "melee_plus_ranged_hits": 0.7445482866043613,
+    "melee_plus_ranged_damage": 0.752189185676375,
+    "melee_share_of_mr_hits": 1.0,
+    "ranged_share_of_mr_hits": 0.0
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "ef": 0.2619047619047619,
+      "kw": 0.7380952380952381
+     },
+     "damage": {
+      "ef": 0.2211667045963876,
+      "kw": 0.7788332954036125
+     }
+    },
+    {
+     "hits": {
+      "kf": 0.007751937984496124,
+      "ef": 0.23255813953488372,
+      "kw": 0.7596899224806202
+     },
+     "damage": {
+      "kf": 0.013531990333862329,
+      "ef": 0.25443100704762,
+      "kw": 0.7320370026185177
+     }
+    },
+    {
+     "hits": {
+      "kw": 0.7314814814814815,
+      "ef": 0.26851851851851855
+     },
+     "damage": {
+      "kw": 0.7481675251320481,
+      "ef": 0.2518324748679519
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "380",
+     "duration_s": 317.938,
+     "dtps": 15396.14
+    },
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 317.938,
+     "dtps": 17751.99
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "376",
+     "duration_s": 227.228,
+     "dtps": 18256.94
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Eviscerate",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 125.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 125.0,
+     "hits_share": 0.3894080996884735,
+     "activations": 125.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 3.0953333333333335,
+     "timer_regular_s": 3.0583333333333336,
+     "timer_min_s": 2.953,
+     "timer_max_s": 198.81,
+     "timer_parses": 3,
+     "damage": 7157345.0,
+     "damage_share": 0.487307301788271,
+     "dtps": 8686.693333333335,
+     "avg_hit": 125567.4561403509,
+     "min_hit": 0.0,
+     "max_hit": 274072.0,
+     "absorbed": 75732.0,
+     "avoided_pct": 54.4,
+     "shielded_pct": 24.8,
+     "absorbed_pct": 0.0,
+     "pre_damage": 26487932.941098273,
+     "pre_damage_share": 0.5792986093631176,
+     "pre_dps": 30689.155583913725,
+     "pre_avg_hit": 211903.46352878617,
+     "pre_gross_factor": 3.7008042704520006,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 26487932.941098273
+      }
+     ]
+    },
+    {
+     "action": "Envenomed Bite",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 102.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 102.0,
+     "hits_share": 0.3177570093457944,
+     "activations": 100.0,
+     "hits_per_activation": 1.02,
+     "timer_median_s": 0.8190000000000001,
+     "timer_regular_s": 0.62,
+     "timer_min_s": 0.054,
+     "timer_max_s": 135.907,
+     "timer_parses": 3,
+     "damage": 3055398.0,
+     "damage_share": 0.20802654549547067,
+     "dtps": 3305.66,
+     "avg_hit": 66421.6956521739,
+     "min_hit": 0.0,
+     "max_hit": 132724.0,
+     "absorbed": 213136.0,
+     "avoided_pct": 54.90196078431372,
+     "shielded_pct": 24.50980392156863,
+     "absorbed_pct": 1.9607843137254901,
+     "pre_damage": 10968311.138137173,
+     "pre_damage_share": 0.23988007684533968,
+     "pre_dps": 12707.98320728113,
+     "pre_avg_hit": 107532.46213859973,
+     "pre_gross_factor": 3.5898142036281926,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 10968311.138137173
+      }
+     ]
+    },
+    {
+     "action": "Festering Wound",
+     "types": [
+      {
+       "type": "Internal (Force)",
+       "hits": 21.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 21.0,
+     "hits_share": 0.06542056074766354,
+     "activations": 19.0,
+     "hits_per_activation": 1.105263157894737,
+     "timer_median_s": 43.13366666666667,
+     "timer_regular_s": 33.135,
+     "timer_min_s": 12.025,
+     "timer_max_s": 141.779,
+     "timer_parses": 3,
+     "damage": 2007459.0,
+     "damage_share": 0.13667769665156293,
+     "dtps": 2387.056666666667,
+     "avg_hit": 125466.1875,
+     "min_hit": 27074.0,
+     "max_hit": 475879.0,
+     "absorbed": 0.0,
+     "avoided_pct": 23.80952380952381,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 2936428.462154093,
+     "pre_damage_share": 0.06422052367781374,
+     "pre_dps": 3402.1722320300833,
+     "pre_avg_hit": 139829.92676924253,
+     "pre_gross_factor": 1.4627588718644282,
+     "pre_types": [
+      {
+       "type": "Internal (Force)",
+       "pre_damage": 2936428.462154093
+      }
+     ]
+    },
+    {
+     "action": "The Horns",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 12.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 2,
+     "rows": 2,
+     "hits": 12.0,
+     "hits_share": 0.037383177570093455,
+     "activations": 6.0,
+     "hits_per_activation": 2.0,
+     "timer_median_s": 41.878,
+     "timer_regular_s": 30.447,
+     "timer_min_s": 7.586,
+     "timer_max_s": 79.735,
+     "timer_parses": 2,
+     "damage": 835065.0,
+     "damage_share": 0.056855338392633376,
+     "dtps": 1334.17,
+     "avg_hit": 92785.0,
+     "min_hit": 33323.0,
+     "max_hit": 152460.0,
+     "absorbed": 0.0,
+     "avoided_pct": 25.0,
+     "shielded_pct": 25.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 2967280.6954490966,
+     "pre_damage_share": 0.06489527077428539,
+     "pre_dps": 3437.9179049675317,
+     "pre_avg_hit": 247273.39128742472,
+     "pre_gross_factor": 3.5533529670733377,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 2967280.6954490966
+      }
+     ]
+    },
+    {
+     "action": "Acidic Jet",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 2.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 2.0,
+     "hits_share": 0.006230529595015576,
+     "activations": 2.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 0.529,
+     "timer_regular_s": 0.529,
+     "timer_min_s": 0.529,
+     "timer_max_s": 0.529,
+     "timer_parses": 1,
+     "damage": 588924.0,
+     "damage_share": 0.04009684672156445,
+     "dtps": 1852.32,
+     "avg_hit": 294462.0,
+     "min_hit": 297240.0,
+     "max_hit": 291684.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 755030.7692307692,
+     "pre_damage_share": 0.016512737162781947,
+     "pre_dps": 874.7853899770702,
+     "pre_avg_hit": 377515.3846153846,
+     "pre_gross_factor": 1.2820512820512822,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 755030.7692307692
+      }
+     ]
+    },
+    {
+     "action": "Red Venom",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 24.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 24.0,
+     "hits_share": 0.07476635514018691,
+     "activations": 24.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 90.68033333333334,
+     "timer_regular_s": 90.39333333333333,
+     "timer_min_s": 1.406,
+     "timer_max_s": 264.952,
+     "timer_parses": 3,
+     "damage": 508161.0,
+     "damage_share": 0.034598103875673115,
+     "dtps": 589.7166666666667,
+     "avg_hit": 23098.227272727272,
+     "min_hit": 14013.0,
+     "max_hit": 40397.0,
+     "absorbed": 0.0,
+     "avoided_pct": 8.333333333333334,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 757303.3105549914,
+     "pre_damage_share": 0.016562438286375457,
+     "pre_dps": 877.418376644056,
+     "pre_avg_hit": 31554.304606457972,
+     "pre_gross_factor": 1.4902822344788194,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 757303.3105549914
+      }
+     ]
+    },
+    {
+     "action": "Venomous Bile",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 31.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 31.0,
+     "hits_share": 0.09657320872274143,
+     "activations": 31.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.0036666666666667,
+     "timer_regular_s": 2.008,
+     "timer_min_s": 1.945,
+     "timer_max_s": 86.209,
+     "timer_parses": 3,
+     "damage": 380300.0,
+     "damage_share": 0.025892697204072106,
+     "dtps": 463.76666666666665,
+     "avg_hit": 13582.142857142857,
+     "min_hit": 3919.0,
+     "max_hit": 40363.0,
+     "absorbed": 0.0,
+     "avoided_pct": 9.67741935483871,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 543990.8209437622,
+     "pre_damage_share": 0.011897233611236851,
+     "pre_dps": 630.2726217741572,
+     "pre_avg_hit": 17548.09099818588,
+     "pre_gross_factor": 1.4304255086609576,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 543990.8209437622
+      }
+     ]
+    },
+    {
+     "action": "Chemical Burn",
+     "types": [
+      {
+       "type": "Elemental (Force)",
+       "hits": 3.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Force)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 3.0,
+     "hits_share": 0.009345794392523364,
+     "activations": 3.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.986,
+     "timer_regular_s": 2.986,
+     "timer_min_s": 2.946,
+     "timer_max_s": 3.026,
+     "timer_parses": 1,
+     "damage": 78512.0,
+     "damage_share": 0.005345483678375254,
+     "dtps": 345.52,
+     "avg_hit": 39256.0,
+     "min_hit": 38455.0,
+     "max_hit": 40057.0,
+     "absorbed": 0.0,
+     "avoided_pct": 33.333333333333336,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 117815.1260504202,
+     "pre_damage_share": 0.002576650236721679,
+     "pre_dps": 136.501656869184,
+     "pre_avg_hit": 39271.7086834734,
+     "pre_gross_factor": 1.5006002400960388,
+     "pre_types": [
+      {
+       "type": "Elemental (Force)",
+       "pre_damage": 117815.1260504202
+      }
+     ]
+    },
+    {
+     "action": "Trample",
+     "types": [
+      {
+       "type": "Kinetic (Force)",
+       "hits": 1.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic (Force)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 1,
+     "rows": 1,
+     "hits": 1.0,
+     "hits_share": 0.003115264797507788,
+     "activations": 1.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": null,
+     "timer_regular_s": null,
+     "timer_min_s": null,
+     "timer_max_s": null,
+     "timer_parses": 1,
+     "damage": 76375.0,
+     "damage_share": 0.005199986192377089,
+     "dtps": 240.22,
+     "avg_hit": 76375.0,
+     "min_hit": 76375.0,
+     "max_hit": 76375.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 100.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 190050.57684251253,
+     "pre_damage_share": 0.00415646004232752,
+     "pre_dps": 220.19429505889502,
+     "pre_avg_hit": 190050.57684251253,
+     "pre_gross_factor": 2.4883872581671036,
+     "pre_types": [
+      {
+       "type": "Kinetic (Force)",
+       "pre_damage": 190050.57684251253
+      }
+     ]
+    }
+   ]
+  },
+  "tyth": {
+   "boss": "tyth",
+   "name": "TYTH",
+   "n_parses": 4,
+   "mean_duration_s": 385.8425,
+   "sum_duration_s": 1543.3700000000001,
+   "mean_dtps": 21525.195,
+   "post_dps_pooled": 21508.763938653723,
+   "total_hits": 1346.0,
+   "total_damage": 33195981.0,
+   "pre_damage": 105838146.63411649,
+   "pre_dps": 68576.00357277677,
+   "pre_dps_mean": 68821.37771549664,
+   "effective_mitigation_pct": 68.63514521398524,
+   "basic_kw_share": 0.455565142364107,
+   "pre_fractions": {
+    "damage_bucket": {
+     "ef": 0.09706779997629326,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.14973709054382311,
+     "kw": 0.7531951094798836
+    }
+   },
+   "pre_mitigation": {
+    "reference_build": "8.0 tank build (380)",
+    "method": "Estimated pre-mitigation = recorded Damage Received damage / reference tank model squish multiplier for its bucket (avoidance x shield/absorb x armor/passive DR), using builds.TANK_BUILD (gear 380) with the parsed tank's class preset, that parse's damage-bucket mix, basic-swing share and main swing geometry. God rows are treated as named M/R K/E and basic-named swings use the bland kw multiplier. Avoided rolls are grossed up via model avoidance. This is a model estimate, not a logged tooltip. Pre DPS = pre damage / fight duration (pooled); pre avg hit = pre damage / all hit rolls (average raw per roll, multi-hit bursts split per hit).",
+    "per_parse": [
+     {
+      "class": "Shadow",
+      "discipline": "Kinetic Combat",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 345.537,
+      "post_damage": 7073698.0,
+      "post_dtps": 20471.61,
+      "pre_damage": 23080995.05126799,
+      "pre_dps": 66797.46322757908,
+      "effective_mitigation_pct": 69.35271644793582,
+      "model_squish": 0.34988999554597644,
+      "swing_action": "Guardian Blast",
+      "swing_s": 0.939,
+      "swing_hits": 1.02
+     },
+     {
+      "class": "Powertech",
+      "discipline": "Shield Tech",
+      "gear": "374",
+      "preset": "PT/Vanguard Shield Tech",
+      "duration_s": 426.148,
+      "post_damage": 9085609.0,
+      "post_dtps": 21320.31,
+      "pre_damage": 27403030.638328098,
+      "pre_dps": 64304.02263609848,
+      "effective_mitigation_pct": 66.84451030284173,
+      "model_squish": 0.39827008465750424,
+      "swing_action": "Guardian Blast",
+      "swing_s": 0.48,
+      "swing_hits": 1.12
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "363",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 426.148,
+      "post_damage": 9126156.0,
+      "post_dtps": 21415.46,
+      "pre_damage": 29251150.05211892,
+      "pre_dps": 68640.82443685977,
+      "effective_mitigation_pct": 68.80069336166524,
+      "model_squish": 0.378679006591523,
+      "swing_action": "Guardian Blast",
+      "swing_s": 0.629,
+      "swing_hits": 1.02
+     },
+     {
+      "class": "Assassin",
+      "discipline": "Darkness",
+      "gear": "380",
+      "preset": "Sin/Shadow Darkness",
+      "duration_s": 345.537,
+      "post_damage": 7910518.0,
+      "post_dtps": 22893.4,
+      "pre_damage": 26102970.892401475,
+      "pre_dps": 75543.20056144921,
+      "effective_mitigation_pct": 69.69495145741156,
+      "model_squish": 0.3551866270343719,
+      "swing_action": "Guardian Blast",
+      "swing_s": 1.082,
+      "swing_hits": 1.04
+     }
+    ]
+   },
+   "fractions": {
+    "hits_bucket": {
+     "ef": 0.07578008915304606,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.06315007429420505,
+     "kw": 0.8610698365527489
+    },
+    "damage_bucket": {
+     "ef": 0.21469782742675989,
+     "ew": 0.0,
+     "god": 0.0,
+     "kf": 0.18686864533390352,
+     "kw": 0.5984335272393366
+    },
+    "hits_delivery": {
+     "melee": 0.836552748885587,
+     "ranged": 0.02451708766716196,
+     "force": 0.0,
+     "tech": 0.11738484398216939,
+     "god": 0.0,
+     "untyped": 0.021545319465081723
+    },
+    "damage_delivery": {
+     "melee": 0.5961048417276779,
+     "ranged": 0.0023286855116587757,
+     "force": 0.0,
+     "tech": 0.39716961520131006,
+     "god": 0.0,
+     "untyped": 0.004396857559353345
+    },
+    "melee_plus_ranged_hits": 0.8610698365527489,
+    "melee_plus_ranged_damage": 0.5984335272393366,
+    "melee_share_of_mr_hits": 0.9715271786022434,
+    "ranged_share_of_mr_hits": 0.028472821397756688
+   },
+   "per_parse_weights": [
+    {
+     "hits": {
+      "kw": 0.8653846153846154,
+      "kf": 0.07692307692307693,
+      "ef": 0.057692307692307696
+     },
+     "damage": {
+      "kw": 0.6017305234122237,
+      "kf": 0.23334880850157866,
+      "ef": 0.16492066808619762
+     }
+    },
+    {
+     "hits": {
+      "kf": 0.06606606606606606,
+      "ef": 0.08408408408408409,
+      "kw": 0.8498498498498499
+     },
+     "damage": {
+      "kf": 0.20340936969662682,
+      "ef": 0.21225258537980227,
+      "kw": 0.5843380449235709
+     }
+    },
+    {
+     "hits": {
+      "kw": 0.8541114058355438,
+      "kf": 0.06631299734748011,
+      "ef": 0.07957559681697612
+     },
+     "damage": {
+      "kw": 0.5783082165152557,
+      "kf": 0.1516343792501465,
+      "ef": 0.2700574042345978
+     }
+    },
+    {
+     "hits": {
+      "kf": 0.043209876543209874,
+      "kw": 0.8765432098765432,
+      "ef": 0.08024691358024691
+     },
+     "damage": {
+      "kf": 0.16695644962820386,
+      "kw": 0.6348926833868528,
+      "ef": 0.19815086698494333
+     }
+    }
+   ],
+   "tanks": [
+    {
+     "class": "Shadow",
+     "discipline": "Kinetic Combat",
+     "gear": "380",
+     "duration_s": 345.537,
+     "dtps": 20471.61
+    },
+    {
+     "class": "Powertech",
+     "discipline": "Shield Tech",
+     "gear": "374",
+     "duration_s": 426.148,
+     "dtps": 21320.31
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "363",
+     "duration_s": 426.148,
+     "dtps": 21415.46
+    },
+    {
+     "class": "Assassin",
+     "discipline": "Darkness",
+     "gear": "380",
+     "duration_s": 345.537,
+     "dtps": 22893.4
+    }
+   ],
+   "abilities": [
+    {
+     "action": "Melee Attack",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 495.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 495.0,
+     "hits_share": 0.36775631500742945,
+     "activations": 165.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 3.0385,
+     "timer_regular_s": 1.8707500000000001,
+     "timer_min_s": 1.08,
+     "timer_max_s": 51.947,
+     "timer_parses": 4,
+     "damage": 8355217.0,
+     "damage_share": 0.251693631226021,
+     "dtps": 5368.455,
+     "avg_hit": 36807.123348017616,
+     "min_hit": 0.0,
+     "max_hit": 86817.0,
+     "absorbed": 196680.0,
+     "avoided_pct": 54.14141414141414,
+     "shielded_pct": 23.434343434343436,
+     "absorbed_pct": 1.0101010101010102,
+     "pre_damage": 36633664.73390499,
+     "pre_damage_share": 0.3461291216724337,
+     "pre_dps": 23736.1518844509,
+     "pre_avg_hit": 74007.40350283837,
+     "pre_gross_factor": 4.3845258278635955,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 36633664.73390499
+      }
+     ]
+    },
+    {
+     "action": "Guardian Blast",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 382.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 382.0,
+     "hits_share": 0.2838038632986627,
+     "activations": 366.0,
+     "hits_per_activation": 1.0437158469945356,
+     "timer_median_s": 0.7825,
+     "timer_regular_s": 0.469,
+     "timer_min_s": 0.052,
+     "timer_max_s": 189.142,
+     "timer_parses": 4,
+     "damage": 6427819.0,
+     "damage_share": 0.1936324460482129,
+     "dtps": 4240.5425,
+     "avg_hit": 29758.4212962963,
+     "min_hit": 6175.0,
+     "max_hit": 71992.0,
+     "absorbed": 144933.0,
+     "avoided_pct": 43.455497382198956,
+     "shielded_pct": 26.963350785340314,
+     "absorbed_pct": 0.7853403141361257,
+     "pre_damage": 24057333.66349463,
+     "pre_damage_share": 0.2273030512019553,
+     "pre_dps": 15587.534851328346,
+     "pre_avg_hit": 62977.31325522155,
+     "pre_gross_factor": 3.7426899642778726,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 24057333.66349463
+      }
+     ]
+    },
+    {
+     "action": "Energy Wave",
+     "types": [
+      {
+       "type": "Energy (Tech)",
+       "hits": 49.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Tech)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 49.0,
+     "hits_share": 0.036404160475482915,
+     "activations": 49.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 18.7735,
+     "timer_regular_s": 12.34225,
+     "timer_min_s": 11.912,
+     "timer_max_s": 65.651,
+     "timer_parses": 4,
+     "damage": 5206559.0,
+     "damage_share": 0.15684305277798538,
+     "dtps": 3361.8225,
+     "avg_hit": 162704.96875,
+     "min_hit": 12605.0,
+     "max_hit": 347898.0,
+     "absorbed": 983159.0,
+     "avoided_pct": 34.69387755102041,
+     "shielded_pct": 30.612244897959183,
+     "absorbed_pct": 8.16326530612245,
+     "pre_damage": 13310322.138416916,
+     "pre_damage_share": 0.1257611037391918,
+     "pre_dps": 8624.193899335167,
+     "pre_avg_hit": 271639.22731463093,
+     "pre_gross_factor": 2.5564527624515376,
+     "pre_types": [
+      {
+       "type": "Energy (Tech)",
+       "pre_damage": 13310322.138416916
+      }
+     ]
+    },
+    {
+     "action": "Sweep",
+     "types": [
+      {
+       "type": "Energy (Melee)",
+       "hits": 249.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Melee)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 249.0,
+     "hits_share": 0.1849925705794948,
+     "activations": 83.0,
+     "hits_per_activation": 3.0,
+     "timer_median_s": 6.3565000000000005,
+     "timer_regular_s": 6.375249999999999,
+     "timer_min_s": 5.998,
+     "timer_max_s": 60.892,
+     "timer_parses": 4,
+     "damage": 5005249.0,
+     "damage_share": 0.15077876445344393,
+     "dtps": 3261.3525,
+     "avg_hit": 43148.69827586207,
+     "min_hit": 3883.0,
+     "max_hit": 100693.0,
+     "absorbed": 628857.0,
+     "avoided_pct": 53.4136546184739,
+     "shielded_pct": 24.497991967871485,
+     "absorbed_pct": 4.016064257028113,
+     "pre_damage": 18678789.39084124,
+     "pre_damage_share": 0.1764844716660997,
+     "pre_dps": 12102.599759514074,
+     "pre_avg_hit": 75015.2184371134,
+     "pre_gross_factor": 3.731840192334335,
+     "pre_types": [
+      {
+       "type": "Energy (Melee)",
+       "pre_damage": 18678789.39084124
+      }
+     ]
+    },
+    {
+     "action": "Energy Pulse",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 27.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 27.0,
+     "hits_share": 0.020059435364041606,
+     "activations": 27.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 1.83775,
+     "timer_regular_s": 1.75,
+     "timer_min_s": 1.482,
+     "timer_max_s": 139.202,
+     "timer_parses": 4,
+     "damage": 2649649.0,
+     "damage_share": 0.07981836716920641,
+     "dtps": 1697.1975,
+     "avg_hit": 101909.57692307692,
+     "min_hit": 69453.0,
+     "max_hit": 169176.0,
+     "absorbed": 27995.0,
+     "avoided_pct": 3.7037037037037037,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 3.7037037037037037,
+     "pre_damage": 3809966.2803582978,
+     "pre_damage_share": 0.03599804419789576,
+     "pre_dps": 2468.6020075278757,
+     "pre_avg_hit": 141109.8622354925,
+     "pre_gross_factor": 1.4379135803867975,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 3809966.2803582978
+      }
+     ]
+    },
+    {
+     "action": "Volatile Platform",
+     "types": [
+      {
+       "type": "Internal (Tech)",
+       "hits": 57.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Internal (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 57.0,
+     "hits_share": 0.04234769687964339,
+     "activations": 42.0,
+     "hits_per_activation": 1.3571428571428572,
+     "timer_median_s": 25.08,
+     "timer_regular_s": 17.41875,
+     "timer_min_s": 0.731,
+     "timer_max_s": 82.1,
+     "timer_parses": 4,
+     "damage": 2242532.0,
+     "damage_share": 0.06755432231389698,
+     "dtps": 1447.2350000000001,
+     "avg_hit": 41528.37037037037,
+     "min_hit": 23698.0,
+     "max_hit": 96671.0,
+     "absorbed": 140868.0,
+     "avoided_pct": 5.2631578947368425,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 10.526315789473685,
+     "pre_damage": 3184946.0707359873,
+     "pre_damage_share": 0.03009261000900155,
+     "pre_dps": 2063.630931491468,
+     "pre_avg_hit": 55876.24685501732,
+     "pre_gross_factor": 1.4202455397452465,
+     "pre_types": [
+      {
+       "type": "Internal (Tech)",
+       "pre_damage": 3184946.0707359873
+      }
+     ]
+    },
+    {
+     "action": "Magma Burst",
+     "types": [
+      {
+       "type": "Elemental (Tech)",
+       "hits": 18.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Elemental (Tech)",
+     "bucket": "ef",
+     "bucket_mix": {
+      "ef": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 18.0,
+     "hits_share": 0.01337295690936107,
+     "activations": 18.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.658,
+     "timer_regular_s": 2.366,
+     "timer_min_s": 0.066,
+     "timer_max_s": 8.473,
+     "timer_parses": 4,
+     "damage": 2234924.0,
+     "damage_share": 0.0673251379436565,
+     "dtps": 1410.8775,
+     "avg_hit": 124162.44444444444,
+     "min_hit": 48121.0,
+     "max_hit": 229281.0,
+     "absorbed": 395752.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 27.77777777777778,
+     "pre_damage": 3278563.6962477304,
+     "pre_damage_share": 0.030977145769395958,
+     "pre_dps": 2124.2888589565237,
+     "pre_avg_hit": 182142.42756931836,
+     "pre_gross_factor": 1.4669687632544688,
+     "pre_types": [
+      {
+       "type": "Elemental (Tech)",
+       "pre_damage": 3278563.6962477304
+      }
+     ]
+    },
+    {
+     "action": "Energy Lance",
+     "types": [
+      {
+       "type": "Energy (Tech)",
+       "hits": 7.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Tech)",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 3,
+     "rows": 4,
+     "hits": 7.0,
+     "hits_share": 0.005200594353640416,
+     "activations": 7.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 71.4005,
+     "timer_regular_s": 48.5745,
+     "timer_min_s": 26.48,
+     "timer_max_s": 131.796,
+     "timer_parses": 3,
+     "damage": 850771.0,
+     "damage_share": 0.025628734996564796,
+     "dtps": 784.9933333333333,
+     "avg_hit": 121538.71428571429,
+     "min_hit": 79846.0,
+     "max_hit": 195791.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 71.42857142857143,
+     "absorbed_pct": 0.0,
+     "pre_damage": 2164746.15024611,
+     "pre_damage_share": 0.020453364113882856,
+     "pre_dps": 1402.6099705489348,
+     "pre_avg_hit": 309249.45003515854,
+     "pre_gross_factor": 2.5444522089329675,
+     "pre_types": [
+      {
+       "type": "Energy (Tech)",
+       "pre_damage": 2164746.15024611
+      }
+     ]
+    },
+    {
+     "action": "Multi-Phase Shield",
+     "types": [
+      {
+       "type": "Kinetic",
+       "hits": 29.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Kinetic",
+     "bucket": "kf",
+     "bucket_mix": {
+      "kf": 1.0
+     },
+     "parses": 4,
+     "rows": 4,
+     "hits": 29.0,
+     "hits_share": 0.021545319465081723,
+     "activations": 29.0,
+     "hits_per_activation": 1.0,
+     "timer_median_s": 2.1416666666666666,
+     "timer_regular_s": 1.4076666666666666,
+     "timer_min_s": 0.807,
+     "timer_max_s": 218.074,
+     "timer_parses": 4,
+     "damage": 145958.0,
+     "damage_share": 0.004396857559353345,
+     "dtps": 95.255,
+     "avg_hit": 5033.0344827586205,
+     "min_hit": 51.0,
+     "max_hit": 23070.0,
+     "absorbed": 0.0,
+     "avoided_pct": 0.0,
+     "shielded_pct": 0.0,
+     "absorbed_pct": 0.0,
+     "pre_damage": 372827.8568801014,
+     "pre_damage_share": 0.003522622690748459,
+     "pre_dps": 241.56738622631084,
+     "pre_avg_hit": 12856.132995865564,
+     "pre_gross_factor": 2.554350271174594,
+     "pre_types": [
+      {
+       "type": "Kinetic",
+       "pre_damage": 372827.8568801014
+      }
+     ]
+    },
+    {
+     "action": "Ranged Attack",
+     "types": [
+      {
+       "type": "Energy (Ranged)",
+       "hits": 33.0,
+       "share_hits": 1.0
+      }
+     ],
+     "type_text": "Energy (Ranged)",
+     "bucket": "kw",
+     "bucket_mix": {
+      "kw": 1.0
+     },
+     "parses": 3,
+     "rows": 3,
+     "hits": 33.0,
+     "hits_share": 0.02451708766716196,
+     "activations": 26.0,
+     "hits_per_activation": 1.2692307692307692,
+     "timer_median_s": 0.6016666666666666,
+     "timer_regular_s": 0.381,
+     "timer_min_s": 0.051,
+     "timer_max_s": 7.087,
+     "timer_parses": 3,
+     "damage": 77303.0,
+     "damage_share": 0.0023286855116587757,
+     "dtps": 71.61666666666667,
+     "avg_hit": 7027.545454545456,
+     "min_hit": 0.0,
+     "max_hit": 16896.0,
+     "absorbed": 0.0,
+     "avoided_pct": 66.66666666666667,
+     "shielded_pct": 21.21212121212121,
+     "absorbed_pct": 0.0,
+     "pre_damage": 346986.6529904821,
+     "pre_damage_share": 0.0032784649393948514,
+     "pre_dps": 224.8240233971647,
+     "pre_avg_hit": 10514.747060317639,
+     "pre_gross_factor": 4.48865701189452,
+     "pre_types": [
+      {
+       "type": "Energy (Ranged)",
+       "pre_damage": 346986.6529904821
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

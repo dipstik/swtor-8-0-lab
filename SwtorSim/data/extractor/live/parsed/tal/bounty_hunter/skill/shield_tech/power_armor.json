@@ -1,0 +1,48 @@
+{
+  "fqn": "tal.bounty_hunter.skill.shield_tech.power_armor",
+  "name": "Power Armor",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_energy",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_kinetic",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_rtg_armor",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null,
+      "enum_type": "modStatType_PercentOfCurrent"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.ion_gas_cyl_dmg"
+      }
+    }
+  ],
+  "icon": "powerarmor.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.mental_potency",
+  "name": "Mental Potency",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -20.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_in_balance"
+      }
+    }
+  ],
+  "icon": "mentalfocus.png"
+}

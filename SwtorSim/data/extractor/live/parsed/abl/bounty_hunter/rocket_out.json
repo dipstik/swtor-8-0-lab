@@ -1,0 +1,229 @@
+{
+  "fqn": "abl.bounty_hunter.rocket_out",
+  "name": "Rocket Out",
+  "icon": "merc_rocket_out.png",
+  "type": "active",
+  "cooldown": 17.0,
+  "max_charges": 1,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3633465023004960",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.root"
+        ]
+      },
+      {
+        "id": "3633465023004962",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      },
+      {
+        "id": "3633465023004997",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 3
+        }
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "3633465023004960"
+        },
+        {
+          "condition": "3633465023004962"
+        },
+        {
+          "condition": "3633465023004997"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Rocket Out",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.knockdown",
+                "tag.abl.debuff.lift",
+                "tag.abl.debuff.physics",
+                "tag.abl.debuff.banish",
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.deafen",
+                "tag.abl.debuff.snare",
+                "tag.abl.debuff.blind",
+                "tag.abl.debuff.stun",
+                "tag.abl.debuff.fear",
+                "tag.abl.debuff.sleep",
+                "tag.abl.debuff.hindered"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Smoke Screen",
+      "icon": "merc_comm_uti_smoke_screen.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_abl_time_pushback_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 1.0,
+              "amount_max": 1.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3633465023004995",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "16141088201678836672",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3633465023004995"
+        }
+      },
+      "tags": [
+        "tag.abl.buff.cover_bonuses",
+        "tag.abl.buff.cover_immunities",
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Rocket Out",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dive_to_point",
+              "floats": {
+                "distance": 2.0,
+                "speed": 3.0,
+                "dive_heading_degrees": 180.0
+              },
+              "ints": {
+                "ability_spec": 0,
+                "rank": 1,
+                "dive_heading_source": 2
+              },
+              "bools": {
+                "halt_movement": false
+              },
+              "strings": {
+                "dive_type": "DiveToStanding",
+                "dive_to_point_anim": "cb_2pistol_jet_charge_back_01_common"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

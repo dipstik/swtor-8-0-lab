@@ -1,0 +1,20 @@
+{
+  "fqn": "tal.jedi_knight.skill.focus.focused_resonance",
+  "name": "Focused Resonance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "jcforceprodigy.png"
+}

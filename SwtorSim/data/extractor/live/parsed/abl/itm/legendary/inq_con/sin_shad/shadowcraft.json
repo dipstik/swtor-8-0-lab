@@ -1,0 +1,311 @@
+{
+  "fqn": "abl.itm.legendary.inq_con.sin_shad.shadowcraft",
+  "name": "Shadowcraft",
+  "icon": "assassinstraining.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shadowcraft_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4509028466032913",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4509028466032913"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.phantom_stride",
+                "from_actor": 2
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4509028466032915",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4509028466032915"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_consular.shadow_stride",
+                "from_actor": 2
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.phantom_stride"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.jedi_consular.shadow_stride"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.phantom_stride"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.jedi_consular.shadow_stride"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_cloak",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_consular.force_cloak",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shadowcraft",
+      "icon": "Shadow_Move_6_0_purple.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 1.0,
+              "amount_max": 1.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 1.0,
+              "amount_max": 1.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.shadowcraft"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shadowcraft",
+      "icon": "Shadow_Move_6_0_blue.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 1.0,
+              "amount_max": 1.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 1.0,
+              "amount_max": 1.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.shadowcraft"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

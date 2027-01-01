@@ -1,0 +1,151 @@
+{
+  "fqn": "dis.mercenary.arsenal",
+  "tab_name": "Mercenary",
+  "package_name": "Arsenal",
+  "active_abilities": [
+    "abl.bounty_hunter.emergency_scan",
+    "abl.bounty_hunter.advanced_targeting",
+    "abl.player.dual_wield",
+    "abl.bounty_hunter.skill.utility.smoke_screen",
+    "abl.bounty_hunter.skill.arsenal.mods.hunter_killer_droid",
+    "abl.bounty_hunter.hunters_boon_passive",
+    "abl.bounty_hunter.power_surge",
+    "abl.bounty_hunter.cure",
+    "abl.bounty_hunter.hydraulic_overrides",
+    "abl.bounty_hunter.sweeping_blasters",
+    "abl.bounty_hunter.supercharge",
+    "abl.bounty_hunter.jet_boost",
+    "abl.bounty_hunter.rapid_shots",
+    "abl.bounty_hunter.kolto_overload",
+    "abl.bounty_hunter.death_from_above",
+    "abl.bounty_hunter.disabling_shot",
+    "abl.bounty_hunter.concussion_missile",
+    "abl.bounty_hunter.kolto_shot",
+    "abl.bounty_hunter.fusion_missile",
+    "abl.bounty_hunter.recharge_and_reload",
+    "abl.bounty_hunter.electro_net",
+    "abl.bounty_hunter.rail_shot",
+    "abl.bounty_hunter.energy_shield",
+    "abl.bounty_hunter.missile_blast",
+    "abl.bounty_hunter.determination",
+    "abl.bounty_hunter.rapid_scan",
+    "tal.bounty_hunter.skill.upgraded_arsenal",
+    "tal.bounty_hunter.skill.propulsion_systems",
+    "tal.bounty_hunter.skill.fuel_reserves",
+    "tal.bounty_hunter.skill.hired_protection",
+    "tal.bounty_hunter.skill.utility.adaptable_assailant",
+    "abl.bounty_hunter.skill.arsenal.terminal_velocity",
+    "abl.bounty_hunter.skill.arsenal.barrage",
+    "abl.bounty_hunter.skill.arsenal.priming_shot",
+    "abl.bounty_hunter.skill.arsenal.tracer_lock",
+    "abl.bounty_hunter.skill.arsenal.burning_shot",
+    "abl.bounty_hunter.skill.arsenal.heatseeker_missiles",
+    "abl.bounty_hunter.skill.arsenal.supercharged_gas_high_velocity",
+    "abl.bounty_hunter.skill.arsenal.vent_heat_plus",
+    "abl.bounty_hunter.skill.arsenal.blazing_bolts",
+    "abl.bounty_hunter.skill.arsenal.tracer_missile",
+    "abl.bounty_hunter.skill.arsenal.high_velocity_gas_cylinder",
+    "abl.bounty_hunter.skill.arsenal.supercharged_gas_high_velocity_vent_heat",
+    "abl.bounty_hunter.skill.arsenal.blowback",
+    "tal.bounty_hunter.skill.arsenal.honed_lock",
+    "tal.bounty_hunter.skill.arsenal.burst_mode",
+    "tal.bounty_hunter.skill.arsenal.riddle",
+    "tal.bounty_hunter.skill.arsenal.ironsights",
+    "tal.bounty_hunter.skill.arsenal.light_em_up",
+    "tal.bounty_hunter.skill.utility.thrill_of_the_hunt",
+    "tal.bounty_hunter.skill.arsenal.pinning_fire",
+    "tal.bounty_hunter.skill.arsenal.blazing_barrels",
+    "tal.bounty_hunter.skill.arsenal.target_tracking",
+    "tal.bounty_hunter.skill.arsenal.power_launcher"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "tal.bounty_hunter.skill.arsenal.mods.triple_trace"
+      ],
+      "2": [
+        "tal.bounty_hunter.skill.arsenal.mods.signature_shot"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.arsenal.mods.proficient_tracing"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.bounty_hunter.explosive_dart"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.utility.power_barrier"
+      ],
+      "3": [
+        "abl.bounty_hunter.stealth_scan"
+      ]
+    },
+    "39": {
+      "1": [
+        "tal.bounty_hunter.skill.arsenal.mods.customized_warhead"
+      ],
+      "2": [
+        "tal.bounty_hunter.skill.arsenal.mods.tracing_residue"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.arsenal.mods.thermonuclear_fusion"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.bounty_hunter.chaff_flare"
+      ],
+      "2": [
+        "abl.bounty_hunter.supercharged_celerity"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.power_overrides"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.bounty_hunter.skill.utility.improved_vents"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.utility.energy_rebounder"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.jet_escape"
+      ]
+    },
+    "64": {
+      "1": [
+        "tal.bounty_hunter.skill.utility.kolto_surge"
+      ],
+      "2": [
+        "tal.bounty_hunter.skill.utility.power_shield"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.tag_and_bag"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.bounty_hunter.responsive_safeguards"
+      ],
+      "2": [
+        "abl.bounty_hunter.rocket_out"
+      ],
+      "3": [
+        "abl.bounty_hunter.electro_dart"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.bounty_hunter.skill.utility.afterburners"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.utility.gyroscopic_alignment_jets"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.trauma_regulators"
+      ]
+    }
+  }
+}

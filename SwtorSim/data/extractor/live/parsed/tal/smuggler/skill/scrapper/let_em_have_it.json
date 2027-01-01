@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.scrapper.let_em_have_it",
+  "name": "Let 'Em Have It",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.lacerating_blast"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.lacerating_blast"
+      }
+    }
+  ],
+  "icon": "abl_agsm_sngs_crippling_diversion.png"
+}

@@ -1,0 +1,358 @@
+{
+  "fqn": "abl.sith_warrior.skill.carnage.berserk_ataru",
+  "name": "Berserk",
+  "icon": "berserk.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "4056201474081060",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 30,
+        "tags": [
+          "tag.abl.sith_warrior.fury_stacks"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4056201474081060"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Berserk",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.predation_effect_proc",
+                "tag.abl.sith_warrior.fury_stacks"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4056201474081093",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_warrior.frenzy_carnage"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4056201474081093"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.carnage.ferocity",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            },
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.carnage.berserk_ataru_frenzy_buff",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Berserk",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_spell_casting_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_spell_channeling_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_instant_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_warrior.ferocity"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_warrior.ferocity"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 60,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4056201474081077",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_warrior.skill.carnage.efficient_strikes",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4056201474081077"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_warrior.skill.carnage.massacre"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 70,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_warrior.sweeping_slash"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 70,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.sith_warrior.melee_ability",
+                "tag.abl.sith_warrior.force_ability"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 6,
+            "max_stack_charge": 6
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.berserk_ataru",
+        "tag.abl.sith_warrior.furies"
+      ],
+      "stack_charge": {
+        "initial": 6,
+        "max": 6,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Berserk",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.frenzy_carnage"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

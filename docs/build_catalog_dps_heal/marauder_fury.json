@@ -1,0 +1,361 @@
+{
+ "spec": "Marauder/Fury",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 2,
+ "base_perf": {
+  "damage_done_modifier_percentage": 0.58,
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.25,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "armor_penetration": 0.15,
+  "force_critical_damage": 0.1,
+  "melee_critical_damage": 0.1
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.25
+  ],
+  "Crit damage": [
+   0.1
+  ],
+  "Damage bonus": [
+   0.05,
+   0.58
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ],
+  "Armor pen": [
+   0.15
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Subjugate",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Dark Synergy",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Unrelenting Rage",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Snaring Slash",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Overwhelming Slashes",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Predation",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Seething Defense",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Furious Discovery",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Obliteration",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Furious Power",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Criticality",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Furious Rumination",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Inexorable",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Gravity Vortex",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Interloper",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Cloak of Retribution",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Path Carver",
+    "delta": {
+     "damage_done_modifier_percentage": 0.15
+    }
+   },
+   {
+    "col": 3,
+    "name": "Blood Ward",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Force Choke",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Mad Dash",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Undying Rage",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Thirst for Rage",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Interceptor",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Brazen",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 1,
+ "perf_options": [
+  "L64c2 Path Carver"
+ ],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Dark Synergy"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Unrelenting Rage"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Predation"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "name": "Obliteration"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Gravity Vortex"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Interloper"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Mad Dash"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Undying Rage"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "name": "Brazen"
+  }
+ ],
+ "n_nonflat_options": 9,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "damage_done_modifier_percentage": 0.58,
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.25,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "armor_penetration": 0.15,
+    "force_critical_damage": 0.1,
+    "melee_critical_damage": 0.1
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.25
+    ],
+    "Crit damage": [
+     0.1
+    ],
+    "Damage bonus": [
+     0.05,
+     0.58
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ],
+    "Armor pen": [
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.15
+   },
+   "total": {
+    "damage_done_modifier_percentage": 0.73,
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.25,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "armor_penetration": 0.15,
+    "force_critical_damage": 0.1,
+    "melee_critical_damage": 0.1
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.25
+    ],
+    "Crit damage": [
+     0.1
+    ],
+    "Damage bonus": [
+     0.05,
+     0.73
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ],
+    "Armor pen": [
+     0.15
+    ]
+   }
+  }
+ ]
+}

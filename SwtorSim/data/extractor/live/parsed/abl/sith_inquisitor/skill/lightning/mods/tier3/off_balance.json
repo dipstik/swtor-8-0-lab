@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.mods.tier3.off_balance",
+  "name": "Off Balance",
+  "icon": "sorc_sage_uti_dizzying_force.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

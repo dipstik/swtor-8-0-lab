@@ -1,0 +1,175 @@
+{
+  "fqn": "abl.sith_warrior.retaliation",
+  "name": "Retaliation",
+  "icon": "abl_sw_ju_Retaliation.png",
+  "type": "active",
+  "cooldown": 6.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 2.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.retaliation",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "1582223002173777",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_warrior.enable_riposte"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "1582223002173777"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Retaliation",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.7300000190734863,
+              "amp": 0.15000000596046448,
+              "shp_min": 0.17299999296665192,
+              "shp_max": 0.17299999296665192,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.melee_damage",
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.sith_warrior.furious_focus_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.retaliation",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Retaliation_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.immortal.enraged_defense_immortal"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_timer_expired",
+              "delay": 1.5
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "1582223002173784",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.sith_warrior.skill.immortal.enraged_defense_immortal",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "1582223002173784"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.retaliation",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "tick_interval": 1.5,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

@@ -1,0 +1,9193 @@
+{
+ "patch": "8.0.0c",
+ "class": "Sniper",
+ "spec": "Marksmanship",
+ "class_folder": "sniper",
+ "source": "disciplines/sniper/marksmanship.json",
+ "tree": [
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.shrap_shot",
+   "name": "Shrap Shot"
+  },
+  {
+   "level": 23,
+   "column": 2,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.relentless_ambush",
+   "name": "Relentless Ambush"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.targeted_ambush",
+   "name": "Targeted Ambush"
+  },
+  {
+   "level": 27,
+   "column": 1,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier1.evasive_maneuver",
+   "name": "Evasive Maneuvers"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "fqn": "abl.agent.maim",
+   "name": "Maim"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "fqn": "abl.agent.skill.mods.tier1.shatter_snipe",
+   "name": "Shatter Snipe"
+  },
+  {
+   "level": 39,
+   "column": 1,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.penetrating_rounds",
+   "name": "Penetrating Rounds"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.efficient_shots",
+   "name": "Energy Barrel"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.retargeting",
+   "name": "Retargeting"
+  },
+  {
+   "level": 43,
+   "column": 1,
+   "fqn": "abl.agent.skill.marksmanship.mods.passive.ballistic_redistribution",
+   "name": "Ballistic Redistribution"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "fqn": "abl.agent.target_acquired",
+   "name": "Target Acquired"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "fqn": "abl.agent.skill.marksmanship.mods.passive.lazer_focus",
+   "name": "Lazer Focus"
+  },
+  {
+   "level": 51,
+   "column": 1,
+   "fqn": "abl.agent.skill.utility.snap_shot",
+   "name": "Snap Shot"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "fqn": "abl.agent.skill.utility.ballistic_damper",
+   "name": "Ballistic Dampers"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "fqn": "tal.agent.skill.utility.pillbox_sniper",
+   "name": "Pillbox Sniper"
+  },
+  {
+   "level": 64,
+   "column": 1,
+   "fqn": "abl.agent.skill.utility.vital_regulators",
+   "name": "Vital Regulators"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "fqn": "tal.agent.skill.utility.imperial_efficiency",
+   "name": "Ruthless Efficiency"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "fqn": "tal.agent.skill.utility.over_prepared",
+   "name": "Over-prepared"
+  },
+  {
+   "level": 68,
+   "column": 1,
+   "fqn": "abl.agent.hololocate",
+   "name": "Hololocate"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "fqn": "abl.agent.orbital_strike",
+   "name": "Orbital Strike"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "fqn": "abl.agent.ballistic_shield",
+   "name": "Ballistic Shield"
+  },
+  {
+   "level": 73,
+   "column": 1,
+   "fqn": "tal.agent.skill.utility.augmented_shields",
+   "name": "Augmented Shields"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "fqn": "tal.agent.skill.utility.calculated_pursuit",
+   "name": "Calculated Pursuit"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "fqn": "tal.agent.skill.utility.seek_cover",
+   "name": "Seek Cover"
+  }
+ ],
+ "entries": {
+  "abl.agent.recuperate": {
+   "fqn": "abl.agent.recuperate",
+   "name": "Recuperate",
+   "type": "active",
+   "path": "parsed/abl/agent/recuperate.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 15.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.player.rest_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Recuperate",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recuperate",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Recuperate",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recuperate",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recuperate",
+     "trigger": [
+      "on_channeling_ended"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.rifle_shot_optimize": {
+   "fqn": "abl.agent.rifle_shot_optimize",
+   "name": "Rifle Shot",
+   "type": "active",
+   "path": "parsed/abl/agent/rifle_shot_optimize.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Rifle Shot",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.spotter": {
+   "fqn": "abl.agent.spotter",
+   "name": "Spotter",
+   "type": "passive",
+   "path": "parsed/abl/agent/spotter.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthDetectEffectiveLevel",
+     "raw": "STAT_cbtStealthDetectEffectiveLevel",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 30.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 30
+     },
+     "gates": null,
+     "effect": "Spotter",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Spotter_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.state.take_cover",
+          "from_actor": 2
+         }
+        },
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.state.take_portable_cover",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Spotter_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Spotter_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Spotter_2",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Spotter",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    }
+   ]
+  },
+  "abl.agent.escape": {
+   "fqn": "abl.agent.escape",
+   "name": "Escape",
+   "type": "active",
+   "path": "parsed/abl/agent/escape.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.is_jailbreak",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.countermeasures": {
+   "fqn": "abl.agent.countermeasures",
+   "name": "Countermeasures",
+   "type": "active",
+   "path": "parsed/abl/agent/countermeasures.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Countermeasures",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Countermeasures",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.skill.utility.curative_agent"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Countermeasures",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Countermeasures",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.agent.snipe": {
+   "fqn": "abl.agent.snipe",
+   "name": "Snipe",
+   "type": "active",
+   "path": "parsed/abl/agent/snipe.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "cast",
+    "duration": 1.5
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.snipe",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.cover_only_abilities",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Snipe",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Snipe",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Snipe",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.skill.marksmanship.followthrough"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.suppressive_fire": {
+   "fqn": "abl.agent.suppressive_fire",
+   "name": "Suppressive Fire",
+   "type": "active",
+   "path": "parsed/abl/agent/suppressive_fire.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 4.5
+   },
+   "target_rule": "ground",
+   "tags": [
+    "tag.abl.agent.aoe_abilities",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Suppressive Fire_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Suppressive Fire_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Suppressive Fire_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.imperial_preparation": {
+   "fqn": "abl.agent.imperial_preparation",
+   "name": "Meticulous Preparation",
+   "type": "active",
+   "path": "parsed/abl/agent/imperial_preparation.json",
+   "cooldown": 180.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Over-prepared",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Over-prepared",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Over-prepared",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Over-prepared",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Meticulous Preparation",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Over-prepared",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.agent.cover_pulse": {
+   "fqn": "abl.agent.cover_pulse",
+   "name": "Cover Pulse",
+   "type": "active",
+   "path": "parsed/abl/agent/cover_pulse.json",
+   "cooldown": 30.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Cover Pulse",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover Pulse",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Immobilized (Tech)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Slowed (Tech)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    }
+   ]
+  },
+  "abl.agent.distraction": {
+   "fqn": "abl.agent.distraction",
+   "name": "Distraction",
+   "type": "active",
+   "path": "parsed/abl/agent/distraction.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Distraction",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Distraction",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.diversion": {
+   "fqn": "abl.agent.diversion",
+   "name": "Diversion",
+   "type": "active",
+   "path": "parsed/abl/agent/diversion.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "ground",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 0.5,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_accuracy",
+     "raw": "STAT_cbt_melee_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 0.5,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_accuracy",
+     "raw": "STAT_cbt_tech_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 0.5,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_accuracy",
+     "raw": "STAT_cbt_force_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 0.5,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_accuracy",
+     "raw": "STAT_cbt_melee_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_accuracy",
+     "raw": "STAT_cbt_tech_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_accuracy",
+     "raw": "STAT_cbt_force_accuracy",
+     "pct": 0.0,
+     "min": -0.45,
+     "max": -0.45,
+     "value": -0.45,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Diversion (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 7
+     },
+     "gates": null,
+     "effect": "Controlled Chaos",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Diversion_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Diversion_2",
+       "trigger": [
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.controlled_chaos",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "if_toughness",
+         "negated": true,
+         "comparison": "eq"
+        }
+       ]
+      },
+      {
+       "via_effect": 6,
+       "via_name": "Diversion",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 7,
+       "via_name": "Diversion_7",
+       "trigger": [
+        {
+         "trigger": "on_stack_charge_increased"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Diversion_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Diversion_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Diversion_2",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "if_toughness",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 8.0
+    },
+    {
+     "effect": "Diversion (Tech)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Diversion (Tech)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.crippling_diversion"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Diversion (Tech)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Diversion (Tech)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.crippling_diversion"
+     ],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Diversion_2",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.controlled_chaos",
+      "has_effect",
+      "if_toughness"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 8.0
+    },
+    {
+     "effect": "Diversion",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Diversion_7",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Controlled Chaos",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    }
+   ]
+  },
+  "abl.agent.shield_probe": {
+   "fqn": "abl.agent.shield_probe",
+   "name": "Shield Probe",
+   "type": "active",
+   "path": "parsed/abl/agent/shield_probe.json",
+   "cooldown": 30.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Toxic Regulators",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Shield Probe",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Toxic Regulators",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Shield Probe",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Toxic Regulators",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Shield Probe",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Toxic Regulators",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Shield Probe",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shield Probe",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Shield Probe",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "abl.agent.skill.utility.med_shield"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Shield Probe",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.toxic_regulators"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Toxic Regulators",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.state.take_cover": {
+   "fqn": "abl.state.take_cover",
+   "name": "Take Cover",
+   "type": "active",
+   "path": "parsed/abl/state/take_cover.json",
+   "cooldown": 1.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "cover_object",
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.agent.rifle_shot_optimize",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.hold_position",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.smuggler.flurry_of_bolts_optimize",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.hold_position",
+       "negated": false
+      }
+     ],
+     "effect": "Cover",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "cover_defense_modifier_fixed",
+     "raw": "STAT_cbt_cover_defense_modifier_fixed",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_not_player",
+       "negated": false
+      }
+     ],
+     "effect": "Cover",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cover Screen",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Cover",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.hold_your_ground",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.smuggler.skill.utility.hold_your_ground",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "abl_time_pushback_modifier_percentage",
+     "raw": "STAT_abl_time_pushback_modifier_percentage",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Cover",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_energy_regen_rate",
+     "raw": "STAT_cbt_tech_energy_regen_rate",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.skill.marksmanship.snipers_nest",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.skill.sharpshooter.foxhole",
+       "negated": false
+      }
+     ],
+     "effect": "Cover",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.05,
+     "max": -0.05,
+     "value": -0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.skill.utility.deployed_shields",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.skill.utility.riot_screen",
+       "negated": false
+      }
+     ],
+     "effect": "Cover",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Take Cover",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_not_in_cover",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Calculated Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Calculated Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Take Cover_12",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Take Cover_12",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.charged_burst"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Hot Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.skill.dirty_fighting.dirty_blast"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Hot Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.charged_burst"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Take Cover_11",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.skill.dirty_fighting.dirty_blast"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Take Cover_11",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": 4.0,
+     "amount_max": 4.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": 4.0,
+     "amount_max": 4.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Take Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_in_cover"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Take Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_not_in_cover"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.rifle_shot_optimize",
+      "tal.agent.hold_position",
+      "abl.smuggler.flurry_of_bolts_optimize",
+      "tal.smuggler.hold_position"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_player"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_damage_taken",
+      "on_damage_taken",
+      "on_damage_dealt",
+      "on_damage_dealt",
+      "on_weapon_mode_changed",
+      "on_weapon_mode_changed"
+     ],
+     "gates": [
+      "is_not_player"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_not_player"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.hold_your_ground",
+      "tal.smuggler.skill.utility.hold_your_ground"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover Screen",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cover Screen",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unshakable",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.calculated_pursuit",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_stack_charge_decreased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_casting",
+      "is_casting"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Take Cover_12",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Take Cover_12",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.smuggler.skill.utility.hot_pursuit",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_stack_charge_decreased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_casting",
+      "is_casting"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Take Cover_11",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Take Cover_11",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.marksmanship.snipers_nest",
+      "tal.smuggler.skill.sharpshooter.foxhole"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.deployed_shields",
+      "tal.smuggler.skill.utility.riot_screen"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Take Cover_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.leg_shot": {
+   "fqn": "abl.agent.leg_shot",
+   "name": "Leg Shot",
+   "type": "active",
+   "path": "parsed/abl/agent/leg_shot.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Leg Shot_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Leg Shot_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Immobilized (Physical)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Immobilized (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.debilitating_shots"
+     ],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Slowed (Physical)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Slowed (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.debilitating_shots"
+     ],
+     "negated": [],
+     "duration": 5.0
+    }
+   ]
+  },
+  "abl.agent.covered_escape": {
+   "fqn": "abl.agent.covered_escape",
+   "name": "Covered Escape",
+   "type": "active",
+   "path": "parsed/abl/agent/covered_escape.json",
+   "cooldown": 20.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "ground_self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Covered Escape",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Covered Escape",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Covered Escape",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Covered Escape",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Covered Escape",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Covered Escape",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Covered Escape",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Covered Escape",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Entrench",
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.skill.utility.siege_bunker",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.marksmanship.portable_bunker",
+      "is_in_cover"
+     ],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.siege_bunker"
+     ],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.seek_cover"
+     ],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Seek Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.skill.virulence.corrosive_mine"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Covered Escape_6",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 8.0
+    },
+    {
+     "effect": "Corrosive Mine",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Covered Escape",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.tactical_retreat"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.corrosive_dart": {
+   "fqn": "abl.agent.corrosive_dart",
+   "name": "Corrosive Dart",
+   "type": "active",
+   "path": "parsed/abl/agent/corrosive_dart.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.damage_over_time"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_ranged_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_ranged_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Marked (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Corrosive Dart",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": true
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Corrosive Dart",
+       "trigger": [
+        {
+         "trigger": "on_effect_received",
+         "tags": [
+          "tag.abl.agent.recently_hit_by_corrosive_grenade"
+         ],
+         "ints": {
+          "actor": 2
+         }
+        },
+        {
+         "trigger": "on_pre_death"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.virulence.corrosive_dispersion",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.lethality.lethal_proliferation",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Corrosive Dart_3",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Corrosive Dart",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_refresh"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.imperial_targeting",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.toxic_regulators",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.toxic_regulators",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh",
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.corrosive_microbes",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "random_chance"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_effect_received",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.corrosive_dispersion",
+      "tal.agent.skill.lethality.lethal_proliferation"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.1
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.toxic_regulators",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh",
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.corrosive_microbes",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "random_chance"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_effect_received",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.corrosive_dispersion",
+      "tal.agent.skill.lethality.lethal_proliferation"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.agent.imperial_targeting"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Marked (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.decay"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.corrosive_microbes",
+      "random_chance"
+     ],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.toxic_regulators",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh",
+      "on_tick",
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.lethality.corrosive_microbes",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "has_effect",
+      "tal.agent.skill.lethality.toxic_regulators",
+      "random_chance"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_effect_received",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.corrosive_dispersion",
+      "tal.agent.skill.lethality.lethal_proliferation"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.agent.imperial_targeting"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.decay"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.agent.imperial_targeting"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.virulence.decay"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Corrosive Dart",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.adrenaline_probe": {
+   "fqn": "abl.agent.adrenaline_probe",
+   "name": "Adrenaline Probe",
+   "type": "active",
+   "path": "parsed/abl/agent/adrenaline_probe.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.agent.probe_abilities",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Adrenaline Probe",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Adrenaline Probe",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.agent.fragmentation_grenade": {
+   "fqn": "abl.agent.fragmentation_grenade",
+   "name": "Fragmentation Grenade",
+   "type": "active",
+   "path": "parsed/abl/agent/fragmentation_grenade.json",
+   "cooldown": 6.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.explosive_engineering",
+    "tag.abl.agent.instant_damage"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Fragmentation Grenade_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fragmentation Grenade_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Thrown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Fragmentation Grenade",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target",
+      "if_toughness",
+      "tal.agent.skirmisher"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "abl.state.take_cover_wrapper": {
+   "fqn": "abl.state.take_cover_wrapper",
+   "name": "Take Cover",
+   "type": "active",
+   "path": "parsed/abl/state/take_cover_wrapper.json",
+   "cooldown": 1.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Take Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.state.take_portable_cover": {
+   "fqn": "abl.state.take_portable_cover",
+   "name": "Crouch",
+   "type": "active",
+   "path": "parsed/abl/state/take_portable_cover.json",
+   "cooldown": 1.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.agent.rifle_shot_optimize",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.hold_position",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.smuggler.flurry_of_bolts_optimize",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.hold_position",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "cover_defense_modifier_fixed",
+     "raw": "STAT_cbt_cover_defense_modifier_fixed",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_not_player",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cover Screen",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.hold_your_ground",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.smuggler.skill.utility.hold_your_ground",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "abl_time_pushback_modifier_percentage",
+     "raw": "STAT_abl_time_pushback_modifier_percentage",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_energy_regen_rate",
+     "raw": "STAT_cbt_tech_energy_regen_rate",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.skill.sharpshooter.foxhole",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.skill.marksmanship.snipers_nest",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.05,
+     "max": -0.05,
+     "value": -0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.skill.utility.deployed_shields",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.smuggler.skill.utility.riot_screen",
+       "negated": false
+      }
+     ],
+     "effect": "Crouch",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Crouch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Calculated Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Calculated Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.charged_burst"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Hot Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.skill.dirty_fighting.dirty_blast"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Hot Pursuit",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.charged_burst"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Crouch_10",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.skill.dirty_fighting.dirty_blast"
+     ],
+     "stat_id": 390,
+     "amount": 1.0,
+     "effect": "Crouch_10",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": 4.0,
+     "amount_max": 4.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": 4.0,
+     "amount_max": 4.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.rifle_shot_optimize",
+      "tal.agent.hold_position"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.smuggler.flurry_of_bolts_optimize",
+      "tal.smuggler.hold_position"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_not_player"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.hold_your_ground",
+      "tal.smuggler.skill.utility.hold_your_ground"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Cover Screen",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cover Screen",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unshakable",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.calculated_pursuit",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_stack_charge_decreased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Calculated Pursuit",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_casting",
+      "is_casting"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.smuggler.skill.utility.hot_pursuit",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_stack_charge_decreased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hot Pursuit",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_casting",
+      "is_casting"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Crouch_10",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Crouch_10",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.smuggler.skill.sharpshooter.foxhole",
+      "tal.agent.skill.marksmanship.snipers_nest"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.deployed_shields",
+      "tal.smuggler.skill.utility.riot_screen"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_damage_taken",
+      "on_damage_taken",
+      "on_damage_dealt",
+      "on_damage_dealt",
+      "on_weapon_mode_changed",
+      "on_weapon_mode_changed"
+     ],
+     "gates": [
+      "is_not_player"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Crouch_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.entrench": {
+   "fqn": "abl.agent.entrench",
+   "name": "Entrench",
+   "type": "active",
+   "path": "parsed/abl/agent/entrench.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Entrench_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Entrench_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.seek_cover"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Seek Cover",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.augmented_shields"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.seek_cover"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.augmented_shields"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.seek_cover",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 20.0
+    },
+    {
+     "effect": "Entrench",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    }
+   ]
+  },
+  "abl.agent.coordination_passive": {
+   "fqn": "abl.agent.coordination_passive",
+   "name": "Coordination",
+   "type": "passive",
+   "path": "parsed/abl/agent/coordination_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.buff.social"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_damage_bonus",
+     "raw": "STAT_cbt_force_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_damage_bonus",
+     "raw": "STAT_cbt_melee_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_damage_bonus",
+     "raw": "STAT_cbt_ranged_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_damage_bonus",
+     "raw": "STAT_cbt_tech_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_force",
+     "raw": "stat_cbt_healing_power_force",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_tech",
+     "raw": "stat_cbt_healing_power_tech",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "mastery",
+     "raw": "STAT_att_mastery",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Hunter's Boon",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unnatural Might",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mark of Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Coordination",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hunter's Boon",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.agent.hold_position": {
+   "fqn": "tal.agent.hold_position",
+   "name": "Hold Position",
+   "type": null,
+   "path": "parsed/tal/agent/hold_position.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.cover.hold_position"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.imperial_targeting": {
+   "fqn": "tal.agent.imperial_targeting",
+   "name": "Efficient Targeting",
+   "type": null,
+   "path": "parsed/tal/agent/imperial_targeting.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 0.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 2.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 2.0,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 2.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 0.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 0.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 0.5,
+     "source": "tal.agent.imperial_targeting"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 0.5,
+     "source": "tal.agent.imperial_targeting"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.energy_tanks": {
+   "fqn": "tal.agent.energy_tanks",
+   "name": "Energy Tanks",
+   "type": null,
+   "path": "parsed/tal/agent/energy_tanks.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "tech_energy_max",
+     "raw": "STAT_cbt_tech_energy_max",
+     "value": 10.0,
+     "source": "tal.agent.energy_tanks"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.steady_shots": {
+   "fqn": "tal.agent.steady_shots",
+   "name": "Steady Shots",
+   "type": null,
+   "path": "parsed/tal/agent/steady_shots.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.agent.steady_shots"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.agent.steady_shots"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.agent.steady_shots"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.agent.steady_shots"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.agent.skill.marksmanship.double_laze": {
+   "fqn": "abl.agent.skill.marksmanship.double_laze",
+   "name": "Double Laze",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/double_laze.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.laze_target"
+     ],
+     "stat_id": 422,
+     "amount": 1.0,
+     "effect": "Double Laze_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.laze_plus"
+     ],
+     "stat_id": 422,
+     "amount": 1.0,
+     "effect": "Double Laze_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Double Laze_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.corrosive_followthrough": {
+   "fqn": "abl.agent.skill.marksmanship.corrosive_followthrough",
+   "name": "Corrosive Followthrough",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/corrosive_followthrough.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.corrosive_dart"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Corrosive Followthrough_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.smuggler.vital_shot"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Corrosive Followthrough_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Corrosive Followthrough_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.marksmans_finesse": {
+   "fqn": "abl.agent.skill.marksmanship.marksmans_finesse",
+   "name": "Marksman's Finesse",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/marksmans_finesse.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.followthrough"
+     ],
+     "stat_id": 166,
+     "amount": 0.1,
+     "effect": "Marksman's Finesse",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.followthrough"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Marksman's Finesse",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Marksman's Finesse_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Marksman's Finesse",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Marksman's Finesse",
+     "trigger": [
+      "on_refresh"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Marksman's Finesse",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.penetrating_blasts": {
+   "fqn": "abl.agent.skill.marksmanship.penetrating_blasts",
+   "name": "Penetrating Blasts",
+   "type": "active",
+   "path": "parsed/abl/agent/skill/marksmanship/penetrating_blasts.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "channel",
+    "duration": 2.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.snipe_and_blindside_dmg",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.cover_only_abilities",
+    "tag.abl.agent.rifle_ability",
+    "tag.abl.agent.series_of_shots",
+    "tag.abl.agent.penetrating_blasts"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Penetrating Blasts_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_specified_resource_amount",
+         "negated": false,
+         "comparison": "gte",
+         "resource_amount": 4.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Penetrating Blasts_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_specified_resource_amount",
+         "negated": false,
+         "comparison": "gte",
+         "resource_amount": 4.0
+        }
+       ]
+      },
+      {
+       "via_effect": 6,
+       "via_name": "Penetrating Blasts",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_primary_target",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_apply",
+      "on_tick",
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Penetrating Blasts",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "abl.agent.skill.marksmanship.followthrough",
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Scattershot",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_tick",
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Blasts_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.recoil_control": {
+   "fqn": "abl.agent.skill.marksmanship.recoil_control",
+   "name": "Recoil Control",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/recoil_control.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Recoil Control_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recoil Control_2",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Recoil Control_3",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Recoil Control_3",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Recoil Control_2",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Recoil Control_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recoil Control_3",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Recoil Control_3",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.sniper_volley": {
+   "fqn": "abl.agent.skill.marksmanship.sniper_volley",
+   "name": "Sniper Volley",
+   "type": "active",
+   "path": "parsed/abl/agent/skill/marksmanship/sniper_volley.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "tech_energy_regen_rate",
+     "raw": "STAT_cbt_tech_energy_regen_rate",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sniper Volley",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "spell_casting_reduction_percentage",
+     "raw": "STAT_cbt_spell_casting_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sniper Volley",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "spell_channeling_reduction_percentage",
+     "raw": "STAT_cbt_spell_channeling_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sniper Volley",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_energy_regen_rate_modifier_percentage",
+     "raw": "STAT_cbt_tech_energy_regen_rate_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sniper Volley",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "instant_reduction_percentage",
+     "raw": "stat_cbt_instant_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sniper Volley",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sniper Volley",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.honed_shots": {
+   "fqn": "abl.agent.skill.marksmanship.honed_shots",
+   "name": "Honed Shots",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/honed_shots.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 79,
+     "amount": 0.04,
+     "effect": "Honed Shots",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 122,
+     "amount": 0.04,
+     "effect": "Honed Shots",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Honed Shots_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Honed Shots",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.laze_plus": {
+   "fqn": "abl.agent.skill.marksmanship.laze_plus",
+   "name": "Double Tap Target",
+   "type": "active",
+   "path": "parsed/abl/agent/skill/marksmanship/laze_plus.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.engineering.explosive_probe"
+     ],
+     "stat_id": 135,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.cull"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.takedown"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.agent.followthrough_dmg"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.engineering.explosive_probe"
+     ],
+     "stat_id": 135,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.cull"
+     ],
+     "stat_id": 122,
+     "amount": 1.0,
+     "effect": "Double Tap Target",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 40.0
+    },
+    {
+     "effect": "Double Tap Target",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 40.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.zeroing_shots": {
+   "fqn": "abl.agent.skill.marksmanship.zeroing_shots",
+   "name": "Zeroing Shots",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/zeroing_shots.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 62,
+     "amount": -0.25,
+     "effect": "Zeroing Shots",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Zeroing Shots_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Zeroing Shots",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Zeroing Shots",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.agent.takedown": {
+   "fqn": "abl.agent.takedown",
+   "name": "Takedown",
+   "type": "active",
+   "path": "parsed/abl/agent/takedown.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.takedown",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Takedown_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Takedown_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Takedown_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.skill.marksmanship.followthrough"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.muzzle_fluting": {
+   "fqn": "abl.agent.skill.marksmanship.muzzle_fluting",
+   "name": "Muzzle Fluting",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/muzzle_fluting.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 69,
+     "amount": -5.0,
+     "effect": "Muzzle Fluting",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Muzzle Fluting_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Muzzle Fluting",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Muzzle Fluting",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.ambush": {
+   "fqn": "abl.agent.skill.marksmanship.ambush",
+   "name": "Ambush",
+   "type": "active",
+   "path": "parsed/abl/agent/skill/marksmanship/ambush.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "cast",
+    "duration": 2.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.ambush",
+    "tag.abl.agent.cover_only_abilities",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ambush_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ambush_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ambush",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Critically Wounded",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Ambush",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Ambush",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ambush_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.agent.skill.marksmanship.followthrough"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.finish_the_job": {
+   "fqn": "abl.agent.skill.marksmanship.finish_the_job",
+   "name": "Finish the Job",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/finish_the_job.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.takedown"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Finish the Job",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Finish the Job_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "if_health"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Finish the Job",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Finish the Job",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Finish the Job",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.followthrough": {
+   "fqn": "abl.agent.skill.marksmanship.followthrough",
+   "name": "Followthrough",
+   "type": "active",
+   "path": "parsed/abl/agent/skill/marksmanship/followthrough.json",
+   "cooldown": 9.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.rifle_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Followthrough_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Followthrough_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Followthrough",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.25
+    },
+    {
+     "effect": "Followthrough",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.25
+    },
+    {
+     "effect": "Followthrough_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.agent.skill.marksmanship.heavy_diversion": {
+   "fqn": "tal.agent.skill.marksmanship.heavy_diversion",
+   "name": "Heavy Diversion",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/heavy_diversion.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.headshot": {
+   "fqn": "tal.agent.skill.marksmanship.headshot",
+   "name": "Headshot",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/headshot.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.15,
+     "source": "tal.agent.skill.marksmanship.headshot"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_energy",
+     "raw": "STAT_abl_cost_energy",
+     "value": -3.0,
+     "source": "tal.agent.skill.marksmanship.headshot"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.15,
+     "source": "tal.agent.skill.marksmanship.headshot"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.between_the_eyes": {
+   "fqn": "tal.agent.skill.marksmanship.between_the_eyes",
+   "name": "Between the Eyes",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/between_the_eyes.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.between_the_eyes"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.04,
+     "source": "tal.agent.skill.marksmanship.between_the_eyes"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.04,
+     "source": "tal.agent.skill.marksmanship.between_the_eyes"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.rapid_fire": {
+   "fqn": "tal.agent.skill.marksmanship.rapid_fire",
+   "name": "Rapid Fire",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/rapid_fire.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.agent.skill.marksmanship.rapid_fire"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.agent.skill.marksmanship.rapid_fire"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.portable_bunker": {
+   "fqn": "tal.agent.skill.marksmanship.portable_bunker",
+   "name": "Portable Bunker",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/portable_bunker.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 3.0,
+     "source": "tal.agent.skill.marksmanship.portable_bunker"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.imperial_assassin": {
+   "fqn": "tal.agent.skill.marksmanship.imperial_assassin",
+   "name": "Elite Assassin",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/imperial_assassin.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.imperial_assassin"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.imperial_assassin"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.imperial_assassin"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.imperial_assassin"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.1,
+     "source": "tal.agent.skill.marksmanship.imperial_assassin"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.snipers_nest": {
+   "fqn": "tal.agent.skill.marksmanship.snipers_nest",
+   "name": "Sniper's Nest",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/snipers_nest.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.accurized_rifle": {
+   "fqn": "tal.agent.skill.marksmanship.accurized_rifle",
+   "name": "Accurized Rifle",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/accurized_rifle.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.15,
+     "source": "tal.agent.skill.marksmanship.accurized_rifle"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.3,
+     "source": "tal.agent.skill.marksmanship.accurized_rifle"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.marksmanship.precision_ambush": {
+   "fqn": "tal.agent.skill.marksmanship.precision_ambush",
+   "name": "Precision Ambush",
+   "type": null,
+   "path": "parsed/tal/agent/skill/marksmanship/precision_ambush.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "value": 0.2,
+     "source": "tal.agent.skill.marksmanship.precision_ambush"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.agent.skill.marksmanship.mods.tier2.shrap_shot": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.shrap_shot",
+   "name": "Shrap Shot",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier2/shrap_shot.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shrap Shot_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier2.relentless_ambush": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.relentless_ambush",
+   "name": "Relentless Ambush",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier2/relentless_ambush.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 69,
+     "amount": -5.0,
+     "effect": "Relentless Ambush_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 64,
+     "amount": -1.5,
+     "effect": "Relentless Ambush",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Relentless Ambush_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Relentless Ambush_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Relentless Ambush",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier2.targeted_ambush": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier2.targeted_ambush",
+   "name": "Targeted Ambush",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier2/targeted_ambush.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.ambush"
+     ],
+     "stat_id": 123,
+     "amount": 0.2,
+     "effect": "Targeted Ambush_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Targeted Ambush_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier1.evasive_maneuver": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier1.evasive_maneuver",
+   "name": "Evasive Maneuvers",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier1/evasive_maneuver.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Evasive Maneuvers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Evasive Maneuvers_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.agent.countermeasures",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Evasive Maneuvers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Evasive Maneuvers_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.agent.countermeasures",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_force_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_force_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.75,
+     "max": -0.75,
+     "value": -0.75,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.hold_position",
+       "negated": false
+      }
+     ],
+     "effect": "Evasive Maneuvers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Evasive Maneuvers_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.agent.countermeasures",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_tech_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_tech_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.75,
+     "max": -0.75,
+     "value": -0.75,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.agent.hold_position",
+       "negated": false
+      }
+     ],
+     "effect": "Evasive Maneuvers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Evasive Maneuvers_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.agent.countermeasures",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Evasive Maneuvers_1",
+     "trigger": [
+      "on_ability_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Evasive Maneuvers",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.tactical_retreat"
+     ],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Evasive Maneuvers",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Evasive Maneuvers",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.hold_position"
+     ],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.agent.maim": {
+   "fqn": "abl.agent.maim",
+   "name": "Maim",
+   "type": "active",
+   "path": "parsed/abl/agent/maim.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.agent.energy_blade_ability",
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.agent.instant_damage"
+   ],
+   "sources": [
+    "tree L27 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.agent.takedown"
+     ],
+     "stat_id": 79,
+     "amount": 0.15,
+     "effect": "Executioner",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Maim_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Maim_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Stunned (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Executioner",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Executioner",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.agent.skill.mods.tier1.shatter_snipe": {
+   "fqn": "abl.agent.skill.mods.tier1.shatter_snipe",
+   "name": "Shatter Snipe",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/mods/tier1/shatter_snipe.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Trauma (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Shatter Snipe_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.agent.snipe_and_blindside_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 123,
+     "amount": 0.2,
+     "effect": "Shatter Snipe_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 123,
+     "amount": 0.2,
+     "effect": "Shatter Snipe_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 136,
+     "amount": 0.2,
+     "effect": "Shatter Snipe_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shatter Snipe_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Trauma (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Shatter Snipe_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier3.penetrating_rounds": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.penetrating_rounds",
+   "name": "Penetrating Rounds",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier3/penetrating_rounds.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.penetrating_blasts"
+     ],
+     "stat_id": 166,
+     "amount": 0.2,
+     "effect": "Penetrating Rounds_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Penetrating Rounds_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Penetrating Rounds_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier3.efficient_shots": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.efficient_shots",
+   "name": "Energy Barrel",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier3/efficient_shots.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.penetrating_blasts"
+     ],
+     "stat_id": 69,
+     "amount": 10.0,
+     "effect": "Energy Barrel_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.penetrating_blasts"
+     ],
+     "stat_id": 122,
+     "amount": 0.2,
+     "effect": "Energy Barrel_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.marksmanship.penetrating_blasts"
+     ],
+     "stat_id": 123,
+     "amount": 0.2,
+     "effect": "Energy Barrel_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Energy Barrel_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.tier3.retargeting": {
+   "fqn": "abl.agent.skill.marksmanship.mods.tier3.retargeting",
+   "name": "Retargeting",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/tier3/retargeting.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Retargeting_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.passive.ballistic_redistribution": {
+   "fqn": "abl.agent.skill.marksmanship.mods.passive.ballistic_redistribution",
+   "name": "Ballistic Redistribution",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/passive/ballistic_redistribution.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ballistic Redistribution_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.target_acquired": {
+   "fqn": "abl.agent.target_acquired",
+   "name": "Target Acquired",
+   "type": "active",
+   "path": "parsed/abl/agent/target_acquired.json",
+   "cooldown": 100.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L43 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Target Acquired",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_accuracy",
+     "raw": "STAT_cbt_tech_accuracy",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Target Acquired",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Target Acquired",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Target Acquired",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Target Acquired",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.marksmanship.mods.passive.lazer_focus": {
+   "fqn": "abl.agent.skill.marksmanship.mods.passive.lazer_focus",
+   "name": "Lazer Focus",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/marksmanship/mods/passive/lazer_focus.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Lazer Focus_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.agent.skill.utility.snap_shot": {
+   "fqn": "abl.agent.skill.utility.snap_shot",
+   "name": "Snap Shot",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/utility/snap_shot.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.snipe"
+     ],
+     "stat_id": 62,
+     "amount": -1.0,
+     "effect": "Snap Shot",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.agent.skill.virulence.lethal_shot"
+     ],
+     "stat_id": 62,
+     "amount": -1.0,
+     "effect": "Snap Shot",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Snap Shot_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Snap Shot",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Snap Shot",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_move"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.agent.skill.utility.ballistic_damper": {
+   "fqn": "abl.agent.skill.utility.ballistic_damper",
+   "name": "Ballistic Dampers",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/utility/ballistic_damper.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Ballistic Dampers_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ballistic Dampers",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ballistic Dampers",
+     "trigger": [
+      "on_move",
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.agent.skill.utility.pillbox_sniper": {
+   "fqn": "tal.agent.skill.utility.pillbox_sniper",
+   "name": "Pillbox Sniper",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/pillbox_sniper.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -15.0,
+     "source": "tal.agent.skill.utility.pillbox_sniper"
+    },
+    {
+     "op": "stat_change",
+     "stat": "eff_action_ballistic_impulse_momentum_modifier_fixed",
+     "raw": "STAT_eff_action_ballistic_impulse_momentum_modifier_fixed",
+     "value": 0.6,
+     "source": "tal.agent.skill.utility.pillbox_sniper"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.agent.skill.utility.vital_regulators": {
+   "fqn": "abl.agent.skill.utility.vital_regulators",
+   "name": "Vital Regulators",
+   "type": "passive",
+   "path": "parsed/abl/agent/skill/utility/vital_regulators.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Vital Regulators_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Vital Regulators",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.agent.skill.utility.imperial_efficiency": {
+   "fqn": "tal.agent.skill.utility.imperial_efficiency",
+   "name": "Ruthless Efficiency",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/imperial_efficiency.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.25,
+     "source": "tal.agent.skill.utility.imperial_efficiency"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.utility.over_prepared": {
+   "fqn": "tal.agent.skill.utility.over_prepared",
+   "name": "Over-prepared",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/over_prepared.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -45.0,
+     "source": "tal.agent.skill.utility.over_prepared"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.agent.hololocate": {
+   "fqn": "abl.agent.hololocate",
+   "name": "Hololocate",
+   "type": "active",
+   "path": "parsed/abl/agent/hololocate.json",
+   "cooldown": 1.5,
+   "activation": {
+    "type": "cast",
+    "duration": 0.5
+   },
+   "target_rule": "ground_self",
+   "tags": [],
+   "sources": [
+    "tree L68 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Holodefense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Hololocate",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Hololocate_2",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 6.0
+        }
+       ]
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Hololocate_4",
+       "trigger": [
+        {
+         "trigger": "on_modal_user_deactivated"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Holodefense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Hololocate",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Hololocate_2",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 6.0
+        }
+       ]
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Hololocate_4",
+       "trigger": [
+        {
+         "trigger": "on_modal_user_deactivated"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Holodefense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Hololocate",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Hololocate_2",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 6.0
+        }
+       ]
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Hololocate_4",
+       "trigger": [
+        {
+         "trigger": "on_modal_user_deactivated"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Holodefense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Hololocate",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Hololocate_2",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 6.0
+        }
+       ]
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Hololocate_4",
+       "trigger": [
+        {
+         "trigger": "on_modal_user_deactivated"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Hololocate",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hololocate_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect",
+      "in_range"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Hololocate_4",
+     "trigger": [
+      "on_modal_user_deactivated"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Hololocate",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Holodefense",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Hololocate_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hololocate_2",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hololocate",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 600.0
+    }
+   ]
+  },
+  "abl.agent.orbital_strike": {
+   "fqn": "abl.agent.orbital_strike",
+   "name": "Orbital Strike",
+   "type": "active",
+   "path": "parsed/abl/agent/orbital_strike.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "cast",
+    "duration": 2.0
+   },
+   "target_rule": "ground",
+   "tags": [
+    "tag.abl.agent.tech_attack",
+    "tag.abl.agent.aoe_abilities",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.explosive_engineering",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Orbital Strike_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 9.0
+    },
+    {
+     "effect": "Orbital Strike_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 9.0
+    },
+    {
+     "effect": "Orbital Strike_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 9.0
+    },
+    {
+     "effect": "Thrown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Orbital Strike_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 9.0
+    },
+    {
+     "effect": "Orbital Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_friend"
+     ],
+     "negated": [],
+     "duration": 9.0
+    }
+   ]
+  },
+  "abl.agent.ballistic_shield": {
+   "fqn": "abl.agent.ballistic_shield",
+   "name": "Ballistic Shield",
+   "type": "active",
+   "path": "parsed/abl/agent/ballistic_shield.json",
+   "cooldown": 180.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "ground_self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Ballistic Shield",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Ballistic Shield",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Defensive Safeguards",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.defensive_safeguards",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Defensive Safeguards",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.defensive_safeguards",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Defensive Safeguards",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.defensive_safeguards",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Defensive Safeguards",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.agent.skill.utility.defensive_safeguards",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_energy_regen_rate",
+     "raw": "STAT_cbt_tech_energy_regen_rate",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Ballistic Concentration",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_friend",
+         "negated": false
+        },
+        {
+         "type": "is_party_member",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Ballistic Concentration",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Ballistic Shield",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_friend",
+         "negated": false
+        },
+        {
+         "type": "is_party_member",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Defensive Safeguards",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect",
+      "tal.agent.skill.utility.defensive_safeguards"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.agent.skill.utility.defensive_safeguards"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Defensive Safeguards",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_friend",
+      "is_party_member",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Concentration",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Ballistic Concentration",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 20.0
+    }
+   ]
+  },
+  "tal.agent.skill.utility.augmented_shields": {
+   "fqn": "tal.agent.skill.utility.augmented_shields",
+   "name": "Augmented Shields",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/augmented_shields.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "eff_action_absorb_damage_max_modifier_percentage",
+     "raw": "STAT_eff_action_absorb_damage_max_modifier_percentage",
+     "value": 0.3,
+     "source": "tal.agent.skill.utility.augmented_shields"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.utility.calculated_pursuit": {
+   "fqn": "tal.agent.skill.utility.calculated_pursuit",
+   "name": "Calculated Pursuit",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/calculated_pursuit.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.agent.skill.utility.seek_cover": {
+   "fqn": "tal.agent.skill.utility.seek_cover",
+   "name": "Seek Cover",
+   "type": null,
+   "path": "parsed/tal/agent/skill/utility/seek_cover.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "fqn": "abl.agent.suppressive_fire",
+  "name": "Suppressive Fire",
+  "icon": "barrage.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 4.5
+  },
+  "target_rule": "ground",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.agent.aoe_abilities",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.rifle_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "869606323388778",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.agent.snipe_out_of_cover",
+          "tag.abl.buff.cover"
+        ]
+      },
+      {
+        "id": "869606323388780",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 5.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "869606323388778"
+        },
+        {
+          "condition": "869606323388780"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Suppressive Fire_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "869606323388784",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 5.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "869606323388784"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.45100000500679016,
+              "amp": -0.699999988079071,
+              "shp_min": 0.04500000178813934,
+              "shp_max": 0.04500000178813934,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "869606323388790",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 5.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "869606323388790"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_energy",
+              "floats": {
+                "amount": 5.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "run_if_none_ran": [
+            5
+          ],
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.agent.suppressive_fire",
+        "tag.abl.agent.aoe_abilities",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.rifle_ability"
+      ],
+      "tick_interval": 0.5,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "fqn": "abl.itm.tactical.sow.war_kni.mar_sen.utl_def_01",
+  "name": "Undying Cloak",
+  "icon": "frenzy.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Undying Cloak_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4268097980596481",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.sith_warrior.cloak_of_pain"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4268097980596481"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_warrior.undying_rage"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 2.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4268097980596485",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.jedi_knight.rebuke"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4268097980596485"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -5.0
+              },
+              "ints": {
+                "ability_spec": "abl.jedi_knight.guarded_by_the_force"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 2.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

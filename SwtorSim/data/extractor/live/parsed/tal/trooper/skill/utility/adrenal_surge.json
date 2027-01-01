@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.utility.adrenal_surge",
+  "name": "Adrenal Surge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.adrenaline_rush"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.adrenaline_rush"
+      }
+    }
+  ],
+  "icon": "abl_tr_co_adrenal_surge.png"
+}

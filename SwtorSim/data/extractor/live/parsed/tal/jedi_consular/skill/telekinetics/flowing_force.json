@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.telekinetics.flowing_force",
+  "name": "Flowing Force",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.mental_alacrity"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.mental_alacrity"
+      }
+    }
+  ],
+  "icon": "mentalacuity.png"
+}

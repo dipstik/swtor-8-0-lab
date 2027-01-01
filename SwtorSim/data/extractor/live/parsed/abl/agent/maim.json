@@ -1,0 +1,316 @@
+{
+  "fqn": "abl.agent.maim",
+  "name": "Maim",
+  "icon": "abl_ag_sn_maim.png",
+  "type": "active",
+  "cooldown": 45.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 10.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.agent.energy_blade_ability",
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.agent.instant_damage"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Maim_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 3.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.5400000214576721,
+              "amp": -0.6399999856948853,
+              "shp_min": 0.05400000140070915,
+              "shp_max": 0.05400000140070915,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.instant_damage"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned (Physical)",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3908961405239573",
+                "type": "is_discipline",
+                "negated": false,
+                "actor": "caster",
+                "disciplines": [
+                  "dis.sniper.engineering"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3908961405239573"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 4.0
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.physical",
+        "tag.abl.debuff.stun",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.instant_damage"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.instant_damage"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Executioner",
+      "icon": "abl_ag_sn_executioner.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.agent.takedown"
+              ],
+              "floats": {
+                "amount": 0.15000000596046448,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.agent.takedown"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3908961405239580",
+            "type": "is_discipline",
+            "negated": false,
+            "actor": "caster",
+            "disciplines": [
+              "dis.sniper.marksmanship",
+              "dis.sniper.virulence"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3908961405239580"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.executioner",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.agent.instant_damage"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

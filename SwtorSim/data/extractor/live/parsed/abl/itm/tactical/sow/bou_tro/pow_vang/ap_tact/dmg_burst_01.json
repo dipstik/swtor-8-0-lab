@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_01",
+  "name": "Powerlode",
+  "icon": "frenzy.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

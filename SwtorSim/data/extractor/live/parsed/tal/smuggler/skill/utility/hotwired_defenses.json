@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.utility.hotwired_defenses",
+  "name": "Hotwired Defenses",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_action_absorb_damage_max_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.defense_screen"
+      }
+    }
+  ],
+  "icon": "poweredshieldprobe.png"
+}

@@ -1,0 +1,231 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.madness.force_leech",
+  "name": "Force Leech",
+  "icon": "abl_si_so_force_leech.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 50.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.force_leech",
+    "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_inquisitor.force_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Leech",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3400587601248562",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.madness.devour",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3400587601248564",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.affliction_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3400587601248562"
+                },
+                {
+                  "condition": "3400587601248564"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 2.390000104904175,
+              "amp": 0.0,
+              "shp_min": 0.21020999550819397,
+              "shp_max": 0.267410010099411,
+              "health_steal_percent": 0.3499999940395355
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 1.840000033378601,
+              "amp": 0.0,
+              "shp_min": 0.16169999539852142,
+              "shp_max": 0.20569999516010284,
+              "health_steal_percent": 0.3499999940395355
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_leech",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.force_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Leech",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 15.0,
+              "max": 15.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3400587601248556",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "actor_4",
+            "from_actor": "caster",
+            "count": 1,
+            "ability_spec": "abl.sith_inquisitor.skill.madness.deathmark",
+            "strings": {
+              "tag": ""
+            }
+          },
+          {
+            "id": "3400587601248558",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gt",
+            "ability_spec": "tal.sith_inquisitor.skill.madness.creeping_death",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3400587601248556"
+            },
+            {
+              "condition": "3400587601248558"
+            }
+          ]
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_leech",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_inquisitor.force_attack"
+      ]
+    }
+  ]
+}

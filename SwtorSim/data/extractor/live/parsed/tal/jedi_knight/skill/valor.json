@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.jedi_knight.skill.valor",
+  "name": "Valor",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.valorous_call"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.combat.valorous_ataru"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.concentration.valorous_shiicho"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.watchman.valorous_juyo"
+      }
+    }
+  ],
+  "icon": "valorpointunlock.png"
+}

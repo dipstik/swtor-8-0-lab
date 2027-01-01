@@ -1,0 +1,1054 @@
+{
+  "fqn": "abl.smuggler.skill.saboteur.explosive_charge",
+  "name": "Explosive Charge",
+  "icon": "abl_sm_gs_extra_shrapnel.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.5,
+  "tags": [
+    "tag.abl.smuggler.non_blaster_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.independent_anarchy",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.smuggler.tech_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Explosive Charge_1",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Explosive Charge",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3921184882164021",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3921184882164021"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 3.5360000133514404,
+              "amp": 0.0,
+              "shp_min": 0.32760000228881836,
+              "shp_max": 0.37959998846054077,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.smuggler.multi_charge"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_death"
+            },
+            {
+              "trigger": "on_pre_damage_taken",
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3921184882164023",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3921184882164023"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 5.36899995803833,
+              "amp": 0.0,
+              "shp_min": 0.5044000148773193,
+              "shp_max": 0.5694000124931335,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.smuggler.multi_charge"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_death"
+            },
+            {
+              "trigger": "on_pre_damage_taken",
+              "tags": [
+                "tag.abl.smuggler.sabotage_dmg"
+              ],
+              "intervals": {
+                "interval_61": 1.5
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.explosive_charge",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Explosive Charge_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.smuggler.targeting_proc"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3921184882164037",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "caster",
+            "count": 1,
+            "tags": [
+              "tag.abl.smuggler.targeting_proc"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3921184882164037"
+        }
+      },
+      "tags": [
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Explosive Charge (Vulnerability)",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3921184882164043",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3921184882164043"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.7680000066757202,
+              "amp": 0.0,
+              "shp_min": 0.16380000114440918,
+              "shp_max": 0.18979999423027039,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.smuggler.multi_charge"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_death"
+            },
+            {
+              "trigger": "on_pre_damage_taken",
+              "intervals": {
+                "interval_61": 1.5
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3921184882164045",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3921184882164045"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.684499979019165,
+              "amp": 0.0,
+              "shp_min": 0.25220000743865967,
+              "shp_max": 0.2847000062465668,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.smuggler.multi_charge"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_death"
+            },
+            {
+              "trigger": "on_pre_damage_taken",
+              "tags": [
+                "tag.abl.agent.emp_discharge_dmg"
+              ],
+              "intervals": {
+                "interval_61": 1.5
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.explosive_charge",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Contingency Charges",
+      "icon": "democharge.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.4699999988079071,
+              "amp": 0.0,
+              "shp_min": 0.04699999839067459,
+              "shp_max": 0.04699999839067459,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 8,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 0.5,
+                "interval_72": 0.5
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 3,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3921184882164003",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.smuggler.skill.saboteur.contingency_charges",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3921184882164003"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 1
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.multi_charge",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 1,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Thrown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.5,
+                "pitch": 65.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3921184882164009",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3921184882164009"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.debuff.physics",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Burning",
+      "icon": "burned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.10999999940395355,
+              "amp": 0.0,
+              "shp_min": 0.010999999940395355,
+              "shp_max": 0.010999999940395355,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3921184882164017",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3921184882164017"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.burn",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 8,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Explosive Charge",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3921184882164033",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3921184882164033"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 7,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.4699999988079071,
+              "amp": 0.0,
+              "shp_min": 0.04699999839067459,
+              "shp_max": 0.04699999839067459,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3921184882164027",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_aoe_01",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3921184882164027"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.independent_anarchy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    }
+  ]
+}

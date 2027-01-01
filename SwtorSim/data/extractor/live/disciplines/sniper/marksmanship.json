@@ -1,0 +1,146 @@
+{
+  "fqn": "dis.sniper.marksmanship",
+  "tab_name": "Sniper",
+  "package_name": "Marksmanship",
+  "active_abilities": [
+    "abl.agent.recuperate",
+    "abl.agent.rifle_shot_optimize",
+    "abl.agent.spotter",
+    "abl.agent.escape",
+    "abl.agent.countermeasures",
+    "abl.agent.snipe",
+    "abl.agent.suppressive_fire",
+    "abl.agent.imperial_preparation",
+    "abl.agent.cover_pulse",
+    "abl.agent.distraction",
+    "abl.agent.diversion",
+    "abl.agent.shield_probe",
+    "abl.state.take_cover",
+    "abl.agent.leg_shot",
+    "abl.agent.covered_escape",
+    "abl.agent.corrosive_dart",
+    "abl.agent.adrenaline_probe",
+    "abl.agent.fragmentation_grenade",
+    "abl.state.take_cover_wrapper",
+    "abl.state.take_portable_cover",
+    "abl.agent.entrench",
+    "abl.agent.coordination_passive",
+    "tal.agent.hold_position",
+    "tal.agent.imperial_targeting",
+    "tal.agent.energy_tanks",
+    "tal.agent.steady_shots",
+    "abl.agent.skill.marksmanship.double_laze",
+    "abl.agent.skill.marksmanship.corrosive_followthrough",
+    "abl.agent.skill.marksmanship.marksmans_finesse",
+    "abl.agent.skill.marksmanship.penetrating_blasts",
+    "abl.agent.skill.marksmanship.recoil_control",
+    "abl.agent.skill.marksmanship.sniper_volley",
+    "abl.agent.skill.marksmanship.honed_shots",
+    "abl.agent.skill.marksmanship.laze_plus",
+    "abl.agent.skill.marksmanship.zeroing_shots",
+    "abl.agent.takedown",
+    "abl.agent.skill.marksmanship.muzzle_fluting",
+    "abl.agent.skill.marksmanship.ambush",
+    "abl.agent.skill.marksmanship.finish_the_job",
+    "abl.agent.skill.marksmanship.followthrough",
+    "tal.agent.skill.marksmanship.heavy_diversion",
+    "tal.agent.skill.marksmanship.headshot",
+    "tal.agent.skill.marksmanship.between_the_eyes",
+    "tal.agent.skill.marksmanship.rapid_fire",
+    "tal.agent.skill.marksmanship.portable_bunker",
+    "tal.agent.skill.marksmanship.imperial_assassin",
+    "tal.agent.skill.marksmanship.snipers_nest",
+    "tal.agent.skill.marksmanship.accurized_rifle",
+    "tal.agent.skill.marksmanship.precision_ambush"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.agent.skill.marksmanship.mods.tier2.shrap_shot"
+      ],
+      "2": [
+        "abl.agent.skill.marksmanship.mods.tier2.relentless_ambush"
+      ],
+      "3": [
+        "abl.agent.skill.marksmanship.mods.tier2.targeted_ambush"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.agent.skill.marksmanship.mods.tier1.evasive_maneuver"
+      ],
+      "2": [
+        "abl.agent.maim"
+      ],
+      "3": [
+        "abl.agent.skill.mods.tier1.shatter_snipe"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.agent.skill.marksmanship.mods.tier3.penetrating_rounds"
+      ],
+      "2": [
+        "abl.agent.skill.marksmanship.mods.tier3.efficient_shots"
+      ],
+      "3": [
+        "abl.agent.skill.marksmanship.mods.tier3.retargeting"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.agent.skill.marksmanship.mods.passive.ballistic_redistribution"
+      ],
+      "2": [
+        "abl.agent.target_acquired"
+      ],
+      "3": [
+        "abl.agent.skill.marksmanship.mods.passive.lazer_focus"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.agent.skill.utility.snap_shot"
+      ],
+      "2": [
+        "abl.agent.skill.utility.ballistic_damper"
+      ],
+      "3": [
+        "tal.agent.skill.utility.pillbox_sniper"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.agent.skill.utility.vital_regulators"
+      ],
+      "2": [
+        "tal.agent.skill.utility.imperial_efficiency"
+      ],
+      "3": [
+        "tal.agent.skill.utility.over_prepared"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.agent.hololocate"
+      ],
+      "2": [
+        "abl.agent.orbital_strike"
+      ],
+      "3": [
+        "abl.agent.ballistic_shield"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.agent.skill.utility.augmented_shields"
+      ],
+      "2": [
+        "tal.agent.skill.utility.calculated_pursuit"
+      ],
+      "3": [
+        "tal.agent.skill.utility.seek_cover"
+      ]
+    }
+  }
+}

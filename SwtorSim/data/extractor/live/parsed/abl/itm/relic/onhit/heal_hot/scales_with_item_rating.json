@@ -1,0 +1,227 @@
+{
+  "fqn": "abl.itm.relic.onhit.heal_hot.scales_with_item_rating",
+  "name": "Healing Resonance",
+  "icon": "koltoStream.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "tags": [
+    "tag.abl.itm.is_relic",
+    "tag.abl.itm.relic.on_hit"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Healing Resonance_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4626693390074126",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.itm.relic.lockout.heal_hot"
+                ]
+              },
+              {
+                "id": "4626693390074130",
+                "type": "is_friend",
+                "negated": false
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4626693390074126"
+                },
+                {
+                  "condition": "4626693390074130"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_healing_dealt",
+              "intervals": {
+                "interval_61": 20.0,
+                "interval_72": 30.0
+              },
+              "ints": {
+                "actor": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 50.0
+              },
+              "effResults": [
+                "effResultOk",
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.relic.onhit.proc_heal_hot",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.itm.relic.onhit.proc_heal_hot",
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Healing Resonance",
+      "icon": "koltoStream.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 1.350000023841858,
+                "eff_param_enum[647]": 1.350000023841858
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.heal_over_time",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Healing Resonance_3",
+      "branches": [],
+      "tags": [
+        "tag.abl.itm.relic.lockout.heal_hot",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.itm.relic.lockout.heal_hot",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

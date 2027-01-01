@@ -1,0 +1,340 @@
+{
+  "fqn": "abl.bounty_hunter.skill.shield_tech.thermal_screen",
+  "name": "Thermal Screen",
+  "icon": "abl_pt_shield_passive_thermal_screen.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Thermal Screen_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.skill.shield_tech.heat_screen"
+              ],
+              "floats": {
+                "amount": 3.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.shield_specialist.power_screen"
+              ],
+              "floats": {
+                "amount": 3.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758093",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 6,
+                "tags": [
+                  "tag.abl.bounty_hunter.heat_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758093"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.heat_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758095",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 5,
+                "tags": [
+                  "tag.abl.bounty_hunter.heat_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758095"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.heat_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758097",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 4,
+                "tags": [
+                  "tag.abl.bounty_hunter.heat_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758097"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.heat_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758099",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 6,
+                "tags": [
+                  "tag.abl.trooper.power_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758099"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.trooper.power_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758101",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 5,
+                "tags": [
+                  "tag.abl.trooper.power_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758101"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.trooper.power_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "conditions": {
+            "list": [
+              {
+                "id": "4985787015758103",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 4,
+                "tags": [
+                  "tag.abl.trooper.power_screen"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4985787015758103"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.trooper.power_screen"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

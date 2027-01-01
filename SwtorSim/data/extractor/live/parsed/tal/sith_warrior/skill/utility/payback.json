@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.payback",
+  "name": "Payback",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.unleash"
+      }
+    }
+  ],
+  "icon": "drainingpresence.png"
+}

@@ -1,0 +1,192 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.darkness.premonition",
+  "name": "Premonition",
+  "icon": "drain_life.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Premonition_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbtStealthDetectEffectiveLevel",
+              "amount_percent": 0.0,
+              "amount_min": 5.0,
+              "amount_max": 5.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.03999999910593033,
+              "amount_max": 0.03999999910593033
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.03999999910593033,
+              "amount_max": 0.03999999910593033
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_force_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.03999999910593033,
+              "amount_max": 0.03999999910593033
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_tech_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.03999999910593033,
+              "amount_max": 0.03999999910593033
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.overcharge_saber",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Premonition",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.25,
+              "amount_max": 0.25
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.hollow"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

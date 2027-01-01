@@ -1,0 +1,244 @@
+{
+  "fqn": "abl.smuggler.quickdraw",
+  "name": "Quickdraw",
+  "icon": "quickDraw.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.pistol_ability",
+    "tag.abl.smuggler.quickdraw"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "807243398250772",
+        "type": "if_health",
+        "negated": false,
+        "actor": "target",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 30.0,
+          "health": 0.0
+        }
+      },
+      {
+        "id": "807243398250781",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.dirty_shot"
+        ]
+      },
+      {
+        "id": "807243398250786",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.guile_and_guns"
+        ]
+      },
+      {
+        "id": "807243398250788",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 3
+        }
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "807243398250772"
+            },
+            {
+              "condition": "807243398250781"
+            },
+            {
+              "condition": "807243398250786"
+            }
+          ]
+        },
+        {
+          "condition": "807243398250788"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Quickdraw_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 4.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.509999990463257,
+              "amp": 0.6700000166893005,
+              "shp_min": 0.25099998712539673,
+              "shp_max": 0.25099998712539673,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.6700000166893005,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "4"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "807243398250777",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.smuggler.skill.sharpshooter.trickshot",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "807243398250777"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.quickdraw"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Trickshot",
+      "icon": "luckyshot.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.smuggler.trickshot",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.quickdraw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.smuggler.trickshot",
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

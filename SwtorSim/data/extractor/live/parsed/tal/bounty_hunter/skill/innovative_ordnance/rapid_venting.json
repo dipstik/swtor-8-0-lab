@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.innovative_ordnance.rapid_venting",
+  "name": "Rapid Venting",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.vent_heat"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rapid_scan"
+      }
+    }
+  ],
+  "icon": "vent.png"
+}

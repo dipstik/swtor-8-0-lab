@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.marksmanship.portable_bunker",
+  "name": "Portable Bunker",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.entrench_duration"
+      }
+    }
+  ],
+  "icon": "portablebunker.png"
+}

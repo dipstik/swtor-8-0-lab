@@ -1,0 +1,369 @@
+{
+  "fqn": "abl.trooper.flak_shell",
+  "name": "Flak Shell",
+  "icon": "abl_tr_va_flak_shell.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.trooper.flak_shell"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Flak Shell_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 3.0
+              },
+              "ints": {
+                "slot": 2,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.flak_shell"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Flak Shell",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.9100000262260437,
+              "amp": 0.0,
+              "shp_min": 0.07100000232458115,
+              "shp_max": 0.11100000143051147,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3963988526235940",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.smothering_slag_lockout"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3963988526235940"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.flak_shell"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Knockdown",
+      "icon": "knockdown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 0.5,
+                "pitch": 15.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 3,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3963988526235946",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3963988526235946"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.flak_shell"
+      ],
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3963988526235954",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.utility.smothering_slag",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3963988526235956",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.trooper.smothering_slag_lockout"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3963988526235954"
+            },
+            {
+              "condition": "3963988526235956"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.flak_shell"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Smothering Slag lockout",
+      "icon": "abl_tr_va_smothering_slag.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3963988526235961",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.trooper.skill.utility.smothering_slag",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3963988526235961"
+        }
+      },
+      "tags": [
+        "tag.abl.trooper.smothering_slag_lockout",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.trooper.flak_shell"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 30.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

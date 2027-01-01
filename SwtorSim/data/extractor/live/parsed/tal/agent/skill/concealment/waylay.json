@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.concealment.waylay",
+  "name": "Waylay",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.backstab"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.backstab"
+      }
+    }
+  ],
+  "icon": "criticalblade.png"
+}

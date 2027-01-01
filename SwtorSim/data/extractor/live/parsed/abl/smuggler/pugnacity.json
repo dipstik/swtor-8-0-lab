@@ -1,0 +1,248 @@
+{
+  "fqn": "abl.smuggler.pugnacity",
+  "name": "Pugnacity",
+  "icon": "combattechnique.png",
+  "type": "active",
+  "cooldown": 120.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.smuggler.uh_builder"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Pugnacity",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_spell_casting_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_spell_channeling_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_instant_reduction_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_energy_regen_rate_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "2276199522894103",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "target",
+                "comparison": "gte",
+                "ability_spec": "tal.smuggler.skill.scrapper.critical_stimulants",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2276199522894103"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_damage",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_damage",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_damage",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.exploit_energy",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.uh_builder"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Prolonged Prescription",
+      "icon": "scound_pass_prolonged_prescription.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.smuggler.kolto_pack"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 62,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.smuggler.skill.sawbones.underworld_medicine"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 62,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.smuggler.kolto_pack",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.smuggler.skill.sawbones.underworld_medicine",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "2276199522894093",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.sawbones.prolonged_prescription",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "2276199522894093"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.prolonged_prescription",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.uh_builder"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

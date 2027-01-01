@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.watchguard",
+  "name": "Watchguard",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.pacify"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.force_kick"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.6000000238418579,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.pacify"
+      }
+    }
+  ],
+  "icon": "cloudmind_2.png"
+}

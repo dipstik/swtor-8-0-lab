@@ -1,0 +1,585 @@
+{
+  "fqn": "abl.trooper.skill.shield_specialist.ion_storm",
+  "name": "Ion Storm",
+  "icon": "abl_tr_vg_ion_storm.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.ion_storm",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.trooper.aoe_ability",
+    "tag.abl.trooper.elemental_attack",
+    "tag.abl.trooper.energy_cell_cost_channel"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ion Storm",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_cone",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "direction": 2,
+              "sort_type": "closest",
+              "distance": 1.0099999904632568,
+              "angle": 45.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Ion Storm",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3389987621962051",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.stech_sspec.def_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "3389987621962053",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.stech_sspec.def_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "3389987621962055",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.trooper.skill.shield_specialist.riot_gas",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3389987621962051"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "3389987621962053"
+                    },
+                    {
+                      "condition": "3389987621962055"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 1.7699999809265137,
+              "amp": 0.0,
+              "shp_min": 0.15700000524520874,
+              "shp_max": 0.19699999690055847,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 2.124000072479248,
+              "amp": 0.0,
+              "shp_min": 0.1923999935388565,
+              "shp_max": 0.23240000009536743,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.direct_tech_attack",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.trooper.pulse_cannon_damage",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Impaired (Mental)",
+      "icon": "cbt_st_impaired.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_dealt_scale_channel_force_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": -0.05000000074505806,
+              "amount_max": -0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_dealt_scale_channel_tech_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": -0.05000000074505806,
+              "amount_max": -0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.mental",
+        "tag.abl.debuff.tech_and_force_damage_reduced",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.tech_and_force_damage_reduced",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ionized Riot Gas (Damage Reduction",
+      "icon": "Orange_Energy_6_0.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_decreased"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 8
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 8,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ion Storm",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.5
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.skill.shield_specialist.riot_gas"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Pointman",
+      "icon": "swwarhardenednoble.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.trooper.direct_tech_attack"
+              ],
+              "floats": {
+                "amount": 0.029999999329447746,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.trooper.elemental_attack"
+              ],
+              "floats": {
+                "amount": 0.029999999329447746,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3389987621962067",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.trooper.skill.shield_specialist.mods.tier1.pointman",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3389987621962067"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 8
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.ion_storm",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.elemental_attack",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 8,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.debuff.tech_and_force_damage_reduced",
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

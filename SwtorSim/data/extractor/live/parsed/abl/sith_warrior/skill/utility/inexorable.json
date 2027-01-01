@@ -1,0 +1,97 @@
+{
+  "fqn": "abl.sith_warrior.skill.utility.inexorable",
+  "name": "Inexorable",
+  "icon": "chargedgauntlets.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Inexorable_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.sith_warrior.unleash"
+              ],
+              "floats": {
+                "amount": -30.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 4.0,
+                "amount_min": 4.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.debuff.knockdown",
+                "tag.abl.debuff.physics",
+                "tag.abl.debuff.scripted_stun",
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.stun",
+                "tag.abl.debuff.sleep"
+              ],
+              "bools": {
+                "include_effect_refreshes": true
+              },
+              "ints": {
+                "actor": 1,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    }
+  ]
+}

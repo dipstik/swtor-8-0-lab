@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.smuggler.element_of_surprise",
+  "name": "Element of Surprise",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.kolto_pack"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.back_blast"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.ruffian.point_blank_shot"
+      }
+    }
+  ],
+  "icon": "mirilantrader.png"
+}

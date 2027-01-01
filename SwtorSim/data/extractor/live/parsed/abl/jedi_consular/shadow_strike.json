@@ -1,0 +1,226 @@
+{
+  "fqn": "abl.jedi_consular.shadow_strike",
+  "name": "Shadow Strike",
+  "icon": "lunge.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 40.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.jedi_consular.melee_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.shadow_strike"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shadow Strike",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "812839740637455",
+                "type": "if_caster_positioning",
+                "negated": false
+              },
+              {
+                "id": "812839740637467",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_consular.shadow_wrap"
+                ]
+              },
+              {
+                "id": "812839740637488",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.can_be_backstabbed_from_any_position"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "812839740637455"
+                },
+                {
+                  "condition": "812839740637467"
+                },
+                {
+                  "condition": "812839740637488"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.3299999237060547,
+              "amp": 0.550000011920929,
+              "shp_min": 0.2329999953508377,
+              "shp_max": 0.2329999953508377,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.909999966621399,
+              "amp": 0.27000001072883606,
+              "shp_min": 0.19099999964237213,
+              "shp_max": 0.19099999964237213,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.shadow_strike"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sundered (Physical)",
+      "icon": "armorReduced.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": -0.20000000298023224,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "812839740637476",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.jedi_consular.skill.infiltration.shadows_mark",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "812839740637476"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "tag.abl.debuff.armor_reduced",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.shadow_strike"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

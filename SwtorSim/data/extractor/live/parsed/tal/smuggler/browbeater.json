@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.browbeater",
+  "name": "Browbeater",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.vital_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.slow_release_medpac"
+      }
+    }
+  ],
+  "icon": "bloomingshot.png"
+}

@@ -1,0 +1,187 @@
+{
+  "fqn": "abl.smuggler.lacerating_blast",
+  "name": "Lacerating Blast",
+  "icon": "abl_sm_sc_lacerating_blast.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.instant_damage",
+    "tag.abl.smuggler.aoe_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Lacerating Blast",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_cone",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "direction": 2,
+              "sort_type": "closest",
+              "distance": 1.0099999904632568,
+              "angle": 45.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.aoe_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lacerating Blast_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 2,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.3100000023841858,
+              "amp": 0.0,
+              "shp_min": 0.020999999716877937,
+              "shp_max": 0.04100000113248825,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.blaster_volley_dmg",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.aoe_attack"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lacerating Blast_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3100000023841858,
+              "amp": 0.0,
+              "shp_min": 0.03099999949336052,
+              "shp_max": 0.03099999949336052,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.blaster_volley_dmg",
+        "tag.abl.smuggler.bleed_ability",
+        "tag.abl.debuff.bleed",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.aoe_attack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+ "spec": "Sniper/Virulence",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 2,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.25,
+  "ranged_critical_chance": 0.3,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.37
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.25,
+   0.3
+  ],
+  "Damage bonus": [
+   0.05,
+   0.37
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Corrosive Technologies",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Critical Grenade",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Corrosive Refund",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Maim",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Shatter Snipe",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Evasive Maneuvers",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Corrosive Impair",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Winnow",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Corrosive Targeting",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Focused Integration",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Target Acquired",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Critical Compounds",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Snap Shot",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Ballistic Dampers",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Pillbox Sniper",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Vital Regulators",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Ruthless Efficiency",
+    "delta": {
+     "damage_done_modifier_percentage": 0.25
+    }
+   },
+   {
+    "col": 3,
+    "name": "Over-prepared",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Hololocate",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Orbital Strike",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Ballistic Shield",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Augmented Shields",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Calculated Pursuit",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Seek Cover",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 1,
+ "perf_options": [
+  "L64c2 Ruthless Efficiency"
+ ],
+ "nonflat_options": [
+  {
+   "level": 27,
+   "column": 2,
+   "name": "Shatter Snipe"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Evasive Maneuvers"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Target Acquired"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Ballistic Dampers"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Pillbox Sniper"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "name": "Over-prepared"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Ballistic Shield"
+  }
+ ],
+ "n_nonflat_options": 7,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.25,
+    "ranged_critical_chance": 0.3,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.37
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.25,
+     0.3
+    ],
+    "Damage bonus": [
+     0.05,
+     0.37
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.25
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.25,
+    "ranged_critical_chance": 0.3,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.62
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.25,
+     0.3
+    ],
+    "Damage bonus": [
+     0.05,
+     0.62
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

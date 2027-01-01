@@ -1,0 +1,305 @@
+{
+  "fqn": "abl.smuggler.skill.dirty_fighting.major_hemorrhaging",
+  "name": "Exploited Weakness",
+  "icon": "abl_sm_gu_fight_major_hemorraging.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Exploited Weakness_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.agent.skill.virulence.weakening_blast"
+              ],
+              "floats": {
+                "amount": 0.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.smuggler.skill.dirty_fighting.hemorrhaging_blast"
+              ],
+              "floats": {
+                "amount": 0.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.agent.lethal_shot"
+              ],
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.smuggler.dirty_blast"
+              ],
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Exploited Weakness (Lethal Shot)",
+      "icon": "abl_ag_sn_lethal_shot.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.1120000034570694,
+              "amp": 0.0,
+              "shp_min": 0.01119999960064888,
+              "shp_max": 0.01119999960064888,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            },
+            {
+              "trigger": "on_refresh"
+            },
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick",
+                "tag.abl.agent.corrosive_assault_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.poison_effect",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.agent.damage_over_time",
+        "tag.abl.debuff.poison",
+        "tag.abl.dispel_type.purge_only"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 18.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Major Hemorrhaging (Dirty Blast)",
+      "icon": "abl_ag_sn_lethal_shot.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.1120000034570694,
+              "amp": 0.0,
+              "shp_min": 0.01119999960064888,
+              "shp_max": 0.01119999960064888,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            },
+            {
+              "trigger": "on_refresh"
+            },
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.smuggler.wounding_shot",
+                "tag.abl.smuggler.brutal_shot_tick"
+              ],
+              "intervals": {
+                "interval_61": 0.25
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.smuggler.bleed_ability",
+        "tag.abl.debuff.bleed",
+        "tag.abl.smuggler.damage_over_time",
+        "tag.abl.dispel_type.purge_only"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 18.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

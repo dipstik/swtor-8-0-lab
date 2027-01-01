@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.sith_warrior.skill.immortal.heavy_handed",
+  "name": "Heavy Handed",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.sweeping_slash"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.ravage"
+      }
+    }
+  ],
+  "icon": "abl_sw_ju_heavy_handed.png"
+}

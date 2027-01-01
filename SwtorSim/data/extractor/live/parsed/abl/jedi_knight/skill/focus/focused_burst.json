@@ -1,0 +1,243 @@
+{
+  "fqn": "abl.jedi_knight.skill.focus.focused_burst",
+  "name": "Focused Burst",
+  "icon": "abl_jk_gu_concentrated_burst.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.jedi_knight.focused_burst",
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Focused Burst",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 2.6760001182556152,
+              "amp": 0.0,
+              "shp_min": 0.243599995970726,
+              "shp_max": 0.29159998893737793,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": true,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": true,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.jedi_knight.focused_burst",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Focused Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3460562524569865",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3460562524569865"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.134600043296814,
+              "amp": 0.0,
+              "shp_min": 0.10955999791622162,
+              "shp_max": 0.15960000455379486,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3460562524569859",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.jedi_knight.skill.focus.mods.tier2.unstable_focus",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3460562524569859"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.jedi_knight.focused_burst",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Focused Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3460562524569885",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3460562524569885"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.134600043296814,
+              "amp": 0.0,
+              "shp_min": 0.10955999791622162,
+              "shp_max": 0.15960000455379486,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3460562524569879",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.jedi_knight.skill.concentration.zen_shiicho_valorous_buff",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3460562524569879"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.jedi_knight.focused_burst",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "fqn": "abl.smuggler.upper_hand",
+  "name": "Upper Hand",
+  "icon": "overcome.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Upper Hand_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_kill"
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.smuggler.uh_builder"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.smuggler.uh_granter"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 1,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Upper Hand",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2275727076491548",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.smuggler.skill.sawbones.bedside_manner",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2275727076491548"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.smuggler.uh_exploit_heal"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2275727076491560",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.smuggler.skill.sawbones.bedside_manner",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2275727076491562",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2275727076491560"
+                },
+                {
+                  "condition": "2275727076491562"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.smuggler.skill.sawbones.kolto_waves",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.smuggler.exploit"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "2275727076491544",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.smuggler.scurry"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2275727076491544"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.smuggler.kolto_pack",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "conditions": {
+            "list": [
+              {
+                "id": "2275727076491566",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.setbonus.sow.age_smu.ope_sco.dmg_sust_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "2275727076491568",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.smuggler.skill.ruffian.mods.passive.leveraged_offense",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "2275727076491570",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.smuggler.skill.sawbones.mods.passive.healers_edge",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "2275727076491566"
+                },
+                {
+                  "condition": "2275727076491568"
+                },
+                {
+                  "condition": "2275727076491570"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "conditions": {
+            "list": [
+              {
+                "id": "2275727076491576",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.smuggler.skill.ruffian.mods.passive.leveraged_offense",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2275727076491576"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 2
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.finishing_move"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 2,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.smuggler.finishing_move",
+        "is_multi_target": false
+      },
+      "duration": 24.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Bedside Manner",
+      "icon": "abl_sm_sc_bedside_manner.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_healing_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.029999999329447746,
+              "amount_max": 0.029999999329447746
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.bedside_manner"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

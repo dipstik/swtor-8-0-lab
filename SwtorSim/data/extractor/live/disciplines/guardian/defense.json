@@ -1,0 +1,148 @@
+{
+  "fqn": "dis.guardian.defense",
+  "tab_name": "Guardian",
+  "package_name": "Defense",
+  "active_abilities": [
+    "abl.jedi_knight.blade_barrage",
+    "abl.jedi_knight.force_kick",
+    "abl.jedi_knight.focused_striking",
+    "abl.jedi_knight.taunt",
+    "abl.jedi_knight.skill.utility.preparation",
+    "abl.jedi_knight.visionary",
+    "abl.jedi_knight.blade_storm",
+    "abl.jedi_knight.saber_ward",
+    "abl.jedi_knight.cyclone_slash",
+    "abl.jedi_knight.sweep",
+    "abl.jedi_knight.saber_throw",
+    "abl.jedi_knight.challenging_call",
+    "abl.jedi_knight.guardian_leap",
+    "abl.jedi_knight.dispatch",
+    "abl.jedi_knight.force_push",
+    "abl.jedi_knight.riposte_passive",
+    "abl.jedi_knight.enure",
+    "abl.flurry.jedi_knight.strike_optimize",
+    "abl.jedi_knight.blade_turning",
+    "abl.jedi_knight.introspection",
+    "abl.jedi_knight.force_leap",
+    "abl.jedi_knight.slash",
+    "abl.jedi_knight.riposte",
+    "abl.jedi_knight.resolute",
+    "abl.jedi_knight.force_stasis",
+    "abl.jedi_knight.force_might_passive",
+    "tal.jedi_knight.skill.single_saber_mastery",
+    "abl.jedi_knight.skill.defense.warding_strike",
+    "abl.jedi_knight.skill.defense.focused_defense_guardian",
+    "abl.jedi_knight.skill.defense.guardian_slash",
+    "abl.jedi_knight.skill.defense.leviathans_hide",
+    "abl.jedi_knight.skill.defense.soresu_form",
+    "abl.jedi_knight.skill.defense.courage",
+    "abl.jedi_knight.guard",
+    "abl.jedi_knight.skill.defense.blade_barricade",
+    "abl.jedi_knight.skill.defense.mods.special.threatening_focus",
+    "abl.jedi_knight.skill.defense.warding_call",
+    "abl.jedi_knight.skill.defense.defensive_swings",
+    "abl.jedi_knight.skill.defense.hilt_bash",
+    "abl.jedi_knight.skill.defense.blade_barrier",
+    "abl.jedi_knight.skill.defense.dust_storm",
+    "abl.jedi_knight.combat_focus",
+    "tal.jedi_knight.skill.defense.warding_power",
+    "tal.jedi_knight.skill.defense.pacification",
+    "tal.jedi_knight.skill.defense.lunge",
+    "tal.jedi_knight.skill.defense.expeditious_protector",
+    "tal.jedi_knight.skill.defense.cyclonic_sweeps",
+    "tal.jedi_knight.skill.defense.stasis_mastery",
+    "tal.jedi_knight.skill.defense.abating_defense",
+    "tal.jedi_knight.skill.defense.beacon_of_might",
+    "tal.jedi_knight.skill.defense.inner_peace"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_knight.skill.defense.mods.tier2.antagnoizing_assault"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.defense.mods.tier2.defensive_assault"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.defense.mods.tier2.warding_shield"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_knight.skill.mods.tier1.debilitating_slashes"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.mods.tier1.blade_burst"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.trailblazer"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_knight.skill.defense.mods.tier3.crushing_mark"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.defense.mods.tier3.reinforced_hilt"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.defense.mods.tier3.critical_slash"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_knight.skill.defense.mods.passive.marked_focus"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.thwart"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.defense.mods.passive.critical_defense"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_knight.skill.utility.unyielding_justice"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.defiance"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.utility.battlefield_command"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_knight.skill.utility.front_line_veteran"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.stalwart_defense"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.second_wind"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_knight.awe"
+      ],
+      "2": [
+        "abl.jedi_knight.saber_reflect"
+      ],
+      "3": [
+        "abl.jedi_knight.blade_blitz"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_knight.skill.utility.purifying_sweep"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.gather_strength"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.through_peace"
+      ]
+    }
+  }
+}

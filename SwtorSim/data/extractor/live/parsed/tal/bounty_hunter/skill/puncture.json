@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.bounty_hunter.skill.puncture",
+  "name": "Puncture",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.6000000238418579,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rail_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rocket_punch"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.flaming_fist"
+      }
+    }
+  ],
+  "icon": "bloomingshot.png"
+}

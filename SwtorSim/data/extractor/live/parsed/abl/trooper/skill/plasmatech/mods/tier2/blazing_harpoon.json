@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.plasmatech.mods.tier2.blazing_harpoon",
+  "name": "Blazing Harpoon",
+  "icon": "abl_bhtr_ptvg_accelerated_reel.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

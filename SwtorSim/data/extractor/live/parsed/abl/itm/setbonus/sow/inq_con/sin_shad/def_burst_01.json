@@ -1,0 +1,262 @@
+{
+  "fqn": "abl.itm.setbonus.sow.inq_con.sin_shad.def_burst_01",
+  "name": "Projected Shroud",
+  "icon": "obfuscate.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Projected Shroud_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4258498728689921",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.force_shroud"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4258498728689921"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_inquisitor.severing_slash"
+              ],
+              "intervals": {
+                "interval_61": 10.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4258498728689936",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_consular.resilience"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4258498728689936"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.severing_slash"
+              ],
+              "intervals": {
+                "interval_61": 10.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Projected Shroud",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_active_duration",
+              "tags": [
+                "tag.abl.sith_inquisitor.force_shroud"
+              ],
+              "ints": {
+                "actor": 1
+              },
+              "strings": {
+                "tag": ""
+              },
+              "intervals": {
+                "18": 2.0
+              },
+              "duration": 2.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4258498728689934",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.sith_inquisitor.force_shroud"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4258498728689934"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Projected Shroud",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_active_duration",
+              "tags": [
+                "tag.abl.jedi_consular.resilience"
+              ],
+              "ints": {
+                "actor": 1
+              },
+              "strings": {
+                "tag": ""
+              },
+              "intervals": {
+                "18": 2.0
+              },
+              "duration": 2.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4258498728689940",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.jedi_consular.resilience"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4258498728689940"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ]
+    }
+  ]
+}

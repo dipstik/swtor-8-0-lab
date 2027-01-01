@@ -1,0 +1,7693 @@
+{
+ "generated": "2026-12-23 21:06:06",
+ "duration": 30,
+ "seed": 42,
+ "specs": {
+  "Assassin/Deception": {
+   "spec": "Assassin/Deception",
+   "role": "dps",
+   "rotation": "data/rotations/assassin/deception/Deception_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 45061.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 42347.6,
+      "stall": false,
+      "delta_pct": -6.02
+     },
+     "2": {
+      "value": 41377.3,
+      "stall": false,
+      "delta_pct": -8.18
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 45382.1,
+      "stall": false,
+      "delta_pct": 0.71
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 42839.1,
+      "stall": false,
+      "delta_pct": -4.93
+     }
+    },
+    "43": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47016.5,
+      "stall": false,
+      "delta_pct": 4.34
+     },
+     "3": {
+      "value": 47151.0,
+      "stall": false,
+      "delta_pct": 4.64
+     }
+    },
+    "51": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 44212.6,
+      "stall": false,
+      "delta_pct": -1.88
+     },
+     "3": {
+      "value": 44212.6,
+      "stall": false,
+      "delta_pct": -1.88
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 1,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 2,
+     "43": 2,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 47462.5,
+    "delta_pct": 5.33
+   },
+   "n_runs": 47
+  },
+  "Assassin/Hatred": {
+   "spec": "Assassin/Hatred",
+   "role": "dps",
+   "rotation": "data/rotations/assassin/hatred/Hatred_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 49545.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 48160.1,
+      "stall": false,
+      "delta_pct": -2.8
+     },
+     "2": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48003.4,
+      "stall": false,
+      "delta_pct": -3.11
+     }
+    },
+    "27": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47039.2,
+      "stall": false,
+      "delta_pct": -5.06
+     },
+     "2": {
+      "value": 47677.8,
+      "stall": false,
+      "delta_pct": -3.77
+     },
+     "3": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45951.2,
+      "stall": false,
+      "delta_pct": -7.26
+     },
+     "3": {
+      "value": 43720.3,
+      "stall": false,
+      "delta_pct": -11.76
+     }
+    },
+    "51": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 49545.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49510.4,
+      "stall": false,
+      "delta_pct": -0.07
+     },
+     "3": {
+      "value": 49510.4,
+      "stall": false,
+      "delta_pct": -0.07
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 3,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 49545.9,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Commando/Assault Specialist": {
+   "spec": "Commando/Assault Specialist",
+   "role": "dps",
+   "rotation": "data/rotations/custom/commando/assault_specialist/IO_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 2,
+    "68": 2,
+    "73": 3
+   },
+   "base_value": 46996.7,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47505.0,
+      "stall": false,
+      "delta_pct": 1.08
+     },
+     "3": {
+      "value": 45510.3,
+      "stall": false,
+      "delta_pct": -3.16
+     }
+    },
+    "27": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47255.2,
+      "stall": false,
+      "delta_pct": 0.55
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 44461.5,
+      "stall": false,
+      "delta_pct": -5.39
+     }
+    },
+    "43": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46748.4,
+      "stall": false,
+      "delta_pct": -0.53
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46996.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 2,
+     "43": 1,
+     "51": 1,
+     "64": 2,
+     "68": 2,
+     "73": 3
+    },
+    "value": 47505.0,
+    "delta_pct": 1.08
+   },
+   "n_runs": 31
+  },
+  "Commando/Combat Medic": {
+   "spec": "Commando/Combat Medic",
+   "role": "heal",
+   "rotation": "data/rotations/custom/commando/combat_medic/Combat Medic_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 1,
+    "39": 2,
+    "43": 2,
+    "51": 1,
+    "64": 2,
+    "68": 2,
+    "73": 3
+   },
+   "base_value": 0.0,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "27": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "39": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "43": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "51": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "64": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "68": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    },
+    "73": {
+     "1": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": null
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 2,
+     "43": 2,
+     "51": 1,
+     "64": 2,
+     "68": 2,
+     "73": 3
+    },
+    "value": 0.0,
+    "delta_pct": null
+   },
+   "n_runs": 17
+  },
+  "Commando/Gunnery": {
+   "spec": "Commando/Gunnery",
+   "role": "dps",
+   "rotation": "data/rotations/custom/commando/gunnery/Gunnery_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 2,
+    "68": 2,
+    "73": 3
+   },
+   "base_value": 54480.2,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 52713.4,
+      "stall": false,
+      "delta_pct": -3.24
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54097.4,
+      "stall": false,
+      "delta_pct": -0.7
+     }
+    },
+    "27": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 53665.4,
+      "stall": false,
+      "delta_pct": -1.5
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54193.9,
+      "stall": false,
+      "delta_pct": -0.53
+     }
+    },
+    "43": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54480.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 2,
+     "43": 1,
+     "51": 1,
+     "64": 2,
+     "68": 2,
+     "73": 3
+    },
+    "value": 54480.2,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Guardian/Focus": {
+   "spec": "Guardian/Focus",
+   "role": "dps",
+   "rotation": "data/rotations/custom/guardian/focus/Focus_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 3,
+    "43": 3,
+    "51": 3,
+    "64": 1,
+    "68": 2,
+    "73": 1
+   },
+   "base_value": 52037.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 45553.1,
+      "stall": false,
+      "delta_pct": -12.46
+     },
+     "2": {
+      "value": 47152.6,
+      "stall": false,
+      "delta_pct": -9.39
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 45432.3,
+      "stall": false,
+      "delta_pct": -12.69
+     },
+     "2": {
+      "value": 45432.3,
+      "stall": false,
+      "delta_pct": -12.69
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 47062.3,
+      "stall": false,
+      "delta_pct": -9.56
+     },
+     "2": {
+      "value": 48684.7,
+      "stall": false,
+      "delta_pct": -6.44
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 10573.8,
+      "stall": true,
+      "delta_pct": -79.68
+     },
+     "2": {
+      "value": 10573.8,
+      "stall": true,
+      "delta_pct": -79.68
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 3,
+    "43": 3,
+    "51": 3,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 3,
+     "43": 3,
+     "51": 3,
+     "64": 1,
+     "68": 2,
+     "73": 1
+    },
+    "value": 52037.5,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Guardian/Vigilance": {
+   "spec": "Guardian/Vigilance",
+   "role": "dps",
+   "rotation": "data/rotations/custom/guardian/vigilance/Vigilance_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 3,
+    "43": 3,
+    "51": 3,
+    "64": 1,
+    "68": 2,
+    "73": 1
+   },
+   "base_value": 46070.3,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 44224.1,
+      "stall": false,
+      "delta_pct": -4.01
+     },
+     "2": {
+      "value": 45401.3,
+      "stall": false,
+      "delta_pct": -1.45
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 3835.3,
+      "stall": true,
+      "delta_pct": -91.68
+     },
+     "2": {
+      "value": 45422.5,
+      "stall": false,
+      "delta_pct": -1.41
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 40845.3,
+      "stall": false,
+      "delta_pct": -11.34
+     },
+     "2": {
+      "value": 45025.7,
+      "stall": false,
+      "delta_pct": -2.27
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 46165.9,
+      "stall": false,
+      "delta_pct": 0.21
+     },
+     "2": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46070.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 3,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 3,
+     "43": 3,
+     "51": 1,
+     "64": 1,
+     "68": 2,
+     "73": 1
+    },
+    "value": 46165.9,
+    "delta_pct": 0.21
+   },
+   "n_runs": 31
+  },
+  "Gunslinger/Dirty Fighting": {
+   "spec": "Gunslinger/Dirty Fighting",
+   "role": "dps",
+   "rotation": "data/rotations/custom/gunslinger/dirty_fighting/Dirty Fighting_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 1,
+    "43": 3,
+    "51": 2,
+    "64": 1,
+    "68": 2,
+    "73": 1
+   },
+   "base_value": 59831.6,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 58782.3,
+      "stall": false,
+      "delta_pct": -1.75
+     },
+     "2": {
+      "value": 58733.5,
+      "stall": false,
+      "delta_pct": -1.84
+     },
+     "3": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 59023.9,
+      "stall": false,
+      "delta_pct": -1.35
+     },
+     "2": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59023.9,
+      "stall": false,
+      "delta_pct": -1.35
+     }
+    },
+    "39": {
+     "1": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58898.9,
+      "stall": false,
+      "delta_pct": -1.56
+     },
+     "3": {
+      "value": 58898.9,
+      "stall": false,
+      "delta_pct": -1.56
+     }
+    },
+    "43": {
+     "1": {
+      "value": 60898.1,
+      "stall": false,
+      "delta_pct": 1.78
+     },
+     "2": {
+      "value": 54810.2,
+      "stall": false,
+      "delta_pct": -8.39
+     },
+     "3": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 58929.3,
+      "stall": false,
+      "delta_pct": -1.51
+     },
+     "2": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61615.3,
+      "stall": false,
+      "delta_pct": 2.98
+     },
+     "3": {
+      "value": 61615.3,
+      "stall": false,
+      "delta_pct": 2.98
+     }
+    },
+    "68": {
+     "1": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59831.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 2,
+    "39": 1,
+    "43": 1,
+    "51": 2,
+    "64": 2,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 1,
+     "43": 1,
+     "51": 2,
+     "64": 1,
+     "68": 2,
+     "73": 1
+    },
+    "value": 60898.1,
+    "delta_pct": 1.78
+   },
+   "n_runs": 31
+  },
+  "Gunslinger/Saboteur": {
+   "spec": "Gunslinger/Saboteur",
+   "role": "dps",
+   "rotation": "data/rotations/custom/gunslinger/saboteur/Saboteur_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 2,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 54637.0,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53360.4,
+      "stall": false,
+      "delta_pct": -2.34
+     },
+     "3": {
+      "value": 53360.4,
+      "stall": false,
+      "delta_pct": -2.34
+     }
+    },
+    "27": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54776.9,
+      "stall": false,
+      "delta_pct": 0.26
+     },
+     "3": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 52059.3,
+      "stall": false,
+      "delta_pct": -4.72
+     },
+     "2": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 51220.0,
+      "stall": false,
+      "delta_pct": -6.25
+     }
+    },
+    "43": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 50464.7,
+      "stall": false,
+      "delta_pct": -7.64
+     },
+     "3": {
+      "value": 50464.7,
+      "stall": false,
+      "delta_pct": -7.64
+     }
+    },
+    "51": {
+     "1": {
+      "value": 55514.7,
+      "stall": false,
+      "delta_pct": 1.61
+     },
+     "2": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 51409.7,
+      "stall": false,
+      "delta_pct": -5.91
+     },
+     "3": {
+      "value": 51409.7,
+      "stall": false,
+      "delta_pct": -5.91
+     }
+    },
+    "68": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54637.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 2,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 55650.5,
+    "delta_pct": 1.85
+   },
+   "n_runs": 36
+  },
+  "Gunslinger/Sharpshooter": {
+   "spec": "Gunslinger/Sharpshooter",
+   "role": "dps",
+   "rotation": "data/rotations/custom/gunslinger/sharpshooter/Sharpshooter_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 2,
+    "64": 3,
+    "68": 2,
+    "73": 3
+   },
+   "base_value": 53074.6,
+   "base_stall": true,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 51600.5,
+      "stall": true,
+      "delta_pct": -2.78
+     },
+     "3": {
+      "value": 51620.6,
+      "stall": false,
+      "delta_pct": -2.74
+     }
+    },
+    "27": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52039.4,
+      "stall": true,
+      "delta_pct": -1.95
+     },
+     "3": {
+      "value": 52039.4,
+      "stall": true,
+      "delta_pct": -1.95
+     }
+    },
+    "39": {
+     "1": {
+      "value": 49399.4,
+      "stall": true,
+      "delta_pct": -6.92
+     },
+     "2": {
+      "value": 53854.3,
+      "stall": false,
+      "delta_pct": 1.47
+     },
+     "3": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 50760.8,
+      "stall": true,
+      "delta_pct": -4.36
+     },
+     "3": {
+      "value": 50760.8,
+      "stall": true,
+      "delta_pct": -4.36
+     }
+    },
+    "51": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 55034.2,
+      "stall": false,
+      "delta_pct": 3.69
+     },
+     "2": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53074.6,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 1,
+     "39": 1,
+     "43": 1,
+     "51": 2,
+     "64": 1,
+     "68": 2,
+     "73": 3
+    },
+    "value": 55688.1,
+    "delta_pct": 4.92
+   },
+   "n_runs": 45
+  },
+  "Juggernaut/Rage": {
+   "spec": "Juggernaut/Rage",
+   "role": "dps",
+   "rotation": "data/rotations/juggernaut/rage/Rage_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 2,
+    "68": 1,
+    "73": 2
+   },
+   "base_value": 52037.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45553.1,
+      "stall": false,
+      "delta_pct": -12.46
+     },
+     "3": {
+      "value": 47152.6,
+      "stall": false,
+      "delta_pct": -9.39
+     }
+    },
+    "27": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45432.3,
+      "stall": false,
+      "delta_pct": -12.69
+     },
+     "3": {
+      "value": 45432.3,
+      "stall": false,
+      "delta_pct": -12.69
+     }
+    },
+    "43": {
+     "1": {
+      "value": 47062.3,
+      "stall": false,
+      "delta_pct": -9.56
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48684.7,
+      "stall": false,
+      "delta_pct": -6.44
+     }
+    },
+    "51": {
+     "1": {
+      "value": 10573.8,
+      "stall": true,
+      "delta_pct": -79.68
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 10573.8,
+      "stall": true,
+      "delta_pct": -79.68
+     }
+    },
+    "64": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52037.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 1,
+     "43": 2,
+     "51": 2,
+     "64": 2,
+     "68": 1,
+     "73": 2
+    },
+    "value": 52037.5,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Juggernaut/Vengeance": {
+   "spec": "Juggernaut/Vengeance",
+   "role": "dps",
+   "rotation": "data/rotations/juggernaut/vengeance/Vengeance_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 2,
+    "43": 2,
+    "51": 2,
+    "64": 2,
+    "68": 1,
+    "73": 2
+   },
+   "base_value": 45086.7,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46538.1,
+      "stall": false,
+      "delta_pct": 3.22
+     },
+     "3": {
+      "value": 45191.6,
+      "stall": false,
+      "delta_pct": 0.23
+     }
+    },
+    "27": {
+     "1": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 45422.5,
+      "stall": false,
+      "delta_pct": 0.74
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 3835.3,
+      "stall": true,
+      "delta_pct": -91.49
+     }
+    },
+    "43": {
+     "1": {
+      "value": 40845.3,
+      "stall": false,
+      "delta_pct": -9.41
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45025.7,
+      "stall": false,
+      "delta_pct": -0.14
+     }
+    },
+    "51": {
+     "1": {
+      "value": 45242.8,
+      "stall": false,
+      "delta_pct": 0.35
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45086.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 1,
+     "43": 2,
+     "51": 2,
+     "64": 2,
+     "68": 1,
+     "73": 2
+    },
+    "value": 46900.3,
+    "delta_pct": 4.02
+   },
+   "n_runs": 34
+  },
+  "Marauder/Annihilation": {
+   "spec": "Marauder/Annihilation",
+   "role": "dps",
+   "rotation": "data/rotations/marauder/annihilation/Annihilation_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 3,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 46410.3,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 42735.4,
+      "stall": false,
+      "delta_pct": -7.92
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 43326.9,
+      "stall": false,
+      "delta_pct": -6.64
+     }
+    },
+    "27": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 32859.2,
+      "stall": true,
+      "delta_pct": -29.2
+     },
+     "3": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 23443.6,
+      "stall": true,
+      "delta_pct": -49.49
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 24751.4,
+      "stall": true,
+      "delta_pct": -46.67
+     }
+    },
+    "51": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 46410.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 44579.9,
+      "stall": false,
+      "delta_pct": -3.94
+     },
+     "3": {
+      "value": 44579.9,
+      "stall": false,
+      "delta_pct": -3.94
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 3,
+     "39": 1,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 3,
+     "73": 1
+    },
+    "value": 46410.3,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Marauder/Carnage": {
+   "spec": "Marauder/Carnage",
+   "role": "dps",
+   "rotation": "data/rotations/marauder/carnage/Carnage_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 47757.3,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 8876.4,
+      "stall": true,
+      "delta_pct": -81.41
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 46533.9,
+      "stall": false,
+      "delta_pct": -2.56
+     },
+     "2": {
+      "value": 47491.2,
+      "stall": false,
+      "delta_pct": -0.56
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 44477.6,
+      "stall": false,
+      "delta_pct": -6.87
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 44603.6,
+      "stall": false,
+      "delta_pct": -6.6
+     }
+    },
+    "51": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48815.1,
+      "stall": false,
+      "delta_pct": 2.21
+     },
+     "3": {
+      "value": 48815.1,
+      "stall": false,
+      "delta_pct": 2.21
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 3,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 2
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 3,
+     "39": 3,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 3,
+     "73": 2
+    },
+    "value": 48815.1,
+    "delta_pct": 2.21
+   },
+   "n_runs": 31
+  },
+  "Marauder/Fury": {
+   "spec": "Marauder/Fury",
+   "role": "dps",
+   "rotation": "data/rotations/marauder/fury/Fury_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 3,
+    "39": 2,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 49647.8,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 44955.1,
+      "stall": false,
+      "delta_pct": -9.45
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46372.1,
+      "stall": false,
+      "delta_pct": -6.6
+     }
+    },
+    "27": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 46250.1,
+      "stall": false,
+      "delta_pct": -6.84
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46250.1,
+      "stall": false,
+      "delta_pct": -6.84
+     }
+    },
+    "51": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 49647.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48391.8,
+      "stall": false,
+      "delta_pct": -2.53
+     },
+     "3": {
+      "value": 48391.8,
+      "stall": false,
+      "delta_pct": -2.53
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 3,
+     "39": 2,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 3,
+     "73": 1
+    },
+    "value": 49647.8,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Mercenary/Arsenal": {
+   "spec": "Mercenary/Arsenal",
+   "role": "dps",
+   "rotation": "data/rotations/mercenary/arsenal/Arsenal_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 2,
+    "64": 1,
+    "68": 1,
+    "73": 3
+   },
+   "base_value": 54496.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 47443.7,
+      "stall": false,
+      "delta_pct": -12.94
+     },
+     "2": {
+      "value": 49295.9,
+      "stall": false,
+      "delta_pct": -9.54
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 53940.5,
+      "stall": false,
+      "delta_pct": -1.02
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53593.3,
+      "stall": false,
+      "delta_pct": -1.66
+     }
+    },
+    "43": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54496.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 2,
+     "43": 1,
+     "51": 2,
+     "64": 1,
+     "68": 1,
+     "73": 3
+    },
+    "value": 54496.9,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Mercenary/Bodyguard": {
+   "spec": "Mercenary/Bodyguard",
+   "role": "heal",
+   "rotation": "data/rotations/mercenary/bodyguard/Bodyguard_Heal_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 1,
+    "73": 3
+   },
+   "base_value": 6599.1,
+   "base_stall": true,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6599.1,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 1,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 1,
+     "73": 3
+    },
+    "value": 6599.1,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Mercenary/Innovative Ordnance": {
+   "spec": "Mercenary/Innovative Ordnance",
+   "role": "dps",
+   "rotation": "data/rotations/mercenary/innovative_ordnance/IO_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 3,
+    "43": 1,
+    "51": 2,
+    "64": 1,
+    "68": 1,
+    "73": 3
+   },
+   "base_value": 48863.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 47366.6,
+      "stall": false,
+      "delta_pct": -3.06
+     },
+     "2": {
+      "value": 48047.8,
+      "stall": false,
+      "delta_pct": -1.67
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47779.2,
+      "stall": false,
+      "delta_pct": -2.22
+     },
+     "2": {
+      "value": 46256.0,
+      "stall": false,
+      "delta_pct": -5.34
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 48993.8,
+      "stall": false,
+      "delta_pct": 0.27
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48863.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 3,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 1,
+     "73": 3
+    },
+    "value": 48993.8,
+    "delta_pct": 0.27
+   },
+   "n_runs": 31
+  },
+  "Operative/Concealment": {
+   "spec": "Operative/Concealment",
+   "role": "dps",
+   "rotation": "data/rotations/operative/concealment/Concealment_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 3,
+    "43": 1,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 56160.4,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 54628.0,
+      "stall": false,
+      "delta_pct": -2.73
+     },
+     "2": {
+      "value": 56511.0,
+      "stall": false,
+      "delta_pct": 0.62
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 55074.3,
+      "stall": false,
+      "delta_pct": -1.93
+     },
+     "2": {
+      "value": 48345.7,
+      "stall": false,
+      "delta_pct": -13.92
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53464.2,
+      "stall": false,
+      "delta_pct": -4.8
+     },
+     "3": {
+      "value": 53464.2,
+      "stall": false,
+      "delta_pct": -4.8
+     }
+    },
+    "51": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 53273.8,
+      "stall": false,
+      "delta_pct": -5.14
+     },
+     "2": {
+      "value": 53273.8,
+      "stall": false,
+      "delta_pct": -5.14
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 3,
+     "39": 3,
+     "43": 1,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 56511.0,
+    "delta_pct": 0.62
+   },
+   "n_runs": 31
+  },
+  "Operative/Lethality": {
+   "spec": "Operative/Lethality",
+   "role": "dps",
+   "rotation": "data/rotations/operative/lethality/Lethality_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 1,
+    "43": 3,
+    "51": 3,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 47579.4,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 44006.8,
+      "stall": true,
+      "delta_pct": -7.51
+     },
+     "3": {
+      "value": 43688.6,
+      "stall": true,
+      "delta_pct": -8.18
+     }
+    },
+    "27": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45614.3,
+      "stall": false,
+      "delta_pct": -4.13
+     },
+     "3": {
+      "value": 45683.4,
+      "stall": false,
+      "delta_pct": -3.98
+     }
+    },
+    "43": {
+     "1": {
+      "value": 45452.3,
+      "stall": false,
+      "delta_pct": -4.47
+     },
+     "2": {
+      "value": 45452.3,
+      "stall": false,
+      "delta_pct": -4.47
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47579.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 1,
+     "43": 3,
+     "51": 3,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 47579.4,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Operative/Medicine": {
+   "spec": "Operative/Medicine",
+   "role": "heal",
+   "rotation": "data/rotations/operative/medic/Medicine_Heal_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 2,
+    "39": 3,
+    "43": 3,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 17545.3,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 17545.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 3,
+     "43": 3,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 17545.3,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Powertech/Advanced Prototype": {
+   "spec": "Powertech/Advanced Prototype",
+   "role": "dps",
+   "rotation": "data/rotations/powertech/advanced_prototype/Advanced_Prototype_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 2,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 2,
+    "73": 2
+   },
+   "base_value": 79130.4,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 75117.8,
+      "stall": false,
+      "delta_pct": -5.07
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 75117.8,
+      "stall": false,
+      "delta_pct": -5.07
+     }
+    },
+    "27": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 77136.5,
+      "stall": false,
+      "delta_pct": -2.52
+     },
+     "3": {
+      "value": 77861.4,
+      "stall": false,
+      "delta_pct": -1.6
+     }
+    },
+    "43": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 81359.2,
+      "stall": false,
+      "delta_pct": 2.82
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 79130.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 1,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 1,
+     "73": 2
+    },
+    "value": 81359.2,
+    "delta_pct": 2.82
+   },
+   "n_runs": 31
+  },
+  "Powertech/Pyrotech": {
+   "spec": "Powertech/Pyrotech",
+   "role": "dps",
+   "rotation": "data/rotations/powertech/firebug/Pyrotech_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 2,
+    "73": 2
+   },
+   "base_value": 61808.8,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 60474.2,
+      "stall": false,
+      "delta_pct": -2.16
+     },
+     "2": {
+      "value": 60326.1,
+      "stall": false,
+      "delta_pct": -2.4
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 3655.5,
+      "stall": true,
+      "delta_pct": -94.09
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58298.1,
+      "stall": false,
+      "delta_pct": -5.68
+     }
+    },
+    "43": {
+     "1": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 61891.8,
+      "stall": false,
+      "delta_pct": 0.13
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 61808.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 3,
+     "39": 2,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 1,
+     "73": 2
+    },
+    "value": 61891.8,
+    "delta_pct": 0.13
+   },
+   "n_runs": 31
+  },
+  "Sage/Balance": {
+   "spec": "Sage/Balance",
+   "role": "dps",
+   "rotation": "data/rotations/custom/sage/balance/Balance_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 2,
+    "43": 2,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 3
+   },
+   "base_value": 54114.8,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54837.8,
+      "stall": false,
+      "delta_pct": 1.34
+     },
+     "3": {
+      "value": 55499.4,
+      "stall": false,
+      "delta_pct": 2.56
+     }
+    },
+    "27": {
+     "1": {
+      "value": 53740.1,
+      "stall": false,
+      "delta_pct": -0.69
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53740.1,
+      "stall": false,
+      "delta_pct": -0.69
+     }
+    },
+    "39": {
+     "1": {
+      "value": 53138.0,
+      "stall": false,
+      "delta_pct": -1.8
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53138.0,
+      "stall": false,
+      "delta_pct": -1.8
+     }
+    },
+    "43": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 2,
+     "43": 2,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 3
+    },
+    "value": 55499.4,
+    "delta_pct": 2.56
+   },
+   "n_runs": 31
+  },
+  "Sage/Seer": {
+   "spec": "Sage/Seer",
+   "role": "heal",
+   "rotation": "data/rotations/custom/sage/seer/Seer_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 3,
+    "39": 3,
+    "43": 3,
+    "51": 3,
+    "64": 1,
+    "68": 1,
+    "73": 3
+   },
+   "base_value": 6894.4,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": -100.0
+     },
+     "3": {
+      "value": 0.0,
+      "stall": false,
+      "delta_pct": -100.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 6894.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 3,
+     "39": 3,
+     "43": 3,
+     "51": 3,
+     "64": 1,
+     "68": 1,
+     "73": 3
+    },
+    "value": 6894.4,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Sage/Telekinetics": {
+   "spec": "Sage/Telekinetics",
+   "role": "dps",
+   "rotation": "data/rotations/custom/sage/telekinetics/Telekinetics_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 2,
+    "51": 3,
+    "64": 1,
+    "68": 3,
+    "73": 3
+   },
+   "base_value": 58796.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 0.0,
+      "stall": true,
+      "delta_pct": -100.0
+     },
+     "3": {
+      "value": 0.0,
+      "stall": true,
+      "delta_pct": -100.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 51876.9,
+      "stall": false,
+      "delta_pct": -11.77
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 51624.8,
+      "stall": false,
+      "delta_pct": -12.2
+     }
+    },
+    "43": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58796.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 1,
+     "39": 2,
+     "43": 2,
+     "51": 3,
+     "64": 1,
+     "68": 3,
+     "73": 3
+    },
+    "value": 58796.5,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Scoundrel/Ruffian": {
+   "spec": "Scoundrel/Ruffian",
+   "role": "dps",
+   "rotation": "data/rotations/custom/scoundrel/ruffian/Ruffian_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 3,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 48794.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 44929.5,
+      "stall": true,
+      "delta_pct": -7.92
+     },
+     "2": {
+      "value": 45281.3,
+      "stall": true,
+      "delta_pct": -7.2
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 46877.6,
+      "stall": false,
+      "delta_pct": -3.93
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46824.1,
+      "stall": false,
+      "delta_pct": -4.04
+     }
+    },
+    "43": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46480.0,
+      "stall": false,
+      "delta_pct": -4.74
+     },
+     "3": {
+      "value": 46480.0,
+      "stall": false,
+      "delta_pct": -4.74
+     }
+    },
+    "51": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 48794.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 2,
+     "43": 1,
+     "51": 3,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 48794.5,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Scoundrel/Sawbones": {
+   "spec": "Scoundrel/Sawbones",
+   "role": "heal",
+   "rotation": "data/rotations/custom/scoundrel/sawbones/Sawbones_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 2,
+    "39": 1,
+    "43": 1,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 7374.2,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 7374.2,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 1,
+     "43": 1,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 7374.2,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Scoundrel/Scrapper": {
+   "spec": "Scoundrel/Scrapper",
+   "role": "dps",
+   "rotation": "data/rotations/custom/scoundrel/scrapper/Scrapper_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 3,
+    "43": 1,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 56160.4,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56511.0,
+      "stall": false,
+      "delta_pct": 0.62
+     },
+     "3": {
+      "value": 54628.0,
+      "stall": false,
+      "delta_pct": -2.73
+     }
+    },
+    "27": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 55074.3,
+      "stall": false,
+      "delta_pct": -1.93
+     },
+     "2": {
+      "value": 48345.7,
+      "stall": false,
+      "delta_pct": -13.92
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53464.2,
+      "stall": false,
+      "delta_pct": -4.8
+     },
+     "3": {
+      "value": 53464.2,
+      "stall": false,
+      "delta_pct": -4.8
+     }
+    },
+    "51": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 53273.8,
+      "stall": false,
+      "delta_pct": -5.14
+     },
+     "2": {
+      "value": 53273.8,
+      "stall": false,
+      "delta_pct": -5.14
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 56160.4,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 3,
+     "43": 1,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 56511.0,
+    "delta_pct": 0.62
+   },
+   "n_runs": 31
+  },
+  "Sentinel/Combat": {
+   "spec": "Sentinel/Combat",
+   "role": "dps",
+   "rotation": "data/rotations/custom/sentinel/combat/Combat_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 3,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 1,
+    "73": 1
+   },
+   "base_value": 47757.3,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 8857.0,
+      "stall": true,
+      "delta_pct": -81.45
+     }
+    },
+    "27": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 46533.9,
+      "stall": false,
+      "delta_pct": -2.56
+     },
+     "2": {
+      "value": 47491.2,
+      "stall": false,
+      "delta_pct": -0.56
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 44477.6,
+      "stall": false,
+      "delta_pct": -6.87
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 44603.6,
+      "stall": false,
+      "delta_pct": -6.6
+     }
+    },
+    "51": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 47757.3,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 48815.1,
+      "stall": false,
+      "delta_pct": 2.21
+     },
+     "3": {
+      "value": 48815.1,
+      "stall": false,
+      "delta_pct": 2.21
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 3,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 2
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 3,
+     "39": 3,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 1,
+     "73": 2
+    },
+    "value": 48815.1,
+    "delta_pct": 2.21
+   },
+   "n_runs": 31
+  },
+  "Sentinel/Concentration": {
+   "spec": "Sentinel/Concentration",
+   "role": "dps",
+   "rotation": "data/rotations/custom/sentinel/concentration/Concentration_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 3,
+    "43": 3,
+    "51": 2,
+    "64": 3,
+    "68": 1,
+    "73": 1
+   },
+   "base_value": 47240.7,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 42655.1,
+      "stall": false,
+      "delta_pct": -9.71
+     },
+     "2": {
+      "value": 43932.8,
+      "stall": false,
+      "delta_pct": -7.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 43862.3,
+      "stall": false,
+      "delta_pct": -7.15
+     },
+     "2": {
+      "value": 43862.3,
+      "stall": false,
+      "delta_pct": -7.15
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 47240.7,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45882.4,
+      "stall": false,
+      "delta_pct": -2.88
+     },
+     "3": {
+      "value": 45882.4,
+      "stall": false,
+      "delta_pct": -2.88
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 1,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 3,
+     "39": 3,
+     "43": 3,
+     "51": 2,
+     "64": 3,
+     "68": 1,
+     "73": 1
+    },
+    "value": 47240.7,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Sentinel/Watchman": {
+   "spec": "Sentinel/Watchman",
+   "role": "dps",
+   "rotation": "data/rotations/custom/sentinel/watchman/Watchman_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 2,
+    "43": 2,
+    "51": 2,
+    "64": 3,
+    "68": 1,
+    "73": 1
+   },
+   "base_value": 46871.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 43726.9,
+      "stall": false,
+      "delta_pct": -6.71
+     },
+     "2": {
+      "value": 43033.7,
+      "stall": false,
+      "delta_pct": -8.19
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 34178.6,
+      "stall": true,
+      "delta_pct": -27.08
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 22772.7,
+      "stall": true,
+      "delta_pct": -51.41
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 24034.2,
+      "stall": true,
+      "delta_pct": -48.72
+     }
+    },
+    "51": {
+     "1": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 46871.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 44510.5,
+      "stall": false,
+      "delta_pct": -5.04
+     },
+     "3": {
+      "value": 44510.5,
+      "stall": false,
+      "delta_pct": -5.04
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 2,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 3,
+     "39": 2,
+     "43": 2,
+     "51": 2,
+     "64": 3,
+     "68": 1,
+     "73": 1
+    },
+    "value": 46871.9,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Shadow/Infiltration": {
+   "spec": "Shadow/Infiltration",
+   "role": "dps",
+   "rotation": "data/rotations/custom/shadow/infiltration/Infiltration_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 45061.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 41377.3,
+      "stall": false,
+      "delta_pct": -8.18
+     },
+     "2": {
+      "value": 42347.6,
+      "stall": false,
+      "delta_pct": -6.02
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 42839.1,
+      "stall": false,
+      "delta_pct": -4.93
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45382.1,
+      "stall": false,
+      "delta_pct": 0.71
+     }
+    },
+    "43": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 47151.0,
+      "stall": false,
+      "delta_pct": 4.64
+     },
+     "3": {
+      "value": 47016.5,
+      "stall": false,
+      "delta_pct": 4.34
+     }
+    },
+    "51": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 45061.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 44212.6,
+      "stall": false,
+      "delta_pct": -1.88
+     },
+     "3": {
+      "value": 44212.6,
+      "stall": false,
+      "delta_pct": -1.88
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 3,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 2,
+     "43": 3,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 47462.5,
+    "delta_pct": 5.33
+   },
+   "n_runs": 47
+  },
+  "Shadow/Serenity": {
+   "spec": "Shadow/Serenity",
+   "role": "dps",
+   "rotation": "data/rotations/custom/shadow/serenity/Serenity_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 2,
+    "39": 2,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 49680.0,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 48294.1,
+      "stall": false,
+      "delta_pct": -2.79
+     },
+     "2": {
+      "value": 48137.4,
+      "stall": false,
+      "delta_pct": -3.11
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 47677.8,
+      "stall": false,
+      "delta_pct": -4.03
+     },
+     "2": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 47039.2,
+      "stall": false,
+      "delta_pct": -5.32
+     }
+    },
+    "43": {
+     "1": {
+      "value": 43854.3,
+      "stall": false,
+      "delta_pct": -11.73
+     },
+     "2": {
+      "value": 46106.7,
+      "stall": false,
+      "delta_pct": -7.19
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 49680.0,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 49644.4,
+      "stall": false,
+      "delta_pct": -0.07
+     },
+     "3": {
+      "value": 49644.4,
+      "stall": false,
+      "delta_pct": -0.07
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 1,
+    "39": 2,
+    "43": 3,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 2,
+     "39": 2,
+     "43": 3,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 1
+    },
+    "value": 49680.0,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Sniper/Engineering": {
+   "spec": "Sniper/Engineering",
+   "role": "dps",
+   "rotation": "data/rotations/sniper/engineering/Engineering_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 52784.6,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 51862.2,
+      "stall": false,
+      "delta_pct": -1.75
+     },
+     "3": {
+      "value": 51862.2,
+      "stall": false,
+      "delta_pct": -1.75
+     }
+    },
+    "27": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 50467.7,
+      "stall": false,
+      "delta_pct": -4.39
+     },
+     "3": {
+      "value": 51395.9,
+      "stall": false,
+      "delta_pct": -2.63
+     }
+    },
+    "43": {
+     "1": {
+      "value": 49176.0,
+      "stall": false,
+      "delta_pct": -6.84
+     },
+     "2": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 49176.0,
+      "stall": false,
+      "delta_pct": -6.84
+     }
+    },
+    "51": {
+     "1": {
+      "value": 50944.8,
+      "stall": false,
+      "delta_pct": -3.49
+     },
+     "2": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54308.5,
+      "stall": false,
+      "delta_pct": 2.89
+     },
+     "3": {
+      "value": 54308.5,
+      "stall": false,
+      "delta_pct": 2.89
+     }
+    },
+    "68": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 52784.6,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 2,
+    "64": 2,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 1,
+     "39": 1,
+     "43": 2,
+     "51": 2,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 54441.9,
+    "delta_pct": 3.14
+   },
+   "n_runs": 38
+  },
+  "Sniper/Marksmanship": {
+   "spec": "Sniper/Marksmanship",
+   "role": "dps",
+   "rotation": "data/rotations/sniper/marksmanship/Marksmanship_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 3,
+    "27": 3,
+    "39": 3,
+    "43": 3,
+    "51": 2,
+    "64": 2,
+    "68": 3,
+    "73": 3
+   },
+   "base_value": 50691.9,
+   "base_stall": true,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 49203.4,
+      "stall": true,
+      "delta_pct": -2.94
+     },
+     "2": {
+      "value": 49282.4,
+      "stall": false,
+      "delta_pct": -2.78
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 50249.7,
+      "stall": true,
+      "delta_pct": -0.87
+     },
+     "2": {
+      "value": 50249.7,
+      "stall": true,
+      "delta_pct": -0.87
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 51280.3,
+      "stall": true,
+      "delta_pct": 1.16
+     },
+     "2": {
+      "value": 53224.1,
+      "stall": true,
+      "delta_pct": 5.0
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 50075.4,
+      "stall": true,
+      "delta_pct": -1.22
+     },
+     "2": {
+      "value": 50075.4,
+      "stall": true,
+      "delta_pct": -1.22
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 50710.5,
+      "stall": true,
+      "delta_pct": 0.04
+     },
+     "2": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 50149.4,
+      "stall": true,
+      "delta_pct": -1.07
+     },
+     "2": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 50691.9,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 3,
+    "27": 3,
+    "39": 2,
+    "43": 3,
+    "51": 1,
+    "64": 2,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 3,
+     "27": 3,
+     "39": 2,
+     "43": 3,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 3
+    },
+    "value": 53337.6,
+    "delta_pct": 5.22
+   },
+   "n_runs": 37
+  },
+  "Sniper/Virulence": {
+   "spec": "Sniper/Virulence",
+   "role": "dps",
+   "rotation": "data/rotations/sniper/virulence/Virulence_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 2,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 1,
+    "68": 3,
+    "73": 1
+   },
+   "base_value": 59553.8,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 58475.3,
+      "stall": false,
+      "delta_pct": -1.81
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58445.2,
+      "stall": false,
+      "delta_pct": -1.86
+     }
+    },
+    "27": {
+     "1": {
+      "value": 58989.5,
+      "stall": false,
+      "delta_pct": -0.95
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 58989.5,
+      "stall": false,
+      "delta_pct": -0.95
+     }
+    },
+    "39": {
+     "1": {
+      "value": 59026.3,
+      "stall": false,
+      "delta_pct": -0.89
+     },
+     "2": {
+      "value": 58620.9,
+      "stall": false,
+      "delta_pct": -1.57
+     },
+     "3": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 57631.4,
+      "stall": false,
+      "delta_pct": -3.23
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 53134.1,
+      "stall": false,
+      "delta_pct": -10.78
+     }
+    },
+    "51": {
+     "1": {
+      "value": 56561.2,
+      "stall": false,
+      "delta_pct": -5.03
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61611.6,
+      "stall": false,
+      "delta_pct": 3.46
+     },
+     "3": {
+      "value": 61611.6,
+      "stall": false,
+      "delta_pct": 3.46
+     }
+    },
+    "68": {
+     "1": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59553.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 2,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 2,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 3,
+     "43": 2,
+     "51": 2,
+     "64": 2,
+     "68": 3,
+     "73": 1
+    },
+    "value": 61611.6,
+    "delta_pct": 3.46
+   },
+   "n_runs": 31
+  },
+  "Sorcerer/Corruption": {
+   "spec": "Sorcerer/Corruption",
+   "role": "heal",
+   "rotation": "data/rotations/sorcerer/corruption/Corruption_Heal_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 3,
+    "39": 1,
+    "43": 3,
+    "51": 3,
+    "64": 2,
+    "68": 3,
+    "73": 2
+   },
+   "base_value": 12292.8,
+   "base_stall": true,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 12251.8,
+      "stall": true,
+      "delta_pct": -0.33
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 12292.8,
+      "stall": true,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 3,
+     "39": 1,
+     "43": 3,
+     "51": 3,
+     "64": 2,
+     "68": 3,
+     "73": 2
+    },
+    "value": 12292.8,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Sorcerer/Lightning": {
+   "spec": "Sorcerer/Lightning",
+   "role": "dps",
+   "rotation": "data/rotations/sorcerer/lightning/Lightning_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 2,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 2,
+    "68": 2,
+    "73": 2
+   },
+   "base_value": 59789.5,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 0.0,
+      "stall": true,
+      "delta_pct": -100.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 0.0,
+      "stall": true,
+      "delta_pct": -100.0
+     }
+    },
+    "27": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 52830.8,
+      "stall": false,
+      "delta_pct": -11.64
+     },
+     "2": {
+      "value": 53209.7,
+      "stall": false,
+      "delta_pct": -11.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 59789.5,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 2,
+     "39": 3,
+     "43": 2,
+     "51": 2,
+     "64": 2,
+     "68": 2,
+     "73": 2
+    },
+    "value": 59789.5,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Sorcerer/Madness": {
+   "spec": "Sorcerer/Madness",
+   "role": "dps",
+   "rotation": "data/rotations/sorcerer/madness/Madness_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 1,
+    "39": 3,
+    "43": 2,
+    "51": 2,
+    "64": 1,
+    "68": 2,
+    "73": 2
+   },
+   "base_value": 54114.8,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54837.8,
+      "stall": false,
+      "delta_pct": 1.34
+     },
+     "3": {
+      "value": 50925.7,
+      "stall": false,
+      "delta_pct": -5.89
+     }
+    },
+    "27": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 53740.1,
+      "stall": false,
+      "delta_pct": -0.69
+     },
+     "3": {
+      "value": 53740.1,
+      "stall": false,
+      "delta_pct": -0.69
+     }
+    },
+    "39": {
+     "1": {
+      "value": 53138.0,
+      "stall": false,
+      "delta_pct": -1.8
+     },
+     "2": {
+      "value": 53138.0,
+      "stall": false,
+      "delta_pct": -1.8
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 54114.8,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 3,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 3,
+     "43": 2,
+     "51": 2,
+     "64": 1,
+     "68": 2,
+     "73": 2
+    },
+    "value": 54837.8,
+    "delta_pct": 1.34
+   },
+   "n_runs": 31
+  },
+  "Vanguard/Plasmatech": {
+   "spec": "Vanguard/Plasmatech",
+   "role": "dps",
+   "rotation": "data/rotations/custom/specialist/plasmatech/Plasmatech_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 1,
+    "27": 2,
+    "39": 2,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 3
+   },
+   "base_value": 62374.1,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 61062.4,
+      "stall": false,
+      "delta_pct": -2.1
+     },
+     "3": {
+      "value": 60914.9,
+      "stall": false,
+      "delta_pct": -2.34
+     }
+    },
+    "27": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 60380.6,
+      "stall": false,
+      "delta_pct": -3.2
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 3655.5,
+      "stall": true,
+      "delta_pct": -94.14
+     }
+    },
+    "43": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 60333.2,
+      "stall": false,
+      "delta_pct": -3.27
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 62374.1,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 2,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 1,
+     "27": 2,
+     "39": 2,
+     "43": 2,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 3
+    },
+    "value": 62374.1,
+    "delta_pct": 0.0
+   },
+   "n_runs": 17
+  },
+  "Vanguard/Tactics": {
+   "spec": "Vanguard/Tactics",
+   "role": "dps",
+   "rotation": "data/rotations/custom/specialist/tactics/Tactics_Rotation.json",
+   "engine_build": "DEFAULT_BUILD",
+   "duration": 30,
+   "seed": 42,
+   "base_choices": {
+    "23": 2,
+    "27": 1,
+    "39": 1,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 3
+   },
+   "base_value": 78465.9,
+   "base_stall": false,
+   "tiers": {
+    "23": {
+     "1": {
+      "value": 75219.5,
+      "stall": false,
+      "delta_pct": -4.14
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 75219.5,
+      "stall": false,
+      "delta_pct": -4.14
+     }
+    },
+    "27": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "39": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78584.6,
+      "stall": false,
+      "delta_pct": 0.15
+     },
+     "3": {
+      "value": 76899.3,
+      "stall": false,
+      "delta_pct": -2.0
+     }
+    },
+    "43": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "51": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "64": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "68": {
+     "1": {
+      "value": 79000.0,
+      "stall": false,
+      "delta_pct": 0.68
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    },
+    "73": {
+     "1": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "2": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     },
+     "3": {
+      "value": 78465.9,
+      "stall": false,
+      "delta_pct": 0.0
+     }
+    }
+   },
+   "best_single": {
+    "23": 2,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 1,
+    "64": 1,
+    "68": 1,
+    "73": 1
+   },
+   "optimized": {
+    "choices": {
+     "23": 2,
+     "27": 1,
+     "39": 2,
+     "43": 1,
+     "51": 1,
+     "64": 1,
+     "68": 3,
+     "73": 3
+    },
+    "value": 78584.6,
+    "delta_pct": 0.15
+   },
+   "n_runs": 31
+  }
+ }
+}

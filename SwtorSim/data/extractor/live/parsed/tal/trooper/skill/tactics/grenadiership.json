@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.trooper.skill.tactics.grenadiership",
+  "name": "Grenadiership",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.artillery_blitz"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.flak_shell"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.flak_shell"
+      }
+    }
+  ],
+  "icon": "abl_tr_vg_grenadiership.png"
+}

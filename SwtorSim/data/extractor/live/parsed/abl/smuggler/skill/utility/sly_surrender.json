@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.smuggler.skill.utility.sly_surrender",
+  "name": "Sly Surrender",
+  "icon": "abl_sm_sc_salubrious_surrender.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

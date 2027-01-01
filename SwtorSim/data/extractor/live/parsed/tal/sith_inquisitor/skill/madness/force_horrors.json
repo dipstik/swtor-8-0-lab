@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.madness.force_horrors",
+  "name": "Force Horrors",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.periodic_damage"
+      }
+    }
+  ],
+  "icon": "forcehorrors.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.torque_boosters",
+  "name": "Torque Boosters",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 4.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.hydraulic_overrides"
+      }
+    }
+  ],
+  "icon": "deflection.png"
+}

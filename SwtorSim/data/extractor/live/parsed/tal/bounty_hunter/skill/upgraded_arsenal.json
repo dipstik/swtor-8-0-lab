@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.bounty_hunter.skill.upgraded_arsenal",
+  "name": "Upgraded Arsenal",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.power_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.concussion_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.innovative_ordnance.serrated_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.fusion_missile"
+      }
+    }
+  ],
+  "icon": "armament2.png"
+}

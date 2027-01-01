@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.warding_power",
+  "name": "Warding Power",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.warding_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.guardian_slash"
+      }
+    }
+  ],
+  "icon": "abl_jk_gu_warding_power.png"
+}

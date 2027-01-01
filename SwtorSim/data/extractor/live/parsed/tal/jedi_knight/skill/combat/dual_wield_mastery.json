@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.jedi_knight.skill.combat.dual_wield_mastery",
+  "name": "Dual Wield Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_dual_wield_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "dualmastery.png"
+}

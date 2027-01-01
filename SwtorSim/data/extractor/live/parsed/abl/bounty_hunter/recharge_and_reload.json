@@ -1,0 +1,188 @@
+{
+  "fqn": "abl.bounty_hunter.recharge_and_reload",
+  "name": "Recharge and Reload",
+  "icon": "rechargeandreload.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 15.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.player.rest_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "814287144616217",
+        "type": "is_not_in_combat",
+        "negated": false,
+        "actor": "caster"
+      },
+      {
+        "id": "814287144616218",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.is_detectable"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "814287144616217"
+        },
+        {
+          "condition": "814287144616218"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Recharge and Reload",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "regen_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_max": 0.07000000029802322
+              }
+            },
+            {
+              "action_type": "energy_recovery",
+              "min": 0.0,
+              "max": 0.0,
+              "percent": 0.07000000029802322
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 2
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "regen_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_max": 0.07000000029802322
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 0.0
+              },
+              "duration": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_enter_combat"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.build_fury"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.legacy.perks.rest_and_recharge.refund_cooldown",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_channeling_ended",
+              "bools": {
+                "is_successful": true
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.player.rest_ability"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

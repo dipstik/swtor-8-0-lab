@@ -1,0 +1,93 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.mods.residual_globules",
+  "name": "Residual Globules",
+  "icon": "mercom_residual_globules_imp.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 2,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Residual Globules_2",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.healing_scan",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Residual Globules",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.mods.residual_globules_gtaoe",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

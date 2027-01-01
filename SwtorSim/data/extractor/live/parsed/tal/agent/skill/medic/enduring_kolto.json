@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.medic.enduring_kolto",
+  "name": "Enduring Kolto",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.kolto_probe_hot"
+      }
+    }
+  ],
+  "icon": "op_pass_enduring_kolto.png"
+}

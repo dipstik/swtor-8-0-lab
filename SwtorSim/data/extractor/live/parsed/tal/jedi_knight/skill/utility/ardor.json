@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.ardor",
+  "name": "Ardor",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": 28.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.transcendence"
+      }
+    }
+  ],
+  "icon": "abl_jk_se_force_aegis.png"
+}

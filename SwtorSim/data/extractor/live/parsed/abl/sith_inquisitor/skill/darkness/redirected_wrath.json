@@ -1,0 +1,368 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.darkness.redirected_wrath",
+  "name": "Redirected Wrath",
+  "icon": "Shadow_Field_Purple_6_0.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Redirected Wrath",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_inquisitor.wither"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.slow_time"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "abl.sith_inquisitor.maul"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.sith_inquisitor.wither_slow"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.sith_inquisitor.wither_slow"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "abl.jedi_consular.shadow_strike"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.jedi_consular.slow_time_slow"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.jedi_consular.slow_time_slow"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Redirected Wrath",
+      "icon": "Shadow_Field_Purple_6_0.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_force_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_tech_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 8
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.redirected_wrath"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 8,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Redirected Retribution",
+      "icon": "Shadow_Field_Yellow_6_0.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_force_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_tech_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.019999999552965164,
+              "amount_max": 0.019999999552965164
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 8
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 8,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

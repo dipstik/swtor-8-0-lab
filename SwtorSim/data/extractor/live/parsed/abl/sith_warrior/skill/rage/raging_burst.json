@@ -1,0 +1,333 @@
+{
+  "fqn": "abl.sith_warrior.skill.rage.raging_burst",
+  "name": "Raging Burst",
+  "icon": "abl_sw_ju_raging_burst2.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.raging_burst",
+    "tag.abl.sith_warrior.rage_spender",
+    "tag.abl.sith_warrior.force_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Raging Burst",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 2.6760001182556152,
+              "amp": 0.0,
+              "shp_min": 0.243599995970726,
+              "shp_max": 0.29159998893737793,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": true,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": true,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": true,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.raging_burst",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Raging Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3434638101971217",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3434638101971217"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.3459999561309814,
+              "amp": 0.0,
+              "shp_min": 0.10955999791622162,
+              "shp_max": 0.15960000455379486,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3434638101971211",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.sith_warrior.skill.rage.mods.tier2.subjugate",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3434638101971211"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.raging_burst",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Raging Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3434638101971227",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3434638101971227"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.3459999561309814,
+              "amp": 0.0,
+              "shp_min": 0.10955999791622162,
+              "shp_max": 0.15960000455379486,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3434638101971221",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.sith_warrior.skill.fury.mods.tier2.subjugate",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3434638101971221"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.raging_burst",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Raging Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3434638101971237",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3434638101971237"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.3459999561309814,
+              "amp": 0.0,
+              "shp_min": 0.10955999791622162,
+              "shp_max": 0.15960000455379486,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3434638101971231",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.sith_warrior.skill.fury.berserk_shiicho_frenzy_buff",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3434638101971231"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.raging_burst",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.force_ability"
+      ]
+    }
+  ]
+}

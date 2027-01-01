@@ -1,0 +1,12 @@
+[
+    {
+        "type": "priority_block",
+        "name": "Priority Window 1",
+        "pool": [
+            {
+                "ability_id": "flurry_of_bolts",
+                "rules": {}
+            }
+        ]
+    }
+]

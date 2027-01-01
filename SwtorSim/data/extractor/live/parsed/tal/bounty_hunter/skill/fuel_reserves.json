@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.fuel_reserves",
+  "name": "Fuel Reserves",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "stat_abl_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rocket_out"
+      }
+    }
+  ],
+  "icon": "bayexpansion40.png"
+}

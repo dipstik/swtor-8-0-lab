@@ -1,0 +1,352 @@
+{
+  "fqn": "abl.smuggler.scamper",
+  "name": "Scamper",
+  "icon": "newrollscoundrel.png",
+  "type": "active",
+  "cooldown": 7.0,
+  "max_charges": 2,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "3203848034320643",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.root"
+        ]
+      },
+      {
+        "id": "3203848034320676",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "3203848034320643"
+        },
+        {
+          "condition": "3203848034320676"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Scamper",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dive_to_point",
+              "floats": {
+                "distance": 1.2000000476837158,
+                "speed": 3.25,
+                "dive_heading_degrees": 0.0
+              },
+              "ints": {
+                "ability_spec": 0,
+                "rank": 1,
+                "dive_heading_source": 1
+              },
+              "bools": {
+                "halt_movement": false
+              },
+              "strings": {
+                "dive_type": "DiveToStanding",
+                "dive_to_point_anim": "DiveToPoint"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3203848034320678",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.smuggler.skill.utility.slippery_shooter",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3203848034320678"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3203848034320706",
+                "type": "has_ability_stack_charge",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lt",
+                "ability_spec": "abl.smuggler.scamper",
+                "floats": {
+                  "amount": 1.0
+                },
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3203848034320706"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Scamper",
+      "icon": "armormelt.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.cover"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Slippery Shooter",
+      "icon": "abl_sm_sc_slippery_shooter.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.smuggler.quick_shot"
+              ],
+              "floats": {
+                "amount": 2.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 71,
+                "nr_occurances": 1,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.smuggler.quick_shot"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 1,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 2
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_effect_procs"
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.slippery_shooter"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 2,
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unshakable",
+      "icon": "unleash.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3203848034320708",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.sawbones.smuggled_technology",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3203848034320708"
+        }
+      },
+      "tags": [
+        "tag.abl.buff.interrupt_immunity"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.5,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

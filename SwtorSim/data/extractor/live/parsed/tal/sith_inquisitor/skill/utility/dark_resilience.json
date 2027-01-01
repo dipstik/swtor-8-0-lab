@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.utility.dark_resilience",
+  "name": "Dark Resilience",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.unnatural_preservation"
+      }
+    }
+  ],
+  "icon": "rage.png"
+}

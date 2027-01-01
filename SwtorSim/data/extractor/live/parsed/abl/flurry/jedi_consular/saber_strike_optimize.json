@@ -1,0 +1,158 @@
+{
+  "fqn": "abl.flurry.jedi_consular.saber_strike_optimize",
+  "name": "Saber Strike",
+  "icon": "saberstrike.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.jedi_consular.direct_damage",
+    "tag.abl.jedi_consular.melee_ability",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.jedi_consular.saber_strike"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Saber Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.33000001311302185,
+              "amp": -0.6600000262260437,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 0.6600000262260437,
+              "amp": -0.33000001311302185,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 2,
+              "flurry_max": 2,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "947486965367194",
+            "type": "has_melee_weapon",
+            "negated": false,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "condition": "947486965367194"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_consular.saber_strike"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Saber Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.0,
+              "amp": -1.0,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "947486965367196",
+            "type": "has_melee_weapon",
+            "negated": true,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "condition": "947486965367196"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.is_basic_attack",
+        "tag.abl.jedi_consular.saber_strike"
+      ]
+    }
+  ]
+}

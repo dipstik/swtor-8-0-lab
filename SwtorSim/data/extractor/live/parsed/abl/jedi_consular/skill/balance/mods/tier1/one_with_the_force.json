@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.jedi_consular.skill.balance.mods.tier1.one_with_the_force",
+  "name": "One with the Force",
+  "icon": "scound_pass_prolonged_prescription.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

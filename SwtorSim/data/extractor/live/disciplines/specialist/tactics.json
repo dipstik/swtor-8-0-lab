@@ -1,0 +1,144 @@
+{
+  "fqn": "dis.specialist.tactics",
+  "tab_name": "Vanguard",
+  "package_name": "Tactics",
+  "active_abilities": [
+    "abl.trooper.recharge_cells",
+    "abl.trooper.harpoon",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.explosive_surge",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.riot_strike",
+    "abl.trooper.sonic_round",
+    "abl.trooper.neural_surge",
+    "abl.trooper.artillery_blitz",
+    "abl.trooper.into_the_fray",
+    "abl.trooper.neural_jolt",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.battle_focus",
+    "abl.trooper.tenacity",
+    "abl.trooper.stockstrike",
+    "abl.trooper.high_impact_round",
+    "tal.trooper.skill.utility.battering_blitz",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.focused_impact",
+    "abl.trooper.skill.tactics.sonic_defense",
+    "abl.trooper.skill.tactics.powerlode",
+    "abl.trooper.skill.tactics.assault_plastique",
+    "abl.trooper.skill.tactics.gut",
+    "abl.trooper.skill.tactics.high_energy_cell",
+    "abl.trooper.flak_shell",
+    "abl.trooper.skill.tactics.high_friction_bolts",
+    "abl.trooper.skill.tactics.flame_detonation",
+    "abl.trooper.skill.tactics.reflexive_shield",
+    "abl.trooper.skill.tactics.tactical_armor",
+    "abl.trooper.skill.tactics.tactical_surge",
+    "abl.trooper.skill.tactics.cell_burn",
+    "abl.trooper.skill.tactics.tactical_accelerator",
+    "abl.trooper.skill.tactics.shoulder_cannon_base",
+    "abl.trooper.skill.tactics.cell_burst",
+    "abl.trooper.skill.tactics.mods.special.balmorran_advanced_weaponry",
+    "abl.trooper.skill.tactics.shoulder_cannon_tactics",
+    "tal.trooper.skill.utility.containment_tactics",
+    "tal.trooper.skill.tactics.havoc_training",
+    "tal.trooper.skill.tactics.grenadiership",
+    "tal.trooper.skill.tactics.riot_augs",
+    "tal.trooper.skill.tactics.critical_recharge",
+    "tal.trooper.skill.tactics.triumph",
+    "tal.trooper.skill.tactics.nightvision_scope",
+    "tal.trooper.skill.tactics.charged_loaders",
+    "tal.trooper.skill.tactics.serrated_blades"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.trooper.skill.tactics.mods.tier3.tactical_knife"
+      ],
+      "2": [
+        "abl.trooper.skill.tactics.mods.tier3.sandman"
+      ],
+      "3": [
+        "abl.trooper.skill.tactics.mods.tier3.ricochet_rounds"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.storm"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.pull_and_pummel"
+      ],
+      "3": [
+        "abl.trooper.reserved_cables"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.trooper.skill.tactics.mods.tier1.high_yield_explosives"
+      ],
+      "2": [
+        "abl.trooper.skill.tactics.mods.tier1.superheated_cells"
+      ],
+      "3": [
+        "abl.trooper.skill.tactics.mods.tier1.kill_zone"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.skill.tactics.mods.passive.republic_ranger"
+      ],
+      "2": [
+        "abl.trooper.skill.tactics.mods.passive.war_machine"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.electro_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.iron_will"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.trooper.skill.utility.reflective_armor"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.frontline_defense"
+      ],
+      "3": [
+        "abl.trooper.skill.utility.entangling_tools"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.skill.utility.guard_cannon"
+      ],
+      "2": [
+        "abl.trooper.cryo_grenade"
+      ],
+      "3": [
+        "abl.trooper.hold_the_line_vg"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.trooper.skill.utility.paralytic_augs"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.efficient_tools"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.sonic_rebounder"
+      ]
+    }
+  }
+}

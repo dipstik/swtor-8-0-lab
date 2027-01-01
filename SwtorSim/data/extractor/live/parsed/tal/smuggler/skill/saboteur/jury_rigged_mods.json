@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.saboteur.jury_rigged_mods",
+  "name": "Jury-Rigged Mods",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.speed_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.charged_burst"
+      }
+    }
+  ],
+  "icon": "armament2.png"
+}

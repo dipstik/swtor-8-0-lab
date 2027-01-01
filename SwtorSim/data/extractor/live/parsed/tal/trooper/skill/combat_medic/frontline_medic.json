@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.trooper.skill.combat_medic.frontline_medic",
+  "name": "Frontline Medic",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.kolto_bomb"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.successive_treatment"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.kolto_pods"
+      }
+    }
+  ],
+  "icon": "comm_pass_frontline_medic.png"
+}

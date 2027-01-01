@@ -1,0 +1,574 @@
+{
+  "fqn": "abl.bounty_hunter.skill.shield_tech.shoulder_cannon_shield_tech",
+  "name": "Personal Heavy Ordnance",
+  "icon": "abl_pt_tank_shoulder_cannon_plus.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "any",
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4969831212253500",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_stun"
+        ]
+      },
+      {
+        "id": "4969831212253502",
+        "type": "is_channeling",
+        "negated": true,
+        "actor": "caster"
+      },
+      {
+        "id": "4969831212253510",
+        "type": "in_range",
+        "negated": false,
+        "floats": {
+          "max": 1.0,
+          "min": 0.0
+        },
+        "ints": {
+          "range_check_type": 2
+        }
+      },
+      {
+        "id": "4969831212253512",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.bounty_hunter.shoulder_cannon_charges"
+        ]
+      },
+      {
+        "id": "4969831212253514",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.bounty_hunter.shoulder_cannon_charges",
+          "tag.abl.bounty_hunter.shoulder_cannon_charge_builder"
+        ]
+      },
+      {
+        "id": "4969831212253516",
+        "type": "in_range",
+        "negated": false,
+        "floats": {
+          "max": 2.0,
+          "min": 0.0
+        },
+        "ints": {
+          "range_check_type": 2
+        }
+      },
+      {
+        "id": "4969831212253518",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "tal.bounty_hunter.skill.utility.efficient_suit",
+        "ints": {
+          "rank": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4969831212253500"
+            },
+            {
+              "condition": "4969831212253502"
+            },
+            {
+              "condition": "4969831212253512"
+            },
+            {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "4969831212253510"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "4969831212253516"
+                    },
+                    {
+                      "condition": "4969831212253518"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4969831212253500"
+            },
+            {
+              "condition": "4969831212253502"
+            },
+            {
+              "condition": "4969831212253514"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Personal Heavy Ordnance",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253520",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              },
+              {
+                "id": "4969831212253522",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charge_builder"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4969831212253520"
+                },
+                {
+                  "condition": "4969831212253522"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253526",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253526"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.shield_tech.shoulder_cannon_shield_tech_custom",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Personal Heavy Ordnance",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253533",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charge_builder"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253533"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253535",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charge_builder"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253535"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "cooldown",
+              "ints": {
+                "timer_spec": "abl.bounty_hunter.skill.shield_tech.shoulder_cannon_shield_tech"
+              },
+              "bools": {
+                "ignore_alacrity": false
+              },
+              "intervals": {
+                "18": 90.0
+              },
+              "duration": 90.0
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.bounty_hunter.shoulder_cannon_appearance"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 300.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 6
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.shoulder_cannon_charges",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 6
+      },
+      "duration": 300.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Missile Loader",
+      "icon": "ammobelt.png",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253545",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253545"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.shoulder_cannon_charges"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253547",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253547"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.shoulder_cannon_charge_builder",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "duration": 20.0,
+      "tick_interval": 4.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Personal Heavy Ordnance_5",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4969831212253553",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "ability_spec": "tal.bounty_hunter.skill.advanced_prototype.power_loaders",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4969831212253553"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.shoulder_cannon_charges"
+              ],
+              "floats": {
+                "amount_max": 3.0,
+                "amount_min": 3.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.autocannon_activate",
+        "tag.abl.bounty_hunter.shoulder_cannon_appearance",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "duration": 300.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.utility.over_prepared",
+  "name": "Over-prepared",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -45.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.imperial_preparation"
+      }
+    }
+  ],
+  "icon": "snipe_uti_overprepared.png"
+}

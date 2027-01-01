@@ -1,0 +1,196 @@
+{
+  "fqn": "abl.sith_inquisitor.mind_control",
+  "name": "Mind Control",
+  "icon": "taunt.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "975279698739661",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.buff.taunt_immunity"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "975279698739661"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Mind Control",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "975279698739670",
+                "type": "if_spell_hit",
+                "negated": false,
+                "ints": {
+                  "spell_type": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "975279698739670"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Taunt",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "taunt",
+              "intervals": {
+                "18": 6.0
+              },
+              "duration": 6.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "975279698739665",
+            "type": "is_player",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "975279698739665"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.taunt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Taunt",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "taunt_damage_reduce",
+              "floats": {
+                "amount_percent": 0.30000001192092896
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "975279698739667",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "975279698739667"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.taunt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.debuff.taunt",
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

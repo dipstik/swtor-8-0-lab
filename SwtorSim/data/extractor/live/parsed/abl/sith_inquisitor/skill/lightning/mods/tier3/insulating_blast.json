@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.mods.tier3.insulating_blast",
+  "name": "Insulating Blast",
+  "icon": "abl_si_so_enlivening_entropy.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

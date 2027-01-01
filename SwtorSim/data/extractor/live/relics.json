@@ -1,0 +1,18 @@
+[
+  "abl.itm.relic.onhit.absorb_shield.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_critrating.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_damage_elemental.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_damage_energy.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_damage_internal.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_damage_kinetic.scales_with_item_rating",
+  "abl.itm.relic.onhit.dps_power.scales_with_item_rating",
+  "abl.itm.relic.onhit.heal_hot.scales_with_item_rating",
+  "abl.itm.relic.onhit.primary_stat.scales_with_item_rating",
+  "abl.itm.relic.onhit.tank_absorb.scales_with_item_rating",
+  "abl.itm.relic.onhit.tank_defense.scales_with_item_rating",
+  "abl.itm.relic.onuse.dps_alacrity.scales_with_item_rating",
+  "abl.itm.relic.onuse.dps_crit.scales_with_item_rating",
+  "abl.itm.relic.onuse.dps_power.scales_with_item_rating",
+  "abl.itm.relic.onuse.tank_defense.scales_with_item_rating",
+  "abl.itm.relic.onuse.tank_shield.scales_with_item_rating"
+]

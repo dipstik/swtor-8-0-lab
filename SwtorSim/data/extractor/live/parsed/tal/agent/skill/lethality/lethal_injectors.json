@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.lethality.lethal_injectors",
+  "name": "Lethal Injectors",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 6.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.toxic_dart_tick"
+      }
+    }
+  ],
+  "icon": "hypo4.png"
+}

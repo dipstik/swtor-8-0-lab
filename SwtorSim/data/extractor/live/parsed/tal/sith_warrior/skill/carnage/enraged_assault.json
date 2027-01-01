@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.carnage.enraged_assault",
+  "name": "Enraged Assault",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.battering_assault"
+      }
+    }
+  ],
+  "icon": "batteringAssault.png"
+}

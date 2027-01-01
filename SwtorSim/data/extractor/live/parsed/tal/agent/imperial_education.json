@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.agent.imperial_education",
+  "name": "Elite Education",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.kolto_infusion"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.backstab"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.lethality.lethal_strike"
+      }
+    }
+  ],
+  "icon": "iamilitaryofficer.png"
+}

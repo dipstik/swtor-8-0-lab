@@ -1,0 +1,351 @@
+{
+ "spec": "Assassin/Hatred",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 2,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.55,
+  "endurance": 0.08,
+  "damage_done_modifier_percentage": 0.85,
+  "melee_critical_damage": 0.48
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.55
+  ],
+  "Crit damage": [
+   0.48
+  ],
+  "Damage bonus": [
+   0.05,
+   0.85
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.08
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Death Focus",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Pervasive Death",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Deadly Field",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Overload",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Maul Spike",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Force Magnetism",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Ruin",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Eradication Ray",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Befall",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Maliciousness",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Hungering Force",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Overcharge Saber",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Formless Phantom",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Fade",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Dark Stability",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Obfuscating Speed",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Force Phase",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Lambaste",
+    "delta": {
+     "damage_done_modifier_percentage": 0.25
+    }
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Severing Slash",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Whirlwind",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Force Shroud",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Reaper's Rush",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Avoidance",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Shroud of Madness",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 1,
+ "perf_options": [
+  "L64c3 Lambaste"
+ ],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Pervasive Death"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Deadly Field"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Force Magnetism"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "name": "Eradication Ray"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Hungering Force"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Overcharge Saber"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Fade"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Whirlwind"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Force Shroud"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "name": "Avoidance"
+  }
+ ],
+ "n_nonflat_options": 10,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.55,
+    "endurance": 0.08,
+    "damage_done_modifier_percentage": 0.85,
+    "melee_critical_damage": 0.48
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.55
+    ],
+    "Crit damage": [
+     0.48
+    ],
+    "Damage bonus": [
+     0.05,
+     0.85
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.08
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:3 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 3,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.25
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.55,
+    "endurance": 0.08,
+    "damage_done_modifier_percentage": 1.1,
+    "melee_critical_damage": 0.48
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.55
+    ],
+    "Crit damage": [
+     0.48
+    ],
+    "Damage bonus": [
+     0.05,
+     1.1
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.08
+    ]
+   }
+  }
+ ]
+}

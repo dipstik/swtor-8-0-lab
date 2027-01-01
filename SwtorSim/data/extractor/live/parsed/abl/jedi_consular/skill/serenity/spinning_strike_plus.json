@@ -1,0 +1,180 @@
+{
+  "fqn": "abl.jedi_consular.skill.serenity.spinning_strike_plus",
+  "name": "Strike Down",
+  "icon": "jc_sh_sere_spinning_strike_plus.png",
+  "type": "active",
+  "cooldown": 6.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.jedi_consular.melee_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.spinning_strike",
+    "tag.abl.jedi_consular.shadow_wrap_proccer"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "5015611268661515",
+        "type": "if_health",
+        "negated": false,
+        "actor": "target",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 40.0,
+          "health": 0.0
+        }
+      },
+      {
+        "id": "5015611268661517",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.jedi_consular.crush_spirit_proc"
+        ]
+      },
+      {
+        "id": "5015611268661519",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.jedi_consular.shadows_swiftness_proc"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "5015611268661515"
+        },
+        {
+          "condition": "5015611268661517"
+        },
+        {
+          "condition": "5015611268661519"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike Down",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.5399999618530273,
+              "amp": 0.699999988079071,
+              "shp_min": 0.2540000081062317,
+              "shp_max": 0.2540000081062317,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.spinning_strike",
+        "tag.abl.jedi_consular.shadow_wrap_proccer"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Escalating Force",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.debuff.damage_over_time"
+              ],
+              "floats": {
+                "amount": 0.25,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_ignore_alacrity",
+          "bools": {
+            "ignore_alacrity": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.spinning_strike",
+        "tag.abl.jedi_consular.shadow_wrap_proccer"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

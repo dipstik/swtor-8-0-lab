@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.utility.tactical_retreat",
+  "name": "Tactical Retreat",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.evasion"
+      }
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": 0.1666666716337204,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.evasion"
+      }
+    }
+  ],
+  "icon": "abl_ag_sn_smoke_and_siege.png"
+}

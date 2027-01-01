@@ -1,0 +1,269 @@
+{
+  "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_custom_ap",
+  "name": "Personal Heavy Ordnance",
+  "icon": "powerloaders.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 1.0,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shoulder Cannon",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4988905162015017",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 1.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4988905162015017"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 0.75
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4988905162015021",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 3.0,
+                  "min": 1.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4988905162015021"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 1.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.9600000381469727,
+              "amp": 0.0,
+              "shp_min": 0.15600000321865082,
+              "shp_max": 0.19599999487400055,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4988905162015011",
+            "type": "in_range",
+            "negated": false,
+            "floats": {
+              "max": 1.0,
+              "min": 0.0
+            },
+            "ints": {
+              "range_check_type": 2
+            }
+          },
+          {
+            "id": "4988905162015013",
+            "type": "in_range",
+            "negated": false,
+            "floats": {
+              "max": 2.0,
+              "min": 0.0
+            },
+            "ints": {
+              "range_check_type": 2
+            }
+          },
+          {
+            "id": "4988905162015015",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.bounty_hunter.skill.utility.efficient_suit",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "4988905162015011"
+            },
+            {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4988905162015013"
+                },
+                {
+                  "condition": "4988905162015015"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.shoulder_cannon_damage"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.shoulder_cannon_charges"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

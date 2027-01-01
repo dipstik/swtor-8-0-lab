@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.virulence.caustic_substances",
+  "name": "Caustic Substances",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.virulence.weakening_blast"
+      }
+    }
+  ],
+  "icon": "snipe_pass_caustic_substances.png"
+}

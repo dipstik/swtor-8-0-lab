@@ -1,0 +1,144 @@
+{
+  "fqn": "dis.assassin.deception",
+  "tab_name": "Assassin",
+  "package_name": "Deception",
+  "active_abilities": [
+    "abl.sith_inquisitor.stealth",
+    "abl.sith_inquisitor.mark_of_power_passive",
+    "abl.sith_inquisitor.force_slow",
+    "abl.sith_inquisitor.mass_mind_control",
+    "abl.sith_inquisitor.lacerate",
+    "abl.sith_inquisitor.assassins_training",
+    "abl.sith_inquisitor.maul",
+    "abl.sith_inquisitor.seethe",
+    "abl.sith_inquisitor.force_speed",
+    "abl.sith_inquisitor.mind_control",
+    "abl.sith_inquisitor.jolt",
+    "abl.sith_inquisitor.electrocution",
+    "abl.sith_inquisitor.unbreakable_will",
+    "abl.sith_inquisitor.mind_trap",
+    "abl.sith_inquisitor.deflection",
+    "abl.flurry.sith_inquisitor.saber_strike_optimize",
+    "abl.sith_inquisitor.phantom_stride",
+    "abl.sith_inquisitor.exploitive_strikes",
+    "abl.sith_inquisitor.force_cloak",
+    "tal.sith_inquisitor.skill.thrashing_blades",
+    "tal.sith_inquisitor.skill.utility.haunted_dreams",
+    "abl.sith_inquisitor.skill.deception.low_slash",
+    "abl.sith_inquisitor.recklessness",
+    "abl.sith_inquisitor.skill.deception.electric_ambush",
+    "abl.sith_inquisitor.skill.deception.duplicity",
+    "abl.sith_inquisitor.skill.deception.high_voltage",
+    "abl.sith_inquisitor.skill.deception.entropic_field",
+    "abl.sith_inquisitor.skill.deception.temerity",
+    "abl.sith_inquisitor.skill.deception.discharge_surging",
+    "abl.sith_inquisitor.skill.deception.reaping_strike_proc",
+    "abl.sith_inquisitor.skill.deception.induction",
+    "abl.sith_inquisitor.skill.deception.saber_conduit",
+    "abl.sith_inquisitor.skill.deception.assassinate_plus",
+    "abl.sith_inquisitor.skill.deception.ball_lightning",
+    "abl.sith_inquisitor.skill.deception.darkswell",
+    "abl.sith_inquisitor.skill.deception.reaping_strike",
+    "abl.sith_inquisitor.skill.deception.surging_charge",
+    "abl.sith_inquisitor.skill.deception.assassinate_plus_proc",
+    "abl.sith_inquisitor.skill.deception.voltaic_slash",
+    "tal.sith_inquisitor.skill.deception.dominating_slashes",
+    "tal.sith_inquisitor.skill.deception.assassins_mark",
+    "tal.sith_inquisitor.skill.deception.amped_voltage",
+    "tal.sith_inquisitor.skill.deception.whirling_edge",
+    "tal.sith_inquisitor.skill.deception.twin_surge",
+    "tal.sith_inquisitor.skill.deception.crackling_blasts",
+    "tal.sith_inquisitor.skill.deception.sith_executioner",
+    "tal.sith_inquisitor.skill.deception.dark_embrace"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_inquisitor.skill.deception.mods.tier2.penetrating_slash"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.deception.mods.tier2.reaper"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.deception.mods.tier2.energized_blade"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_inquisitor.overload"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.mods.tier1.maul_spike"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_inquisitor.skill.deception.mods.tier3.reckless_voltage"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_engine"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_defense"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_inquisitor.skill.deception.mods.passive.lightning_engine"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical"
+      ],
+      "3": [
+        "abl.sith_inquisitor.overcharge_saber"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.formless_phantom"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.fade"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.dark_stability"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.obfuscating_speed"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_inquisitor.severing_slash"
+      ],
+      "2": [
+        "abl.sith_inquisitor.whirlwind"
+      ],
+      "3": [
+        "abl.sith_inquisitor.force_shroud"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.reapers_rush"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.avoidance"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.shroud_of_madness"
+      ]
+    }
+  }
+}

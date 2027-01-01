@@ -1,0 +1,143 @@
+{
+  "fqn": "dis.shadow.serenity",
+  "tab_name": "Shadow",
+  "package_name": "Serenity",
+  "active_abilities": [
+    "abl.jedi_consular.force_stun",
+    "abl.jedi_consular.force_synergy",
+    "abl.jedi_consular.mind_snap",
+    "abl.jedi_consular.meditation",
+    "abl.jedi_consular.force_speed",
+    "abl.jedi_consular.force_of_will",
+    "abl.jedi_consular.mass_mind_control",
+    "abl.jedi_consular.force_breach",
+    "abl.jedi_consular.force_valor_passive",
+    "abl.jedi_consular.mind_control",
+    "abl.jedi_consular.force_slow",
+    "abl.jedi_consular.shadow_stride",
+    "abl.jedi_consular.shadows_training",
+    "abl.jedi_consular.force_cloak",
+    "abl.jedi_consular.force_technique",
+    "abl.jedi_consular.double_strike",
+    "abl.jedi_consular.whirling_blow",
+    "abl.jedi_consular.deflection",
+    "abl.flurry.jedi_consular.saber_strike_optimize",
+    "abl.jedi_consular.mind_maze",
+    "abl.jedi_consular.stealth",
+    "tal.jedi_consular.skill.utility.containment",
+    "tal.jedi_consular.skill.applied_force",
+    "abl.jedi_consular.force_potency",
+    "abl.jedi_consular.skill.serenity.serenity_strike",
+    "abl.jedi_consular.skill.serenity.crush_spirit",
+    "abl.jedi_consular.skill.balance.sever_force",
+    "abl.jedi_consular.skill.serenity.spinning_strike_plus",
+    "abl.jedi_consular.skill.balance.force_suppression",
+    "abl.jedi_consular.skill.serenity.force_strike",
+    "abl.jedi_consular.skill.serenity.atrophying_attacks",
+    "abl.jedi_consular.skill.serenity.severing_strikes",
+    "abl.jedi_consular.skill.serenity.squelch",
+    "abl.jedi_consular.skill.serenity.rebounding_force",
+    "abl.jedi_consular.skill.serenity.potent_serenity",
+    "abl.jedi_consular.skill.balance.force_in_balance",
+    "tal.jedi_consular.skill.serenity.serene_poise",
+    "tal.jedi_consular.skill.serenity.mind_quell",
+    "tal.jedi_consular.skill.serenity.drain_mind",
+    "tal.jedi_consular.skill.serenity.prolific_justice",
+    "tal.jedi_consular.skill.serenity.adjudication",
+    "tal.jedi_consular.skill.serenity.mind_and_body",
+    "tal.jedi_consular.skill.serenity.psychic_absorption",
+    "tal.jedi_consular.skill.serenity.mental_potency",
+    "tal.jedi_consular.skill.serenity.aching_mind",
+    "tal.jedi_consular.skill.serenity.force_focus"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_consular.skill.serenity.mods.tier2.serene_balance"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.serenity.mods.tier2.balancing_field"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.serenity.mods.tier2.pervasive_balance"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_consular.skill.mods.tier1.shadow_spike"
+      ],
+      "2": [
+        "abl.jedi_consular.force_wave"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_consular.skill.serenity.mods.tier3.destruction_ray"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.serenity.mods.tier3.ensue"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.serenity.mods.tier3.smite"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_consular.battle_readiness"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.serenity.mods.passive.longing_force"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.serenity.mods.passive.hallowing"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_consular.skill.utility.intangible_spirit"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.sturdiness"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.fade"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_consular.skill.utility.kinetic_surge"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_consular.cleaving_cut"
+      ],
+      "2": [
+        "abl.jedi_consular.force_lift"
+      ],
+      "3": [
+        "abl.jedi_consular.resilience"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_consular.skill.utility.stalkers_swiftness"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.celerity"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.cloak_of_resilience"
+      ]
+    }
+  }
+}

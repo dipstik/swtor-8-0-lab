@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.utility.containment_tactics",
+  "name": "Containment Tactics",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.cryo_grenade"
+      }
+    }
+  ],
+  "icon": "abl_tr_vg_muzzle_augs.png"
+}

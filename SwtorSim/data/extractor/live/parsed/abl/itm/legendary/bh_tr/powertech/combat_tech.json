@@ -1,0 +1,242 @@
+{
+  "fqn": "abl.itm.legendary.bh_tr.powertech.combat_tech",
+  "name": "Shock Trooper",
+  "icon": "darkblood.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shock Trooper_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.rocket_punch"
+              ],
+              "floats": {
+                "amount": -4.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.skill.firebug.flaming_fist"
+              ],
+              "floats": {
+                "amount": -4.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.stockstrike"
+              ],
+              "floats": {
+                "amount": -4.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.plasmatech.shockstrike"
+              ],
+              "floats": {
+                "amount": -4.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.firebug.flaming_fist",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.advanced_prototype.magnetic_blast",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.skill.plasmatech.shockstrike",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.skill.tactics.tactical_surge",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.shield_tech.heat_blast",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 30.0
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.skill.shield_specialist.energy_blast",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Combat Tech's Damage Bonus",
+      "icon": "matter_transubstantiator.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.setbonus.tdps1.heavy.03_01"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

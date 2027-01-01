@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.electric_induction",
+  "name": "Electric Induction",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.force_ability"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "replenish.png"
+}

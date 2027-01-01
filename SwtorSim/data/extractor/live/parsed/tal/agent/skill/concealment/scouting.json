@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.concealment.scouting",
+  "name": "Scouting",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbtStealthDetectEffectiveLevel",
+      "value": 5.0,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_defense",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_defense",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "tacticalmap.png"
+}

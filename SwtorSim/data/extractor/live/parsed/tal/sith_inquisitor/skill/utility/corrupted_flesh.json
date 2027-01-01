@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.utility.corrupted_flesh",
+  "name": "Corrupted Flesh",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_received_modifier_percentage",
+      "value": -0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.debuff.damage_over_time"
+      }
+    }
+  ],
+  "icon": "lightningstorm.png"
+}

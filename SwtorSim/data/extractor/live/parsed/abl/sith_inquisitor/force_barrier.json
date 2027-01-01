@@ -1,0 +1,1408 @@
+{
+  "fqn": "abl.sith_inquisitor.force_barrier",
+  "name": "Force Barrier",
+  "icon": "forcebarriersorcerer.png",
+  "type": "active",
+  "cooldown": 180.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "channel",
+    "duration": 8.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3120899330933001",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_stun"
+        ]
+      },
+      {
+        "id": "3120899330933025",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      },
+      {
+        "id": "3120899330933125",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_silenced"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "3120899330933001"
+        },
+        {
+          "condition": "3120899330933025"
+        },
+        {
+          "condition": "3120899330933125"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Barrier",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_defense",
+              "amount_percent": 0.0,
+              "amount_min": 200.0,
+              "amount_max": 200.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_defense",
+              "amount_percent": 0.0,
+              "amount_min": 200.0,
+              "amount_max": 200.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 200.0,
+              "amount_max": 200.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 200.0,
+              "amount_max": 200.0
+            },
+            {
+              "action_type": "grant_immunity",
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.knockdown",
+                "tag.abl.debuff.lift",
+                "tag.abl.debuff.physics",
+                "tag.abl.debuff.interrupt",
+                "tag.abl.debuff.silence",
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare",
+                "tag.abl.debuff.blind",
+                "tag.abl.debuff.stun",
+                "tag.abl.debuff.sleep"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "0",
+                "tag.abl.debuff.damage_vulnerability",
+                "tag.abl.debuff.force_drain",
+                "tag.abl.debuff.armor_reduced",
+                "tag.abl.debuff.damage_reduced",
+                "tag.abl.debuff.healing_reduced",
+                "tag.abl.debuff.energy_drain",
+                "tag.abl.debuff.defense_reduced",
+                "tag.abl.debuff.heal_attackers",
+                "tag.abl.debuff.accuracy_reduced",
+                "tag.abl.debuff.taunt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.shock",
+                "tag.abl.debuff.damage_over_time",
+                "tag.abl.debuff.mental",
+                "tag.abl.debuff.burn",
+                "tag.abl.debuff.poison",
+                "tag.abl.debuff.bleed",
+                "tag.abl.debuff.internal",
+                "tag.abl.debuff.crush"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical",
+                "tag.abl.dispel_type.mental",
+                "tag.abl.dispel_type.force",
+                "tag.abl.dispel_type.purge_only"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "mark_as_neutralized"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.debuff.knockdown",
+                "tag.abl.debuff.lift",
+                "tag.abl.debuff.silence",
+                "tag.abl.debuff.root",
+                "tag.abl.debuff.snare",
+                "tag.abl.debuff.blind",
+                "tag.abl.debuff.stun",
+                "tag.abl.debuff.sleep"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical",
+                "tag.abl.dispel_type.mental",
+                "tag.abl.dispel_type.force",
+                "tag.abl.dispel_type.purge_only"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "0",
+                "tag.abl.debuff.damage_vulnerability",
+                "tag.abl.debuff.force_drain",
+                "tag.abl.debuff.armor_reduced",
+                "tag.abl.debuff.damage_reduced",
+                "tag.abl.debuff.healing_reduced",
+                "tag.abl.debuff.energy_drain",
+                "tag.abl.debuff.defense_reduced",
+                "tag.abl.debuff.heal_attackers",
+                "tag.abl.debuff.accuracy_reduced",
+                "tag.abl.debuff.taunt"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.debuff.shock",
+                "tag.abl.debuff.damage_over_time",
+                "tag.abl.debuff.mental",
+                "tag.abl.debuff.burn",
+                "tag.abl.debuff.poison",
+                "tag.abl.debuff.bleed",
+                "tag.abl.debuff.internal",
+                "tag.abl.debuff.crush"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933123",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.corruption.reverse_corruptions",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933123"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.weary"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933013",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "3120899330933101",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.utility.corrupted_barrier",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3120899330933101"
+                },
+                {
+                  "condition": "3120899330933013"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.009999999776482582,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933020",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.sith_inquisitor.skill.utility.surging_speed",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933020"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_speed"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.charges.enduring_bastion"
+              ],
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 2,
+              "delay": 2.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 4,
+              "delay": 4.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 6,
+              "delay": 6.0
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933033",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 1
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933033"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933035",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 2
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933035"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933053",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 3
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933053"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933055",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 4
+              }
+            ],
+            "logic": {
+              "condition": "3120899330933055"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 4
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.taunt_immunity",
+        "tag.abl.utility.is_purge",
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.buff.global_immunity",
+        "tag.abl.charges.enduring_bastion",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 4
+      },
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Enduring Bastion (1)",
+      "icon": "forcebarriersorcerer.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 0.1340000033378601,
+                "standard_health_percent_min": 0.1340000033378601,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 2.680000066757202,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 3,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933069",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "3120899330933103",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.utility.corrupted_barrier",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3120899330933103"
+                },
+                {
+                  "condition": "3120899330933069"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.009999999776482582,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_barrier"
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 5.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Enduring Bastion (2)",
+      "icon": "forcebarriersorcerer.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 0.2680000066757202,
+                "standard_health_percent_min": 0.2680000066757202,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 5.360000133514404,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 3,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933073",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "3120899330933105",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.utility.corrupted_barrier",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3120899330933105"
+                },
+                {
+                  "condition": "3120899330933073"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.019999999552965164,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_barrier"
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 5.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Enduring Bastion (3)",
+      "icon": "forcebarriersorcerer.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 0.4020000100135803,
+                "standard_health_percent_min": 0.4020000100135803,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 8.039999961853027,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 3,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933077",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "3120899330933107",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.utility.corrupted_barrier",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3120899330933107"
+                },
+                {
+                  "condition": "3120899330933077"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.029999999329447746,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_barrier"
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 5.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Enduring Bastion (4)",
+      "icon": "forcebarriersorcerer.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 0.5360000133514404,
+                "standard_health_percent_min": 0.5360000133514404,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 10.720000267028809,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 3,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3120899330933081",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "3120899330933109",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.utility.corrupted_barrier",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3120899330933109"
+                },
+                {
+                  "condition": "3120899330933081"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.03999999910593033,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.force_barrier"
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 5.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unshakable",
+      "icon": "unleash.png",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

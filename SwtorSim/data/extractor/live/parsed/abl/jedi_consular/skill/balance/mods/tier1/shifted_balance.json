@@ -1,0 +1,441 @@
+{
+  "fqn": "abl.jedi_consular.skill.balance.mods.tier1.shifted_balance",
+  "name": "Shifted Balance",
+  "icon": "abl_jc_sh_prolific_justice.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 50.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.jedi_consular.force_attack",
+    "tag.abl.utility.aggressive_action"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shifted Balance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 2.130000114440918,
+              "amp": 0.0,
+              "shp_min": 0.15299999713897705,
+              "shp_max": 0.19300000369548798,
+              "health_steal_percent": 0.5
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.jedi_consular.shifted_balance_damage_check",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Assailable (Mental)",
+      "icon": "cbt_st_assailable.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_elemental_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_internal_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.mental",
+        "tag.abl.debuff.elemental_and_internal_vulnerability",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.elemental_and_internal_vulnerability",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shifted Balance (Slow)",
+      "icon": "movementslowed.png",
+      "branches": [
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4526466033254733",
+                "type": "random_chance",
+                "negated": false,
+                "floats": {
+                  "percent_chance": 30.0
+                }
+              },
+              {
+                "id": "4526466033254735",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.jedi_consular.skill.balance.resonant_pulse",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4526466033254733"
+                },
+                {
+                  "condition": "4526466033254735"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 6.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4526466033254731",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.jedi_consular.skill.balance.abundant_justice",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4526466033254731"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.force",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "tick_interval": 2.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shifted Balance (Slow)",
+      "icon": "movementslowed.png",
+      "branches": [
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4526466033254741",
+                "type": "random_chance",
+                "negated": false,
+                "floats": {
+                  "percent_chance": 30.0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4526466033254741"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 6.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4526466033254745",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.jedi_consular.skill.balance.resonant_pulse",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4526466033254745"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.force",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "tick_interval": 2.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Shifted Balance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 1.690000057220459,
+              "amp": 0.0,
+              "shp_min": 0.15000000596046448,
+              "shp_max": 0.1899999976158142,
+              "health_steal_percent": 0.5
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Warden's Vigor",
+      "icon": "railshot.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.jedi_consular.telekinetic_throw"
+              ],
+              "floats": {
+                "amount": 0.15000000596046448,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 391,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4526466033254749",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.jedi_consular.skill.balance.critical_kinesis",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4526466033254749"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

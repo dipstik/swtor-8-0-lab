@@ -1,0 +1,165 @@
+{
+  "fqn": "abl.agent.skill.concealment.crippling_slice",
+  "name": "Crippling Slice",
+  "icon": "abl_ag_op_crippling_slice.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.agent.crippling_slice",
+    "tag.abl.agent.energy_blade_ability",
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.instant_damage"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Crippling Slice",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.1699999570846558,
+              "amp": 0.0,
+              "shp_min": 0.10000000149011612,
+              "shp_max": 0.14000000059604645,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.crippling_slice",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.instant_damage"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Physical)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3403443754500381",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "3403443754500381"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.agent.crippling_slice",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.instant_damage"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3403443754500379",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "3403443754500379"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.agent.crippling_slice",
+        "tag.abl.agent.energy_blade_ability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.instant_damage"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

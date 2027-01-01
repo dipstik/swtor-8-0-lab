@@ -1,0 +1,975 @@
+{
+  "fqn": "abl.trooper.adrenaline_rush",
+  "name": "Adrenaline Rush",
+  "icon": "adrenelinerush.png",
+  "type": "active",
+  "cooldown": 180.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "801251918872838",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.trooper.adrenaline_rush",
+          "tag.abl.trooper.health_monitor"
+        ]
+      },
+      {
+        "id": "801251918872894",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.debuff.knockdown",
+          "tag.abl.debuff.lift",
+          "tag.abl.debuff.scripted_stun",
+          "tag.abl.debuff.banish",
+          "tag.abl.debuff.deafen",
+          "tag.abl.debuff.blind",
+          "tag.abl.debuff.fear",
+          "tag.abl.debuff.sleep"
+        ]
+      },
+      {
+        "id": "801251918872896",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.knockdown",
+          "tag.abl.debuff.lift",
+          "tag.abl.debuff.scripted_stun",
+          "tag.abl.debuff.banish",
+          "tag.abl.debuff.deafen",
+          "tag.abl.debuff.blind",
+          "tag.abl.debuff.stun",
+          "tag.abl.debuff.fear",
+          "tag.abl.debuff.sleep"
+        ]
+      },
+      {
+        "id": "801251918872898",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "tal.trooper.skill.utility.efficient_tools",
+        "ints": {
+          "rank": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "801251918872838"
+            },
+            {
+              "condition": "801251918872894"
+            },
+            {
+              "condition": "801251918872898"
+            }
+          ]
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "801251918872838"
+            },
+            {
+              "condition": "801251918872896"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Adrenaline Rush",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872840",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "floats": {
+                  "health_percent": 35.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872912",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872916",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "floats": {
+                  "health_percent": 60.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872918",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872991",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "floats": {
+                  "health_percent": 45.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872993",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              },
+              {
+                "id": "801251918872995",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872991"
+                    },
+                    {
+                      "condition": "801251918872993"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872840"
+                    },
+                    {
+                      "condition": "801251918872912"
+                    },
+                    {
+                      "condition": "801251918872995"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872916"
+                    },
+                    {
+                      "condition": "801251918872918"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -179.5
+              },
+              "ints": {
+                "ability_spec": "abl.trooper.adrenaline_rush"
+              },
+              "bools": {
+                "is_percentage": false
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872842",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 35.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872914",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872920",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 60.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872922",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872997",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 45.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872999",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              },
+              {
+                "id": "801251918873001",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872997"
+                    },
+                    {
+                      "condition": "801251918872999"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872842"
+                    },
+                    {
+                      "condition": "801251918872914"
+                    },
+                    {
+                      "condition": "801251918873001"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872920"
+                    },
+                    {
+                      "condition": "801251918872922"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872892",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.efficient_tools",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "801251918872892"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.debuff.stun"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Fired Up",
+      "icon": "trenchhealer.png",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872972",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 35.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872974",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872976",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 60.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872978",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918873003",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 45.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918873005",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              },
+              {
+                "id": "801251918873007",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918873003"
+                    },
+                    {
+                      "condition": "801251918873005"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872972"
+                    },
+                    {
+                      "condition": "801251918872974"
+                    },
+                    {
+                      "condition": "801251918873007"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872976"
+                    },
+                    {
+                      "condition": "801251918872978"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "cooldown",
+              "ints": {
+                "timer_spec": "abl.trooper.adrenaline_rush"
+              },
+              "bools": {
+                "ignore_alacrity": true
+              },
+              "intervals": {
+                "18": 180.0
+              },
+              "duration": 180.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 60.0
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.health_monitor",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 60.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Adrenaline Rush",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872857",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.shield_specialist.soldiers_grit",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872874",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "floats": {
+                  "health_percent": 35.0,
+                  "health": 0.0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "801251918872857"
+                },
+                {
+                  "condition": "801251918872874"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.004000000189989805,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872983",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 35.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872985",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918872987",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 60.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918872989",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.trooper.skill.utility.adrenal_surge",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "801251918873009",
+                "type": "if_health",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "lte",
+                "floats": {
+                  "health_percent": 45.0,
+                  "health": 0.0
+                }
+              },
+              {
+                "id": "801251918873011",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              },
+              {
+                "id": "801251918873013",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.trooper.adrenaline_rush_war_machine"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918873009"
+                    },
+                    {
+                      "condition": "801251918873011"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872983"
+                    },
+                    {
+                      "condition": "801251918872985"
+                    },
+                    {
+                      "condition": "801251918873013"
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "801251918872987"
+                    },
+                    {
+                      "condition": "801251918872989"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.014999999664723873,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 1
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "801251918872888",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.trooper.skill.plasmatech.adrenaline_fueled",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "801251918872888"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_elemental",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_energy",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_internal",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_reduction_kinetic",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.adrenaline_rush",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "tick_interval": 0.2,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

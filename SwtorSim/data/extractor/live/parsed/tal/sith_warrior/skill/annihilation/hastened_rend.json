@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.hastened_rend",
+  "name": "Hastened Rend",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.annihilation.force_gash"
+      }
+    }
+  ],
+  "icon": "sithescape.png"
+}

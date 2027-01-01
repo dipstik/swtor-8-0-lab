@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.combat_medic.mods.trauma_shield",
+  "name": "Trauma Shield",
+  "icon": "mercom_splashing_shells_rep.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

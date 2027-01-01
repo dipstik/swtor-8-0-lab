@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.watchman.inexhaustible_zeal",
+  "name": "Inexhaustible Zeal",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.juyo_stacks"
+      }
+    },
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.merciless_slash_stacks"
+      }
+    }
+  ],
+  "icon": "intimidatingpresence.png"
+}

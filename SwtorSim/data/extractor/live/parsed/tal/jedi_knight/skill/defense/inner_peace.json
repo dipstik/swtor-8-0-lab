@@ -1,0 +1,29 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.inner_peace",
+  "name": "Inner Peace",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.enure"
+      }
+    }
+  ],
+  "icon": "jkforcesensitiveorphan.png"
+}

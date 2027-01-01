@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.shield_tech.mods.passive.reactive_missile",
+  "name": "Reactive Missile",
+  "icon": "cc_defensive.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

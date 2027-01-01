@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.utility.torturous_tactics",
+  "name": "Torturous Tactics",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.electrocution"
+      }
+    }
+  ],
+  "icon": "carbonize.png"
+}

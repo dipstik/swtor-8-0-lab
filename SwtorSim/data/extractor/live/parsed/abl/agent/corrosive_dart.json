@@ -1,0 +1,1118 @@
+{
+  "fqn": "abl.agent.corrosive_dart",
+  "name": "Corrosive Dart",
+  "icon": "toxicdart.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.damage_over_time"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Corrosive Dart",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 4.0
+              },
+              "ints": {
+                "slot": 9,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292438",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292440",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292442",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.debuff.sleep"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3465720780292438"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "3465720780292440"
+                    },
+                    {
+                      "condition": "3465720780292442"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292446",
+                "type": "if_spell_hit",
+                "negated": false,
+                "ints": {
+                  "spell_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3465720780292446"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.corrosive_dart_initial_damage",
+        "tag.abl.agent.dart_ability",
+        "tag.abl.agent.poison_cast",
+        "tag.abl.agent.poison_effect",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.poison",
+        "tag.abl.agent.corrosive_dart_dupe",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Corrosive Dart",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292401",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292403",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292405",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.debuff.sleep"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3465720780292401"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "3465720780292403"
+                    },
+                    {
+                      "condition": "3465720780292405"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            },
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick",
+                "tag.abl.agent.corrosive_assault_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292409",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.corrosive_microbes",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292411",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292413",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.debuff.sleep"
+                ]
+              },
+              {
+                "id": "3465720780292415",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.toxic_regulators",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292490",
+                "type": "random_chance",
+                "negated": false,
+                "floats": {
+                  "percent_chance": 10.0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3465720780292409"
+                },
+                {
+                  "condition": "3465720780292490"
+                },
+                {
+                  "op": "or",
+                  "operands": [
+                    {
+                      "condition": "3465720780292415"
+                    },
+                    {
+                      "op": "and",
+                      "operands": [
+                        {
+                          "condition": "3465720780292411"
+                        },
+                        {
+                          "condition": "3465720780292413"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            },
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick",
+                "tag.abl.agent.corrosive_assault_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292419",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.virulence.corrosive_dispersion",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292421",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.lethal_proliferation",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3465720780292419"
+                },
+                {
+                  "condition": "3465720780292421"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.agent.recently_hit_by_corrosive_grenade"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 2,
+                "ability_spec": 0
+              }
+            },
+            {
+              "trigger": "on_pre_death"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292454",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.imperial_targeting",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3465720780292454"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292488",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gt",
+                "ability_spec": "tal.agent.skill.virulence.decay",
+                "ints": {
+                  "rank": 0
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3465720780292488"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 18.0
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292504",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.marksmanship.corrosive_followthrough",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3465720780292504"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "reset_timer"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.followthrough_dmg",
+                "tag.abl.agent.penetrating_blasts"
+              ],
+              "intervals": {
+                "interval_61": 0.25
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.poison_choke_dart_dmg"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.toxic_dart_tick",
+        "tag.abl.agent.dart_ability",
+        "tag.abl.agent.poison_effect",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.poison",
+        "tag.abl.agent.corrosive_dart_dupe",
+        "tag.abl.dispel_type.purge_only",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.agent.corrosive_dart_dupe",
+        "is_multi_target": false
+      },
+      "duration": 18.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Corrosive Dart_3",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292429",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.corrosive_dart_dupe"
+                ]
+              },
+              {
+                "id": "3465720780292431",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.recently_hit_by_corrosive_grenade"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3465720780292429"
+                },
+                {
+                  "condition": "3465720780292431"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.1
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.1,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Marked (Physical)",
+      "icon": "cbt_st_marked.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_ranged_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.physical",
+        "tag.abl.debuff.ranged_vulnerability",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.ranged_vulnerability",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Corrosive Dart",
+      "icon": "toxicdart_desat.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292494",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.lethality.corrosive_microbes",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3465720780292496",
+                "type": "random_chance",
+                "negated": false,
+                "floats": {
+                  "percent_chance": 10.0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3465720780292494"
+                },
+                {
+                  "condition": "3465720780292496"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.3075000047683716,
+              "amp": 0.0,
+              "shp_min": 0.030750000849366188,
+              "shp_max": 0.030750000849366188,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3465720780292508",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.virulence.weakening_blast",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "3465720780292512",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.sni_gun.vir_dir.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3465720780292508"
+                },
+                {
+                  "condition": "3465720780292512"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.agent.cull_tick"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.corrosive_dart_linger",
+        "tag.abl.agent.dart_ability",
+        "tag.abl.agent.poison_effect",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.debuff.poison",
+        "tag.abl.agent.corrosive_dart_dupe",
+        "tag.abl.dispel_type.purge_only",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Corrosive Dart",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 0.0768750011920929,
+              "amp": 0.0,
+              "shp_min": 0.007687500212341547,
+              "shp_max": 0.007687500212341547,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3465720780292516",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.agent.skill.virulence.viral_targeting_plus",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3465720780292518",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "caster",
+            "count": 1,
+            "tags": [
+              "tag.abl.agent.laze_target_integrated_toxins"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3465720780292516"
+            },
+            {
+              "condition": "3465720780292518"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.agent.poison_effect",
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.damage_over_time"
+      ]
+    }
+  ]
+}

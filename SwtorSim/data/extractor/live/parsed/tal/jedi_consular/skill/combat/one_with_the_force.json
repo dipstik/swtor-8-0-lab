@@ -1,0 +1,27 @@
+{
+  "fqn": "tal.jedi_consular.skill.combat.one_with_the_force",
+  "name": "One with the Force",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_force_regen_rate",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": null,
+      "enum_type": "modStatType_PercentOfCurrent"
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "energydrain.png"
+}

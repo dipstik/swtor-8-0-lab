@@ -1,0 +1,175 @@
+{
+  "fqn": "abl.smuggler.illegal_mods",
+  "name": "Illegal Mods",
+  "icon": "assaultcannongrenadeattatchment.png",
+  "type": "active",
+  "cooldown": 100.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Illegal Mods",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": 0.30000001192092896,
+              "amount_max": 0.30000001192092896
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_armor_penetration",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.smuggler.smugglers_luck"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.smuggler.skill.sharpshooter.smugglers_luck_plus"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.smuggler.skill.saboteur.target_hack_plus"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            },
+            {
+              "action_type": "modify_ability_stack_charge",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.smuggler.skill.dirty_fighting.blood_sights_plus"
+              },
+              "bools": {
+                "ignore_maximum_stack_charge_count": false,
+                "reset_current_recharge": false,
+                "stack_charge_can_be_negative": false
+              },
+              "strings": {
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Illegal Mods",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 15.0,
+              "max": 15.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

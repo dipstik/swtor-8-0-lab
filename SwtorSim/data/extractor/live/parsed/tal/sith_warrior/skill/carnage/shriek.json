@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.sith_warrior.skill.carnage.shriek",
+  "name": "Shriek",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.force_scream"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.force_scream"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.carnage.devastating_blast"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.carnage.devastating_blast"
+      }
+    }
+  ],
+  "icon": "empoweredscream.png"
+}

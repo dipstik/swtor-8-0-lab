@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.scrapper.shifty_eyed",
+  "name": "Shifty-eyed",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbtStealthDetectEffectiveLevel",
+      "value": 5.0,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_defense",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_defense",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "aimboost.png"
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.mods.efficient_shells",
+  "name": "Efficient Shells",
+  "icon": "rangedtankunlock.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

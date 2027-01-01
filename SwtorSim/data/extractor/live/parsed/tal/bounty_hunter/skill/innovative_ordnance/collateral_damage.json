@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.innovative_ordnance.collateral_damage",
+  "name": "Collateral Damage",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.fusion_missile"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_collateral_damage.png"
+}

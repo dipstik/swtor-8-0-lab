@@ -1,0 +1,23 @@
+{
+  "fqn": "tal.jedi_knight.skill.vigilance.master_focus",
+  "name": "Master Focus",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.blade_barrage"
+      }
+    }
+  ],
+  "icon": "mentalacuity.png"
+}

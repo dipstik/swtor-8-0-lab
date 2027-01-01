@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.jugular",
+  "name": "Jugular",
+  "icon": "hiltstrike.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

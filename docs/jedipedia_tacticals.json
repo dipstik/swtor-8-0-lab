@@ -1,0 +1,737 @@
+{
+  "abl.itm.tactical.sow.generic.offensive.basic_attack_resource_gen_01": {
+    "name": "A Breath of Fresh Air",
+    "slug": "a-breath-of-fresh-air",
+    "effect": "Every third Activation of your basic attack restores 10% of your Class Resource.",
+    "requires": "Requires Level 75 Requires Legend standing with Onderon Royal Guard / Onderon Infiltration Force",
+    "title": "A Breath of Fresh Air"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.utl_heal_01": {
+    "name": "A Healing Hand",
+    "slug": "a-healing-hand",
+    "effect": "Extrication now heals you and the target and makes your next Resurgence free.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "A Healing Hand"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.ven_vig.dmg_burst_01": {
+    "name": "A Vicious Cycle",
+    "slug": "a-vicious-cycle",
+    "effect": "Hew triggers a Retaliation that does 30% more damage.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "A Vicious Cycle"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.vir_dir.dmg_aoe_01": {
+    "name": "Airborne Agents",
+    "slug": "airborne-agents",
+    "effect": "Corrosive Grenade spreads Weakening Blast's effect. Lethal Shot does splash damage to all targets affected by Corrosive Grenade.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Airborne Agents"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.cor_seer.heal_burst_01": {
+    "name": "All for One",
+    "slug": "all-for-one",
+    "effect": "Revivification's pool concludes with a burst of dark Force energy, healing up to 8 allies within it for … health.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "All for One"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.utl_aoe_01": {
+    "name": "An Explosive Return",
+    "slug": "an-explosive-return",
+    "effect": "Returning to your Phase Walk marker causes a Force explosion around you, dealing damage to any enemies around.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "An Explosive Return"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.car_comb.dmg_sust_01": {
+    "name": "Andeddu's Malevolence",
+    "slug": "andeddus-malevolence",
+    "effect": "Using Gore causes its target to bleed, dealing … internal damage over 12 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Andeddu's Malevolence"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.utl_dmg_01": {
+    "name": "Artistic Insights",
+    "slug": "artistic-insights",
+    "effect": "Tactical Overdrive maxes out your Tactical Advantage.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Artistic Insights"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.utl_move_01": {
+    "name": "Augmented Holocomm",
+    "slug": "augmented-holocomm",
+    "effect": "Holotraverse gains an additional charge.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Augmented Holocomm"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.mark_sharp.dmg_burst_01": {
+    "name": "B-0 Differential Targeting System",
+    "slug": "b-0-differential-targeting-system",
+    "effect": "Activating Covered Escape or returning to your marker with Hololocate makes your next Ambush activate instantly and deal 30% more damage.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "B-0 Differential Targeting System"
+  },
+  "abl.itm.tactical.sow.generic.offensive.dmg_increase_on_heal_heal_increase_on_dmg": {
+    "name": "Biorhythm",
+    "slug": "biorhythm",
+    "effect": "Dealing damage increases all healing done, Healing increases all damage done. Stacks up to 5 times. Only one effect can be active at a time.",
+    "requires": "Requires Level 75 Requires Legend standing with Onderon Royal Guard / Onderon Infiltration Force",
+    "title": "Biorhythm"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.ars_gun.dmg_burst_01": {
+    "name": "Burning Bright",
+    "slug": "burning-bright",
+    "effect": "Dealing damage with Blazing Bolts increases the damage of your next Priming Shot by 25%. This effect stacks up to 4 times.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Burning Bright"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.utl_def_01": {
+    "name": "CS-3 Velocity Holo-Dampener",
+    "slug": "cs-3-velocity-holo-dampener",
+    "effect": "Hololocate increases your damage reduction by 15% for 10 seconds when you return.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "CS-3 Velocity Holo-Dampener"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.let_ruf.dmg_burst_01": {
+    "name": "Catalyzed Toxins",
+    "slug": "catalyzed-toxins",
+    "effect": "Toxic Blast finishes all your poison effects on the target and deals their remaining damage immediately. Toxic Blast's cooldown is extended by 9 seconds.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Catalyzed Toxins"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.fury_con.dmg_sust_02": {
+    "name": "Cauterized Coronary",
+    "slug": "cauterized-coronary",
+    "effect": "Furious Strike causes its target to bleed.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Cauterized Coronary"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_regen_01": {
+    "name": "Chant of Regeneration",
+    "slug": "chant-of-regeneration",
+    "effect": "Recklessness increases your Force regeneration greatly for a short time.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Chant of Regeneration"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.utl_cleanse_01": {
+    "name": "Cleanse the Agony",
+    "slug": "cleanse-the-agony",
+    "effect": "Consuming Darkness lowers the cooldown of Expunge by 3 seconds.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Cleanse the Agony"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.utl_heal_01": {
+    "name": "Combat Medic Training",
+    "slug": "combat-medic-training",
+    "effect": "Resuscitation Probe becomes an instant cast and Kolto Infusion can be cast while moving.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Combat Medic Training"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.io_aspec.dmg_aoe_01": {
+    "name": "Continuous Fire",
+    "slug": "continuous-fire",
+    "effect": "Sweeping Blasters and Death From Above refresh and tick your Incendiary Missile burn and Serrated Shot bleed. This effect can only occur once every 2.5 seconds.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Continuous Fire"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.utl_root_01": {
+    "name": "Cool Your Jets",
+    "slug": "cool-your-jets",
+    "effect": "Rocket Out vents 20 heat and immobilizes enemies around you for 2 seconds as you leave.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Cool Your Jets"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_burst_01": {
+    "name": "Critical Surgery",
+    "slug": "critical-surgery",
+    "effect": "Surgical Probe always critically heals targets below 50% health.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Critical Surgery"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.utl_def_02": {
+    "name": "Defel Spliced Genes",
+    "slug": "defel-spliced-genes",
+    "effect": "The cooldown of Force Camouflage is reduced by 5 seconds. While Force Camouflage is active, you gain a charge of Hidden Savagery every 0.5 seconds. Each charge of Hidden Savagery increases the damage dealt by your next melee attack by 4%. Stacks up to 12 charges and lasts for up to 6 seconds after exiting Force Camouflage.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Defel Spliced Genes"
+  },
+  "abl.itm.tactical.sow.generic.defensive.shld_on_damage_taken_01": {
+    "name": "Durasteel Wall",
+    "slug": "durasteel-wall",
+    "effect": "Successfully parrying, deflecting or dodging an attack while under 80% health increases your damage reduction by 1% for 5 seconds. Stacks up to 3 times.",
+    "requires": "Requires Level 75",
+    "title": "Durasteel Wall"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.lig_tel.dmg_aoe_01": {
+    "name": "Elemental Convection",
+    "slug": "elemental-convection",
+    "effect": "Volt Rush triggers Lightning Storm when activated. Chain Lightning grants Volt Flux, causing Volt Rush to arc to multiple targets for the next 10 seconds.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Elemental Convection"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.utl_def_01": {
+    "name": "Endless Barrier",
+    "slug": "endless-barrier",
+    "effect": "Activating Unnatural Preservation removes Static Barrier's Deionize effect from you.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Endless Barrier"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_sust_01": {
+    "name": "Energized Vambrace",
+    "slug": "energized-vambrace",
+    "effect": "Gaining an Energy Lode stack increases Retractable Blade's bleed and Magnetic Blast's damage by 5% for 10 seconds. Stacks up to 4 times.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Energized Vambrace"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.fury_con.dmg_aoe_01": {
+    "name": "Enrage Crush",
+    "slug": "enrage-crush",
+    "effect": "Raging Burst and Smash detonate Force Crush, dealing Force Crush's remaining damage to up to 8 enemies in an area around the primary target.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Enrage Crush"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.con_scr.dmg_aoe_01": {
+    "name": "Explosive Cells",
+    "slug": "explosive-cells",
+    "effect": "When Volatile Substance triggers, it deals damage to all enemies around the primary target and spreads its effects.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Explosive Cells"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.pyro_plas.dmg_aoe_01": {
+    "name": "Explosive Weaponry",
+    "slug": "explosive-weaponry",
+    "effect": "While Explosive Fuel is active Flaming Fist, Flame Burst and Immolate do damage to all nearby targets and Searing Wave hits twice.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Explosive Weaponry"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.lig_tel.dmg_burst_01": {
+    "name": "Eyrin's Haste",
+    "slug": "eyrins-haste",
+    "effect": "Force Speed grants an additional Convection stack. 3 Convection stacks allow Thundering Blast to be activated instantly, consuming all stacks. Lightning Bolt deals 10% more damage and Thundering Blast deals 20% more damage while Convection is active.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Eyrin's Haste"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.pyro_plas.dmg_sust_01": {
+    "name": "Flame Dissipation",
+    "slug": "flame-dissipation",
+    "effect": "When Superheated Flamethrower reaches or refreshes to 2 stacks, it applies Flame Dissipation to you, lowering the cost Searing Wave by 3 heat. Stacks up to 5 times, and is consumed by Searing Wave at 5 stacks. When consumed, Flame Dissipation increases your flame attack damage by 10% for 20 seconds.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Flame Dissipation"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.utl_dmg_01": {
+    "name": "Flying Fists",
+    "slug": "flying-fists",
+    "effect": "Rocket Punch and Flaming Fist now have a range of 10m.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Flying Fists"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.fury_con.dmg_sust_01": {
+    "name": "Force Barter",
+    "slug": "force-barter",
+    "effect": "Furious Strike refunds one additional rage after it hits, but refunds all its rage if you would have fallen to zero.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Force Barter"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.utl_dmg_01": {
+    "name": "Frenzied Power",
+    "slug": "frenzied-power",
+    "effect": "Frenzy builds a Furious Power ability charge.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Frenzied Power"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_def_01": {
+    "name": "Friend of the Force",
+    "slug": "friend-of-the-force",
+    "effect": "Force Shroud also applies to any ally you are guarding.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Friend of the Force"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_sleep_01": {
+    "name": "Go to Sleep, Go to Sleep! ",
+    "slug": "go-to-sleep-go-to-sleep",
+    "effect": "Mind Trap can now affect up to two targets at once.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Go to Sleep, Go to Sleep!"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.utl_debuff_01": {
+    "name": "Grievous Wounds",
+    "slug": "grievous-wounds",
+    "effect": "Crippling Slash's trauma and slow effects last twice as long.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Grievous Wounds"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.utl_def_02": {
+    "name": "Grit Teeth",
+    "slug": "grit-teeth",
+    "effect": "The active cooldown of Saber Ward is reduced by 2 seconds when you are attacked. This effect cannot occur more than once per second.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Grit Teeth"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.ars_gun.dmg_aoe_02": {
+    "name": "Gyroscopic Stabilizers",
+    "slug": "gyroscopic-stabilizers",
+    "effect": "Reduces the cooldown of Death From Above by 20 seconds. Death From Above deals 25% more damage to targets affected by your Tracer Missile's Heat Signature.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Gyroscopic Stabilizers"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.ven_vig.dmg_sust_01": {
+    "name": "Hemophilic Slash",
+    "slug": "hemophilic-slash",
+    "effect": "Ravage refreshes the duration of Force Scream, Impale and Shatter's bleeds on the target and ticks their damage.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Hemophilic Slash"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.utl_regen_01": {
+    "name": "Hidden Power",
+    "slug": "hidden-power",
+    "effect": "Force Camouflage generates 2 rage per second.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Hidden Power"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.utl_dmg_01": {
+    "name": "Higher Focus",
+    "slug": "higher-focus",
+    "effect": "Enrage builds one Furious Power ability charge.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Higher Focus"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.imm_def.def_sust_01": {
+    "name": "Hord's Makashi Strike",
+    "slug": "hords-makashi-strike",
+    "effect": "Retaliation consumes Aegis Assault damage reduction and grants Retaliating Defense, increasing damage reduction by 7% for 20 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Hord's Makashi Strike"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.stech_sspec.def_utl_01": {
+    "name": "Hotswap",
+    "slug": "hotswap",
+    "effect": "Translocating a guarded target gives them a large amount of damage reduction for 6 seconds, taunts enemies and places a benign presence on you. After 6 seconds, you swap back.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Hotswap"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_burst_01": {
+    "name": "Internal Strike",
+    "slug": "internal-strike",
+    "effect": "Refreshing Rupture deals double damage on initial hit.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Internal Strike"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.imm_def.def_burst_01": {
+    "name": "Jaw Breaker",
+    "slug": "jaw-breaker",
+    "effect": "Using Backhand while Invincible is active extends the duration of Invincible by 5 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Jaw Breaker"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_move_01": {
+    "name": "Jerra's Persistence",
+    "slug": "jerras-persistence",
+    "effect": "Phantom Stride gains 2 charges.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Jerra's Persistence"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.utl_move_01": {
+    "name": "Jettison",
+    "slug": "jettison",
+    "effect": "Jet Boost increases your movement speed by 50% for 3 seconds. For each enemy you hit with Jet Boost, the active recharge time for Rocket Out is reduced by 2 seconds.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Jettison"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.rag_foc.dmg_burst_03": {
+    "name": "Joiner's Pressure",
+    "slug": "joiners-pressure",
+    "effect": "Activating Force Push on a target affected by Force Crush grants Joiner's Pressure, increasing your damage dealt by 20% for 10 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Joiner's Pressure"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.mad_bal.dmg_aoe_02": {
+    "name": "Killing Field",
+    "slug": "killing-field",
+    "effect": "Demolish hits all nearby targets affected by your Deathmark.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Killing Field"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.utl_heal_02": {
+    "name": "Kolto Bombardment",
+    "slug": "kolto-bombardment",
+    "effect": "Orbital Strike heals allies in the area for … whenever it ticks.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Kolto Bombardment"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.body_med.heal_aoe_01": {
+    "name": "Kolto Vapors",
+    "slug": "kolto-vapors",
+    "effect": "The Kolto Pods left by Kolto Missile last a second longer and heal for an additional 5%.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Kolto Vapors"
+  },
+  "abl.itm.tactical.sow.generic.cycling_buff_01": {
+    "name": "Krall's Accord",
+    "slug": "kralls-accord",
+    "effect": "Cycles between enhancing Mastery, Accuracy, Power, Defense, Critical, Absorb, Alacrity and Shield. In that order.",
+    "requires": "Requires Level 75",
+    "title": "Krall's Accord"
+  },
+  "abl.itm.tactical.sow.generic.offensive.crit_stacker_reset_on_crit": {
+    "name": "Luck Always Changes",
+    "slug": "luck-always-changes",
+    "effect": "Your critical chance with Melee, Ranged, Tech and Force attacks and healing is increased by 1% each second. This effect resets on a successful critical hit.",
+    "requires": "Requires Level 75",
+    "title": "Luck Always Changes"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_aoe_01": {
+    "name": "MG-2 Polygrade Dispersal Caps",
+    "slug": "mg-2-polygrade-dispersal-caps",
+    "effect": "When Explosive Probe's Cluster Bombs detonate, they deal damage to all enemies around their target.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "MG-2 Polygrade Dispersal Caps"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.io_aspec.dmg_burst_02": {
+    "name": "Magnetic Resonance",
+    "slug": "magnetic-resonance",
+    "effect": "Exploding Thermal Detonator early with Mag Shot causes your next Power Shot to deal additional Elemental damage.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Magnetic Resonance"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.io_aspec.dmg_burst_01": {
+    "name": "Magnetized Shrapnel",
+    "slug": "magnetized-shrapnel",
+    "effect": "Sticky Dart now remains dormant on the target for 12 seconds. Mag Shot detonates it, dealing double its standard damage to the primary target.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Magnetized Shrapnel"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_aoe_02": {
+    "name": "Malmourral Mask",
+    "slug": "malmourral-mask",
+    "effect": "When Annihilate deals damage to an enemy affected by Force Rend, triggers a burst of damage to up to 8 targets around.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Malmourral Mask"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.dec_inf.dmg_aoe_01": {
+    "name": "May Cause Injury",
+    "slug": "may-cause-injury",
+    "effect": "Gaining a stack of Voltage causes your next Discharge to arc to multiple targets.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "May Cause Injury"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.utl_stun_01": {
+    "name": "Missile Backblast",
+    "slug": "missile-backblast",
+    "effect": "Missile Blast knocks its target back and vents 10 heat.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Missile Backblast"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.mad_bal.dmg_burst_01": {
+    "name": "Mystic's Ruthless Blade",
+    "slug": "mystics-ruthless-blade",
+    "effect": "Demolish deals 20% more damage on initial hit. Additionally, under Polarity Shift, Demolish resets the cooldown of Force Leech, and causes the next Force Leech to activate instantly.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Mystic's Ruthless Blade"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.utl_stun_01": {
+    "name": "Neural Trigger",
+    "slug": "neural-trigger",
+    "effect": "Dealing damage to an enemy affected by your Neural Dart roots them for 2 seconds and ends the taunt.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Neural Trigger"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_aoe_01": {
+    "name": "No Time for Fools",
+    "slug": "no-time-for-fools",
+    "effect": "Annihilate automatically kills standard and weak enemies with less than 30% health. Killing an enemy this way resets the cooldown of Annihilate.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "No Time for Fools"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.stech_sspec.def_aoe_01": {
+    "name": "Oil Fire",
+    "slug": "oil-fire",
+    "effect": "Firestorm deals 20% more damage to targets affected by your Oil Slick. For each enemy affected by Oil Slick hit with Firestorm, your damage reduction is increased by 3% and the cooldown of Oil Slick is reduced by 1.5 seconds.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Oil Fire"
+  },
+  "abl.itm.tactical.sow.generic.offensive.damage_increase_on_damage_dealt_01": {
+    "name": "Overwhelming Offense",
+    "slug": "overwhelming-offense",
+    "effect": "Dealing damage increases all damage done for 2 seconds. Stacks up to 5 times.",
+    "requires": "Requires Level 75",
+    "title": "Overwhelming Offense"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.fury_con.dmg_burst_01": {
+    "name": "Perseverance",
+    "slug": "perseverance",
+    "effect": "Using Obliterate with Furious Power causes it to critically hit and increases your critical strike chance by 20% for 2 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Perseverance"
+  },
+  "abl.itm.tactical.sow.generic.mek_sha_cipher": {
+    "name": "Personal Stairconditioner",
+    "slug": "personal-stairconditioner",
+    "effect": "Keeps you cool in times of need.",
+    "requires": "Requires Level 75",
+    "title": "Personal Stairconditioner"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.utl_dps_01": {
+    "name": "Power Cycle",
+    "slug": "power-cycle",
+    "effect": "When you use an ability with an activation time with Power Surge, that ability is not put on cooldown.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Power Cycle"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_02": {
+    "name": "Powered Detonator",
+    "slug": "powered-detonator",
+    "effect": "Thermal Detonator remains dormant on the target for 12 seconds, and can be detonated by Magnetic Blast, Energy Burst or Rail Shot. Depending on which is used, a different effect is applied. Magnetic Blast: Slows the target by 50% for 10 seconds. Energy Burst: The cooldown of Rocket Punch is reset your next Rocket Punch costs no heat. Rail Shot: Your next Shoulder Cannon missile deals 20% more damage.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Powered Detonator"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.ap_tact.dmg_burst_01": {
+    "name": "Powerlode",
+    "slug": "powerlode",
+    "effect": "Energy Burst's critical hit chance is increased by 100%. Power Yield instantly builds 4 Energy Lodes and getting critically hit while under Power Yield builds an Energy Lode.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Powerlode"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.hat_sen.dps_burst_01": {
+    "name": "Quick Escalation",
+    "slug": "quick-escalation",
+    "effect": "Increases the critical chance of Leeching Strike by 25%. Critically hitting with Leeching Strike resets its cooldown and grants Hungering Blade, increasing the critical chance of Leeching Strike by an additional 25% for the next 6 seconds. Hungering Blade stacks up to 3 times and is removed after Leeching Strike deals damage at 3 stacks.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Quick Escalation"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.utl_def_01": {
+    "name": "Rancor's Tail",
+    "slug": "rancors-tail",
+    "effect": "Activating Saber Ward finishes the cooldown of Force Push.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Rancor's Tail"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.mark_sharp.dmg_aoe_01": {
+    "name": "Refraction Point",
+    "slug": "refraction-point",
+    "effect": "Penetrating Blast does splash damage to targets around the primary target and causes your next Followthrough to deal splash damage as well.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Refraction Point"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01": {
+    "name": "Regenerative Waves",
+    "slug": "regenerative-waves",
+    "effect": "Kolto Waves consumes a Tactical Advantage and heals 20% more per tick.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Regenerative Waves"
+  },
+  "abl.itm.tactical.sow.generic.utility.relic_cooldown_reduction_01": {
+    "name": "Reliquary of Time",
+    "slug": "reliquary-of-time",
+    "effect": "Reduces cooldown of on use relics by 5%",
+    "requires": "Requires Level 75",
+    "title": "Reliquary of Time"
+  },
+  "abl.itm.tactical.sow.generic.offensive.power_on_relic_proc": {
+    "name": "Rolling Boil",
+    "slug": "rolling-boil",
+    "effect": "Increases Mastery by 5% for 5 seconds when a relic triggers.",
+    "requires": "Requires Level 75",
+    "title": "Rolling Boil"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.body_med.heal_sust_01": {
+    "name": "SC-4 Treatment Scanner",
+    "slug": "sc-4-treatment-scanner",
+    "effect": "Progressive Scan heals for an additional 5% and generates Supercharge stacks while channeled, up to 4 stacks for a completed channel.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "SC-4 Treatment Scanner"
+  },
+  "abl.itm.tactical.sow.bou_tro.pow_vang.utl_grab_01": {
+    "name": "Second Contract",
+    "slug": "second-contract",
+    "effect": "Grapple gets two charges and finishes the cooldown of Rocket Punch and Flaming Fist.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Second Contract"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.hat_sen.dps_aoe_01": {
+    "name": "Severance Pay",
+    "slug": "severance-pay",
+    "effect": "Death Field does 30% more damage to slowed targets and finishes the cooldown of Severing Slash.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Severance Pay"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.utl_def_03": {
+    "name": "Shielding Shadow",
+    "slug": "shielding-shadow",
+    "effect": "Intercede gives you 2.5% damage reduction per ally near the target for 6 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Shielding Shadow"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.dark_combat.def_burst_01": {
+    "name": "Shroud of a Shadow",
+    "slug": "shroud-of-a-shadow",
+    "effect": "Using Force Shroud while Dark Ward is active consumes it, but extends the duration of Force Shroud by a quarter of a second for each Dark Ward stack consumed.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Shroud of a Shadow"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.mad_bal.dmg_aoe_01": {
+    "name": "Slow Mercy",
+    "slug": "slow-mercy",
+    "effect": "Death Field spreads Force Slow's effect. Demolish hits all nearby targets affected by your Deathmark and Force Storm does 15% more damage to targets affected by your Deathmark.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Slow Mercy"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.utl_dmg_01": {
+    "name": "Sniper Siege",
+    "slug": "sniper-siege",
+    "effect": "Enemies take 10% more damage while under Suppressive Fire. Does not affect Operation bosses.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Sniper Siege"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.cor_seer.heal_burst_02": {
+    "name": "Storm's Succor",
+    "slug": "storms-succor",
+    "effect": "Volt Rush heals an ally within 20 meters of the damaged enemy. This healing scales up with each charge of Energized, and Energized charges also reduce the Force Volt Rush consumes by 30% per charge.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Storm's Succor"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.utl_lifesteal_01": {
+    "name": "Surgical Shiv",
+    "slug": "surgical-shiv",
+    "effect": "Half of Shiv's and Veiled Strike's damage heals you.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Surgical Shiv"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.rag_foc.dmg_sust_02": {
+    "name": "Syn's Second Amulet",
+    "slug": "syns-second-amulet",
+    "effect": "Retaliation refunds one rage and finishes the cooldown of Furious Strike.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Syn's Second Amulet"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01": {
+    "name": "T0-R0 Ionic Discharge",
+    "slug": "t0-r0-ionic-discharge",
+    "effect": "Explosive Probe now only triggers from EMP Discharge and deals 50% more damage.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "T0-R0 Ionic Discharge"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.utl_heal_01": {
+    "name": "Technical Debt",
+    "slug": "technical-debt",
+    "effect": "Shatter Shot applies Tech Debt to its target. Whenever the target is healed, so are you for a small amount.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Technical Debt"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.dec_inf.dmg_sust_01": {
+    "name": "The Awakened Flame",
+    "slug": "the-awakened-flame",
+    "effect": "When Ball Lightning deals damage, it causes its target to become electrified, dealing … energy damage over 6 seconds.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "The Awakened Flame"
+  },
+  "abl.itm.tactical.sow.generic.lifeward_01": {
+    "name": "The Life Warden",
+    "slug": "the-life-warden",
+    "effect": "Taking damage below 20% health will rapidly heal you for a large amount. 10 Minute Cooldown",
+    "requires": "Requires Level 75",
+    "title": "The Life Warden"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.car_comb.dmg_burst_02": {
+    "name": "The Prosecution",
+    "slug": "the-prosecution",
+    "effect": "Devastating Blast is now affected by Furious Power.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "The Prosecution"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.mad_bal.dmg_burst_02": {
+    "name": "The Rushdown",
+    "slug": "the-rushdown",
+    "effect": "When Force Lightning generates 4 stacks of Wrath, you gain Wrath Rush, allowing your next 3 Volt Rushes to deal 25% more damage and cost 50% less Force. Volt Rush consumes all stacks of Wrath.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "The Rushdown"
+  },
+  "abl.itm.tactical.sow.bou_tro.merc_com.ars_gun.dmg_aoe_01": {
+    "name": "Thermonuclear Fusion",
+    "slug": "thermonuclear-fusion",
+    "effect": "Fusion Missile spreads your Tracer Missile's Heat Signature to the targets it damages, as long as it damages at least one target already affected by your Heat Signature. Heatseeker Missiles fire additional missiles to nearby targets affected by your Heat Signature.",
+    "requires": "Requires Level 75 Requires Trooper, Bounty Hunter",
+    "title": "Thermonuclear Fusion"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.ani_watch.dmg_burst_02": {
+    "name": "Thirsty Blade",
+    "slug": "thirsty-blade",
+    "effect": "Ravage deals 5% more damage for each bleed stacked on the target, up to 25%.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Thirsty Blade"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.utl_debuff_01": {
+    "name": "Throwing Arm",
+    "slug": "throwing-arm",
+    "effect": "Saber Throw lowers the targets accuracy by 70% for 6 seconds.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Throwing Arm"
+  },
+  "abl.itm.tactical.sow.inq_con.sorc_sage.lig_tel.dmg_sust_01": {
+    "name": "Ticking Force-Bomb",
+    "slug": "ticking-force-bomb",
+    "effect": "Forked Darkness now has a greater chance to activate on Crushing Darkness and Crushing Darkness deals more damage each time it ticks.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Ticking Force-Bomb"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.car_comb.dmg_aoe_02": {
+    "name": "Tome of Unyielding Blades",
+    "slug": "tome-of-unyielding-blades",
+    "effect": "Smash causes your next Massacre to do damage to up to 8 enemies near the primary target.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Tome of Unyielding Blades"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_debuff_01": {
+    "name": "Traumatizer",
+    "slug": "traumatizer",
+    "effect": "Maul and Low Slash inflict trauma for 15 seconds, reducing all healing the target receives by 20%.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Traumatizer"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.utl_def_02": {
+    "name": "Two Cloaks",
+    "slug": "two-cloaks",
+    "effect": "Force Cloak has 2 charges.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Two Cloaks"
+  },
+  "abl.itm.tactical.sow.age_smu.sni_gun.vir_dir.dmg_burst_01": {
+    "name": "Ultraviolet Blast",
+    "slug": "ultraviolet-blast",
+    "effect": "Weakening Blast finishes off all your directly applied poison effects on the target at once, dealing all their remaining damage. While the target is affected by Weakening Blast, Cull converts your lingering poison effects on the target into the original poison effects. Weakening Blast's cooldown is increased by 6 seconds.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Ultraviolet Blast"
+  },
+  "abl.itm.tactical.sow.war_kni.mar_sen.utl_def_01": {
+    "name": "Undying Cloak",
+    "slug": "undying-cloak",
+    "effect": "Taking damage while Cloak of Pain is active reduces the cooldown of Undying Rage by 5 seconds per hit. Cannot occur more than once every 2 seconds.",
+    "requires": "Requires Level 70",
+    "title": "Undying Cloak"
+  },
+  "abl.itm.tactical.sow.war_kni.jug_guar.rag_foc.dmg_burst_02": {
+    "name": "Unknowing Ancient Text",
+    "slug": "unknowing-ancient-text",
+    "effect": "Force Crush builds a Furious Power ability charge.",
+    "requires": "Requires Level 75 Requires Sith Warrior, Jedi Knight",
+    "title": "Unknowing Ancient Text"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.let_ruf.dmg_aoe_01": {
+    "name": "Viral Elements",
+    "slug": "viral-elements",
+    "effect": "Toxic Haze spreads Toxic Blast's effect and Lethal Strike does additional damage to all nearby targets affected by Toxic Haze.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Viral Elements"
+  },
+  "abl.itm.tactical.sow.age_smu.op_sco.con_scr.dmg_burst_01": {
+    "name": "Volatile Strike",
+    "slug": "volatile-strike",
+    "effect": "Veiled Strike automatically critically hits targets affected by your unexploded Volatile Substance and triggers it immediately. Dealing damage this way causes your next Backstab to critically hit.",
+    "requires": "Requires Level 75 Requires Smuggler, Imperial Agent",
+    "title": "Volatile Strike"
+  },
+  "abl.itm.tactical.sow.inq_con.sin_shad.dark_combat.def_sust_01": {
+    "name": "Ward of the Continuum",
+    "slug": "ward-of-the-continuum",
+    "effect": "Dark Ward now has 10 charges and Dark Bulwark can no longer restore charges. Consuming a charge of Dark Ward increases defense chance by 1%. This effect stacks up to 10 times and lasts for 20 seconds or until Dark Ward is reactivated.",
+    "requires": "Requires Level 75 Requires Sith Inquisitor, Jedi Consular",
+    "title": "Ward of the Continuum"
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "fqn": "abl.smuggler.skill.scrapper.blood_boiler",
+  "name": "Blood Boiler",
+  "icon": "abl_sm_sc_blood_boiler.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.instant_damage",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.smuggler.blood_boiler",
+    "tag.abl.smuggler.tech_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Blood Boiler",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 2.200000047683716,
+              "amp": 0.0,
+              "shp_min": 0.20000000298023224,
+              "shp_max": 0.23999999463558197,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.debuff.bleed"
+              ],
+              "intervals": {
+                "interval_61": 1.0,
+                "interval_72": 3.0
+              },
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406463116509487",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.con_scr.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3406463116509487"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 2.200000047683716,
+              "amp": 0.0,
+              "shp_min": 0.20000000298023224,
+              "shp_max": 0.23999999463558197,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.smuggler.bludgeon"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.blood_boiler_unexploded",
+        "tag.abl.smuggler.bleed_ability",
+        "tag.abl.debuff.bleed",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.blood_boiler",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Assailable (Mental)",
+      "icon": "cbt_st_assailable.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_elemental_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_internal_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.dispel_type.mental",
+        "tag.abl.debuff.elemental_and_internal_vulnerability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.blood_boiler",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.elemental_and_internal_vulnerability",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Hot and Ready",
+      "icon": "abl_sm_sc_on_the_shoot.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "tags": [
+                "tag.abl.smuggler.back_blast"
+              ],
+              "ints": {
+                "actor": 2,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406463116509457",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.scrapper.hot_and_ready",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3406463116509457"
+        }
+      },
+      "tags": [
+        "tag.abl.smuggler.on_the_shoot_vulnerability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.blood_boiler",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 18.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Blood Boiler",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406463116509485",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3406463116509485"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 7,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 2.200000047683716,
+              "amp": 0.0,
+              "shp_min": 0.20000000298023224,
+              "shp_max": 0.23999999463558197,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406463116509479",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.con_scr.dmg_aoe_01",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3406463116509479"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.bleed_ability",
+        "tag.abl.debuff.bleed",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.smuggler.blood_boiler",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    }
+  ]
+}

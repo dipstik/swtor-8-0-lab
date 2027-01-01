@@ -1,0 +1,144 @@
+{
+  "fqn": "dis.shadow.infiltration",
+  "tab_name": "Shadow",
+  "package_name": "Infiltration",
+  "active_abilities": [
+    "abl.jedi_consular.force_stun",
+    "abl.jedi_consular.force_synergy",
+    "abl.jedi_consular.mind_snap",
+    "abl.jedi_consular.meditation",
+    "abl.jedi_consular.force_speed",
+    "abl.jedi_consular.force_of_will",
+    "abl.jedi_consular.mass_mind_control",
+    "abl.jedi_consular.shadow_strike",
+    "abl.jedi_consular.force_valor_passive",
+    "abl.jedi_consular.mind_control",
+    "abl.jedi_consular.force_slow",
+    "abl.jedi_consular.shadow_stride",
+    "abl.jedi_consular.shadows_training",
+    "abl.jedi_consular.force_cloak",
+    "abl.jedi_consular.whirling_blow",
+    "abl.jedi_consular.deflection",
+    "abl.flurry.jedi_consular.saber_strike_optimize",
+    "abl.jedi_consular.mind_maze",
+    "abl.jedi_consular.stealth",
+    "tal.jedi_consular.skill.utility.containment",
+    "tal.jedi_consular.skill.applied_force",
+    "abl.jedi_consular.force_potency",
+    "abl.jedi_consular.skill.infiltration.spinning_strike_plus_proc",
+    "abl.jedi_consular.skill.infiltration.profundity",
+    "abl.jedi_consular.skill.infiltration.vaulting_slash_proc",
+    "abl.jedi_consular.skill.infiltration.vaulting_slash",
+    "abl.jedi_consular.skill.infiltration.force_breach_shadow",
+    "abl.jedi_consular.skill.infiltration.shadow_technique",
+    "abl.jedi_consular.skill.infiltration.potent_shadows",
+    "abl.jedi_consular.skill.infiltration.perfect_clairvoyance",
+    "abl.jedi_consular.skill.infiltration.circling_shadows",
+    "abl.jedi_consular.skill.infiltration.psychokinetic_blast",
+    "abl.jedi_consular.skill.infiltration.harmonics",
+    "abl.jedi_consular.skill.infiltration.infiltration_tactics",
+    "abl.jedi_consular.skill.infiltration.spinning_strike_plus",
+    "abl.jedi_consular.skill.infiltration.masked_assault",
+    "abl.jedi_consular.skill.infiltration.kinetic_field",
+    "abl.jedi_consular.skill.infiltration.clairvoyant_strike",
+    "abl.jedi_consular.skill.infiltration.low_slash",
+    "tal.jedi_consular.skill.infiltration.shadows_mark",
+    "tal.jedi_consular.skill.infiltration.prevalling_strikes",
+    "tal.jedi_consular.skill.infiltration.fracturing_force",
+    "tal.jedi_consular.skill.infiltration.shadows_respite",
+    "tal.jedi_consular.skill.infiltration.judgement",
+    "tal.jedi_consular.skill.infiltration.whirling_edge",
+    "tal.jedi_consular.skill.infiltration.deep_impact",
+    "tal.jedi_consular.skill.infiltration.upheaval"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_consular.skill.infiltration.mods.tier2.absolver"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.infiltration.mods.tier2.penetrating_slash"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.infiltration.mods.tier2.energized_blade"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_consular.skill.mods.tier1.shadow_spike"
+      ],
+      "2": [
+        "abl.jedi_consular.force_wave"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_consular.skill.infiltration.mods.tier3.visionary_defense"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.infiltration.mods.tier3.vision_engine"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.infiltration.mods.tier3.potent_perception"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_consular.skill.infiltration.mods.passive.far_sigh_instruments"
+      ],
+      "2": [
+        "abl.jedi_consular.battle_readiness"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.infiltration.mods.passive.critical_augur"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_consular.skill.utility.intangible_spirit"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.sturdiness"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.fade"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_consular.skill.utility.kinetic_surge"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_consular.cleaving_cut"
+      ],
+      "2": [
+        "abl.jedi_consular.force_lift"
+      ],
+      "3": [
+        "abl.jedi_consular.resilience"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_consular.skill.utility.stalkers_swiftness"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.celerity"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.cloak_of_resilience"
+      ]
+    }
+  }
+}

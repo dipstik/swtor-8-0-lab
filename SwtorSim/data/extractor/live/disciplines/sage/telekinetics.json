@@ -1,0 +1,152 @@
+{
+  "fqn": "dis.sage.telekinetics",
+  "tab_name": "Sage",
+  "package_name": "Telekinetics",
+  "active_abilities": [
+    "abl.jedi_consular.force_stun",
+    "abl.jedi_consular.mind_snap",
+    "abl.jedi_consular.force_potency",
+    "abl.jedi_consular.weaken_mind",
+    "abl.jedi_consular.meditation",
+    "abl.jedi_consular.force_speed",
+    "abl.jedi_consular.force_of_will",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02",
+    "abl.jedi_consular.force_mend",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02_4piece",
+    "abl.jedi_consular.benevolence",
+    "abl.jedi_consular.mental_alacrity",
+    "abl.jedi_consular.mind_blast",
+    "abl.jedi_consular.forcequake",
+    "abl.jedi_consular.vindicate",
+    "abl.jedi_consular.rescue",
+    "abl.jedi_consular.force_valor_passive",
+    "abl.jedi_consular.project",
+    "abl.jedi_consular.rejuvenate",
+    "abl.jedi_consular.force_wave",
+    "abl.flurry.jedi_consular.saber_strike_optimize",
+    "abl.jedi_consular.force_barrier",
+    "abl.jedi_consular.force_armor",
+    "abl.jedi_consular.restoration",
+    "tal.jedi_consular.skill.jedi_healer",
+    "tal.jedi_consular.skill.inner_strength",
+    "tal.jedi_consular.skill.force_reach",
+    "tal.jedi_consular.skill.force_studies",
+    "abl.jedi_consular.skill.utility.blockout",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_gust",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_refuge",
+    "abl.jedi_consular.skill.telekinetics.tremors",
+    "abl.jedi_consular.skill.telekinetics.tidal_force",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_momentum",
+    "abl.jedi_consular.skill.telekinetics.stormwatch",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_burst",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_throw",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_effusion",
+    "abl.jedi_consular.skill.telekinetics.cascading_force",
+    "abl.jedi_consular.skill.telekinetics.telekinetic_focal_point",
+    "abl.jedi_consular.skill.telekinetics.mental_momentum",
+    "abl.jedi_consular.skill.telekinetics.clamoring_force",
+    "abl.jedi_consular.skill.telekinetics.mods.special.preservation_armor",
+    "abl.jedi_consular.skill.telekinetics.concentration",
+    "abl.jedi_consular.skill.telekinetics.mental_continuum",
+    "abl.jedi_consular.skill.telekinetics.turbulence",
+    "tal.jedi_consular.skill.telekinetics.magnifying_vibrations",
+    "tal.jedi_consular.skill.utility.force_mobility",
+    "tal.jedi_consular.skill.utility.containment",
+    "tal.jedi_consular.skill.telekinetics.reverberation",
+    "tal.jedi_consular.skill.telekinetics.resonating_vibrations",
+    "tal.jedi_consular.skill.telekinetics.flowing_force",
+    "tal.jedi_consular.skill.telekinetics.turbulence_double_proc"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier1.power_of_the_force"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier1.mysteries_of_the_force",
+        "abl.jedi_consular.skill.telekinetics.telekinetic_wave"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier1.tremors",
+        "abl.jedi_consular.skill.telekinetics.telekinetic_wave"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_consular.cloud_mind"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier2.forceful_retribution"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier2.clarity"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier3.incoming_turbulence"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier3.mental_disparity"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.telekinetics.mods.tier3.off_balance"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_consular.skill.telekinetics.mods.passive.defensive_blast"
+      ],
+      "2": [
+        "abl.jedi_consular.force_empowerment"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.telekinetics.enhanced_force_armor"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_consular.skill.utility.telekinetic_defense"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.staggering_stratagem"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.jedi_resistance"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_consular.skill.utility.metaphysical_alacrity"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.valorous_spirit"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.kinetic_collapse"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_consular.telekinetic_blitz"
+      ],
+      "2": [
+        "abl.jedi_consular.force_lift"
+      ],
+      "3": [
+        "abl.jedi_consular.phase_walk"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_consular.skill.utility.egress"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.confound"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.mind_ward"
+      ]
+    }
+  }
+}

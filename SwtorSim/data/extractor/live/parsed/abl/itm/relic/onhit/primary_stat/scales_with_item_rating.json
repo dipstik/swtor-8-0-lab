@@ -1,0 +1,191 @@
+{
+  "fqn": "abl.itm.relic.onhit.primary_stat.scales_with_item_rating",
+  "name": "Mastery Surge",
+  "icon": "debufftimer.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "tags": [
+    "tag.abl.itm.is_relic",
+    "tag.abl.itm.relic.on_hit"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Mastery Surge_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4626719159877898",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.itm.relic.lockout.primary_stat"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4626719159877898"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "intervals": {
+                "interval_61": 20.0,
+                "interval_72": 30.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              },
+              "effResults": [
+                "effResultOk",
+                "effResultCrit",
+                "effResultGlance"
+              ]
+            },
+            {
+              "trigger": "on_healing_dealt",
+              "intervals": {
+                "interval_61": 20.0,
+                "interval_72": 30.0
+              },
+              "ints": {
+                "actor": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 30.0
+              },
+              "effResults": [
+                "effResultOk",
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.relic.onhit_proc_primarystat",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.itm.relic.onhit_proc_primarystat",
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Mastery Surge",
+      "icon": "debufftimer.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_att_mastery",
+              "amount_percent": 0.0,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Mastery Surge_3",
+      "branches": [],
+      "tags": [
+        "tag.abl.itm.relic.lockout.primary_stat",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.itm.relic.lockout.primary_stat",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

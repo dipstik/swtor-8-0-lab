@@ -1,0 +1,152 @@
+{
+  "fqn": "dis.commando.assault_specialist",
+  "tab_name": "Commando",
+  "package_name": "Assault Specialist",
+  "active_abilities": [
+    "abl.trooper.disabling_shot",
+    "abl.trooper.skill.utility.hunter_killer_droid",
+    "abl.trooper.hold_the_line",
+    "abl.trooper.charged_bolts",
+    "abl.trooper.mortar_volley",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.plasma_cell",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.medical_probe",
+    "abl.trooper.concussion_charge",
+    "abl.trooper.full_auto",
+    "abl.trooper.plasma_grenade",
+    "abl.trooper.explosive_round",
+    "abl.trooper.tech_override",
+    "abl.trooper.supercharge",
+    "abl.trooper.med_shot",
+    "abl.trooper.field_aid",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.skill.utility.smoke_screen",
+    "abl.trooper.hail_of_bolts",
+    "abl.trooper.concussive_round",
+    "abl.trooper.tenacity",
+    "abl.trooper.bacta_infusion",
+    "abl.trooper.target_lock",
+    "abl.trooper.electro_net",
+    "tal.trooper.skill.mass_accelerator",
+    "tal.trooper.skill.extra_rounds",
+    "tal.trooper.skill.special_munitions",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.frontline_physician",
+    "abl.trooper.skill.assault_specialist.mag_bolt",
+    "abl.trooper.skill.assault_specialist.recharge_cells_plus",
+    "abl.trooper.skill.assault_specialist.scorching_bolts",
+    "abl.trooper.skill.tactics.assault_plastique",
+    "abl.trooper.skill.assault_specialist.hyper_assault_rounds",
+    "abl.trooper.supercharged_cell",
+    "abl.trooper.skill.assault_specialist.blazing_celerity",
+    "abl.trooper.skill.assault_specialist.ionic_accelerator",
+    "abl.trooper.skill.plasmatech.incendiary_round",
+    "abl.trooper.skill.assault_specialist.serrated_bolt",
+    "abl.trooper.skill.assault_specialist.boosted_bolts",
+    "abl.trooper.skill.assault_specialist.supercharged_cell_recharge",
+    "abl.trooper.skill.assault_specialist.relentless_assault",
+    "abl.trooper.skill.assault_specialist.energizer",
+    "tal.trooper.skill.utility.forced_march",
+    "tal.trooper.skill.assault_specialist.sweltering_heat",
+    "tal.trooper.skill.assault_specialist.rapid_recharge",
+    "tal.trooper.skill.assault_specialist.superheated_plasma",
+    "tal.trooper.skill.assault_specialist.hyper_barrels",
+    "tal.trooper.skill.assault_specialist.assault_trooper",
+    "tal.trooper.skill.assault_specialist.explosive_dissemination"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "tal.trooper.skill.assault_specialist.mods.hyper_cinders"
+      ],
+      "2": [
+        "tal.trooper.skill.assault_specialist.mods.eruptive_flames"
+      ],
+      "3": [
+        "tal.trooper.skill.assault_specialist.mods.incendiary_ignition"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.skill.utility.charged_barrier"
+      ],
+      "2": [
+        "abl.trooper.sticky_grenade"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.trooper.skill.assault_specialist.mods.impact_explosives"
+      ],
+      "2": [
+        "tal.trooper.skill.assault_specialist.mods.slow_burn",
+        "abl.trooper.skill.assault_specialist.pre_emptive_strike"
+      ],
+      "3": [
+        "tal.trooper.skill.assault_specialist.mods.heavy_shrapnel",
+        "abl.trooper.skill.assault_specialist.pre_emptive_strike"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.diversion"
+      ],
+      "2": [
+        "abl.trooper.supercharged_celerity"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.overclock"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.reflexive_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.cell_capacitor"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.tenacious_defense"
+      ]
+    },
+    "64": {
+      "1": [
+        "tal.trooper.skill.utility.combat_shield"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.adrenal_surge"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.one_man_army"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.propulsion_round"
+      ],
+      "2": [
+        "abl.trooper.echoing_deterrence"
+      ],
+      "3": [
+        "abl.trooper.cryo_grenade"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.trooper.skill.utility.concussive_force"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.trauma_stabilizers"
+      ]
+    }
+  }
+}

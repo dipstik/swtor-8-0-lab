@@ -1,0 +1,28 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.mods.signature_shot",
+  "name": "Signature Shot",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.priming_shot"
+      },
+      "requires_tag": "tag.abl.bounty_hunter.heat_signature"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rail_shot"
+      },
+      "requires_tag": "tag.abl.bounty_hunter.heat_signature"
+    }
+  ],
+  "icon": "merc_pass_honed_lock.png"
+}

@@ -1,0 +1,73 @@
+{
+  "fqn": "tal.trooper.skill.utility.efficient_tools",
+  "name": "Efficient Tools",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.harpoon"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.shoulder_cannon_custom"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.cryo_grenade"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.neural_surge"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.shoulder_cannon_tactics"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.shoulder_cannon_custom_tactics"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.shoulder_cannon_custom_tactics_volley"
+      }
+    }
+  ],
+  "icon": "abl_tr_vg_efficent_tools.png"
+}

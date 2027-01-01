@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.interloper",
+  "name": "Interloper",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "stat_abl_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.force_charge"
+      }
+    }
+  ],
+  "icon": "abl_sw_ma_interloper.png"
+}

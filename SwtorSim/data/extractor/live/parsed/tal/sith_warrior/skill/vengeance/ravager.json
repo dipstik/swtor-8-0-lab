@@ -1,0 +1,23 @@
+{
+  "fqn": "tal.sith_warrior.skill.vengeance.ravager",
+  "name": "Ravager",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.ravage"
+      }
+    }
+  ],
+  "icon": "rattatakiacolyte.png"
+}

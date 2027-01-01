@@ -1,0 +1,16 @@
+[
+    {
+        "type": "priority_block",
+        "name": "Priority Window 1",
+        "pool": [
+            {
+                "ability_id": "annihilate",
+                "rules": {}
+            },
+            {
+                "ability_id": "assault",
+                "rules": {}
+            }
+        ]
+    }
+]

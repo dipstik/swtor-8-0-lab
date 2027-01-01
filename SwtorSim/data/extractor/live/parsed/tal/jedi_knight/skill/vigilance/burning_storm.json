@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.vigilance.burning_storm",
+  "name": "Burning Storm",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_on_fire_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.cyclone_slash"
+      }
+    }
+  ],
+  "icon": "abl_jk_gu_burning_storm.png"
+}

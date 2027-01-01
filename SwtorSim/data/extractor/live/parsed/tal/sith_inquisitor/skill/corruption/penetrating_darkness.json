@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.corruption.penetrating_darkness",
+  "name": "Penetrating Darkness",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.dark_heal"
+      }
+    }
+  ],
+  "icon": "identifyweakness.png"
+}

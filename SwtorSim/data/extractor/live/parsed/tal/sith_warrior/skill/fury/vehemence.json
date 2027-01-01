@@ -1,0 +1,20 @@
+{
+  "fqn": "tal.sith_warrior.skill.fury.vehemence",
+  "name": "Vehemence",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "doom_aura.png"
+}

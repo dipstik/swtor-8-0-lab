@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.medic.surgical_steadiness",
+  "name": "Surgical Steadiness",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.699999988079071,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.healing_ability"
+      }
+    },
+    {
+      "name": "STAT_cbt_threat_generated_modifier_percentage",
+      "value": -0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.healing_ability"
+      }
+    }
+  ],
+  "icon": "firstaid.png"
+}

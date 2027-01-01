@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.cloak_of_carnage",
+  "name": "Cloak of Carnage",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.cloak_of_pain"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 4.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_warrior.cloak_of_pain"
+      }
+    }
+  ],
+  "icon": "electrocute.png"
+}

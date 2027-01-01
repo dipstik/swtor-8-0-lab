@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.combat.saber_storm",
+  "name": "Saber Storm",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.combat.clashing_blast"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.combat.blade_rush"
+      }
+    }
+  ],
+  "icon": "saberstorm.png"
+}

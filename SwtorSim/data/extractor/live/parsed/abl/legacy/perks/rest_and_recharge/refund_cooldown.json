@@ -1,0 +1,190 @@
+{
+  "fqn": "abl.legacy.perks.rest_and_recharge.refund_cooldown",
+  "name": "",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "5003014129582341",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.legacy.perks.rest_and_recharge.improved_rest_and_recharge_3",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "5003014129582341"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "tags": [
+                "tag.abl.generic.long_cooldown"
+              ],
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "5003014129582345",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.legacy.perks.rest_and_recharge.improved_rest_and_recharge_2",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "5003014129582345"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "tags": [
+                "tag.abl.generic.long_cooldown"
+              ],
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -0.5
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "5003014129582349",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.legacy.perks.rest_and_recharge.improved_rest_and_recharge_1",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "5003014129582349"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "tags": [
+                "tag.abl.generic.long_cooldown"
+              ],
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -0.20000000298023224
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "5003014129582351",
+            "type": "passes_conditional",
+            "negated": true,
+            "actor": "caster"
+          }
+        ],
+        "logic": {
+          "condition": "5003014129582351"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.concealment.enhanced_chemicals",
+  "name": "Enhanced Chemicals",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.concealment.volatile_substance"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.concealment.volatile_substance"
+      }
+    }
+  ],
+  "icon": "abl_ag_op_enhance_chem.png"
+}

@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.trooper.skill.tactics.triumph",
+  "name": "Triumph",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_bleeding_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "recklessness.png"
+}

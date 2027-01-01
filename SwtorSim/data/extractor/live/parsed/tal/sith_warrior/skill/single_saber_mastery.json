@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.sith_warrior.skill.single_saber_mastery",
+  "name": "Single Saber Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_base_weapon_damage_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "juyo.png"
+}

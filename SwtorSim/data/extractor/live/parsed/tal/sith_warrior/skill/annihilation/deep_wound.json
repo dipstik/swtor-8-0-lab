@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.deep_wound",
+  "name": "Deep Wound",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_warrior.rupture_dd"
+      }
+    }
+  ],
+  "icon": "hamstring.png"
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.tactics.nightvision_scope",
+  "name": "Nightvision Scope",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbtStealthDetectEffectiveLevel",
+      "value": 3.0,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_defense",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_defense",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "blastershortscope.png"
+}

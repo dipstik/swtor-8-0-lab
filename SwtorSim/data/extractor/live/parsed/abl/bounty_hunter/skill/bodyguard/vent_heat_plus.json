@@ -1,0 +1,207 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.vent_heat_plus",
+  "name": "Explosive Ventilation",
+  "icon": "bh_me_body_vent_heat_plus.png",
+  "type": "active",
+  "cooldown": 120.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.vent_heat"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "5046436248944905",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "lte",
+        "floats": {
+          "resource_amount": 70.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "5046436248944905"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Explosive Ventilation",
+      "icon": "electronics.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.bounty_hunter.heat_ability"
+              ],
+              "floats": {
+                "amount": -1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 69,
+                "nr_occurances": 0,
+                "stat_mod_type": 2
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.bounty_hunter.heat_ability"
+              ],
+              "excluded_tags": [
+                "tag.abl.bounty_hunter.heat_cost_channel"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 45.0
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.thermal_sensor_override",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.vent_heat"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Explosive Ventilation",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 35.0,
+              "max": 35.0,
+              "percent": 0.0
+            },
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.supercharged_gas_support_vent",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 10.0,
+              "max": 10.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.vent_heat_effect",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.vent_heat"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "tick_interval": 1.5,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

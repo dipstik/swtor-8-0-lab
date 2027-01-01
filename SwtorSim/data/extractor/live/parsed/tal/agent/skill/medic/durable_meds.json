@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.medic.durable_meds",
+  "name": "Durable Meds",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.recuperative_nanotech_hot"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.recuperative_nanotech_nano_mark"
+      }
+    }
+  ],
+  "icon": "powerednanotech.png"
+}

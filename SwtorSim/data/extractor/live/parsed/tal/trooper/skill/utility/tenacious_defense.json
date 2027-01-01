@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.trooper.skill.utility.tenacious_defense",
+  "name": "Tenacious Defense",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.concussion_charge"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.tenacity"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 4.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.hold_the_line"
+      }
+    }
+  ],
+  "icon": "heavyarmors.png"
+}

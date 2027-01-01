@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.force_mobility",
+  "name": "Force Mobility",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.telekinetics.turbulence"
+      }
+    },
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.seer.healing_trance"
+      }
+    },
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_serenity"
+      }
+    }
+  ],
+  "icon": "abl_sijc_sosa_force_mobility.png"
+}

@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.smuggler.bravado",
+  "name": "Bravado",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_energy_max",
+      "value": 10.0,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "bravado.png"
+}

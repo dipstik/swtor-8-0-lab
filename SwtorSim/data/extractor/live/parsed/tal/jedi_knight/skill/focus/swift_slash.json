@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.focus.swift_slash",
+  "name": "Swift Slash",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.dispatch"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.focus.concentrated_slice"
+      }
+    }
+  ],
+  "icon": "jediknight.png"
+}

@@ -1,0 +1,191 @@
+{
+  "fqn": "abl.smuggler.skill.utility.ballistic_damper",
+  "name": "Ballistic Dampers",
+  "icon": "durablearmors.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Ballistic Dampers_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 6.0
+              },
+              "ints": {
+                "ability_spec": "abl.state.take_cover",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "intervals": {
+                "interval_61": 6.0
+              },
+              "ints": {
+                "ability_spec": "abl.state.take_portable_cover",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ballistic Dampers",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.30000001192092896,
+                "standard_health_percent_max": 0.0,
+                "standard_health_percent_min": 0.0,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 0.0,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 1,
+                "amplifier_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "intervals": {
+                "interval_61": 1.5
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_move"
+            },
+            {
+              "trigger": "on_effect_received",
+              "tags": [
+                "tag.abl.debuff.break_cover"
+              ],
+              "bools": {
+                "include_effect_refreshes": false
+              },
+              "ints": {
+                "actor": 1,
+                "ability_spec": 0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 3,
+            "max_stack_charge": 3
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.player.cover_charges"
+      ],
+      "stack_charge": {
+        "initial": 3,
+        "max": 3,
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

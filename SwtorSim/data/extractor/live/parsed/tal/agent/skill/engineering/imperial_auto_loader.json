@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.engineering.imperial_auto_loader",
+  "name": "Custom Auto Loader",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.series_of_shots"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.snipe"
+      }
+    }
+  ],
+  "icon": "bombardmentsniper.png"
+}

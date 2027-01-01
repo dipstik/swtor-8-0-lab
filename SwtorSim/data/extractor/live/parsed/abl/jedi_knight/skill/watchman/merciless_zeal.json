@@ -1,0 +1,100 @@
+{
+  "fqn": "abl.jedi_knight.skill.watchman.merciless_zeal",
+  "name": "Merciless Zeal",
+  "icon": "supriseadvantage.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Merciless Zeal_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_knight.cauterize_burn"
+              ],
+              "floats": {
+                "amount": 0.15000000596046448,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 391,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.jedi_knight.skill.watchman.force_melt"
+              ],
+              "floats": {
+                "amount": 0.15000000596046448,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 391,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_knight.overload_saber_dot"
+              ],
+              "floats": {
+                "amount": 0.15000000596046448,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 391,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    }
+  ]
+}

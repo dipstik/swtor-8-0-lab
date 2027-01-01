@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.firebug.rain_of_fire",
+  "name": "Rain of Fire",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.incendiary_missile"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.mods.tier3.mandalorian_warhead"
+      }
+    }
+  ],
+  "icon": "decoyarsenal.png"
+}

@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.containment",
+  "name": "Containment",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_lift"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "levitated.png"
+}

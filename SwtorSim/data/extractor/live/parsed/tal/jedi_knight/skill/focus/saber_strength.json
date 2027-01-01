@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.jedi_knight.skill.focus.saber_strength",
+  "name": "Saber Strength",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "forceleap_old.png"
+}

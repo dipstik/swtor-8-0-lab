@@ -1,0 +1,266 @@
+{
+  "fqn": "abl.sith_inquisitor.extrication",
+  "name": "Extrication",
+  "icon": "rescue.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 30.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "881868455018916",
+        "type": "is_party_member",
+        "negated": false
+      },
+      {
+        "id": "881868455018917",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.proficiency.armor.light"
+        ]
+      },
+      {
+        "id": "881868455018920",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.utility.friendly_pull_immunity"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "881868455018916"
+        },
+        {
+          "condition": "881868455018917"
+        },
+        {
+          "condition": "881868455018920"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Extrication",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ballistic_to_caster",
+              "floats": {
+                "height": 2.0
+              },
+              "ints": {
+                "knockdown": 1
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Dark Resilience",
+      "icon": "rage.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_received_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": -0.25,
+              "amount_max": -0.25
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "881868455018934",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "tal.sith_inquisitor.skill.utility.dark_resilience",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "881868455018934"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Extrication",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.08299999684095383,
+                "standard_health_percent_min": 0.06300000101327896,
+                "healing_power_coefficient": 1.4600000381469727,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "881868455018932",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.inq_con.sorc_sage.utl_heal_01",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "881868455018932"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    }
+  ]
+}

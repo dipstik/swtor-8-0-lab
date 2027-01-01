@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.scrapper.pressure_cooker",
+  "name": "Pressure Cooker",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.scrapper.blood_boiler"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.scrapper.blood_boiler"
+      }
+    }
+  ],
+  "icon": "abl_sm_sc_pressure_cooker.png"
+}

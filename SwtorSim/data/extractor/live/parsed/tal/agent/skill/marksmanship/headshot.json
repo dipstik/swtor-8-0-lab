@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.agent.skill.marksmanship.headshot",
+  "name": "Headshot",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.takedown"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.takedown"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.1499999761581421,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.marksmanship.penetrating_blasts"
+      }
+    }
+  ],
+  "icon": "headshot.png"
+}

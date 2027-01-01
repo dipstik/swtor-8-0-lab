@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.open_wound",
+  "name": "Open Wound",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 6.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.vital_shot_tick"
+      }
+    }
+  ],
+  "icon": "perforatingshot.png"
+}

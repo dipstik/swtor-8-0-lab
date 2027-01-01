@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.hemorrhaging_smash",
+  "name": "Hemorrhaging Smash",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -9.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    }
+  ],
+  "icon": "abl_sw_ma_hemorrhaging_smash.png"
+}

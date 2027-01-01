@@ -1,0 +1,28 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.corruption.mods.tier1.fueled_corruption",
+  "name": "Fueled Corruption",
+  "icon": "sorc_pass_secrets_of_the_dark_side.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Fueled Corruption",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

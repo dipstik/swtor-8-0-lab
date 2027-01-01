@@ -1,0 +1,192 @@
+{
+  "fqn": "abl.itm.tactical.sow.generic.offensive.basic_attack_resource_gen_01",
+  "name": "A Breath of Fresh Air",
+  "icon": "6_0_Cognitive_Accelerator.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "A Breath of Fresh Air_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4277323570348355",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.world_design.polymorph_abilities.is_polymorphed"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4277323570348355"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_activate",
+              "tags": [
+                "tag.abl.utility.is_basic_attack"
+              ],
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "A Breath of Fresh Air_2",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4277323570348348",
+                "type": "if_stack_charge",
+                "negated": false,
+                "count": 3
+              }
+            ],
+            "logic": {
+              "condition": "4277323570348348"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 3
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.tactical.sow.generic.offensive.basic_attack_resource_gen_01"
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 3,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.itm.tactical.sow.generic.offensive.basic_attack_resource_gen_01",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 7200.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "A Breath of Fresh Air",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            },
+            {
+              "action_type": "energy_recovery",
+              "min": 0.0,
+              "max": 0.0,
+              "percent": 0.10000000149011612
+            },
+            {
+              "action_type": "energy_recovery",
+              "min": 0.0,
+              "max": 0.0,
+              "percent": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

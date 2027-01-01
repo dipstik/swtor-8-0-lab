@@ -1,0 +1,50 @@
+{
+  "fqn": "tal.bounty_hunter.skill.innovative_ordnance.ordnance_expert",
+  "name": "Ordnance Expert",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.unload"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.power_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.advanced_prototype.thermal_detonator"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.innovative_ordnance.mag_shot"
+      }
+    }
+  ],
+  "icon": "elementaloverload.png"
+}

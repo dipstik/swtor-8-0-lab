@@ -1,0 +1,150 @@
+{
+  "fqn": "dis.commando.gunnery",
+  "tab_name": "Commando",
+  "package_name": "Gunnery",
+  "active_abilities": [
+    "abl.trooper.disabling_shot",
+    "abl.trooper.skill.utility.hunter_killer_droid",
+    "abl.trooper.hold_the_line",
+    "abl.trooper.mortar_volley",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.medical_probe",
+    "abl.trooper.concussion_charge",
+    "abl.trooper.plasma_grenade",
+    "abl.trooper.explosive_round",
+    "abl.trooper.tech_override",
+    "abl.trooper.supercharge",
+    "abl.trooper.med_shot",
+    "abl.trooper.field_aid",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.skill.utility.smoke_screen",
+    "abl.trooper.hail_of_bolts",
+    "abl.trooper.concussive_round",
+    "abl.trooper.tenacity",
+    "abl.trooper.bacta_infusion",
+    "abl.trooper.high_impact_round",
+    "abl.trooper.target_lock",
+    "abl.trooper.electro_net",
+    "tal.trooper.skill.mass_accelerator",
+    "tal.trooper.skill.extra_rounds",
+    "tal.trooper.skill.special_munitions",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.frontline_physician",
+    "abl.trooper.skill.gunnery.boltstorm",
+    "abl.trooper.skill.gunnery.charged_barrel",
+    "abl.trooper.skill.gunnery.burning_bolt",
+    "abl.trooper.skill.gunnery.supercharged_cell_high_velocity",
+    "abl.trooper.skill.gunnery.vortex_bolt",
+    "abl.trooper.skill.gunnery.blowback",
+    "abl.trooper.skill.gunnery.supercharged_cell_high_velocity_recharge",
+    "abl.trooper.skill.gunnery.cell_charger",
+    "abl.trooper.skill.gunnery.grav_round",
+    "abl.trooper.skill.gunnery.armor_piercing_cell",
+    "abl.trooper.skill.gunnery.curtain_of_fire",
+    "abl.trooper.skill.gunnery.recharge_cells_plus",
+    "abl.trooper.skill.gunnery.demolition_round",
+    "tal.trooper.skill.utility.forced_march",
+    "tal.trooper.skill.gunnery.blazing_barrel",
+    "tal.trooper.skill.gunnery.supercharged_barrel",
+    "tal.trooper.skill.gunnery.gravity_surge",
+    "tal.trooper.skill.gunnery.burst_mode",
+    "tal.trooper.skill.gunnery.ironsights",
+    "tal.trooper.skill.gunnery.cover_fire",
+    "tal.trooper.skill.gunnery.deadly_cannon",
+    "tal.trooper.skill.gunnery.rotary_cannon",
+    "tal.trooper.skill.gunnery.charged_launcher"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "tal.trooper.skill.gunnery.mods.grav_trio"
+      ],
+      "2": [
+        "tal.trooper.skill.gunnery.mods.proficient_gravitation"
+      ],
+      "3": [
+        "tal.trooper.skill.gunnery.mods.gravitating_bolt"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.skill.utility.charged_barrier"
+      ],
+      "2": [
+        "abl.trooper.sticky_grenade"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "39": {
+      "1": [
+        "tal.trooper.skill.gunnery.mods.thermonuclear_plasma"
+      ],
+      "2": [
+        "tal.trooper.skill.gunnery.mods.gravitating_compound"
+      ],
+      "3": [
+        "tal.trooper.skill.gunnery.mods.customized_round"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.diversion"
+      ],
+      "2": [
+        "abl.trooper.supercharged_celerity"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.overclock"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.reflexive_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.cell_capacitor"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.tenacious_defense"
+      ]
+    },
+    "64": {
+      "1": [
+        "tal.trooper.skill.utility.combat_shield"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.adrenal_surge"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.one_man_army"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.propulsion_round"
+      ],
+      "2": [
+        "abl.trooper.echoing_deterrence"
+      ],
+      "3": [
+        "abl.trooper.cryo_grenade"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.trooper.skill.utility.concussive_force"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.trauma_stabilizers"
+      ]
+    }
+  }
+}

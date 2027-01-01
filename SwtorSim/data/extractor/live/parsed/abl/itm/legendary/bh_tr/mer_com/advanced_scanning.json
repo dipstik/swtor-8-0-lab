@@ -1,0 +1,126 @@
+{
+  "fqn": "abl.itm.legendary.bh_tr.mer_com.advanced_scanning",
+  "name": "Advanced Scanning",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Advanced Scanning_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.skill.bodyguard.healing_scan"
+              ],
+              "floats": {
+                "amount": -1.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.bounty_hunter.emergency_scan"
+              ],
+              "floats": {
+                "amount": -3.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.skill.combat_medic.advanced_medical_probe"
+              ],
+              "floats": {
+                "amount": -1.5,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "abl.trooper.bacta_infusion"
+              ],
+              "floats": {
+                "amount": -3.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 64,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.set_bonus.4_pc"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.sharpshooter.sharp_aim",
+  "name": "Sharp Aim",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sharpshooter.aimed_shot"
+      }
+    }
+  ],
+  "icon": "blasterhugescope.png"
+}

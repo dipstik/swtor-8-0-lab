@@ -1,0 +1,149 @@
+{
+  "fqn": "abl.sith_warrior.obfuscate",
+  "name": "Obfuscate",
+  "icon": "obfuscate.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "1598213165416934",
+        "type": "if_toughness",
+        "negated": true,
+        "actor": "target",
+        "comparison": "eq",
+        "ints": {
+          "toughness": 6
+        }
+      },
+      {
+        "id": "1598213165416935",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.npc.raid_boss"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "1598213165416934"
+        },
+        {
+          "condition": "1598213165416935"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Obfuscate",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "1598213165416936",
+                "type": "if_spell_hit",
+                "negated": false,
+                "ints": {
+                  "spell_type": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "1598213165416936"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Obfuscate",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.8999999761581421,
+              "amount_max": -0.8999999761581421
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": -0.8999999761581421,
+              "amount_max": -0.8999999761581421
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.accuracy_reduced",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

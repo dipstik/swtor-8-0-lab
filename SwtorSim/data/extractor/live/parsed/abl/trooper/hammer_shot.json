@@ -1,0 +1,65 @@
+{
+  "fqn": "abl.trooper.hammer_shot",
+  "name": "Hammer Shot",
+  "icon": "hammerShot.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.trooper.gun_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_basic_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Hammer Shot",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.0,
+              "amp": 0.0,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 7,
+              "flurry_max": 7,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.trooper.gun_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.utility.is_basic_attack"
+      ]
+    }
+  ]
+}

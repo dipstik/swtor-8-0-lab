@@ -1,0 +1,715 @@
+{
+  "fqn": "abl.trooper.skill.combat_medic.successive_treatment",
+  "name": "Successive Treatment",
+  "icon": "abl_tr_co_successive_treatment.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.successive_treatment",
+    "tag.abl.trooper.energy_cell_ability",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.trooper.healing_ability",
+    "tag.abl.trooper.aoe_ability",
+    "tag.abl.trooper.energy_cell_cost_channel"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3393470840439047",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 7.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      },
+      {
+        "id": "3393470840439049",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.trooper.reserve_powercell"
+        ]
+      },
+      {
+        "id": "3393470840439101",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.exp.seasons.02_uprisings.force_focus"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "3393470840439047"
+        },
+        {
+          "condition": "3393470840439049"
+        },
+        {
+          "condition": "3393470840439101"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Successive Treatment_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439051",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "3393470840439055",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.successive_treatment_target"
+                ]
+              },
+              {
+                "id": "3393470840439057",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439051"
+                },
+                {
+                  "condition": "3393470840439055"
+                },
+                {
+                  "condition": "3393470840439057"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 1,
+              "sort_type": "least_health",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 1,
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439085",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "3393470840439089",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.successive_treatment_target"
+                ]
+              },
+              {
+                "id": "3393470840439091",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439085"
+                },
+                {
+                  "condition": "3393470840439089"
+                },
+                {
+                  "condition": "3393470840439091"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 2,
+              "sort_type": "least_health",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 2,
+              "delay": 2.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439093",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "3393470840439097",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.successive_treatment_target"
+                ]
+              },
+              {
+                "id": "3393470840439099",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439093"
+                },
+                {
+                  "condition": "3393470840439097"
+                },
+                {
+                  "condition": "3393470840439099"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 3,
+              "sort_type": "least_health",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 3,
+              "delay": 3.0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.trooper.reserve_powercell"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439059",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              },
+              {
+                "id": "3393470840439103",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3393470840439059"
+                },
+                {
+                  "condition": "3393470840439103"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439061",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              },
+              {
+                "id": "3393470840439063",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 7.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              },
+              {
+                "id": "3393470840439107",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439061"
+                },
+                {
+                  "condition": "3393470840439107"
+                },
+                {
+                  "condition": "3393470840439063"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "run_if_none_ran": [
+            7
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439067",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.reserve_powercell"
+                ]
+              },
+              {
+                "id": "3393470840439109",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439067"
+                },
+                {
+                  "condition": "3393470840439109"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.successive_treatment_target",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.successive_treatment",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.trooper.healing_ability",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Successive Treatment",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3393470840439071",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.successive_treatment_target"
+                ]
+              },
+              {
+                "id": "3393470840439073",
+                "type": "is_friend",
+                "negated": false
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3393470840439071"
+                },
+                {
+                  "condition": "3393470840439073"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 4,
+              "sort_type": "closest",
+              "radius": 7.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.039500001817941666,
+                "standard_health_percent_min": 0.039500001817941666,
+                "healing_power_coefficient": 0.7900000214576721,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.successive_treatment",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.trooper.healing_ability",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectOther",
+      "name": "Successive Treatment",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.successive_treatment_target",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.successive_treatment",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.trooper.healing_ability",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 0.4,
+      "tick_interval": 0.4,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Successive Treatment",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "spend_energy",
+              "floats": {
+                "amount": 7.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.successive_treatment",
+        "tag.abl.trooper.energy_cell_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.trooper.healing_ability",
+        "tag.abl.trooper.aoe_ability",
+        "tag.abl.trooper.energy_cell_cost_channel"
+      ]
+    }
+  ]
+}

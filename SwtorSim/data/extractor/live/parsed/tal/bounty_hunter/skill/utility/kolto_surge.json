@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.kolto_surge",
+  "name": "Kolto Surge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.kolto_overload"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.kolto_overload"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_kolto_surge.png"
+}

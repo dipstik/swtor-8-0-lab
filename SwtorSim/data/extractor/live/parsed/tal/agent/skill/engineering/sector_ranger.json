@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.engineering.sector_ranger",
+  "name": "Sector Ranger",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.orbital_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.orbital_strike"
+      }
+    }
+  ],
+  "icon": "iamilitaryofficer.png"
+}

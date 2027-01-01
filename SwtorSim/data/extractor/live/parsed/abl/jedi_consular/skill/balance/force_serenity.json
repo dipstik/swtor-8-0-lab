@@ -1,0 +1,221 @@
+{
+  "fqn": "abl.jedi_consular.skill.balance.force_serenity",
+  "name": "Force Serenity",
+  "icon": "abl_jc_sa_force_serenity.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 50.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.jedi_consular.force_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.cast_time_attack",
+    "tag.abl.jedi_consular.force_serenity",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Serenity",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3347338596712721",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_consular.skill.balance.minds_eye",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "3347338596712723",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_consular.weaken_mind_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3347338596712721"
+                },
+                {
+                  "condition": "3347338596712723"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 2.390000104904175,
+              "amp": 0.0,
+              "shp_min": 0.21020999550819397,
+              "shp_max": 0.267410010099411,
+              "health_steal_percent": 0.3499999940395355
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 1.840000033378601,
+              "amp": 0.0,
+              "shp_min": 0.16169999539852142,
+              "shp_max": 0.20569999516010284,
+              "health_steal_percent": 0.3499999940395355
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.force_serenity",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Serenity",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "energy_recovery",
+              "min": 15.0,
+              "max": 15.0,
+              "percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3347338596712715",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "actor_4",
+            "from_actor": "caster",
+            "count": 1,
+            "ability_spec": "abl.jedi_consular.skill.balance.force_suppression",
+            "strings": {
+              "tag": ""
+            }
+          },
+          {
+            "id": "3347338596712717",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.jedi_consular.skill.balance.mental_scarring",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3347338596712717"
+            },
+            {
+              "condition": "3347338596712715"
+            }
+          ]
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.force_serenity",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ]
+    }
+  ]
+}

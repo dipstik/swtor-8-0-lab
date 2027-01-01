@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.aching_mind",
+  "name": "Aching Mind",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_in_balance"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.periodic_damage"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.vanquish_dd"
+      }
+    }
+  ],
+  "icon": "creepingterror.png"
+}

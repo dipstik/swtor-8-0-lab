@@ -1,0 +1,148 @@
+{
+  "fqn": "dis.specialist.shield_specialist",
+  "tab_name": "Vanguard",
+  "package_name": "Shield Specialist",
+  "active_abilities": [
+    "abl.trooper.recharge_cells",
+    "abl.trooper.ion_pulse",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.explosive_surge",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.riot_strike",
+    "abl.trooper.sonic_round",
+    "abl.trooper.neural_surge",
+    "abl.trooper.artillery_blitz",
+    "abl.trooper.into_the_fray",
+    "abl.trooper.neural_jolt",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.battle_focus",
+    "abl.trooper.tenacity",
+    "abl.trooper.stockstrike",
+    "abl.trooper.high_impact_round",
+    "tal.trooper.skill.utility.battering_blitz",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.focused_impact",
+    "abl.trooper.skill.shield_specialist.pulse_engine",
+    "abl.trooper.skill.shield_specialist.static_shield",
+    "abl.trooper.skill.shield_specialist.shield_cycler",
+    "abl.trooper.skill.shield_specialist.static_field",
+    "abl.trooper.skill.shield_specialist.riot_gas",
+    "abl.trooper.flak_shell",
+    "abl.trooper.skill.shield_specialist.ion_cell",
+    "abl.trooper.skill.shield_specialist.mods.special.infused_kolto_packs",
+    "abl.trooper.skill.shield_specialist.static_surge",
+    "abl.trooper.skill.shield_specialist.shield_enhancers",
+    "abl.trooper.skill.shield_specialist.shoulder_cannon_shield_spec",
+    "abl.trooper.skill.shield_specialist.thermal_screen",
+    "abl.trooper.skill.shield_specialist.ion_overload",
+    "abl.trooper.guard",
+    "abl.trooper.skill.shield_specialist.impact_charge",
+    "abl.trooper.skill.shield_specialist.power_screen",
+    "tal.trooper.skill.utility.containment_tactics",
+    "tal.trooper.skill.shield_specialist.soldiers_grit",
+    "tal.trooper.skill.shield_specialist.energized_absorbers",
+    "tal.trooper.skill.shield_specialist.ceramic_plating",
+    "tal.trooper.skill.shield_specialist.deflective_guards",
+    "tal.trooper.skill.shield_specialist.static_surge_dmg",
+    "tal.trooper.skill.shield_specialist.power_armor"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.trooper.skill.shield_specialist.mods.tier1.pulse_cannon",
+        "abl.trooper.ion_wave"
+      ],
+      "2": [
+        "abl.trooper.skill.shield_specialist.mods.tier1.pointman",
+        "abl.trooper.skill.shield_specialist.ion_storm"
+      ],
+      "3": [
+        "abl.trooper.skill.shield_specialist.mods.tier1.defensive_armor",
+        "abl.trooper.skill.shield_specialist.ion_storm"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.skill.shield_specialist.mods.tier2.friendly_harpoon"
+      ],
+      "2": [
+        "abl.trooper.skill.shield_specialist.transpose",
+        "abl.trooper.harpoon"
+      ],
+      "3": [
+        "abl.trooper.reserved_cables",
+        "abl.trooper.harpoon"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.trooper.skill.shield_specialist.mods.tier3.disruptor_rifle"
+      ],
+      "2": [
+        "abl.trooper.skill.shield_specialist.mods.tier3.frontline_solider",
+        "abl.trooper.skill.shield_specialist.energy_blast"
+      ],
+      "3": [
+        "abl.trooper.skill.shield_specialist.mods.tier3.high_impact_shot",
+        "abl.trooper.skill.shield_specialist.energy_blast"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.skill.shield_specialist.mods.passive.reactive_round"
+      ],
+      "2": [
+        "abl.trooper.skill.shield_specialist.mods.passive.cortosis_weave_armor"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.electro_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.iron_will"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.trooper.skill.utility.reflective_armor"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.frontline_defense"
+      ],
+      "3": [
+        "abl.trooper.skill.utility.entangling_tools"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.skill.utility.guard_cannon"
+      ],
+      "2": [
+        "abl.trooper.cryo_grenade"
+      ],
+      "3": [
+        "abl.trooper.hold_the_line_vg"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.trooper.skill.utility.paralytic_augs"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.efficient_tools"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.sonic_rebounder"
+      ]
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "fqn": "abl.sith_warrior.channel_hatred",
+  "name": "Channel Hatred",
+  "icon": "channelHatred.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 15.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.player.rest_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "807733024522518",
+        "type": "is_not_in_combat",
+        "negated": false,
+        "actor": "caster"
+      },
+      {
+        "id": "807733024522519",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.buff.is_detectable"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "807733024522518"
+        },
+        {
+          "condition": "807733024522519"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Channel Hatred",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "regen_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_max": 0.07000000029802322
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 2
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "regen_health",
+              "floats": {
+                "amount": 0.0,
+                "amount_percent_of_max": 0.07000000029802322
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 0.0
+              },
+              "duration": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_enter_combat"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_warrior.build_fury"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.legacy.perks.rest_and_recharge.refund_cooldown",
+                "from_actor": 2,
+                "to_actor": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_channeling_ended",
+              "bools": {
+                "is_successful": true
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.player.rest_ability"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

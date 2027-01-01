@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.seer.erudite_mender",
+  "name": "Erudite Mender",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.rejuvenate"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.seer.renewal"
+      }
+    }
+  ],
+  "icon": "sage_pass_erudite_mender.png"
+}

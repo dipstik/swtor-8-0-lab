@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.medic.medical_consult",
+  "name": "Medical Consult",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.kolto_probe"
+      }
+    }
+  ],
+  "icon": "diagnosticscan.png"
+}

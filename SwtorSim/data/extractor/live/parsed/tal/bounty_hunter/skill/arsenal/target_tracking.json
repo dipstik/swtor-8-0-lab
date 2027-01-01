@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.target_tracking",
+  "name": "Target Tracking",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.heatseeker_missiles"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rail_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.3499999940395355,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.priming_shot"
+      }
+    }
+  ],
+  "icon": "missilefan.png"
+}

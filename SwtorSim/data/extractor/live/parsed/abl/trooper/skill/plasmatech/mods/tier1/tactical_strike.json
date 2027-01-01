@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.plasmatech.mods.tier1.tactical_strike",
+  "name": "Tactical Strike",
+  "icon": "pistolwhip.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

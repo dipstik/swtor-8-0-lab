@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.saboteur.conflagration",
+  "name": "Conflagration",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.utility.is_aoe"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.utility.is_aoe"
+      }
+    }
+  ],
+  "icon": "gun_pass_conflagration.png"
+}

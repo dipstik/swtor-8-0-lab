@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.corruption.lucidity",
+  "name": "Lucidity",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.healing_ability"
+      }
+    },
+    {
+      "name": "STAT_cbt_threat_generated_modifier_percentage",
+      "value": -0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.healing_ability"
+      }
+    }
+  ],
+  "icon": "shadowcloak.png"
+}

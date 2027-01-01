@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.smuggler.skill.saboteur.dealers_discount",
+  "name": "Dealer's Discount",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.saboteur.explosive_charge"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.saboteur.shock_charge"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.saboteur.incendiary_grenade"
+      }
+    }
+  ],
+  "icon": "credit_chip.png"
+}

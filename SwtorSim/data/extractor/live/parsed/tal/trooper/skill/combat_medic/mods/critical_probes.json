@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.combat_medic.mods.critical_probes",
+  "name": "Critical Probes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.combat_medic.advanced_medical_probe"
+      }
+    }
+  ],
+  "icon": "surgicalprobe.png"
+}

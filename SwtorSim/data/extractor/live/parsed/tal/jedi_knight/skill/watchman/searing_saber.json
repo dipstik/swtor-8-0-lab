@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.watchman.searing_saber",
+  "name": "Searing Saber",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.burn"
+      }
+    }
+  ],
+  "icon": "explosivefuel.png"
+}

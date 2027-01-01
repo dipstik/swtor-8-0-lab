@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.gushing_wounds",
+  "name": "Gushing Wounds",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.dirty_fighting.hemorrhaging_blast"
+      }
+    }
+  ],
+  "icon": "gun_pass_gushing_wounds.png"
+}

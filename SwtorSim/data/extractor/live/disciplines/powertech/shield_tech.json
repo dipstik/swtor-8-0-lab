@@ -1,0 +1,148 @@
+{
+  "fqn": "dis.powertech.shield_tech",
+  "tab_name": "Powertech",
+  "package_name": "Shield Tech",
+  "active_abilities": [
+    "abl.bounty_hunter.sonic_missile",
+    "abl.bounty_hunter.explosive_fuel",
+    "abl.bounty_hunter.vent_heat",
+    "abl.bounty_hunter.carbonize",
+    "abl.bounty_hunter.hunters_boon_passive",
+    "abl.bounty_hunter.deadly_onslaught",
+    "abl.bounty_hunter.rapid_shots",
+    "abl.bounty_hunter.kolto_overload",
+    "abl.bounty_hunter.close_and_personal",
+    "abl.bounty_hunter.rocket_punch",
+    "abl.bounty_hunter.recharge_and_reload",
+    "abl.bounty_hunter.flame_sweep",
+    "abl.bounty_hunter.rail_shot",
+    "abl.bounty_hunter.quell",
+    "abl.bounty_hunter.neural_dart",
+    "abl.bounty_hunter.energy_shield",
+    "abl.bounty_hunter.determination",
+    "abl.bounty_hunter.flame_burst",
+    "tal.bounty_hunter.skill.utility.battering_ram",
+    "tal.bounty_hunter.skill.puncture",
+    "tal.bounty_hunter.skill.utility.adaptable_assailant",
+    "abl.bounty_hunter.shatter_slug",
+    "abl.bounty_hunter.skill.shield_tech.shield_enhancers",
+    "abl.bounty_hunter.skill.shield_tech.mods.special.energy_yield",
+    "abl.bounty_hunter.guard",
+    "abl.bounty_hunter.skill.shield_tech.shoulder_cannon_shield_tech",
+    "abl.bounty_hunter.skill.shield_tech.ion_overload",
+    "abl.bounty_hunter.skill.shield_tech.flame_surge",
+    "abl.bounty_hunter.skill.shield_tech.flame_engine",
+    "abl.bounty_hunter.skill.shield_tech.combust",
+    "abl.bounty_hunter.skill.shield_tech.thermal_screen",
+    "abl.bounty_hunter.skill.shield_tech.heat_screen",
+    "abl.bounty_hunter.skill.shield_tech.shield_vents",
+    "abl.bounty_hunter.skill.shield_tech.hydraulic_shield",
+    "abl.bounty_hunter.skill.shield_tech.ion_gas_cylinder",
+    "abl.bounty_hunter.skill.shield_tech.rising_phoenix",
+    "abl.bounty_hunter.skill.shield_tech.oil_slick",
+    "tal.bounty_hunter.skill.shield_tech.power_armor",
+    "tal.bounty_hunter.skill.utility.torque_boosters",
+    "tal.bounty_hunter.skill.shield_tech.deflective_plating",
+    "tal.bounty_hunter.skill.utility.overdrive",
+    "tal.bounty_hunter.skill.shield_tech.coolant",
+    "tal.bounty_hunter.skill.shield_tech.ablative_upgrades",
+    "tal.bounty_hunter.skill.shield_tech.heated_absorbers",
+    "tal.bounty_hunter.skill.shield_tech.flame_surge_dmg_increase"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier1.counter_attack",
+        "abl.bounty_hunter.skill.shield_tech.firestorm"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier1.target_rich_enviroment",
+        "abl.bounty_hunter.skill.shield_tech.firestorm"
+      ],
+      "3": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier1.heavy_flamethrower"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.bounty_hunter.second_contract",
+        "abl.bounty_hunter.grapple"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier2.friendly_grapple"
+      ],
+      "3": [
+        "abl.bounty_hunter.skill.shield_tech.translocate",
+        "abl.bounty_hunter.grapple"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier3.contracted_defense",
+        "abl.bounty_hunter.skill.shield_tech.heat_blast"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier3.heat_release",
+        "abl.bounty_hunter.skill.shield_tech.heat_blast"
+      ],
+      "3": [
+        "abl.bounty_hunter.skill.shield_tech.mods.tier3.payday"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.bounty_hunter.skill.shield_tech.mods.passive.mandalorian_iron"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.shield_tech.mods.passive.reactive_missile"
+      ],
+      "3": [
+        "abl.bounty_hunter.stealth_scan"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.bounty_hunter.skill.utility.pyro_shield"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.utility.gyroscopic_alignment_jets"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.iron_will"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.bounty_hunter.skill.utility.reflective_armor"
+      ],
+      "2": [
+        "abl.bounty_hunter.skill.utility.hitman"
+      ],
+      "3": [
+        "abl.bounty_hunter.skill.utility.suppressive_tools"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.bounty_hunter.skill.utility.shield_cannon"
+      ],
+      "2": [
+        "abl.bounty_hunter.hydraulic_overrides_powertech"
+      ],
+      "3": [
+        "abl.bounty_hunter.electro_dart"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.bounty_hunter.skill.utility.enhanced_paralytics"
+      ],
+      "2": [
+        "tal.bounty_hunter.skill.utility.sonic_rebounder"
+      ],
+      "3": [
+        "tal.bounty_hunter.skill.utility.efficient_suit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.bounty_hunter.skill.firebug.firebug",
+  "name": "Firebug",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.immolate"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.flaming_fist"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.scorch"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.searing_wave"
+      }
+    }
+  ],
+  "icon": "elementaloverload.png"
+}

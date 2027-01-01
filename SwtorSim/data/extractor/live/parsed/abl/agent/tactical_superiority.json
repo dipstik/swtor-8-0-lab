@@ -1,0 +1,505 @@
+{
+  "fqn": "abl.agent.tactical_superiority",
+  "name": "Tactical Superiority",
+  "icon": "uti_imp_rep_crit_chance_raid_buff.png",
+  "type": "active",
+  "cooldown": 300.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.agent.tactic",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3462357820899608",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.std_lockout",
+          "tag.abl.agent.ts_lockout"
+        ]
+      },
+      {
+        "id": "3462357820899627",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.agent.finishing_move"
+        ]
+      },
+      {
+        "id": "3462357820899629",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.in_arena"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "3462357820899627"
+        },
+        {
+          "condition": "3462357820899608"
+        },
+        {
+          "condition": "3462357820899629"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Superiority",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3462357820899612",
+                "type": "in_range",
+                "negated": false,
+                "floats": {
+                  "max": 4.0,
+                  "min": 0.0
+                },
+                "ints": {
+                  "range_check_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3462357820899612"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "raid_members"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Superiority",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3462357820899650",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.setbonus.sow.age_smu.ope_sco.dmg_burst_01",
+                "strings": {
+                  "tag": ""
+                }
+              },
+              {
+                "id": "3462357820899658",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.finishing_move"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3462357820899650"
+                },
+                {
+                  "condition": "3462357820899658"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.agent.finishing_move"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Superiority",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.20000000298023224,
+              "amount_max": 0.20000000298023224
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3462357820899619",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.smuggler.std_lockout",
+              "tag.abl.agent.ts_lockout"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3462357820899619"
+        }
+      },
+      "tags": [
+        "tag.abl.agent.tactical_superiority",
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.agent.tactical_superiority",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Superiority",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_critical_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3462357820899665",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.smuggler.std_lockout",
+              "tag.abl.agent.ts_lockout"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3462357820899665"
+        }
+      },
+      "tags": [
+        "tag.abl.agent.tactical_superiority",
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.agent.tactical_superiority",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 10.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Tactical Superiority",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Agitated",
+      "icon": "vitalshots.png",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.ts_lockout",
+        "tag.abl.agent.tactic",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.agent.ts_lockout",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 300.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

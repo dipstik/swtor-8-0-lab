@@ -1,0 +1,361 @@
+{
+  "fqn": "abl.sith_inquisitor.reanimation",
+  "name": "Reanimation",
+  "icon": "reanimation.png",
+  "type": "active",
+  "cooldown": 300.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": 30.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "friendly_dead",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "808287075304047",
+        "type": "is_dead",
+        "negated": false,
+        "actor": "target"
+      },
+      {
+        "id": "808287075304058",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.in_arena"
+        ]
+      },
+      {
+        "id": "808287075304084",
+        "type": "eff_condition_enum[95]",
+        "negated": true,
+        "actor": "target"
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "808287075304047"
+        },
+        {
+          "condition": "808287075304058"
+        },
+        {
+          "condition": "808287075304084"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reanimation",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "target",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reanimation",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "revive",
+              "floats": {
+                "amount_percent": 0.25
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "808287075304051",
+            "type": "is_companion",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "808287075304051"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reanimation_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 7381586163280004179
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "808287075304052",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "808287075304052"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tag"
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "7381586163280004179",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "offer_revive",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 600.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reanimation",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Reanimation",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Tenuous Force",
+      "icon": "lockout.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.debuff.recently_battle_ressed",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.recently_battle_ressed",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 300.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

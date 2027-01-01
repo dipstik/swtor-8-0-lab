@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.mind_quell",
+  "name": "Mind Quell",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.serenity.squelch"
+      }
+    }
+  ],
+  "icon": "introspection.png"
+}

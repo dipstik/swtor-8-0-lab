@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.ruffian.rough_and_tumble",
+  "name": "Rough and Tumble",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.ruffian.brutal_shots"
+      }
+    }
+  ],
+  "icon": "cc_attack.png"
+}

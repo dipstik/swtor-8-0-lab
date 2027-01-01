@@ -1,0 +1,117 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.deception.assassinate_plus",
+  "name": "Execution",
+  "icon": "si_as_dec_assassinate_plus.png",
+  "type": "active",
+  "cooldown": 6.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.assassinate",
+    "tag.abl.sith_inquisitor.con_cloak_proccer",
+    "tag.abl.sith_inquisitor.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "5014473102328075",
+        "type": "if_health",
+        "negated": false,
+        "actor": "target",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 40.0,
+          "health": 0.0
+        }
+      },
+      {
+        "id": "5014473102328077",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_inquisitor.bloodletting_proc"
+        ]
+      },
+      {
+        "id": "5014473102328079",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_inquisitor.reapers_rush_proc"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "5014473102328075"
+        },
+        {
+          "condition": "5014473102328077"
+        },
+        {
+          "condition": "5014473102328079"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Execution",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.5399999618530273,
+              "amp": 0.699999988079071,
+              "shp_min": 0.2540000081062317,
+              "shp_max": 0.2540000081062317,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.assassinate",
+        "tag.abl.sith_inquisitor.con_cloak_proccer",
+        "tag.abl.sith_inquisitor.melee_ability"
+      ]
+    }
+  ]
+}

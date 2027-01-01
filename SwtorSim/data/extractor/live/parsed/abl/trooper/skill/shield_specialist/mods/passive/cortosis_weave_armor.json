@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.shield_specialist.mods.passive.cortosis_weave_armor",
+  "name": "Cortosis Weave Armor",
+  "icon": "merc_pass_peacekeeper.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

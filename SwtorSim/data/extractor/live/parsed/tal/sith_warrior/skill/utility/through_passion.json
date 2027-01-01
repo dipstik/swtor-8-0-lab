@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.through_passion",
+  "name": "Through Passion",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.enraged_defense"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.immortal.enraged_defense_immortal"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.vengeance.enraged_defenese_veng"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.rage.enraged_defense_rage"
+      }
+    }
+  ],
+  "icon": "identifyweakness.png"
+}

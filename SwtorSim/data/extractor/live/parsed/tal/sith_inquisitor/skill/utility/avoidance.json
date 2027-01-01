@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.utility.avoidance",
+  "name": "Avoidance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.jolt"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -45.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.unbreakable_will"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -7.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.force_speed"
+      }
+    }
+  ],
+  "icon": "siupstartslave.png"
+}

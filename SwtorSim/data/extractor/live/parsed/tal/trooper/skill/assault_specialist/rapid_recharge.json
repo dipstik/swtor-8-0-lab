@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.assault_specialist.rapid_recharge",
+  "name": "Rapid Recharge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.recharge_cells"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.medical_probe"
+      }
+    }
+  ],
+  "icon": "blastermagazine2.png"
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.shield_specialist.mods.tier1.pointman",
+  "name": "Pointman",
+  "icon": "swwarhardenednoble.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

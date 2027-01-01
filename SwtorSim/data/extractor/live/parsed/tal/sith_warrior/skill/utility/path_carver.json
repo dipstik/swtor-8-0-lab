@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.path_carver",
+  "name": "Path Carver",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.sweeping_slash"
+      }
+    }
+  ],
+  "icon": "abl_sw_ju_path_carver.png"
+}

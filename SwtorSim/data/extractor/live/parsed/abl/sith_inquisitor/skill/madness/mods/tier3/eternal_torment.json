@@ -1,0 +1,28 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.madness.mods.tier3.eternal_torment",
+  "name": "Eternal Torment",
+  "icon": "abl_si_as_profuse_horror.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Eternal Torment",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

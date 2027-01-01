@@ -1,0 +1,32 @@
+{
+  "name": "Corruption Heal Rotation",
+  "loop": true,
+  "sequence": [
+    {
+      "type": "fixed",
+      "ability_id": "innervate"
+    },
+    {
+      "type": "priority_block",
+      "name": "Heal Priority",
+      "pool": [
+        {
+          "ability_id": "roaming_mend",
+          "rules": {}
+        },
+        {
+          "ability_id": "revivification",
+          "rules": {}
+        },
+        {
+          "ability_id": "resurgence",
+          "rules": {}
+        },
+        {
+          "ability_id": "dark_heal",
+          "rules": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.jedi_enforcer",
+  "name": "Jedi Enforcer",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.rebuke"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 4.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.rebuke"
+      }
+    }
+  ],
+  "icon": "auraofvalor.png"
+}

@@ -1,0 +1,50 @@
+{
+  "fqn": "tal.trooper.skill.assault_specialist.assault_trooper",
+  "name": "Assault Training",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.full_auto"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.charged_bolts"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.tactics.assault_plastique"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.assault_specialist.mag_bolt"
+      }
+    }
+  ],
+  "icon": "tzabrakguerillafighter.png"
+}

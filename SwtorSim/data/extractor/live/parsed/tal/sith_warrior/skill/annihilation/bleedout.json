@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.bleedout",
+  "name": "Bleedout",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_warrior.bleed"
+      }
+    }
+  ],
+  "icon": "bloomingshot.png"
+}

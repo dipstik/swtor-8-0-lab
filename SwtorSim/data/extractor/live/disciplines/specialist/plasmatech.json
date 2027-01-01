@@ -1,0 +1,143 @@
+{
+  "fqn": "dis.specialist.plasmatech",
+  "tab_name": "Vanguard",
+  "package_name": "Plasmatech",
+  "active_abilities": [
+    "abl.trooper.recharge_cells",
+    "abl.trooper.ion_pulse",
+    "abl.trooper.harpoon",
+    "abl.trooper.recharge_and_reload",
+    "abl.trooper.explosive_surge",
+    "abl.trooper.reactive_shield",
+    "abl.trooper.plasma_cell",
+    "abl.trooper.fortification_passive",
+    "abl.trooper.hammer_shot",
+    "abl.trooper.riot_strike",
+    "abl.trooper.sonic_round",
+    "abl.trooper.neural_surge",
+    "abl.trooper.artillery_blitz",
+    "abl.trooper.into_the_fray",
+    "abl.trooper.neural_jolt",
+    "abl.trooper.adrenaline_rush",
+    "abl.trooper.battle_focus",
+    "abl.trooper.tenacity",
+    "abl.trooper.high_impact_round",
+    "tal.trooper.skill.utility.battering_blitz",
+    "tal.trooper.skill.utility.strategic_supremacy",
+    "tal.trooper.skill.focused_impact",
+    "abl.trooper.skill.plasmatech.plasma_barrage",
+    "abl.trooper.skill.plasmatech.shockstrike",
+    "abl.trooper.skill.plasmatech.plasmatize",
+    "abl.trooper.skill.plasmatech.overcharged_plasma",
+    "abl.trooper.ion_wave",
+    "abl.trooper.skill.plasmatech.mods.special.durasteel_armor",
+    "abl.trooper.skill.plasmatech.hyper_assault_cell",
+    "abl.trooper.skill.plasmatech.plasma_flare",
+    "abl.trooper.skill.plasmatech.cell_generator",
+    "abl.trooper.skill.plasmatech.shoulder_cannon_plasma",
+    "abl.trooper.skill.plasmatech.superheated_fuel",
+    "abl.trooper.skill.plasmatech.pulse_generator",
+    "abl.trooper.skill.plasmatech.adrenaline_fueled",
+    "tal.trooper.skill.plasmatech.plasmatic_assault",
+    "tal.trooper.skill.plasmatech.heated_tools",
+    "tal.trooper.skill.plasmatech.insulated_augs",
+    "tal.trooper.skill.plasmatech.rain_of_fire",
+    "tal.trooper.skill.plasmatech.hazardous_heat",
+    "tal.trooper.skill.plasmatech.assault_frame",
+    "tal.trooper.skill.assault_specialist.superheated_plasma",
+    "tal.trooper.skill.plasmatech.burnout",
+    "tal.trooper.skill.plasmatech.ionized_ignition"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.trooper.skill.plasmatech.mods.tier1.suppressive_heat"
+      ],
+      "2": [
+        "abl.trooper.skill.plasmatech.mods.tier1.heavy_plasma_round"
+      ],
+      "3": [
+        "abl.trooper.skill.plasmatech.mods.tier1.tactical_strike"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.trooper.skill.plasmatech.mods.tier2.blazing_harpoon"
+      ],
+      "2": [
+        "abl.trooper.storm"
+      ],
+      "3": [
+        "abl.trooper.reserved_cables"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.trooper.skill.plasmatech.mods.tier3.primed_det_packs",
+        "abl.trooper.skill.plasmatech.incendiary_round"
+      ],
+      "2": [
+        "abl.trooper.skill.plasmatech.mods.tier3.heated_bolt",
+        "abl.trooper.skill.plasmatech.incendiary_round"
+      ],
+      "3": [
+        "abl.trooper.skill.plasmatech.mods.tier3.armor_piercing_round"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.trooper.skill.plasmatech.mods.passive.elite_vanguard"
+      ],
+      "2": [
+        "abl.trooper.skill.plasmatech.mods.passive.reactive_plating"
+      ],
+      "3": [
+        "abl.trooper.stealth_scan"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.trooper.skill.utility.electro_shield"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.parallactic_combat_stims"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.iron_will"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.trooper.skill.utility.reflective_armor"
+      ],
+      "2": [
+        "abl.trooper.skill.utility.frontline_defense"
+      ],
+      "3": [
+        "abl.trooper.skill.utility.entangling_tools"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.trooper.skill.utility.guard_cannon"
+      ],
+      "2": [
+        "abl.trooper.cryo_grenade"
+      ],
+      "3": [
+        "abl.trooper.hold_the_line_vg"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.trooper.skill.utility.paralytic_augs"
+      ],
+      "2": [
+        "tal.trooper.skill.utility.efficient_tools"
+      ],
+      "3": [
+        "tal.trooper.skill.utility.sonic_rebounder"
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.berserk_gore",
+  "name": "Berserk Gore",
+  "icon": "upgrade_critChance.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Berserk Gore_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4499562358112515",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.sith_warrior.skill.carnage.berserk_ataru",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4499562358112515"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_cooldown",
+              "floats": {
+                "amount_min": 0.0,
+                "amount": -1.0
+              },
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.carnage.gore"
+              },
+              "bools": {
+                "is_percentage": true
+              },
+              "strings": {
+                "tag": "",
+                "tags": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.carnage.gore",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "abl.sith_warrior.skill.carnage.gore"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 116,
+                "actor": 2,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.sith_warrior.berserk_ataru"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.sith_warrior.berserk_ataru"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    }
+  ]
+}

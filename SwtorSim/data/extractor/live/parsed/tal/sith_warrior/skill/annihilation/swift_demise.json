@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.swift_demise",
+  "name": "Swift Demise",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.vicious_throw"
+      }
+    }
+  ],
+  "icon": "abl_sw_ma_swift_demise.png"
+}

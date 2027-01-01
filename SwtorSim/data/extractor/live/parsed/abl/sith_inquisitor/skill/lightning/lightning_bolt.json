@@ -1,0 +1,111 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.lightning_bolt",
+  "name": "Lightning Bolt",
+  "icon": "abl_si_so_lightning_bolt.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 33.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.lightning_bolt",
+    "tag.abl.sith_inquisitor.force_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Bolt",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 1.4600000381469727,
+              "amp": 0.0,
+              "shp_min": 0.12600000202655792,
+              "shp_max": 0.16599999368190765,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.lightning_bolt",
+        "tag.abl.sith_inquisitor.force_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Force)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.force",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.lightning_bolt",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "tick_interval": 2.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

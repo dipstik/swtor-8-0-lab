@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.transmission",
+  "name": "Transmission",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.shock"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.jolt"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.force_slow"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 52.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.whirlwind_cc_npc"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.madness.death_field"
+      }
+    }
+  ],
+  "icon": "cloakofpain.png"
+}

@@ -1,0 +1,101 @@
+{
+  "fqn": "abl.bounty_hunter.power_shot",
+  "name": "Power Shot",
+  "icon": "hammershot.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.power_surge_ability",
+    "tag.abl.bounty_hunter.power_shot",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.heat_bypass",
+    "tag.abl.bounty_hunter.blaster_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "814274259714323",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 3
+        }
+      }
+    ],
+    "logic": {
+      "condition": "814274259714323"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Power Shot",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.4199999570846558,
+              "amp": -0.05000000074505806,
+              "shp_min": 0.1420000046491623,
+              "shp_max": 0.1420000046491623,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": -0.05000000074505806,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "4"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.power_surge_ability",
+        "tag.abl.bounty_hunter.power_shot",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.heat_bypass",
+        "tag.abl.bounty_hunter.blaster_ability"
+      ]
+    }
+  ]
+}

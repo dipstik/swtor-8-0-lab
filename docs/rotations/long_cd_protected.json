@@ -1,0 +1,86 @@
+{
+ "Assassin/Deception": {
+  "Deception_Rotation.json": [
+   "recklessness"
+  ]
+ },
+ "Guardian/Focus": {
+  "Focus_Rotation.json": [
+   "combat_focus"
+  ]
+ },
+ "Guardian/Vigilance": {
+  "Vigilance_Rotation.json": [
+   "combat_focus"
+  ]
+ },
+ "Gunslinger/Saboteur": {
+  "Saboteur_Rotation.json": [
+   "cool_head",
+   "exploit_vulnerability"
+  ]
+ },
+ "Scoundrel/Ruffian": {
+  "Ruffian_Rotation.json": [
+   "trick_move"
+  ]
+ },
+ "Sentinel/Combat": {
+  "Combat_Rotation.json": [
+   "enlightenment"
+  ]
+ },
+ "Sentinel/Concentration": {
+  "Concentration_Rotation.json": [
+   "enlightenment"
+  ]
+ },
+ "Vanguard/Tactics": {
+  "Tactics_Rotation.json": [
+   "balmorran_advanced_weaponry",
+   "recharge_cells"
+  ]
+ },
+ "Juggernaut/Rage": {
+  "Rage_Rotation.json": [
+   "enrage"
+  ]
+ },
+ "Juggernaut/Vengeance": {
+  "Vengeance_Rotation.json": [
+   "enrage"
+  ]
+ },
+ "Marauder/Carnage": {
+  "Carnage_Rotation.json": [
+   "rabid"
+  ]
+ },
+ "Marauder/Fury": {
+  "Fury_Rotation.json": [
+   "rabid"
+  ]
+ },
+ "Operative/Lethality": {
+  "Lethality_Rotation.json": [
+   "holotraverse"
+  ]
+ },
+ "Powertech/Advanced Prototype": {
+  "Advanced_Prototype_Rotation.json": [
+   "power_yield",
+   "vent_heat"
+  ]
+ },
+ "Sniper/Engineering": {
+  "Engineering_Rotation.json": [
+   "adrenaline_probe",
+   "advanced_targeting_system"
+  ]
+ },
+ "Marauder / Annihilation": {
+  "Annihilation_Rotation.json": [
+   "rabid"
+  ]
+ }
+}

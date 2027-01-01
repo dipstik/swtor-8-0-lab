@@ -1,0 +1,142 @@
+{
+  "fqn": "abl.agent.skill.concealment.laceration",
+  "name": "Laceration",
+  "icon": "finishingstrikes.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 10.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.agent.tech_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.lacerate",
+    "tag.abl.agent.tactic",
+    "tag.abl.agent.instant_damage"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2176972893454609",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.agent.finishing_move"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "2176972893454609"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Laceration",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2176972893454613",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.agent.skill.concealment.prey_on_the_weak",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "2176972893454615",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "ability_spec": "abl.agent.skill.concealment.acid_blade",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2176972893454613"
+                },
+                {
+                  "condition": "2176972893454615"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.560800075531006,
+              "amp": 0.0,
+              "shp_min": 0.23207999765872955,
+              "shp_max": 0.28007999062538147,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.328000068664551,
+              "amp": 0.0,
+              "shp_min": 0.20880000293254852,
+              "shp_max": 0.25679999589920044,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.lacerate",
+        "tag.abl.agent.tactic",
+        "tag.abl.agent.instant_damage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "fqn": "abl.sith_warrior.skill.annihilation.mods.tier2.critical_bleeds",
+  "name": "Critical Bleeds",
+  "icon": "upgrade_critChance.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Critical Bleeds_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "tag.abl.sith_warrior.periodic_damage"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.sith_warrior.force_gash_dot"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.sith_warrior.force_gash_dot"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ]
+    }
+  ]
+}

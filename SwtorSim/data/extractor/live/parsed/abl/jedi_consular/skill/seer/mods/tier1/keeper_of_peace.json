@@ -1,0 +1,174 @@
+{
+  "fqn": "abl.jedi_consular.skill.seer.mods.tier1.keeper_of_peace",
+  "name": "Keeper of Peace",
+  "icon": "sorcsage_rally.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 45.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 2.5
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.cast_time_attack",
+    "tag.abl.jedi_consular.deliverance",
+    "tag.abl.jedi_consular.altruism_proc",
+    "tag.abl.jedi_consular.healing_ability",
+    "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Keeper of Peace",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_heal",
+        "tag.abl.jedi_consular.deliverance",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.altruism_proc",
+        "tag.abl.jedi_consular.healing_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Keeper of Peace",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4528020811415821",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "4528020811415825",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              },
+              {
+                "id": "4528020811415829",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4528020811415829"
+                },
+                {
+                  "condition": "4528020811415821"
+                },
+                {
+                  "condition": "4528020811415825"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 1,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_heal",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.deliverance",
+        "tag.abl.jedi_consular.altruism_proc",
+        "tag.abl.jedi_consular.healing_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.corruption.dark_infusion",
+  "name": "Dark Infusion",
+  "icon": "darkInfusion.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 45.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 2.5
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.dark_concentration_proccer",
+    "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+    "tag.abl.sith_inquisitor.healing_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Dark Infusion",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_heal",
+        "tag.abl.sith_inquisitor.dark_infusion",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.dark_concentration_proccer",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.sith_inquisitor.healing_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Fueled Corruption",
+      "icon": "sorc_pass_secrets_of_the_dark_side.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.019999999552965164,
+                "standard_health_percent_min": 0.019999999552965164,
+                "healing_power_coefficient": 0.4000000059604645,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3411032961712393",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.sith_inquisitor.skill.corruption.mods.tier1.fueled_corruption",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3411032961712393"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.heal_over_time",
+        "tag.abl.sith_inquisitor.periodic_healing",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.dark_concentration_proccer",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.sith_inquisitor.healing_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

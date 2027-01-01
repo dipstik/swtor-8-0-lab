@@ -1,0 +1,46 @@
+{
+  "fqn": "tal.sith_warrior.skill.vengeance.ruin",
+  "name": "Ruin",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.vengeance.vengeful_slam"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.vengeance.vengeful_slam"
+      }
+    }
+  ],
+  "icon": "massivesmash.png"
+}

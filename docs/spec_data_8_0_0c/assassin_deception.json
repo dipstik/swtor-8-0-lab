@@ -1,0 +1,8172 @@
+{
+ "patch": "8.0.0c",
+ "class": "Assassin",
+ "spec": "Deception",
+ "class_folder": "assassin",
+ "source": "disciplines/assassin/deception.json",
+ "tree": [
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.penetrating_slash",
+   "name": "Penetrating Slash"
+  },
+  {
+   "level": 23,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.reaper",
+   "name": "Reaper"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.energized_blade",
+   "name": "Energized Blade"
+  },
+  {
+   "level": 27,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.overload",
+   "name": "Overload"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.skill.mods.tier1.maul_spike",
+   "name": "Maul Spike"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "fqn": "abl.sith_inquisitor.skill.mods.tier1.force_magnetism",
+   "name": "Force Magnetism"
+  },
+  {
+   "level": 39,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.reckless_voltage",
+   "name": "Reckless Voltage"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_engine",
+   "name": "Voltaic Engine"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_defense",
+   "name": "Voltaic Defense"
+  },
+  {
+   "level": 43,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_engine",
+   "name": "Lightning Engine"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical",
+   "name": "Lightning Critical"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "fqn": "abl.sith_inquisitor.overcharge_saber",
+   "name": "Overcharge Saber"
+  },
+  {
+   "level": 51,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.utility.formless_phantom",
+   "name": "Formless Phantom"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "fqn": "tal.sith_inquisitor.skill.utility.fade",
+   "name": "Fade"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "fqn": "tal.sith_inquisitor.skill.utility.dark_stability",
+   "name": "Dark Stability"
+  },
+  {
+   "level": 64,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.utility.obfuscating_speed",
+   "name": "Obfuscating Speed"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.skill.utility.force_phase",
+   "name": "Force Phase"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "fqn": "tal.sith_inquisitor.skill.utility.lambaste",
+   "name": "Lambaste"
+  },
+  {
+   "level": 68,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.severing_slash",
+   "name": "Severing Slash"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "fqn": "abl.sith_inquisitor.whirlwind",
+   "name": "Whirlwind"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "fqn": "abl.sith_inquisitor.force_shroud",
+   "name": "Force Shroud"
+  },
+  {
+   "level": 73,
+   "column": 1,
+   "fqn": "abl.sith_inquisitor.skill.utility.reapers_rush",
+   "name": "Reaper's Rush"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "fqn": "tal.sith_inquisitor.skill.utility.avoidance",
+   "name": "Avoidance"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "fqn": "tal.sith_inquisitor.skill.utility.shroud_of_madness",
+   "name": "Shroud of Madness"
+  }
+ ],
+ "entries": {
+  "abl.sith_inquisitor.stealth": {
+   "fqn": "abl.sith_inquisitor.stealth",
+   "name": "Stealth",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/stealth.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthEffectiveLevel",
+     "raw": "STAT_cbtStealthEffectiveLevel",
+     "pct": 0.0,
+     "min": 15.0,
+     "max": 15.0,
+     "value": 15.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Stealth",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 4,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Dark Protection",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Stealth",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.sith_inquisitor.skill.darkness.conspirators_cloak",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 4,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Dark Protection",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Stealth",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.sith_inquisitor.skill.darkness.conspirators_cloak",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 4,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Dark Protection",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Stealth",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.sith_inquisitor.skill.darkness.conspirators_cloak",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 4,
+      "max": 4
+     },
+     "gates": null,
+     "effect": "Dark Protection",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Stealth",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.sith_inquisitor.skill.darkness.conspirators_cloak",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Stunned (Force)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Stealth",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.sith_inquisitor.skill.mods.tier1.maul_spike",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 7,
+       "via_name": "Stealth_7",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_inquisitor.maul",
+          "tag.abl.sith_inquisitor.leeching_strike"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_force_regen_rate",
+     "raw": "STAT_cbt_force_force_regen_rate",
+     "pct": 0.25,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dark Embrace",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_inquisitor.skill.deception.darkswell",
+       "negated": false
+      }
+     ],
+     "effect": "Dark Embrace",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_force_regen_rate",
+     "raw": "STAT_cbt_force_force_regen_rate",
+     "pct": 0.25,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dark Embrace",
+     "call_chain": [
+      {
+       "via_effect": 3,
+       "via_name": "Dark Embrace",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_inquisitor.skill.deception.darkswell",
+       "negated": false
+      }
+     ],
+     "effect": "Dark Embrace",
+     "call_chain": [
+      {
+       "via_effect": 3,
+       "via_name": "Dark Embrace",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_damage_taken",
+      "on_conversation_entered"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.renewing_darkness"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.darkness.conspirators_cloak"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Protection",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.mods.tier1.maul_spike"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth_7",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_toughness"
+     ],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "if_toughness"
+     ],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Stealth",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.deception.darkswell"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.deception.darkswell"
+     ],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.mark_of_power_passive": {
+   "fqn": "abl.sith_inquisitor.mark_of_power_passive",
+   "name": "Mark of Power",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/mark_of_power_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.buff.social"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_damage_bonus",
+     "raw": "STAT_cbt_force_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_damage_bonus",
+     "raw": "STAT_cbt_melee_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_damage_bonus",
+     "raw": "STAT_cbt_ranged_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_damage_bonus",
+     "raw": "STAT_cbt_tech_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_force",
+     "raw": "stat_cbt_healing_power_force",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_tech",
+     "raw": "stat_cbt_healing_power_tech",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "mastery",
+     "raw": "STAT_att_mastery",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Hunter's Boon",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unnatural Might",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mark of Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Coordination",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hunter's Boon",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.force_slow": {
+   "fqn": "abl.sith_inquisitor.force_slow",
+   "name": "Force Slow",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/force_slow.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.force_slow",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.force_attack"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Slow",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Decelerated - Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 6.0
+    },
+    {
+     "effect": "Decelerated - Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Decelerated - Slowed (Force)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Slow_4",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.1
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 6.0
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Slow",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 6.0
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.mass_mind_control": {
+   "fqn": "abl.sith_inquisitor.mass_mind_control",
+   "name": "Mass Mind Control",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/mass_mind_control.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Nefarious Methods",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Nefarious Methods",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Nefarious Methods",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Nefarious Methods",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Formless Phantom",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Mass Mind Control",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Nefarious Methods",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Formless Phantom",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.lacerate": {
+   "fqn": "abl.sith_inquisitor.lacerate",
+   "name": "Lacerate",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/lacerate.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.con_cloak_proccer",
+    "tag.abl.sith_inquisitor.lacerate",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Trauma (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Lacerate_1",
+       "trigger": [
+        {
+         "trigger": "on_timer_expired"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Lacerate_1",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.25
+    },
+    {
+     "effect": "Trauma (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.assassins_training": {
+   "fqn": "abl.sith_inquisitor.assassins_training",
+   "name": "Assassin's Training",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/assassins_training.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.03,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Assassin's Training_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Assassin's Training_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assassin's Training_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.maul": {
+   "fqn": "abl.sith_inquisitor.maul",
+   "name": "Maul",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/maul.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.maul",
+    "tag.abl.sith_inquisitor.charge_auto_proc",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Maul",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_caster_positioning",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Maul",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_caster_positioning",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Maul",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.seethe": {
+   "fqn": "abl.sith_inquisitor.seethe",
+   "name": "Seethe",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/seethe.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 15.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.player.rest_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Seethe",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Seethe",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Seethe",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Seethe",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Seethe",
+     "trigger": [
+      "on_channeling_ended"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.force_speed": {
+   "fqn": "abl.sith_inquisitor.force_speed",
+   "name": "Force Speed",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/force_speed.json",
+   "cooldown": 20.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.buff.sprint",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_force_regen_rate",
+     "raw": "STAT_cbt_force_force_regen_rate",
+     "pct": 0.0,
+     "min": 10.0,
+     "max": 10.0,
+     "value": 10.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Phasing Phantasm",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Speed",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.phasing_phantasm",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.25,
+     "max": -0.25,
+     "value": -0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": true
+      }
+     ],
+     "effect": "Phasing Phantasm",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Speed",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.phasing_phantasm",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Speed",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+     ],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Speed",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Speed",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.phasing_phantasm"
+     ],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Phasing Phantasm",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Phasing Phantasm",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Speed",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.mind_control": {
+   "fqn": "abl.sith_inquisitor.mind_control",
+   "name": "Mind Control",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/mind_control.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Mind Control",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.jolt": {
+   "fqn": "abl.sith_inquisitor.jolt",
+   "name": "Jolt",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/jolt.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Jolt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Jolt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.electrocution": {
+   "fqn": "abl.sith_inquisitor.electrocution",
+   "name": "Electrocute",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/electrocution.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_inquisitor.force_attack"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 4.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.utility.nerve_wracking",
+       "negated": false
+      }
+     ],
+     "effect": "Stunned (Force)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Electrocute",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.25,
+     "max": -0.25,
+     "value": -0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Electrocute",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Electrocute",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Stunned (Force)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.torturous_tactics",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Electrocute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.nerve_wracking"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.torturous_tactics"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Electrocute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.magnetism"
+     ],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.unbreakable_will": {
+   "fqn": "abl.sith_inquisitor.unbreakable_will",
+   "name": "Unbreakable Will",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/unbreakable_will.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.is_jailbreak",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unbreakable Will",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.mind_trap": {
+   "fqn": "abl.sith_inquisitor.mind_trap",
+   "name": "Mind Trap",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/mind_trap.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.25,
+     "max": -0.25,
+     "value": -0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sapped Mind",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Mind Trap",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_spell_hit",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Asleep (Mental)",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.direct_damage"
+     ],
+     "stat_id": 133,
+     "amount": 0.6,
+     "effect": "Hand of Darkness",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.direct_damage"
+     ],
+     "stat_id": 116,
+     "amount": 0.6,
+     "effect": "Hand of Darkness",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Mind Trap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Sapped Mind",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Hand of Darkness",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Hand of Darkness",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "is_channeling"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 20.0
+    },
+    {
+     "effect": "Mind Trap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Asleep (Mental)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.deflection": {
+   "fqn": "abl.sith_inquisitor.deflection",
+   "name": "Deflection",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/deflection.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Deflection",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Deflection",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Deflection",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Deflection",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Dark Stability",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.flurry.sith_inquisitor.saber_strike_optimize": {
+   "fqn": "abl.flurry.sith_inquisitor.saber_strike_optimize",
+   "name": "Saber Strike",
+   "type": "active",
+   "path": "parsed/abl/flurry/sith_inquisitor/saber_strike_optimize.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.saber_strike",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.sith_inquisitor.melee_ability",
+    "tag.abl.sith_inquisitor.direct_damage"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Saber Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Saber Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.phantom_stride": {
+   "fqn": "abl.sith_inquisitor.phantom_stride",
+   "name": "Phantom Stride",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/phantom_stride.json",
+   "cooldown": 30.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.con_cloak_proccer",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.utility.force_phase"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.utility.reapers_rush"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Phantom Stride",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.exploitive_strikes": {
+   "fqn": "abl.sith_inquisitor.exploitive_strikes",
+   "name": "Exploitive Strikes",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/exploitive_strikes.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Exploitive Strikes",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Exploitive Strikes_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 3
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Exploitive Strikes_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Exploitive Strikes",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.force_cloak": {
+   "fqn": "abl.sith_inquisitor.force_cloak",
+   "name": "Force Cloak",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/force_cloak.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthEffectiveLevel",
+     "raw": "STAT_cbtStealthEffectiveLevel",
+     "pct": 0.0,
+     "min": 100.0,
+     "max": 100.0,
+     "value": 100.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Cloak",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Shroud",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Shroud",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthEffectiveLevel",
+     "raw": "STAT_cbtStealthEffectiveLevel",
+     "pct": 0.0,
+     "min": 100.0,
+     "max": 100.0,
+     "value": 100.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Cloak",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.renewing_darkness"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Renewing Darkness",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Shroud",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.renewing_darkness"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Cloak",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "tal.sith_inquisitor.skill.thrashing_blades": {
+   "fqn": "tal.sith_inquisitor.skill.thrashing_blades",
+   "name": "Thrashing Blades",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/thrashing_blades.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.thrashing_blades"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.thrashing_blades"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.thrashing_blades"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.thrashing_blades"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.utility.haunted_dreams": {
+   "fqn": "tal.sith_inquisitor.skill.utility.haunted_dreams",
+   "name": "Haunted Dreams",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/haunted_dreams.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_casting",
+     "raw": "STAT_abl_time_casting",
+     "value": -1.0,
+     "source": "tal.sith_inquisitor.skill.utility.haunted_dreams"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.skill.deception.low_slash": {
+   "fqn": "abl.sith_inquisitor.skill.deception.low_slash",
+   "name": "Low Slash",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/low_slash.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.melee_ability",
+    "tag.abl.sith_inquisitor.low_slash"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Low Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.hand_of_darkness"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Low Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Low Slash_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Low Slash_3",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Low Slash_3",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Incapacitated (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.hand_of_darkness"
+     ],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.recklessness": {
+   "fqn": "abl.sith_inquisitor.recklessness",
+   "name": "Recklessness",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/recklessness.json",
+   "cooldown": 90.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.direct_heal"
+     ],
+     "stat_id": 133,
+     "amount": 0.6,
+     "effect": "Recklessness",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.direct_damage"
+     ],
+     "stat_id": 133,
+     "amount": 0.6,
+     "effect": "Recklessness",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.melee_ability"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Reckless Slaughter",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.direct_damage"
+     ],
+     "stat_id": 116,
+     "amount": 0.6,
+     "effect": "Recklessness",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt",
+      "on_healing_dealt"
+     ],
+     "gates": [
+      {
+       "type": "is_channeling",
+       "negated": true
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "is_channeling",
+       "negated": true
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Recklessness",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Recklessness",
+     "trigger": [
+      "on_damage_dealt",
+      "on_healing_dealt"
+     ],
+     "gates": [
+      "is_channeling"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 20.0
+    },
+    {
+     "effect": "Recklessness",
+     "trigger": [
+      "on_stack_charge_decreased"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Reckless Slaughter",
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Recklessness",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect",
+      "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Recklessness",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "is_channeling",
+      "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 20.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.electric_ambush": {
+   "fqn": "abl.sith_inquisitor.skill.deception.electric_ambush",
+   "name": "Electric Ambush",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/electric_ambush.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.maul"
+     ],
+     "stat_id": 117,
+     "amount": 0.3,
+     "effect": "Electric Ambush_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Electric Ambush_1",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Electric Ambush_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "passes_conditional",
+      "is_in_combat"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Electric Ambush_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.duplicity": {
+   "fqn": "abl.sith_inquisitor.skill.deception.duplicity",
+   "name": "Duplicity",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/duplicity.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.maul"
+     ],
+     "stat_id": 68,
+     "amount": -0.75,
+     "effect": "Duplicity",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.maul"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Duplicity",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Duplicity_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Duplicity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Duplicity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.high_voltage": {
+   "fqn": "abl.sith_inquisitor.skill.deception.high_voltage",
+   "name": "High Voltage",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/high_voltage.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "High Voltage_1",
+     "trigger": [
+      "on_ability_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Voltage_1",
+     "trigger": [
+      "on_damage_dealt",
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.entropic_field": {
+   "fqn": "abl.sith_inquisitor.skill.deception.entropic_field",
+   "name": "Entropic Field",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/entropic_field.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Entropic Field",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Entropic Field_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Entropic Field",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Entropic Field_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Entropic Field",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Entropic Field_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Entropic Field",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Entropic Field_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Entropic Field_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Entropic Field",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.temerity": {
+   "fqn": "abl.sith_inquisitor.skill.deception.temerity",
+   "name": "Reckless Guile",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/temerity.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.recklessness"
+     ],
+     "stat_id": 60,
+     "amount": 1.0,
+     "effect": "Reckless Guile_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.recklessness"
+     ],
+     "stat_id": 61,
+     "amount": 1.0,
+     "effect": "Reckless Guile_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Reckless Guile_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.discharge_surging": {
+   "fqn": "abl.sith_inquisitor.skill.deception.discharge_surging",
+   "name": "Discharge",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/discharge_surging.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Discharge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Discharge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Discharge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.reaping_strike_proc": {
+   "fqn": "abl.sith_inquisitor.skill.deception.reaping_strike_proc",
+   "name": null,
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/reaping_strike_proc.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.induction": {
+   "fqn": "abl.sith_inquisitor.skill.deception.induction",
+   "name": "Induction",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/induction.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.shock"
+     ],
+     "stat_id": 68,
+     "amount": -0.25,
+     "effect": "Induction",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.ball_lightning"
+     ],
+     "stat_id": 68,
+     "amount": -0.25,
+     "effect": "Induction",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Induction_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Induction",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Induction",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.saber_conduit": {
+   "fqn": "abl.sith_inquisitor.skill.deception.saber_conduit",
+   "name": "Saber Conduit",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/saber_conduit.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_force_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_force_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Vulnerable (Force)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Saber Conduit_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_inquisitor.discharge_effect_surging"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.reaping_strike"
+     ],
+     "stat_id": 116,
+     "amount": 0.5,
+     "effect": "Voltage",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Conduit_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Saber Conduit",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 9.0
+    },
+    {
+     "effect": "Saber Conduit_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Voltage",
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Saber Conduit_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Vulnerable (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.assassinate_plus": {
+   "fqn": "abl.sith_inquisitor.skill.deception.assassinate_plus",
+   "name": "Execution",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/assassinate_plus.json",
+   "cooldown": 6.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.assassinate",
+    "tag.abl.sith_inquisitor.con_cloak_proccer",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Execution",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.ball_lightning": {
+   "fqn": "abl.sith_inquisitor.skill.deception.ball_lightning",
+   "name": "Ball Lightning",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/ball_lightning.json",
+   "cooldown": 6.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.ball_lightning",
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_inquisitor.force_attack",
+    "tag.abl.sith_inquisitor.triggers_speed_surge"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ball Lightning",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Ball Lightning",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "random_chance",
+      "tal.sith_inquisitor.skill.deception.twin_surge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ball Lightning (Twin Surge)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.darkswell": {
+   "fqn": "abl.sith_inquisitor.skill.deception.darkswell",
+   "name": "Darkswell",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/darkswell.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_force_regen_rate",
+     "raw": "STAT_cbt_force_force_regen_rate",
+     "pct": 0.25,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dark Embrace",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Darkswell_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.sith_inquisitor.maul",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dark Embrace",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Darkswell_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.sith_inquisitor.maul",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Darkswell_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Dark Embrace",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.reaping_strike": {
+   "fqn": "abl.sith_inquisitor.skill.deception.reaping_strike",
+   "name": "Reaping Strike",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/reaping_strike.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Reaping Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.surging_charge": {
+   "fqn": "abl.sith_inquisitor.skill.deception.surging_charge",
+   "name": "Surging Charge",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/surging_charge.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.sith_inquisitor.saber_charged",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.charge_surging"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": true
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 2.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": true
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 2.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": true
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 2.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": true
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.discharge_effect_surging"
+     ],
+     "stat_id": 79,
+     "amount": 2.0,
+     "effect": "Static Charge",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      },
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_inquisitor.skill.deception.amped_voltage",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Surging Charge_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Surging Charge_7",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Surging Charge_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "random_chance"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge_1",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge_2",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "abl.sith_inquisitor.skill.deception.electric_ambush"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Static Charge",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Surging Charge_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.deception.amped_voltage"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Surging Charge_2",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.assassinate_plus_proc": {
+   "fqn": "abl.sith_inquisitor.skill.deception.assassinate_plus_proc",
+   "name": null,
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/assassinate_plus_proc.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.assassinate_plus"
+     ],
+     "stat_id": 116,
+     "amount": 0.5,
+     "effect": "",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.voltaic_slash": {
+   "fqn": "abl.sith_inquisitor.skill.deception.voltaic_slash",
+   "name": "Voltaic Slash",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/voltaic_slash.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.voltaic_slash",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_stack_charge_increased"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 2
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Voltage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Voltaic Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.reaping_strike"
+     ],
+     "stat_id": 116,
+     "amount": 0.5,
+     "effect": "Voltage",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Voltaic Slash_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.33
+    },
+    {
+     "effect": "Voltaic Slash_1",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.33
+    },
+    {
+     "effect": "Voltaic Slash_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.33
+    },
+    {
+     "effect": "Voltage",
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Voltage",
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Voltage",
+     "trigger": [
+      "on_stack_charge_increased",
+      "on_stack_charge_decreased",
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "tal.sith_inquisitor.skill.deception.dominating_slashes": {
+   "fqn": "tal.sith_inquisitor.skill.deception.dominating_slashes",
+   "name": "Dominating Slashes",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/dominating_slashes.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.deception.dominating_slashes"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.2,
+     "source": "tal.sith_inquisitor.skill.deception.dominating_slashes"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.2,
+     "source": "tal.sith_inquisitor.skill.deception.dominating_slashes"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.assassins_mark": {
+   "fqn": "tal.sith_inquisitor.skill.deception.assassins_mark",
+   "name": "Assassin's Mark",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/assassins_mark.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.amped_voltage": {
+   "fqn": "tal.sith_inquisitor.skill.deception.amped_voltage",
+   "name": "Amped Voltage",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/amped_voltage.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.whirling_edge": {
+   "fqn": "tal.sith_inquisitor.skill.deception.whirling_edge",
+   "name": "Whirling Edge",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/whirling_edge.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "value": 0.1,
+     "source": "tal.sith_inquisitor.skill.deception.whirling_edge"
+    },
+    {
+     "op": "stat_change",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "value": 0.15,
+     "source": "tal.sith_inquisitor.skill.deception.whirling_edge"
+    },
+    {
+     "op": "stat_change",
+     "stat": "melee_critical_damage",
+     "raw": "STAT_cbt_melee_critical_damage",
+     "value": 0.3,
+     "source": "tal.sith_inquisitor.skill.deception.whirling_edge"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.twin_surge": {
+   "fqn": "tal.sith_inquisitor.skill.deception.twin_surge",
+   "name": "Twin Surge",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/twin_surge.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.crackling_blasts": {
+   "fqn": "tal.sith_inquisitor.skill.deception.crackling_blasts",
+   "name": "Crackling Blasts",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/crackling_blasts.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "force_critical_damage",
+     "raw": "STAT_cbt_force_critical_damage",
+     "value": 0.2,
+     "source": "tal.sith_inquisitor.skill.deception.crackling_blasts"
+    },
+    {
+     "op": "stat_change",
+     "stat": "force_critical_damage",
+     "raw": "STAT_cbt_force_critical_damage",
+     "value": 0.2,
+     "source": "tal.sith_inquisitor.skill.deception.crackling_blasts"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.sith_executioner": {
+   "fqn": "tal.sith_inquisitor.skill.deception.sith_executioner",
+   "name": "Executioner",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/sith_executioner.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_if_target_health_low_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_inquisitor.skill.deception.sith_executioner"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_force",
+     "raw": "STAT_abl_cost_force",
+     "value": -10.0,
+     "source": "tal.sith_inquisitor.skill.deception.sith_executioner"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_force",
+     "raw": "STAT_abl_cost_force",
+     "value": -10.0,
+     "source": "tal.sith_inquisitor.skill.deception.sith_executioner"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.deception.dark_embrace": {
+   "fqn": "tal.sith_inquisitor.skill.deception.dark_embrace",
+   "name": "Dark Embrace",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/deception/dark_embrace.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier2.penetrating_slash": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.penetrating_slash",
+   "name": "Penetrating Slash",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier2/penetrating_slash.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.reaping_strike"
+     ],
+     "stat_id": 166,
+     "amount": 0.2,
+     "effect": "Penetrating Slash_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.reaping_strike"
+     ],
+     "stat_id": 116,
+     "amount": 0.2,
+     "effect": "Penetrating Slash_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Penetrating Slash_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier2.reaper": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.reaper",
+   "name": "Reaper",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier2/reaper.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.4,
+     "max": 0.4,
+     "value": 0.4,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Reaper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Reaper_1",
+       "trigger": [
+        {
+         "trigger": "on_pre_damage_dealt",
+         "tags": [
+          "tag.abl.sith_inquisitor.reaping_strike_damage"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Reaper_2",
+       "trigger": [
+        {
+         "trigger": "on_death"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.4,
+     "max": 0.4,
+     "value": 0.4,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Reaper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Reaper_1",
+       "trigger": [
+        {
+         "trigger": "on_pre_damage_dealt",
+         "tags": [
+          "tag.abl.sith_inquisitor.reaping_strike_damage"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Reaper_2",
+       "trigger": [
+        {
+         "trigger": "on_death"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Reaper_1",
+     "trigger": [
+      "on_pre_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Reaper_2",
+     "trigger": [
+      "on_death"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Reaper",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Reaper",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier2.energized_blade": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier2.energized_blade",
+   "name": "Energized Blade",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier2/energized_blade.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.reaping_strike"
+     ],
+     "stat_id": 68,
+     "amount": 10.0,
+     "effect": "Energized Blade_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Energized Blade_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energized Blade_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.overload": {
+   "fqn": "abl.sith_inquisitor.overload",
+   "name": "Overload",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/overload.json",
+   "cooldown": 20.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.sith_inquisitor.aoe_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_inquisitor.force_attack"
+   ],
+   "sources": [
+    "tree L27 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_toughness"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_toughness"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Immobilized (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Slowed (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.mods.tier1.maul_spike": {
+   "fqn": "abl.sith_inquisitor.skill.mods.tier1.maul_spike",
+   "name": "Maul Spike",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/mods/tier1/maul_spike.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.skill.mods.tier1.force_magnetism": {
+   "fqn": "abl.sith_inquisitor.skill.mods.tier1.force_magnetism",
+   "name": "Force Magnetism",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/mods/tier1/force_magnetism.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.force_speed"
+     ],
+     "stat_id": 65,
+     "amount": 1.0,
+     "effect": "Force Magnetism_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.fadeout"
+     ],
+     "stat_id": 65,
+     "amount": 1.0,
+     "effect": "Force Magnetism_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Magnetism_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier3.reckless_voltage": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.reckless_voltage",
+   "name": "Reckless Voltage",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier3/reckless_voltage.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_inquisitor.skill.deception.voltaic_slash"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Reckless Voltage_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Reckless Voltage_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Reckless Voltage_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_engine": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_engine",
+   "name": "Voltaic Engine",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier3/voltaic_engine.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_defense": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.tier3.voltaic_defense",
+   "name": "Voltaic Defense",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/tier3/voltaic_defense.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Voltaic Defense_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.passive.lightning_engine": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_engine",
+   "name": "Lightning Engine",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/passive/lightning_engine.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Lightning Engine_1",
+     "trigger": [
+      "on_damage_dealt",
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical": {
+   "fqn": "abl.sith_inquisitor.skill.deception.mods.passive.lightning_critical",
+   "name": "Lightning Critical",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/deception/mods/passive/lightning_critical.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Lightning Critical_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Lightning Critical_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    }
+   ]
+  },
+  "abl.sith_inquisitor.overcharge_saber": {
+   "fqn": "abl.sith_inquisitor.overcharge_saber",
+   "name": "Overcharge Saber",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/overcharge_saber.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L43 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "abl_lifesteal_modifier_percentage",
+     "raw": "STAT_abl_lifesteal_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Overcharge Saber",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Overcharge Saber",
+       "trigger": [
+        {
+         "trigger": "on_pre_damage_dealt",
+         "interval_s": 0.05,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Waiting for death",
+       "trigger": [
+        {
+         "trigger": "on_pre_death"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Kill Refresher",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_stack_charge_increased",
+         "ints": {
+          "count": 1
+         }
+        },
+        {
+         "trigger": "on_stack_charge_increased",
+         "ints": {
+          "count": 2
+         }
+        },
+        {
+         "trigger": "on_stack_charge_increased",
+         "ints": {
+          "count": 3
+         }
+        },
+        {
+         "trigger": "on_stack_charge_increased",
+         "ints": {
+          "count": 4
+         }
+        },
+        {
+         "trigger": "on_stack_charge_increased",
+         "ints": {
+          "count": 5
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "abl_lifesteal_modifier_percentage",
+     "raw": "STAT_abl_lifesteal_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Overcharge Saber",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_lightning"
+     ],
+     "stat_id": 79,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_dark"
+     ],
+     "stat_id": 79,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_surging"
+     ],
+     "stat_id": 228,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_lightning"
+     ],
+     "stat_id": 228,
+     "amount": 0.25,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_dark"
+     ],
+     "stat_id": 228,
+     "amount": 0.25,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_surging"
+     ],
+     "stat_id": 79,
+     "amount": 1.0,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_lightning"
+     ],
+     "stat_id": 79,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_dark"
+     ],
+     "stat_id": 79,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_surging"
+     ],
+     "stat_id": 228,
+     "amount": 0.5,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_lightning"
+     ],
+     "stat_id": 228,
+     "amount": 0.25,
+     "effect": "Overcharge Saber",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.charge_dark"
+     ],
+     "stat_id": 228,
+     "amount": 0.25,
+     "effect": "Overcharge Saber",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_pre_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Waiting for death",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.1
+    },
+    {
+     "effect": "Kill Refresher",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased",
+      "on_stack_charge_increased",
+      "on_stack_charge_increased",
+      "on_stack_charge_increased",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_pre_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Overcharge Saber",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.utility.formless_phantom": {
+   "fqn": "abl.sith_inquisitor.skill.utility.formless_phantom",
+   "name": "Formless Phantom",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/utility/formless_phantom.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_if_target_stunned_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_if_target_stunned_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.3,
+     "max": -0.3,
+     "value": -0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Formless Phantom_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Formless Phantom_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_inquisitor.skill.utility.fade": {
+   "fqn": "tal.sith_inquisitor.skill.utility.fade",
+   "name": "Fade",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/fade.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.sith_inquisitor.skill.utility.fade"
+    },
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 5.0,
+     "source": "tal.sith_inquisitor.skill.utility.fade"
+    },
+    {
+     "op": "stat_change",
+     "stat": "stat_abl_charges_recharge_time",
+     "raw": "stat_abl_charges_recharge_time",
+     "value": -30.0,
+     "source": "tal.sith_inquisitor.skill.utility.fade"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.utility.dark_stability": {
+   "fqn": "tal.sith_inquisitor.skill.utility.dark_stability",
+   "name": "Dark Stability",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/dark_stability.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.skill.utility.obfuscating_speed": {
+   "fqn": "abl.sith_inquisitor.skill.utility.obfuscating_speed",
+   "name": "Obfuscating Speed",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/utility/obfuscating_speed.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthEffectiveLevel",
+     "raw": "STAT_cbtStealthEffectiveLevel",
+     "pct": 0.0,
+     "min": 10.0,
+     "max": 10.0,
+     "value": 10.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Obfuscating Speed_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Obfuscating Speed_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Obfuscating Speed_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.utility.force_phase": {
+   "fqn": "abl.sith_inquisitor.skill.utility.force_phase",
+   "name": "Force Phase",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/utility/force_phase.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Phase_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Phase",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "tal.sith_inquisitor.skill.utility.lambaste": {
+   "fqn": "tal.sith_inquisitor.skill.utility.lambaste",
+   "name": "Lambaste",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/lambaste.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.25,
+     "source": "tal.sith_inquisitor.skill.utility.lambaste"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_inquisitor.severing_slash": {
+   "fqn": "abl.sith_inquisitor.severing_slash",
+   "name": "Severing Slash",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/severing_slash.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.sith_inquisitor.severing_slash",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.melee_ability"
+   ],
+   "sources": [
+    "tree L68 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_accuracy",
+     "raw": "STAT_cbt_melee_accuracy",
+     "pct": 0.0,
+     "min": -0.9,
+     "max": -0.9,
+     "value": -0.9,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Projected Shroud",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": -0.9,
+     "max": -0.9,
+     "value": -0.9,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Projected Shroud",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Charged Veil",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Charged Veil",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Charged Veil",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Charged Veil",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Severing Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Severing Slash_2",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_discipline",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_inquisitor.force_attack"
+     ],
+     "stat_id": 79,
+     "amount": 0.05,
+     "effect": "Charged Veil",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Severing Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Severing Slash_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Projected Shroud",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Charged Veil",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Severing Slash_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Severing Slash_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Immobilized (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Slowed (Physical)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.whirlwind": {
+   "fqn": "abl.sith_inquisitor.whirlwind",
+   "name": "Whirlwind",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/whirlwind.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "cast",
+    "duration": 2.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "tech_accuracy",
+     "raw": "STAT_cbt_tech_accuracy",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dizzying Force",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Whirlwind",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Lifted (Force)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.dizzying_force",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_accuracy",
+     "raw": "STAT_cbt_force_accuracy",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dizzying Force",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Whirlwind",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Lifted (Force)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.dizzying_force",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_accuracy",
+     "raw": "STAT_cbt_melee_accuracy",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dizzying Force",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Whirlwind",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Lifted (Force)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.dizzying_force",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Dizzying Force",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Whirlwind",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Lifted (Force)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.sith_inquisitor.skill.utility.dizzying_force",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Whirlwind",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.haunted_dreams"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.dizzying_force"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Dizzying Force",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.haunted_dreams"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.dizzying_force"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "if_toughness"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Lifted (Force)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Whirlwind_6",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Whirlwind",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Whirlwind",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_inquisitor.skill.utility.dizzying_force",
+      "if_toughness",
+      "if_primary_target",
+      "tal.sith_inquisitor.skill.utility.oppressing_force"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_inquisitor.force_shroud": {
+   "fqn": "abl.sith_inquisitor.force_shroud",
+   "name": "Force Shroud",
+   "type": "active",
+   "path": "parsed/abl/sith_inquisitor/force_shroud.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Shroud",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 2.0,
+     "max": 2.0,
+     "value": 2.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Shroud",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Shroud",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.sith_inquisitor.skill.utility.reapers_rush": {
+   "fqn": "abl.sith_inquisitor.skill.utility.reapers_rush",
+   "name": "Reaper's Rush",
+   "type": "passive",
+   "path": "parsed/abl/sith_inquisitor/skill/utility/reapers_rush.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Reaper's Rush_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Reaper's Rush",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Reaper's Rush",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Reaper's Rush",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Reaper's Rush",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "tal.sith_inquisitor.skill.utility.avoidance": {
+   "fqn": "tal.sith_inquisitor.skill.utility.avoidance",
+   "name": "Avoidance",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/avoidance.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.sith_inquisitor.skill.utility.avoidance"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -45.0,
+     "source": "tal.sith_inquisitor.skill.utility.avoidance"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -7.0,
+     "source": "tal.sith_inquisitor.skill.utility.avoidance"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_inquisitor.skill.utility.shroud_of_madness": {
+   "fqn": "tal.sith_inquisitor.skill.utility.shroud_of_madness",
+   "name": "Shroud of Madness",
+   "type": null,
+   "path": "parsed/tal/sith_inquisitor/skill/utility/shroud_of_madness.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  }
+ }
+}

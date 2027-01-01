@@ -1,0 +1,508 @@
+{
+  "fqn": "abl.bounty_hunter.skill.bodyguard.kolto_shell",
+  "name": "Kolto Shell",
+  "icon": "koltoshell.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 10.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.bounty_hunter.healing_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Shell",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "floats": {
+                "amount_max": 6.0,
+                "amount_min": 6.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.026000000536441803,
+                "standard_health_percent_min": 0.026000000536441803,
+                "healing_power_coefficient": 0.5199999809265137,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "intervals": {
+                "interval_61": 3.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 6,
+            "max_stack_charge": 6
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.merc_comm_heal_shield",
+        "tag.abl.buff.healing_shield",
+        "tag.abl.bounty_hunter.heal_over_time",
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "stack_charge": {
+        "initial": 6,
+        "max": 6,
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.bounty_hunter.merc_comm_heal_shield",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 180.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Shell",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "985226842997048",
+                "type": "has_ability",
+                "negated": true,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.mods.efficient_shells",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "985226842997048"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.merc_comm_heal_shield"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "985226842997062",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.bounty_hunter.skill.bodyguard.mods.efficient_shells",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "985226842997066",
+                "type": "random_chance",
+                "negated": false,
+                "floats": {
+                  "percent_chance": 75.0
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "985226842997062"
+                },
+                {
+                  "condition": "985226842997066"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.bounty_hunter.merc_comm_heal_shield"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Splashing Shells",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "985226842997021",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "985226842997025",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              },
+              {
+                "id": "985226842997027",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "985226842997027"
+                },
+                {
+                  "condition": "985226842997021"
+                },
+                {
+                  "condition": "985226842997025"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 2,
+              "sort_type": "least_health",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.006500000134110451,
+                "standard_health_percent_min": 0.006500000134110451,
+                "healing_power_coefficient": 0.12999999523162842,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "985226842997019",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.bounty_hunter.skill.bodyguard.mods.splashing_shells",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "985226842997019"
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shell Shield",
+      "icon": "merc_comm_uti_supercharged_defense.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "absorb_damage",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 0.013000000268220901,
+                "standard_health_percent_min": 0.013000000268220901,
+                "max_damage_absorbed": 0.0,
+                "healing_power_coefficient": 0.25999999046325684,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "damage_type": 5,
+                "spell_type": 2,
+                "amplifier_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "985226842997044",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.bounty_hunter.skill.bodyguard.mods.shell_shield",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "985226842997070",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "target",
+            "from_actor": "actor_1",
+            "count": 0,
+            "tags": [
+              "tag.abl.merc_com.shell_shield_lockout"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "985226842997044"
+            },
+            {
+              "condition": "985226842997070"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 4.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Kolto Shell_5",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.merc_com.shell_shield_lockout",
+        "tag.abl.bounty_hunter.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.heat_ability"
+      ],
+      "duration": 4.5,
+      "tick_interval": 4.5,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "fqn": "abl.itm.tactical.sow.inq_con.sin_shad.dark_combat.def_sust_01",
+  "name": "Ward of the Continuum",
+  "icon": "taceredforcebarrier.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Ward of the Continuum_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": -5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": -5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 60,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": -5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 61,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": -5.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 60,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4264490208067852",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.jedi_consular.kinetic_ward_glance_chance",
+                  "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4264490208067852"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              },
+              "effResults": [
+                "effResultGlance"
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "4264490208067866",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "comparison": "gt",
+                "count": 10,
+                "tags": [
+                  "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4264490208067866"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "eff_action_enum[204]",
+              "tags": [
+                "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": 10.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4264490208067868",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "comparison": "gt",
+                "count": 10,
+                "tags": [
+                  "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4264490208067868"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "eff_action_enum[204]",
+              "tags": [
+                "tag.abl.jedi_consular.kinetic_ward_glance_chance"
+              ],
+              "floats": {
+                "amount": 10.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Ward of the Continuum",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_defense",
+              "amount_percent": 0.0,
+              "amount_min": 0.009999999776482582,
+              "amount_max": 0.009999999776482582
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_stack_charge_increased"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_inquisitor.skill.darkness.dark_ward",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            },
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_consular.skill.combat.kinetic_ward",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_stack_charge",
+          "ints": {
+            "initial_stack_charge": 1,
+            "max_stack_charge": 10
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_scales_with_stack_charge"
+        }
+      ],
+      "stack_charge": {
+        "initial": 1,
+        "max": 10,
+        "nr_occurances": 1,
+        "scales_with_stack_charge": true,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 20.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

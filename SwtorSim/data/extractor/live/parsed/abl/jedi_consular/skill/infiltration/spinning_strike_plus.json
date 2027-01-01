@@ -1,0 +1,117 @@
+{
+  "fqn": "abl.jedi_consular.skill.infiltration.spinning_strike_plus",
+  "name": "Strike Down",
+  "icon": "jc_sh_infil_spinning_strike_plus.png",
+  "type": "active",
+  "cooldown": 6.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.jedi_consular.melee_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.spinning_strike",
+    "tag.abl.jedi_consular.shadow_wrap_proccer"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "5015615563628811",
+        "type": "if_health",
+        "negated": false,
+        "actor": "target",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 40.0,
+          "health": 0.0
+        }
+      },
+      {
+        "id": "5015615563628813",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.jedi_consular.crush_spirit_proc"
+        ]
+      },
+      {
+        "id": "5015615563628815",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.jedi_consular.shadows_swiftness_proc"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "5015615563628811"
+        },
+        {
+          "condition": "5015615563628813"
+        },
+        {
+          "condition": "5015615563628815"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Strike Down",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.5399999618530273,
+              "amp": 0.699999988079071,
+              "shp_min": 0.2540000081062317,
+              "shp_max": 0.2540000081062317,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.jedi_consular.melee_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.spinning_strike",
+        "tag.abl.jedi_consular.shadow_wrap_proccer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "fqn": "tal.trooper.skill.gunnery.mods.gravitating_bolt",
+  "name": "Gravitating Bolt",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.vortex_bolt"
+      },
+      "requires_tag": "tag.abl.trooper.gravity_vortex_crushing"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.high_impact_round"
+      },
+      "requires_tag": "tag.abl.trooper.gravity_vortex_crushing"
+    }
+  ],
+  "icon": "spaceupgradejammingfield.png"
+}

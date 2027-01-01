@@ -1,0 +1,87 @@
+{
+  "fqn": "abl.sith_inquisitor.force_shroud",
+  "name": "Force Shroud",
+  "icon": "shadowcloak.png",
+  "type": "active",
+  "cooldown": 60.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Force Shroud",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_defense",
+              "amount_percent": 0.0,
+              "amount_min": 2.0,
+              "amount_max": 2.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_tech_defense",
+              "amount_percent": 0.0,
+              "amount_min": 2.0,
+              "amount_max": 2.0
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical",
+                "tag.abl.dispel_type.mental",
+                "tag.abl.dispel_type.force",
+                "tag.abl.dispel_type.purge_only"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_purge",
+        "tag.abl.sith_inquisitor.force_shroud",
+        "tag.abl.utility.is_dcd",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.sith_inquisitor.force_shroud",
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

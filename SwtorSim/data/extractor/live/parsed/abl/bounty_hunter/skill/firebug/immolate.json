@@ -1,0 +1,209 @@
+{
+  "fqn": "abl.bounty_hunter.skill.firebug.immolate",
+  "name": "Immolate",
+  "icon": "flamethrower.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 12.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.immolate_primary",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.meltdown_proc"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Immolate_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 3.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 1.7400000095367432,
+              "amp": 0.0,
+              "shp_min": 0.15399999916553497,
+              "shp_max": 0.1940000057220459,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.bounty_hunter.flamethrower_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.immolate_primary",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.meltdown_proc"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immolate",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "814519072850202",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "814519072850202"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 1.7400000095367432,
+              "amp": 0.0,
+              "shp_min": 0.15399999916553497,
+              "shp_max": 0.1940000057220459,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "814519072850194",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.itm.tactical.sow.bou_tro.pow_vang.pyro_plas.dmg_aoe_01",
+            "strings": {
+              "tag": ""
+            }
+          },
+          {
+            "id": "814519072850196",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.bounty_hunter.explosive_fuel",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "814519072850194"
+            },
+            {
+              "condition": "814519072850196"
+            }
+          ]
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "aoe_sphere",
+          "aoe_include_phase_players": false,
+          "max_targets": 8,
+          "sort_type": "closest",
+          "radius": 0.5
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.flamethrower_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.immolate_primary",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.meltdown_proc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.utility.bait_and_switch",
+  "name": "Bait and Switch",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.dodge"
+      }
+    },
+    {
+      "name": "STAT_eff_time_tick",
+      "value": 0.1666666716337204,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.dodge"
+      }
+    }
+  ],
+  "icon": "abl_sm_gu_tricksy_tactics.png"
+}

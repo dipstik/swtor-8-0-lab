@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.assault_specialist.explosive_dissemination",
+  "name": "Explosive Dissemination",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.plasma_grenade"
+      }
+    }
+  ],
+  "icon": "abl_tr_co_explosive_dessemination.png"
+}

@@ -1,0 +1,38 @@
+{
+  "fqn": "tal.trooper.skill.tactics.critical_recharge",
+  "name": "Critical Recharge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.recharge_cells"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.reserve_powercell"
+      }
+    }
+  ],
+  "icon": "blastermagazine2.png"
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.seer.immutable_force",
+  "name": "Immutable Force",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.seer.deliverance"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.benevolence"
+      }
+    },
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.seer.mods.tier1.keeper_of_peace"
+      }
+    }
+  ],
+  "icon": "comm_pass_frontline_medic.png"
+}

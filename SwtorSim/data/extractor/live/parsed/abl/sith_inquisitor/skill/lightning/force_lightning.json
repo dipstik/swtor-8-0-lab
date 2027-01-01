@@ -1,0 +1,693 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.force_lightning",
+  "name": "Lightning Torrent",
+  "icon": "abl_sorc_lightning_force_lightning_plus.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.lightning_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.force_lightning_lightning",
+    "tag.abl.sith_inquisitor.force_lightning",
+    "tag.abl.sith_inquisitor.force_attack"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4967060958347573",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 10.0
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      },
+      {
+        "id": "4967060958347575",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "tal.sith_inquisitor.skill.electric_induction",
+        "ints": {
+          "rank": 1
+        }
+      },
+      {
+        "id": "4967060958347577",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 9.0
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "4967060958347573"
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4967060958347575"
+            },
+            {
+              "condition": "4967060958347577"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Torrent_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4967060958347579",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.harness_shadows"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4967060958347579"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4967060958347583",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 10.0
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              },
+              {
+                "id": "4967060958347585",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.electric_induction",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "4967060958347587",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 9.0
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "4967060958347583"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "4967060958347585"
+                    },
+                    {
+                      "condition": "4967060958347587"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 0.6899999976158142,
+              "amp": 0.0,
+              "shp_min": 0.0689999982714653,
+              "shp_max": 0.0689999982714653,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "caster",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_channeling_ended",
+              "bools": {
+                "is_successful": true
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.lightning_drain_debuff"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.sith_inquisitor.harness_shadows"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.sith_inquisitor.recklessness"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4967060958347595",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4967060958347595"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.sith_inquisitor.lightning_drain_debuff",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Force)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4967060958347603",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "gt",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4967060958347603"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.sith_inquisitor.lightning_drain_debuff",
+        "tag.abl.dispel_type.force",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unshakable",
+      "icon": "unleash.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lightning Torrent",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4967060958347617",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.sith_inquisitor.skill.electric_induction",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4967060958347617"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 9.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 10.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ]
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Lightning Torrent",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "abl.sith_inquisitor.shock"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "actor": 3,
+                "nr_occurances": 1,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.sith_inquisitor.crushing_darkness_dot"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.sith_inquisitor.crushing_darkness_dot"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.sith_inquisitor.shock",
+                "tag.abl.sith_inquisitor.shock_true"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 2,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.force_lightning_lightning_buff",
+        "tag.abl.sith_inquisitor.lightning_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.force_lightning_lightning",
+        "tag.abl.sith_inquisitor.force_lightning",
+        "tag.abl.sith_inquisitor.force_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

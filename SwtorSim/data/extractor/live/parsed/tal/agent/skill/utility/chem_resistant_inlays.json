@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.agent.skill.utility.chem_resistant_inlays",
+  "name": "Chem-resistant Inlays",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_energy",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_kinetic",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "armorunderlay3.png"
+}

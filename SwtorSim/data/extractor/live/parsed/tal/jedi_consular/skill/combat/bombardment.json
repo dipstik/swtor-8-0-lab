@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.combat.bombardment",
+  "name": "Bombardment",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.project"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.project"
+      }
+    }
+  ],
+  "icon": "pileofrubble.png"
+}

@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.agent.skill.engineering.experimental_explosives",
+  "name": "Experimental Explosives",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.aoe_abilities"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.aoe_abilities"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.explosive_probe"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.interrogation_probe"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.emp_discharge"
+      }
+    }
+  ],
+  "icon": "thermaldetonation.png"
+}

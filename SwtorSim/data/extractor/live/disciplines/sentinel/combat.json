@@ -1,0 +1,143 @@
+{
+  "fqn": "dis.sentinel.combat",
+  "tab_name": "Sentinel",
+  "package_name": "Combat",
+  "active_abilities": [
+    "abl.jedi_knight.blade_barrage",
+    "abl.player.dual_wield",
+    "abl.jedi_knight.zealous_strike",
+    "abl.jedi_knight.force_kick",
+    "abl.jedi_knight.saber_ward",
+    "abl.jedi_knight.haste",
+    "abl.jedi_knight.force_camouflage",
+    "abl.jedi_knight.cyclone_slash",
+    "abl.jedi_knight.sweep",
+    "abl.jedi_knight.dispatch",
+    "abl.jedi_knight.inspiration",
+    "abl.flurry.jedi_knight.strike_optimize",
+    "abl.jedi_knight.centering",
+    "abl.jedi_knight.introspection",
+    "abl.jedi_knight.force_leap",
+    "abl.jedi_knight.rebuke",
+    "abl.jedi_knight.dual_saber_throw",
+    "abl.jedi_knight.resolute",
+    "abl.jedi_knight.force_might_passive",
+    "abl.jedi_knight.focused_slash",
+    "tal.jedi_knight.skill.valor",
+    "tal.jedi_knight.skill.utility.jedi_enforcer",
+    "tal.jedi_knight.skill.utility.contemplation",
+    "abl.jedi_knight.skill.combat.saber_screen",
+    "abl.jedi_knight.skill.combat.force_health",
+    "abl.jedi_knight.skill.combat.zen_ataru",
+    "abl.jedi_knight.skill.combat.hand_of_justice",
+    "abl.jedi_knight.skill.combat.ataru_form",
+    "abl.jedi_knight.skill.combat.precision_slash",
+    "abl.jedi_knight.skill.combat.opportune_attack",
+    "abl.jedi_knight.skill.combat.hyper",
+    "abl.jedi_knight.skill.combat.combat_trance",
+    "abl.jedi_knight.skill.combat.blade_rush",
+    "abl.jedi_knight.skill.combat.valorous_ataru",
+    "abl.jedi_knight.skill.combat.clashing_blast",
+    "tal.jedi_knight.skill.combat.excise",
+    "tal.jedi_knight.skill.combat.ataru_mastery",
+    "tal.jedi_knight.skill.combat.ataru_savvy",
+    "tal.jedi_knight.skill.combat.efficient_strikes",
+    "tal.jedi_knight.skill.combat.saber_storm",
+    "tal.jedi_knight.skill.combat.righteous_zeal",
+    "tal.jedi_knight.skill.combat.dual_wield_mastery",
+    "tal.jedi_knight.skill.combat.immaculate_force",
+    "tal.jedi_knight.skill.combat.swift_blades"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_knight.skill.combat.mods.tier2.puncture",
+        "abl.jedi_knight.skill.combat.lance"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.combat.mods.tier2.zen_lance",
+        "abl.jedi_knight.skill.combat.lance"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.combat.mods.tier2.lance_leap"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_knight.skill.mods.tier1.snaring_slash"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.mods.tier1.debilitating_slashes"
+      ],
+      "3": [
+        "abl.jedi_knight.transcendence"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_knight.skill.combat.mods.tier3.defensive_flourish"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.combat.mods.tier3.rush_down"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.combat.mods.tier3.valor_blade"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_knight.force_clarity"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.combat.mods.passive.swiftness"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.combat.mods.passive.quickness"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_knight.skill.utility.adamant"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.steel_self"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.intercessor"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_knight.skill.utility.jedi_adjudicator"
+      ],
+      "2": [
+        "tal.jedi_knight.skill.utility.trailblazer"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.zealous_ward"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_knight.guarded_by_the_force"
+      ],
+      "2": [
+        "abl.jedi_knight.force_stasis"
+      ],
+      "3": [
+        "abl.jedi_knight.blade_blitz"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_knight.skill.utility.inspired_focus"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.incisor"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.stoic"
+      ]
+    }
+  }
+}

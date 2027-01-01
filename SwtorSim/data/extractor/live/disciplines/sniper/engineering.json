@@ -1,0 +1,147 @@
+{
+  "fqn": "dis.sniper.engineering",
+  "tab_name": "Sniper",
+  "package_name": "Engineering",
+  "active_abilities": [
+    "abl.agent.recuperate",
+    "abl.agent.rifle_shot_optimize",
+    "abl.agent.spotter",
+    "abl.agent.escape",
+    "abl.agent.countermeasures",
+    "abl.agent.snipe",
+    "abl.agent.suppressive_fire",
+    "abl.agent.imperial_preparation",
+    "abl.agent.cover_pulse",
+    "abl.agent.series_of_shots",
+    "abl.agent.distraction",
+    "abl.agent.diversion",
+    "abl.agent.shield_probe",
+    "abl.state.take_cover",
+    "abl.agent.leg_shot",
+    "abl.agent.covered_escape",
+    "abl.agent.corrosive_dart",
+    "abl.agent.adrenaline_probe",
+    "abl.agent.fragmentation_grenade",
+    "abl.state.take_cover_wrapper",
+    "abl.state.take_portable_cover",
+    "abl.agent.entrench",
+    "abl.agent.coordination_passive",
+    "tal.agent.hold_position",
+    "tal.agent.imperial_targeting",
+    "tal.agent.energy_tanks",
+    "tal.agent.steady_shots",
+    "abl.agent.skill.engineering.systems_upgrade",
+    "abl.agent.skill.engineering.energy_overrides",
+    "abl.agent.skill.engineering.targeting_plus",
+    "abl.agent.skill.engineering.cluster_bombs",
+    "abl.agent.skill.engineering.electrified_railgun",
+    "abl.agent.skill.engineering.ruthless_interrogation",
+    "abl.agent.skill.engineering.emp_discharge",
+    "abl.agent.orbital_strike",
+    "abl.agent.skill.engineering.explosive_probe",
+    "abl.agent.skill.engineering.scatter_bombs",
+    "abl.agent.skill.engineering.inventive_interrogation_techniques",
+    "abl.agent.skill.engineering.interrogation_probe",
+    "abl.agent.skill.engineering.plasma_probe",
+    "abl.agent.skill.engineering.electrified_conduit",
+    "abl.agent.skill.engineering.imperial_methodology",
+    "abl.agent.skill.engineering.engineers_tool_belt",
+    "tal.agent.skill.engineering.electrified_blast",
+    "tal.agent.skill.engineering.efficient_engineering",
+    "tal.agent.skill.engineering.field_command",
+    "tal.agent.skill.engineering.explosive_engineering",
+    "tal.agent.skill.engineering.imperial_auto_loader",
+    "tal.agent.skill.engineering.sector_ranger",
+    "tal.agent.skill.engineering.experimental_explosives"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.agent.skill.engineering.mods.tier2.lazer_targeting"
+      ],
+      "2": [
+        "abl.agent.skill.engineering.mods.tier2.impairing_blast"
+      ],
+      "3": [
+        "abl.agent.skill.engineering.mods.tier2.explosive_refund"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.agent.skill.mods.tier1.shatter_snipe"
+      ],
+      "2": [
+        "abl.agent.takedown"
+      ],
+      "3": [
+        "abl.agent.skill.engineering.mods.tier1.evasive_maneuvers"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.agent.skill.engineering.mods.tier3.critical_interrogation"
+      ],
+      "2": [
+        "abl.agent.skill.engineering.mods.tier3.calculated_measures"
+      ],
+      "3": [
+        "abl.agent.skill.engineering.mods.tier3.multinterrogate"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.agent.skill.engineering.mods.passive.efficient_systems"
+      ],
+      "2": [
+        "abl.agent.skill.engineering.mods.passive.targeting_beam"
+      ],
+      "3": [
+        "abl.agent.target_acquired"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.agent.skill.utility.snap_shot"
+      ],
+      "2": [
+        "abl.agent.skill.utility.ballistic_damper"
+      ],
+      "3": [
+        "tal.agent.skill.utility.pillbox_sniper"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.agent.skill.utility.vital_regulators"
+      ],
+      "2": [
+        "tal.agent.skill.utility.imperial_efficiency"
+      ],
+      "3": [
+        "tal.agent.skill.utility.over_prepared"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.agent.maim"
+      ],
+      "2": [
+        "abl.agent.hololocate"
+      ],
+      "3": [
+        "abl.agent.ballistic_shield"
+      ]
+    },
+    "73": {
+      "1": [
+        "tal.agent.skill.utility.augmented_shields"
+      ],
+      "2": [
+        "tal.agent.skill.utility.calculated_pursuit"
+      ],
+      "3": [
+        "tal.agent.skill.utility.seek_cover"
+      ]
+    }
+  }
+}

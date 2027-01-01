@@ -1,0 +1,80 @@
+{
+  "fqn": "tal.agent.imperial_targeting",
+  "name": "Efficient Targeting",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.rifle_ability"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.distraction"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.overload_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.flash_bang"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.orbital_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.corrosive_dart"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.fragmentation_grenade"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.lethality.corrosive_grenade"
+      }
+    }
+  ],
+  "icon": "iaassassin.png"
+}

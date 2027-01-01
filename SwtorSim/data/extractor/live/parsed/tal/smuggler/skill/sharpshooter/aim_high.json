@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.smuggler.skill.sharpshooter.aim_high",
+  "name": "Aim High",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.quickdraw"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.quickdraw"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sharpshooter.penetrating_rounds"
+      }
+    }
+  ],
+  "icon": "headshot.png"
+}

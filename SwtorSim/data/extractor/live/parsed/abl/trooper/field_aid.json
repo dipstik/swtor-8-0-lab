@@ -1,0 +1,107 @@
+{
+  "fqn": "abl.trooper.field_aid",
+  "name": "Field Aid",
+  "icon": "medicinepack.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 10.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.energy_cell_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Field Aid",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3413249164837127",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.trooper.skill.combat_medic.psych_aid",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3413249164837127"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical",
+                "tag.abl.dispel_type.mental"
+              ],
+              "floats": {
+                "amount_max": 2.0,
+                "amount_min": 2.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.dispel_type.tech",
+                "tag.abl.dispel_type.physical"
+              ],
+              "floats": {
+                "amount_max": 2.0,
+                "amount_min": 2.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_cleanse",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.energy_cell_ability"
+      ]
+    }
+  ]
+}

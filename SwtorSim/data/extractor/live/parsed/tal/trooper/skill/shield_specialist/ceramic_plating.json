@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.trooper.skill.shield_specialist.ceramic_plating",
+  "name": "Ceramic Plating",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_glance_absorb",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_glance_absorb",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "stat_cbt_force_glance_absorb",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "stat_cbt_tech_glance_absorb",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "armoroverlay3.png"
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_knight.skill.watchman.burning_sweep",
+  "name": "Burning Sweep",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -9.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      }
+    }
+  ],
+  "icon": "abl_jk_se_burning_sweep.png"
+}

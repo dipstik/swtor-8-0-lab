@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.medic.surprise_surgery",
+  "name": "Surprise Surgery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cast_while_moving",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.diagnostic_scan"
+      }
+    }
+  ],
+  "icon": "supriseadvantage.png"
+}

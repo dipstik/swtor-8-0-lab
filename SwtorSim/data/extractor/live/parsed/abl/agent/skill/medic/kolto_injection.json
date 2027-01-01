@@ -1,0 +1,66 @@
+{
+  "fqn": "abl.agent.skill.medic.kolto_injection",
+  "name": "Kolto Injection",
+  "icon": "koltoinfusion.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 2.200000047683716
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.agent.kolto_injection",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.agent.healing_ability",
+    "tag.abl.agent.cast_time_heal"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Injection",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.13899999856948853,
+                "standard_health_percent_min": 0.0989999994635582,
+                "healing_power_coefficient": 2.380000114440918,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.agent.kolto_injection",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.agent.healing_ability",
+        "tag.abl.agent.cast_time_heal"
+      ]
+    }
+  ]
+}

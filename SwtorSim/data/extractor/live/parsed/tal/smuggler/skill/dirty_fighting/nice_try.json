@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.nice_try",
+  "name": "Nice Try",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.charged_burst"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.dirty_fighting.wounding_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.dirty_fighting.dirty_blast"
+      }
+    }
+  ],
+  "icon": "hammershot.png"
+}

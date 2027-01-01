@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.corruption.renewal",
+  "name": "Renewal",
+  "icon": "abl_sijc_sosa_renewal.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

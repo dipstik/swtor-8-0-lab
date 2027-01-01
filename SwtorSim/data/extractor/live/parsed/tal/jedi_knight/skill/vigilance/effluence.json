@@ -1,0 +1,46 @@
+{
+  "fqn": "tal.jedi_knight.skill.vigilance.effluence",
+  "name": "Effluence",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.vigilance.vigilant_thrust"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.sweep"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.vigilance.vigilant_thrust"
+      }
+    }
+  ],
+  "icon": "telekineticblast.png"
+}

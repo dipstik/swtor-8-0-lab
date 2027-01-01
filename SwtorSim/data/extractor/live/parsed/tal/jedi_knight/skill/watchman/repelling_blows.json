@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.watchman.repelling_blows",
+  "name": "Repelling Blows",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.cauterize_dd"
+      }
+    }
+  ],
+  "icon": "slash.png"
+}

@@ -1,0 +1,156 @@
+{
+  "fqn": "abl.jedi_consular.combat_technique",
+  "name": "Combat Technique",
+  "icon": "callontheforce.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.jedi_consular.technique",
+    "tag.abl.jedi_consular.technique_combat"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Combat Technique",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": 1.2999999523162842,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_glance_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_ranged_glance_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_force_glance_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_tech_glance_chance",
+              "amount_percent": 0.0,
+              "amount_min": 0.15000000596046448,
+              "amount_max": 0.15000000596046448
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_threat_generated_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 2.0,
+              "amount_max": 2.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_melee_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_force_accuracy",
+              "amount_percent": 0.0,
+              "amount_min": 0.10000000149011612,
+              "amount_max": 0.10000000149011612
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_cbt_damage_done_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": -0.10000000149011612,
+              "amount_max": -0.10000000149011612
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_target"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 4,
+              "coeff": 0.07000000029802322,
+              "amp": 0.0,
+              "shp_min": 0.007000000216066837,
+              "shp_max": 0.007000000216066837,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.melee_ability"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 50.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.combat_technique_proc",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.technique",
+        "tag.abl.jedi_consular.technique_combat"
+      ]
+    }
+  ]
+}

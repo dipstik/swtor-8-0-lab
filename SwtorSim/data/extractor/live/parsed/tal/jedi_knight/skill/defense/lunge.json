@@ -1,0 +1,47 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.lunge",
+  "name": "Lunge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_defense",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_defense",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.riposte"
+      }
+    },
+    {
+      "name": "STAT_abl_time_global_cooldown",
+      "value": -1.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.riposte"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.riposte"
+      }
+    }
+  ],
+  "icon": "riposte.png"
+}

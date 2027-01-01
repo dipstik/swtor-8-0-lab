@@ -1,0 +1,274 @@
+{
+ "spec": "Sorcerer/Corruption",
+ "role": "heal",
+ "n_combos": 6561,
+ "n_states": 1,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.18,
+  "endurance": 0.05,
+  "healing_done_modifier_percentage": 0.3
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.18
+  ],
+  "Damage bonus": [
+   0.05
+  ],
+  "Healing bonus": [
+   0.05,
+   0.3
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Fueled Corruption",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Rally",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Haste",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Dark Speed",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Cloud Mind",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Dark Power",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Dark Resurgence",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Polarizing",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Corrupted Bastion",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Unhindered Resolve",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Death's Embrace",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Unlimited Power",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Lightning Barrier",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Defiance",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Force Mobility",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Unnatural Vigor",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Surging Speed",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Backlash",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Whirlwind",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Phase Walk",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Volt Rush",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Emersion",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Corrupted Flesh",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Conspiring Force",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 0,
+ "perf_options": [],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Haste"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Unlimited Power"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Defiance"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Force Mobility"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "name": "Surging Speed"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Phase Walk"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Volt Rush"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "name": "Corrupted Flesh"
+  }
+ ],
+ "n_nonflat_options": 8,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.18,
+    "endurance": 0.05,
+    "healing_done_modifier_percentage": 0.3
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.18
+    ],
+    "Damage bonus": [
+     0.05
+    ],
+    "Healing bonus": [
+     0.05,
+     0.3
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

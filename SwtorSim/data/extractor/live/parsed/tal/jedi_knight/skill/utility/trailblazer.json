@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.trailblazer",
+  "name": "Trailblazer",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.cyclone_slash"
+      }
+    }
+  ],
+  "icon": "abl_jk_gu_trailblazer.png"
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.firebug.burnout",
+  "name": "Burnout",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.flamethrower_ability"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.firebug.scorch"
+      }
+    }
+  ],
+  "icon": "forcecrush.png"
+}

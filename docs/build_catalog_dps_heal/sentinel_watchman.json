@@ -1,0 +1,333 @@
+{
+ "spec": "Sentinel/Watchman",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 2,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.6,
+  "force_critical_damage": 0.05
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05
+  ],
+  "Crit damage": [
+   0.05
+  ],
+  "Damage bonus": [
+   0.05,
+   0.6
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Critical Melt",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Juyo Melt",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Melting Center",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Snaring Slash",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Debilitating Slashes",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Transcendence",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Force Fracture",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Flaming Wave",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Cauterizing Focus",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Force Clarity",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Burning Center",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Burning Zen",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Adamant",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Steel Self",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Intercessor",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Adjudicator",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Trailblazer",
+    "delta": {
+     "damage_done_modifier_percentage": 0.15
+    }
+   },
+   {
+    "col": 3,
+    "name": "Zealous Ward",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Guarded by the Force",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Force Stasis",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Blade Blitz",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Inspired Focus",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Incisor",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Stoic",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 1,
+ "perf_options": [
+  "L64c2 Trailblazer"
+ ],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Melting Center"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Transcendence"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "name": "Cauterizing Focus"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Steel Self"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Intercessor"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Blade Blitz"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "name": "Stoic"
+  }
+ ],
+ "n_nonflat_options": 7,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.6,
+    "force_critical_damage": 0.05
+   },
+   "groups": {
+    "Crit chance": [
+     0.05
+    ],
+    "Crit damage": [
+     0.05
+    ],
+    "Damage bonus": [
+     0.05,
+     0.6
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.15
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.75,
+    "force_critical_damage": 0.05
+   },
+   "groups": {
+    "Crit chance": [
+     0.05
+    ],
+    "Crit damage": [
+     0.05
+    ],
+    "Damage bonus": [
+     0.05,
+     0.75
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

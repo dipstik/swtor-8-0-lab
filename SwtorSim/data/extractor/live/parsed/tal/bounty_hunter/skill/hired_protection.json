@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.bounty_hunter.skill.hired_protection",
+  "name": "Hired Protection",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.player.res_player"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    }
+  ],
+  "icon": "mirilanyouthleader.png"
+}

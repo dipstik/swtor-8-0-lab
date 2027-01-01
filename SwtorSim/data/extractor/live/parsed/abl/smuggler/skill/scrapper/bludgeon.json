@@ -1,0 +1,71 @@
+{
+  "fqn": "abl.smuggler.skill.scrapper.bludgeon",
+  "name": "Bludgeon",
+  "icon": "abl_sm_sc_bludgeon.png",
+  "type": "active",
+  "cooldown": 5.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.smuggler.non_blaster_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.out_of_cover_ability",
+    "tag.abl.smuggler.trigger_unfair_advantage",
+    "tag.abl.smuggler.instant_damage",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.smuggler.bludgeon",
+    "tag.abl.smuggler.uh_builder",
+    "tag.abl.smuggler.tech_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Bludgeon",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.9299999475479126,
+              "amp": 0.0,
+              "shp_min": 0.17299999296665192,
+              "shp_max": 0.21299999952316284,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.non_blaster_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.out_of_cover_ability",
+        "tag.abl.smuggler.trigger_unfair_advantage",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.bludgeon",
+        "tag.abl.smuggler.uh_builder",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    }
+  ]
+}

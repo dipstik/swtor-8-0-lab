@@ -1,0 +1,36 @@
+{
+  "name": "Bodyguard Heal Rotation",
+  "loop": true,
+  "sequence": [
+    {
+      "type": "priority_block",
+      "name": "Heal Priority",
+      "pool": [
+        {
+          "ability_id": "progressive_scan",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_missile",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_shell",
+          "rules": {}
+        },
+        {
+          "ability_id": "emergency_scan",
+          "rules": {}
+        },
+        {
+          "ability_id": "healing_scan",
+          "rules": {}
+        },
+        {
+          "ability_id": "rapid_scan",
+          "rules": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.infiltration.prevalling_strikes",
+  "name": "Prevalling Strikes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.whirling_blow"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.infiltration.clairvoyant_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.infiltration.vaulting_slash"
+      }
+    }
+  ],
+  "icon": "abl_jc_sh_prevailing_strikes.png"
+}

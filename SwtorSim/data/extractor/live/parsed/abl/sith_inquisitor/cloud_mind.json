@@ -1,0 +1,22 @@
+{
+  "fqn": "abl.sith_inquisitor.cloud_mind",
+  "name": "Cloud Mind",
+  "icon": "cloudmind.png",
+  "type": "active",
+  "cooldown": 45.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": []
+}

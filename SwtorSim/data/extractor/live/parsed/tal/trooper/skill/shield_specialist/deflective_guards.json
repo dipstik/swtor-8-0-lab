@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.trooper.skill.shield_specialist.deflective_guards",
+  "name": "Deflective Guards",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_defense",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_melee_defense",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_energy",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_kinetic",
+      "value": 0.019999999552965164,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "block.png"
+}

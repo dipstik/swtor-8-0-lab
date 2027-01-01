@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.jedi_consular.skill.balance.focused_insight",
+  "name": "Focused Insight",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_serenity"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_in_balance"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.weaken_mind"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.sever_force"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.mods.tier1.shifted_balance"
+      }
+    }
+  ],
+  "icon": "salvation.png"
+}

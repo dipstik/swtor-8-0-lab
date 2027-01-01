@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.mods.proficient_tracing",
+  "name": "Proficient Tracing",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_time_global_cooldown",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.tracer_missile"
+      }
+    }
+  ],
+  "icon": "powerednet.png"
+}

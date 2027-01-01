@@ -1,0 +1,174 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.corruption.mods.tier1.rally",
+  "name": "Rally",
+  "icon": "sorcsage_rally.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 45.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 2.5
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.sith_inquisitor.cast_time_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_inquisitor.force_ability",
+    "tag.abl.sith_inquisitor.dark_concentration_proccer",
+    "tag.abl.sith_inquisitor.dark_infusion",
+    "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+    "tag.abl.sith_inquisitor.healing_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Rally",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_heal",
+        "tag.abl.sith_inquisitor.dark_infusion",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.dark_concentration_proccer",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.sith_inquisitor.healing_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Rally",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4483984511729935",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "4483984511729939",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              },
+              {
+                "id": "4483984511729943",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4483984511729943"
+                },
+                {
+                  "condition": "4483984511729935"
+                },
+                {
+                  "condition": "4483984511729939"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 1,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.direct_heal",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.sith_inquisitor.cast_time_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_inquisitor.force_ability",
+        "tag.abl.sith_inquisitor.dark_concentration_proccer",
+        "tag.abl.sith_inquisitor.dark_infusion",
+        "tag.abl.sith_inquisitor.enlivening_entropy_dispel",
+        "tag.abl.sith_inquisitor.healing_ability"
+      ]
+    }
+  ]
+}

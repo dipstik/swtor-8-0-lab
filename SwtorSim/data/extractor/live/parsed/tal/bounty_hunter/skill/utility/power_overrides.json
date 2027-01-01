@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.power_overrides",
+  "name": "Power Overrides",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.concussion_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.power_surge"
+      }
+    },
+    {
+      "name": "stat_abl_charges_recharge_time",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.power_surge"
+      }
+    }
+  ],
+  "icon": "vanguard.png"
+}

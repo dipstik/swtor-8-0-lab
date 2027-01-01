@@ -1,0 +1,54 @@
+{
+  "fqn": "abl.state.take_cover_wrapper",
+  "name": "Take Cover",
+  "icon": "takecover.png",
+  "type": "active",
+  "cooldown": 1.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Take Cover",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 0
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

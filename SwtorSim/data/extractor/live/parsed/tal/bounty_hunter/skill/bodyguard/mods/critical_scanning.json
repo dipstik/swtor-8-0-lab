@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.bodyguard.mods.critical_scanning",
+  "name": "Critical Scanning",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.bodyguard.healing_scan"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_kolto_shot.png"
+}

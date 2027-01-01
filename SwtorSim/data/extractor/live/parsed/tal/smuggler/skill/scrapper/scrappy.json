@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.scrapper.scrappy",
+  "name": "Scrappy",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.scrapper.bludgeon"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.quick_shot"
+      }
+    }
+  ],
+  "icon": "bhrattatakigladiator.png"
+}

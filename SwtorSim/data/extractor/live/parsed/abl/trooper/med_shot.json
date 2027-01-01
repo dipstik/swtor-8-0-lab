@@ -1,0 +1,128 @@
+{
+  "fqn": "abl.trooper.med_shot",
+  "name": "Med Shot",
+  "icon": "rapidshots.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.buff.flurry_heal",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.trooper.healing_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Med Shot",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3408262707806503",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3408262707806503"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.035999998450279236,
+                "standard_health_percent_min": 0.01600000075995922,
+                "healing_power_coefficient": 0.5199999809265137,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3408262707806507",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3408262707806507"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.035999998450279236,
+                "standard_health_percent_min": 0.01600000075995922,
+                "healing_power_coefficient": 0.5199999809265137,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.trooper.med_shot_healing",
+        "tag.abl.trooper.direct_heal",
+        "tag.abl.buff.flurry_heal",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.trooper.healing_ability"
+      ]
+    }
+  ]
+}

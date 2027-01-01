@@ -1,0 +1,50 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.abating_defense",
+  "name": "Abating Defense",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_glance_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_glance_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "stat_cbt_force_glance_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "stat_cbt_tech_glance_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.saber_ward"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.defense.guardian_slash"
+      }
+    }
+  ],
+  "icon": "poweredforcebarrier.png"
+}

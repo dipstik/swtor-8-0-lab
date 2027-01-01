@@ -1,0 +1,167 @@
+{
+  "fqn": "abl.jedi_knight.skill.combat.clashing_blast",
+  "name": "Clashing Blast",
+  "icon": "abl_jk_se_clashing_blast.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 4.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.clashing_blast",
+    "tag.abl.jedi_knight.focus_spender"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Clashing Blast_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.5
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 2,
+              "coeff": 2.4725000858306885,
+              "amp": 0.0,
+              "shp_min": 0.22425000369548798,
+              "shp_max": 0.27024999260902405,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.opportune_attack",
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.precision_benefit",
+        "tag.abl.jedi_knight.opportunity",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.clashing_blast",
+        "tag.abl.jedi_knight.focus_spender"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned (Force)",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3409001442181389",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3409001442181389"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.stun",
+        "tag.abl.dispel_type.force",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.clashing_blast",
+        "tag.abl.jedi_knight.focus_spender"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

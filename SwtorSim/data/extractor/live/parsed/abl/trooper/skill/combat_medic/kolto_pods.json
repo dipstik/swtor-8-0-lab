@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.combat_medic.kolto_pods",
+  "name": "Kolto Pods",
+  "icon": "koltotank.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

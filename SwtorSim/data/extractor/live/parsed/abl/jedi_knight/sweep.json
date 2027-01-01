@@ -1,0 +1,182 @@
+{
+  "fqn": "abl.jedi_knight.sweep",
+  "name": "Force Sweep",
+  "icon": "cycloneattack.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.force_sweep",
+    "tag.abl.jedi_knight.focus_spender"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Sweep_1",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.0099999904632568,
+              "amp": 0.0,
+              "shp_min": 0.08100000023841858,
+              "shp_max": 0.12099999934434891,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "actor_1",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 0.5
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.jedi_knight.precision_benefit",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_sweep",
+        "tag.abl.jedi_knight.focus_spender"
+      ],
+      "duration": 0.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Stunned (Physical)",
+      "icon": "stunned.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "812178315674035",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "812178315674035"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.debuff.stun",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_sweep",
+        "tag.abl.jedi_knight.focus_spender"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Force Sweep_3",
+      "branches": [],
+      "tags": [
+        "tag.abl.jedi_knight.recently_hit_by_force_sweep_or_slash",
+        "tag.abl.jedi_knight.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.force_sweep",
+        "tag.abl.jedi_knight.focus_spender"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.mods.tier2.finish_them",
+  "name": "Finish Them",
+  "icon": "shock.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

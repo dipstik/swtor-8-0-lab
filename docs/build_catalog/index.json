@@ -1,0 +1,213 @@
+{
+ "generated": "2026-12-23 20:59:43",
+ "build": "8.0 TANK_BUILD (LV 85)",
+ "fight_profile": "default: 20k boss, 75% melee (kw_bland 0.75, kf 0.15, ef 0.10)",
+ "model_params": {
+  "Assassin/Darkness": {
+   "dw_dynamic": 1.0,
+   "dw_bulwark_flat": 0.1
+  }
+ },
+ "specs": {
+  "Assassin/Darkness": {
+   "file": "assassin_darkness.csv",
+   "states_file": "assassin_darkness_states.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "best_dtps": {
+    "state": "S1",
+    "dtps": 4017.042,
+    "ttl": 164.73,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    },
+    "overrides": {
+     "absorb_active": 0.11,
+     "absorb_passive": 0.04,
+     "accuracy_passive": 0.1,
+     "armor_mult": 1.5,
+     "crit_passive": 0.05,
+     "defense_active": 0.05,
+     "defense_passive": 0.06,
+     "dr_active": 0.05,
+     "dr_e": 0.2,
+     "dr_passive": 0.07,
+     "endurance_pct": 0.1,
+     "resist_passive": 0.02,
+     "shield_active": 0.18,
+     "shield_passive": 0.15
+    }
+   },
+   "worst_dtps": {
+    "state": "S1",
+    "dtps": 4017.042,
+    "ttl": 164.73,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   },
+   "best_ttl": {
+    "state": "S1",
+    "dtps": 4017.042,
+    "ttl": 164.73,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   }
+  },
+  "Juggernaut/Immortal": {
+   "file": "juggernaut_immortal.csv",
+   "states_file": "juggernaut_immortal_states.json",
+   "n_combos": 6561,
+   "n_states": 4,
+   "best_dtps": {
+    "state": "S1",
+    "dtps": 4680.424,
+    "ttl": 136.018,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    },
+    "overrides": {
+     "absorb_active": 0.03,
+     "absorb_passive": 0.0,
+     "accuracy_passive": 0.1,
+     "armor_mult": 0.765,
+     "crit_passive": 0.05,
+     "defense_active": 0.142222,
+     "defense_passive": 0.03,
+     "dr_active": 0.070833,
+     "dr_e": 0.15,
+     "dr_passive": 0.06,
+     "endurance_pct": 0.05,
+     "resist_active": 0.07,
+     "resist_passive": 0.0,
+     "shield_passive": 0.19
+    }
+   },
+   "worst_dtps": {
+    "state": "S4",
+    "dtps": 5000.951,
+    "ttl": 127.301,
+    "choices": {
+     "L23": 2,
+     "L27": 1,
+     "L39": 1,
+     "L43": 2,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   },
+   "best_ttl": {
+    "state": "S1",
+    "dtps": 4680.424,
+    "ttl": 136.018,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   }
+  },
+  "Powertech/Shield Tech": {
+   "file": "powertech_shield_tech.csv",
+   "states_file": "powertech_shield_tech_states.json",
+   "n_combos": 6561,
+   "n_states": 6,
+   "best_dtps": {
+    "state": "S1",
+    "dtps": 4793.302,
+    "ttl": 132.815,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    },
+    "overrides": {
+     "absorb_active": 0.252592,
+     "absorb_passive": 0.04,
+     "accuracy_passive": 0.1,
+     "armor_mult": 0.765,
+     "crit_passive": 0.05,
+     "defense_passive": 0.04,
+     "dr_active": 0.046667,
+     "dr_e": 0.1,
+     "dr_passive": 0.09,
+     "endurance_pct": 0.05,
+     "resist_passive": 0.0,
+     "shield_active": 0.08,
+     "shield_passive": 0.17
+    }
+   },
+   "worst_dtps": {
+    "state": "S4",
+    "dtps": 5239.974,
+    "ttl": 121.494,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 2,
+     "L43": 2,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   },
+   "best_ttl": {
+    "state": "S1",
+    "dtps": 4793.302,
+    "ttl": 132.815,
+    "choices": {
+     "L23": 1,
+     "L27": 1,
+     "L39": 1,
+     "L43": 1,
+     "L51": 1,
+     "L64": 1,
+     "L68": 1,
+     "L73": 1
+    }
+   }
+  }
+ }
+}

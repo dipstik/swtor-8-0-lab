@@ -1,0 +1,38 @@
+{
+  "fqn": "abl.jedi_knight.valorous_call",
+  "name": "Valorous Call",
+  "icon": "auraOfCertainty.png",
+  "type": "active",
+  "cooldown": 180.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "812186905608467",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 30,
+        "tags": [
+          "tag.abl.jedi_knight.centering_stacks"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "812186905608467"
+    }
+  },
+  "effects": []
+}

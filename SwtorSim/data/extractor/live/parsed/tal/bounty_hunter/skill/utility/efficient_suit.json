@@ -1,0 +1,73 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.efficient_suit",
+  "name": "Efficient Suit",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.grapple"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.shoulder_cannon_custom"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.electro_dart"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.carbonize"
+      },
+      "enum_type": "modStatType_PercentOfBase"
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_ap"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_custom_ap"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_custom_ap_volley"
+      }
+    }
+  ],
+  "icon": "abl_bh_pt_efficent_suit.png"
+}

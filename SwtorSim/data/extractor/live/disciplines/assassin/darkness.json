@@ -1,0 +1,145 @@
+{
+  "fqn": "dis.assassin.darkness",
+  "tab_name": "Assassin",
+  "package_name": "Darkness",
+  "active_abilities": [
+    "abl.sith_inquisitor.shock",
+    "abl.sith_inquisitor.stealth",
+    "abl.sith_inquisitor.mark_of_power_passive",
+    "abl.sith_inquisitor.force_slow",
+    "abl.sith_inquisitor.mass_mind_control",
+    "abl.sith_inquisitor.lacerate",
+    "abl.sith_inquisitor.assassins_training",
+    "abl.sith_inquisitor.maul",
+    "abl.sith_inquisitor.seethe",
+    "abl.sith_inquisitor.force_speed",
+    "abl.sith_inquisitor.mind_control",
+    "abl.sith_inquisitor.jolt",
+    "abl.sith_inquisitor.thrash",
+    "abl.sith_inquisitor.electrocution",
+    "abl.sith_inquisitor.unbreakable_will",
+    "abl.sith_inquisitor.mind_trap",
+    "abl.sith_inquisitor.deflection",
+    "abl.flurry.sith_inquisitor.saber_strike_optimize",
+    "abl.sith_inquisitor.phantom_stride",
+    "abl.sith_inquisitor.exploitive_strikes",
+    "abl.sith_inquisitor.force_cloak",
+    "tal.sith_inquisitor.skill.thrashing_blades",
+    "tal.sith_inquisitor.skill.utility.haunted_dreams",
+    "abl.sith_inquisitor.recklessness",
+    "abl.sith_inquisitor.skill.darkness.energize",
+    "abl.sith_inquisitor.skill.darkness.mounting_darkness",
+    "abl.sith_inquisitor.skill.darkness.harnessed_darkness",
+    "abl.sith_inquisitor.skill.darkness.wither",
+    "abl.sith_inquisitor.skill.darkness.shroud_of_darkness",
+    "abl.sith_inquisitor.skill.darkness.lightning_reflexes",
+    "abl.sith_inquisitor.skill.darkness.assassinate_plus",
+    "abl.sith_inquisitor.skill.darkness.discharge_dark",
+    "abl.sith_inquisitor.skill.darkness.redirected_wrath",
+    "abl.sith_inquisitor.skill.darkness.depredating_volts",
+    "abl.sith_inquisitor.skill.darkness.lightning_recovery",
+    "abl.sith_inquisitor.guard",
+    "abl.sith_inquisitor.skill.darkness.dark_ward",
+    "abl.sith_inquisitor.force_shroud",
+    "abl.sith_inquisitor.skill.darkness.conspirators_cloak",
+    "abl.sith_inquisitor.skill.darkness.force_pull",
+    "abl.sith_inquisitor.skill.darkness.premonition",
+    "abl.sith_inquisitor.dark_charge",
+    "tal.sith_inquisitor.skill.darkness.electrify",
+    "tal.sith_inquisitor.skill.darkness.dark_bastion",
+    "tal.sith_inquisitor.skill.darkness.torment",
+    "tal.sith_inquisitor.skill.darkness.blood_of_sith",
+    "tal.sith_inquisitor.skill.darkness.dark_bulwark",
+    "tal.sith_inquisitor.skill.darkness.swelling_shadows"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier2.antagonizing_volts"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier2.energized_volts"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier2.chained_volts"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_inquisitor.spike"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier1.energized_shock"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier3.dusk_ward"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier3.twilight_ward"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.darkness.mods.tier3.gloom_ward"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_inquisitor.skill.darkness.mods.passive.dark_forces"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.darkness.mods.passive.reckless_defense"
+      ],
+      "3": [
+        "abl.sith_inquisitor.overcharge_saber"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.formless_phantom"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.fade"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.dark_stability"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.obfuscating_speed"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_inquisitor.overload"
+      ],
+      "2": [
+        "abl.sith_inquisitor.severing_slash"
+      ],
+      "3": [
+        "abl.sith_inquisitor.whirlwind"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.reapers_rush"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.avoidance"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.shroud_of_madness"
+      ]
+    }
+  }
+}

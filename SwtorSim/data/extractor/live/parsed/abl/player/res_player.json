@@ -1,0 +1,125 @@
+{
+  "fqn": "abl.player.res_player",
+  "name": "Revive",
+  "icon": "revive.png",
+  "type": "active",
+  "cooldown": 900.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 6.0
+  },
+  "target_rule": "friendly_dead",
+  "max_range": 1.0,
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "2437999530869083",
+        "type": "is_not_in_combat",
+        "negated": false,
+        "actor": "caster"
+      },
+      {
+        "id": "2437999530869084",
+        "type": "is_player",
+        "negated": false,
+        "actor": "target"
+      },
+      {
+        "id": "2437999530869086",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.pvp.in_arena"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "2437999530869083"
+        },
+        {
+          "condition": "2437999530869084"
+        },
+        {
+          "condition": "2437999530869086"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Revive_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 7381586163280004179
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tag"
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "7381586163280004179"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "offer_revive",
+        "is_multi_target": false
+      },
+      "duration": 600.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

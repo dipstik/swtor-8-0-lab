@@ -1,0 +1,334 @@
+{
+ "spec": "Juggernaut/Vengeance",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 2,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 1.35,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.11
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   1.35
+  ],
+  "Damage bonus": [
+   0.05,
+   0.11
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Deep Cuts",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Major Fracture",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Shatter Burst",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Overwhelming Slashes",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Projected Scream",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Path Carver",
+    "delta": {
+     "damage_done_modifier_percentage": 0.15
+    }
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Bleeding Pommel",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Bleeding Offense",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Skewering Strike",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Furious Power",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Bloodbound",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Blood Rites",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Extending Roar",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Warmonger",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Unyielding",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "War Master",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Hardened Defense",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Payback",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Saber Reflect",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Intimidating Roar",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Mad Dash",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Pooled Hatred",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Crushing Fist",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Through Passion",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 1,
+ "perf_options": [
+  "L27c3 Path Carver"
+ ],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Major Fracture"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "name": "Bleeding Offense"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Blood Rites"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "name": "Hardened Defense"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "name": "Payback"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Intimidating Roar"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Mad Dash"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "name": "Crushing Fist"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "name": "Through Passion"
+  }
+ ],
+ "n_nonflat_options": 9,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 1.35,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.11
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     1.35
+    ],
+    "Damage bonus": [
+     0.05,
+     0.11
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:3 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 3,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.15
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 1.35,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.26
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     1.35
+    ],
+    "Damage bonus": [
+     0.05,
+     0.26
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

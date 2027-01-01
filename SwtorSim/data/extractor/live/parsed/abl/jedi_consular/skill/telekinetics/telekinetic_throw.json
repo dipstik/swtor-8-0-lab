@@ -1,0 +1,703 @@
+{
+  "fqn": "abl.jedi_consular.skill.telekinetics.telekinetic_throw",
+  "name": "Kinetic Channel",
+  "icon": "abl_sage_tele_tele_throw_plus.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.jedi_consular.force_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.telekinetic_ability",
+    "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+    "tag.abl.jedi_consular.telekinetic_throw"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4989287414104385",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 10.0
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      },
+      {
+        "id": "4989287414104387",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "tal.jedi_consular.skill.inner_strength",
+        "ints": {
+          "rank": 1
+        }
+      },
+      {
+        "id": "4989287414104389",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 9.0
+        },
+        "ints": {
+          "resource_type": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "4989287414104385"
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "4989287414104387"
+            },
+            {
+              "condition": "4989287414104389"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Kinetic Channel_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989287414104391",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.sith_inquisitor.harness_shadows"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989287414104391"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989287414104395",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 10.0
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              },
+              {
+                "id": "4989287414104397",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_consular.skill.inner_strength",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "4989287414104399",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 9.0
+                },
+                "ints": {
+                  "resource_type": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "4989287414104395"
+                },
+                {
+                  "op": "and",
+                  "operands": [
+                    {
+                      "condition": "4989287414104397"
+                    },
+                    {
+                      "condition": "4989287414104399"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 0.6899999976158142,
+              "amp": 0.0,
+              "shp_min": 0.0689999982714653,
+              "shp_max": 0.0689999982714653,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            3
+          ],
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_channeling_ended",
+              "bools": {
+                "is_successful": true
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.jedi_consular.telekinetic_throw_debuff"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.jedi_consular.harness_shadows"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            },
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.jedi_consular.force_potency"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.periodic_damage",
+        "tag.abl.sith_inquisitor.demolish_and_crushing_darkness_shared_dot",
+        "tag.abl.debuff.damage_over_time",
+        "tag.abl.jedi_consular.mind_crush_dot",
+        "tag.abl.dispel_type.purge_only",
+        "tag.abl.debuff.crush",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4989287414104407",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4989287414104407"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.jedi_consular.telekinetic_throw_debuff",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Force)",
+      "icon": "movementslowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "4989287414104415",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "gt",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4989287414104415"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.jedi_consular.telekinetic_throw_debuff",
+        "tag.abl.dispel_type.force",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Unshakable",
+      "icon": "unleash.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "grant_immunity",
+              "tags": [
+                "tag.abl.debuff.interrupt"
+              ],
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.interrupt_immunity",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Kinetic Channel",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989287414104429",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.jedi_consular.skill.inner_strength",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4989287414104429"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 9.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "spend_force",
+              "floats": {
+                "amount": 10.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ]
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kinetic Channel",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "abl.jedi_consular.project"
+              ],
+              "floats": {
+                "amount": 1.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 133,
+                "actor": 3,
+                "nr_occurances": 1,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.jedi_consular.mind_crush_dot"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.jedi_consular.mind_crush_dot"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "tags": [
+                "tag.abl.jedi_consular.project",
+                "tag.abl.jedi_consular.project_true"
+              ],
+              "ints": {
+                "actor": 1,
+                "damage_type": 1,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "effResults": [
+                "effResultCrit"
+              ]
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics_buff",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.telekinetic_throw_telekinetics",
+        "tag.abl.jedi_consular.telekinetic_throw"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 8.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

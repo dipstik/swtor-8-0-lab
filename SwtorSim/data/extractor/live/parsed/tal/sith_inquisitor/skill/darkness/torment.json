@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.darkness.torment",
+  "name": "Torment",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_accuracy_reduced_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.lacerate"
+      }
+    }
+  ],
+  "icon": "abl_si_as_torment.png"
+}

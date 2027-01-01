@@ -1,0 +1,72 @@
+{
+  "fqn": "abl.smuggler.skill.sawbones.mods.tier3.kolto_mark",
+  "name": "Kolto Mark",
+  "icon": "upgrade_damageSustained.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Kolto Mark_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "apply_conditional_stat_mod",
+              "floats": {
+                "amount_max": 0.10000000149011612,
+                "amount_min": 0.10000000149011612,
+                "amount_percent": 0.0,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 83,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "component_target": 1,
+                "amplifier_spec": 0,
+                "amplifier_target": 2,
+                "amplifier_value_type": 1,
+                "conditional_tag": "tag.abl.smuggler.kolto_cloud_nano_mark"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "conditional_tag": "tag.abl.smuggler.kolto_cloud_nano_mark"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fqn": "tal.jedi_knight.skill.defense.stasis_mastery",
+  "name": "Stasis Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_channeling",
+      "value": null,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.force_stasis"
+      },
+      "enum_type": "modStatType_LimitMax"
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.force_stasis"
+      }
+    },
+    {
+      "name": "STAT_cbt_threat_generated_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.force_stasis"
+      }
+    }
+  ],
+  "icon": "carbonized.png"
+}

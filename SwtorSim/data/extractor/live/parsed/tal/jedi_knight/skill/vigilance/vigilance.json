@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.jedi_knight.skill.vigilance.vigilance",
+  "name": "Vigilance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.vigilance.overhead_slash"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.blade_storm"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.leaping_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.overhead_slash_burning_offense_dmg"
+      }
+    }
+  ],
+  "icon": "auraofcertainty.png"
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.advanced_prototype.energy_burn",
+  "name": "Energy Burn",
+  "icon": "pt_pass_energy_burn.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

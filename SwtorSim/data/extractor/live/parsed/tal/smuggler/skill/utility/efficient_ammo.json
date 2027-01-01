@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.utility.efficient_ammo",
+  "name": "Efficient Ammo",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.sweeping_gunfire"
+      }
+    }
+  ],
+  "icon": "abl_sm_gs_efficient_ammo.png"
+}

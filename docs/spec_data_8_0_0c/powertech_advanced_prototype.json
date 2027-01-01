@@ -1,0 +1,8191 @@
+{
+ "patch": "8.0.0c",
+ "class": "Powertech",
+ "spec": "Advanced Prototype",
+ "class_folder": "powertech",
+ "source": "disciplines/powertech/advanced_prototype.json",
+ "tree": [
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.retracted_refresh",
+   "name": "Retracted Refresh"
+  },
+  {
+   "level": 23,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.jugular",
+   "name": "Jugular"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.easy_prey",
+   "name": "Easy Prey"
+  },
+  {
+   "level": 27,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.second_contract",
+   "name": "Manhunter"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.jet_charge",
+   "name": "Jet Charge"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.skill.utility.reel_and_rattle",
+   "name": "Reel and Rattle"
+  },
+  {
+   "level": 39,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.power_burst",
+   "name": "Power Burst"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.heat_zone",
+   "name": "Heat Zone"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.lingering_heat",
+   "name": "Lingering Heat"
+  },
+  {
+   "level": 43,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_yield",
+   "name": "Advanced Yield"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_shielding",
+   "name": "Advanced Shielding"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.stealth_scan",
+   "name": "Advanced Terminator Droid"
+  },
+  {
+   "level": 51,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.utility.pyro_shield",
+   "name": "Pyro Shield"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.skill.utility.gyroscopic_alignment_jets",
+   "name": "Gyroscopic Alignment Jets"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "fqn": "tal.bounty_hunter.skill.utility.iron_will",
+   "name": "Iron Will"
+  },
+  {
+   "level": 64,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.utility.reflective_armor",
+   "name": "Reflective Armor"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.skill.utility.hitman",
+   "name": "Hitman"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.skill.utility.suppressive_tools",
+   "name": "Suppressive Tools"
+  },
+  {
+   "level": 68,
+   "column": 1,
+   "fqn": "abl.bounty_hunter.skill.utility.shield_cannon",
+   "name": "Shield Cannon"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "fqn": "abl.bounty_hunter.hydraulic_overrides_powertech",
+   "name": "Hydraulic Overrides"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "fqn": "abl.bounty_hunter.electro_dart",
+   "name": "Electro Dart"
+  },
+  {
+   "level": 73,
+   "column": 1,
+   "fqn": "tal.bounty_hunter.skill.utility.enhanced_paralytics",
+   "name": "Enhanced Paralytics"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "fqn": "tal.bounty_hunter.skill.utility.sonic_rebounder",
+   "name": "Sonic Rebounder"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "fqn": "tal.bounty_hunter.skill.utility.efficient_suit",
+   "name": "Efficient Suit"
+  }
+ ],
+ "entries": {
+  "abl.bounty_hunter.sonic_missile": {
+   "fqn": "abl.bounty_hunter.sonic_missile",
+   "name": "Sonic Missile",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/sonic_missile.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Hitman",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sonic Missile_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sonic Missile_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Sonic Missile_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.utility.sonic_rebounder",
+      "is_friend",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Sonic Rebounder",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Hitman",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.explosive_fuel": {
+   "fqn": "abl.bounty_hunter.explosive_fuel",
+   "name": "Explosive Fuel",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/explosive_fuel.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Explosive Fuel",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Explosive Fuel",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Explosive Fuel",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Mandalorian Iron",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Explosive Fuel",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.2,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Mandalorian Iron",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Explosive Fuel",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.2,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Mandalorian Iron",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Explosive Fuel",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.2,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.01,
+     "max": 0.01,
+     "value": 0.01,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Mandalorian Iron",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Explosive Fuel",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.2,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.35,
+     "max": 0.35,
+     "value": 0.35,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coolant",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.35,
+     "max": 0.35,
+     "value": 0.35,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coolant",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 0.35,
+     "max": 0.35,
+     "value": 0.35,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coolant",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 0.35,
+     "max": 0.35,
+     "value": 0.35,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coolant",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": true
+      }
+     ],
+     "effect": "Specialist Package",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": true
+      }
+     ],
+     "effect": "Specialist Package",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": true
+      }
+     ],
+     "effect": "Specialist Package",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": true
+      }
+     ],
+     "effect": "Specialist Package",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_refresh"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ],
+     "effect": "Specialist Package",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flamethrower_ability"
+     ],
+     "stat_id": 135,
+     "amount": 0.25,
+     "effect": "Explosive Fuel",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flamethrower_ability"
+     ],
+     "stat_id": 136,
+     "amount": 0.25,
+     "effect": "Explosive Fuel",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.magnetic_blast"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.shatter_slug"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.deadly_onslaught"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.shield_tech.heat_blast"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.firebug.immolate"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.firebug.scorch"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Pressure Overrides",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Explosive Fuel",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Explosive Fuel",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Explosive Fuel",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Explosive Fuel",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Mandalorian Iron",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Coolant",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Specialist Package",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Specialist Package",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Pressure Overrides",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.vent_heat": {
+   "fqn": "abl.bounty_hunter.vent_heat",
+   "name": "Vent Heat",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/vent_heat.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.vent_heat"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.heat_ability"
+     ],
+     "stat_id": 69,
+     "amount": -1.0,
+     "effect": "Vent Heat",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Vent Heat",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Vent Heat",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Vent Heat",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Vent Heat",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Vent Heat",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.carbonize": {
+   "fqn": "abl.bounty_hunter.carbonize",
+   "name": "Carbonize",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/carbonize.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Carbonize",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Carbonized",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.5
+    }
+   ]
+  },
+  "abl.bounty_hunter.hunters_boon_passive": {
+   "fqn": "abl.bounty_hunter.hunters_boon_passive",
+   "name": "Hunter's Boon",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/hunters_boon_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.buff.social"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_damage_bonus",
+     "raw": "STAT_cbt_force_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_damage_bonus",
+     "raw": "STAT_cbt_melee_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_damage_bonus",
+     "raw": "STAT_cbt_ranged_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_damage_bonus",
+     "raw": "STAT_cbt_tech_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_force",
+     "raw": "stat_cbt_healing_power_force",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_tech",
+     "raw": "stat_cbt_healing_power_tech",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "mastery",
+     "raw": "STAT_att_mastery",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Hunter's Boon",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unnatural Might",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mark of Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Coordination",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hunter's Boon",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.deadly_onslaught": {
+   "fqn": "abl.bounty_hunter.deadly_onslaught",
+   "name": "Deadly Onslaught",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/deadly_onslaught.json",
+   "cooldown": 20.0,
+   "activation": {
+    "type": "channel",
+    "duration": 3.0
+   },
+   "target_rule": "ground",
+   "tags": [
+    "tag.abl.bounty_hunter.aoe_ability",
+    "tag.abl.bounty_hunter.heat_cost_channel",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.deadly_onslaught",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.jetpack_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect",
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_3",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_3",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Deadly Onslaught",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect",
+      "has_specified_resource_amount"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_2",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_tick",
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Deadly Onslaught_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.rapid_shots": {
+   "fqn": "abl.bounty_hunter.rapid_shots",
+   "name": "Rapid Shots",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/rapid_shots.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.bounty_hunter.blaster_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Rapid Shots",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_not_dual_wielding"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Rapid Shots",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.kolto_overload": {
+   "fqn": "abl.bounty_hunter.kolto_overload",
+   "name": "Kolto Overload",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/kolto_overload.json",
+   "cooldown": 180.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Health Monitor",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.0,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Health Monitor",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.0,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Health Monitor",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.0,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "gt",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Health Monitor",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "interval_s": 1.0,
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 8.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.bounty_hunter.skill.firebug.automated_defenses",
+       "negated": false
+      }
+     ],
+     "effect": "Kolto Overload",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Kolto Overload",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 35.0
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 60.0
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.utility.kolto_surge",
+         "negated": true
+        },
+        {
+         "type": "if_health",
+         "negated": false,
+         "comparison": "lte",
+         "health_percent": 45.0
+        },
+        {
+         "type": "has_effect",
+         "negated": false
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_health",
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Health Monitor",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 60.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.shield_tech.coolant",
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 8.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.firebug.automated_defenses"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Health Monitor",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_health",
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.shield_tech.coolant",
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "tal.bounty_hunter.skill.utility.kolto_surge",
+      "if_health",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 8.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.firebug.automated_defenses"
+     ],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Kolto Overload",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.utility.efficient_suit"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.close_and_personal": {
+   "fqn": "abl.bounty_hunter.close_and_personal",
+   "name": "Close and Personal",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/close_and_personal.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.energy_shield"
+     ],
+     "stat_id": 65,
+     "amount": 3.0,
+     "effect": "Close and Personal_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.pyro_shield"
+     ],
+     "stat_id": 65,
+     "amount": 3.0,
+     "effect": "Close and Personal_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Close and Personal_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Close and Personal_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Close and Personal_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.utility.reflective_armor",
+      "in_range",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.grapple": {
+   "fqn": "abl.bounty_hunter.grapple",
+   "name": "Grapple",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/grapple.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.rocket_punch"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Reel and Rattle",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.firebug.flaming_fist"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Reel and Rattle",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Grapple_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Grapple_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "if_spell_hit",
+      "abl.bounty_hunter.skill.utility.reel_and_rattle"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Grapple",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Grapple",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Reel and Rattle",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Reel and Rattle",
+     "trigger": [
+      "on_damage_dealt",
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Stunned (Tech)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Grapple_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Heat Chain",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.rocket_punch": {
+   "fqn": "abl.bounty_hunter.rocket_punch",
+   "name": "Rocket Punch",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/rocket_punch.json",
+   "cooldown": 9.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.rocket_punch",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.gauntlet_ability",
+    "tag.abl.bounty_hunter.jetpack_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Rocket Punch",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Rocket Punch",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.recharge_and_reload": {
+   "fqn": "abl.bounty_hunter.recharge_and_reload",
+   "name": "Recharge and Reload",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/recharge_and_reload.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 15.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.player.rest_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Recharge and Reload",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recharge and Reload",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recharge and Reload",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recharge and Reload",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Recharge and Reload",
+     "trigger": [
+      "on_channeling_ended"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.flame_sweep": {
+   "fqn": "abl.bounty_hunter.flame_sweep",
+   "name": "Flame Sweep",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/flame_sweep.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.bounty_hunter.aoe_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.flame_sweep",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Flame Sweep",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.rail_shot": {
+   "fqn": "abl.bounty_hunter.rail_shot",
+   "name": "Rail Shot",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/rail_shot.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.rail_shot",
+    "tag.abl.bounty_hunter.blaster_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Rail Shot_1",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Rail Shot_1",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 0.5
+    }
+   ]
+  },
+  "abl.bounty_hunter.quell": {
+   "fqn": "abl.bounty_hunter.quell",
+   "name": "Quell",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/quell.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Quell",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Quell",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.neural_dart": {
+   "fqn": "abl.bounty_hunter.neural_dart",
+   "name": "Neural Dart",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/neural_dart.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Neural Dart_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Neural Dart_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.energy_shield": {
+   "fqn": "abl.bounty_hunter.energy_shield",
+   "name": "Energy Shield",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/energy_shield.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.bounty_hunter.shield_ability",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Energy Shield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Energy Shield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Energy Shield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.25,
+     "max": 0.25,
+     "value": 0.25,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Energy Shield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "abl_time_pushback_modifier_percentage",
+     "raw": "STAT_abl_time_pushback_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.bounty_hunter.skill.utility.power_shield",
+       "negated": false
+      }
+     ],
+     "effect": "Energy Shield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.bounty_hunter.skill.utility.power_shield",
+       "negated": false
+      }
+     ],
+     "effect": "Energy Shield",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Energy Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Energy Shield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.utility.power_shield"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Unshakable",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Energy Shield",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Energy Shield",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.utility.trauma_regulators"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Trauma Regulators",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.determination": {
+   "fqn": "abl.bounty_hunter.determination",
+   "name": "Determination",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/determination.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.is_jailbreak",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Determination",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.bounty_hunter.skill.utility.battering_ram": {
+   "fqn": "tal.bounty_hunter.skill.utility.battering_ram",
+   "name": "Battering Ram",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/battering_ram.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.puncture": {
+   "fqn": "tal.bounty_hunter.skill.puncture",
+   "name": "Puncture",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/puncture.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "armor_penetration",
+     "raw": "STAT_cbt_armor_penetration",
+     "value": 0.6,
+     "source": "tal.bounty_hunter.skill.puncture"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.puncture"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.puncture"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.utility.adaptable_assailant": {
+   "fqn": "tal.bounty_hunter.skill.utility.adaptable_assailant",
+   "name": "Adaptable Assailant",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/adaptable_assailant.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.prototype_armor": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.prototype_armor",
+   "name": "Prototype Armor",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/prototype_armor.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Prototype Armor",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Prototype Armor_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Prototype Armor",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Prototype Armor_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Prototype Armor",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Prototype Armor_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 15.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Prototype Armor",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Prototype Armor_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_taken",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Prototype Armor_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Prototype Armor",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.shatter_slug": {
+   "fqn": "abl.bounty_hunter.shatter_slug",
+   "name": "Shatter Slug",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/shatter_slug.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.bounty_hunter.shatter_slug",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shatter Slug_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Shatter Slug_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Shatter Slug",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Shatter Slug",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.thermal_detonator": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.thermal_detonator",
+   "name": "Thermal Detonator",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/thermal_detonator.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_tech_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_tech_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Susceptible (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Thermal Detonator_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Thermal Detonator",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_tech_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_tech_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Susceptible (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Thermal Detonator_1",
+       "trigger": [
+        {
+         "trigger": "on_travel_complete"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 4,
+       "via_name": "Thermal Detonator",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "tal.bounty_hunter.skill.innovative_ordnance.mods.heavy_shrapnel",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 8,
+       "via_name": "Thermal Detonator",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_primary_target",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.rocket_punch"
+     ],
+     "stat_id": 69,
+     "amount": -1.0,
+     "effect": "Powered Detonator",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.shoulder_cannon_damage"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Powered Detonator",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Thermal Detonator_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Thermal Detonator_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.3
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Susceptible (Tech)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Burning (Thermal Detonator)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.innovative_ordnance.early_ignition"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Magnetic Resonance",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Magnetic Resonance",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 3.4
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.innovative_ordnance.mods.heavy_shrapnel"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 3.4
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Susceptible (Tech)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Burning (Thermal Detonator)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Powered Detonator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Powered Detonator",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Thermal Detonator",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 3.4
+    },
+    {
+     "effect": "Powered Detonator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Powered Detonator",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.high_energy_gas_cylinder": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.high_energy_gas_cylinder",
+   "name": "High Energy Gas Cylinder",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/high_energy_gas_cylinder.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_type_energy_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_type_energy_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.07,
+     "max": 0.07,
+     "value": 0.07,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.bounty_hunter.skill.advanced_prototype.blood_tracker",
+       "negated": false
+      }
+     ],
+     "effect": "High Energy Gas Cylinder_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_type_kinetic_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_type_kinetic_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.07,
+     "max": 0.07,
+     "value": 0.07,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.bounty_hunter.skill.advanced_prototype.blood_tracker",
+       "negated": false
+      }
+     ],
+     "effect": "High Energy Gas Cylinder_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_type_energy_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_type_energy_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "High Energy Gas Cylinder_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_type_kinetic_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_type_kinetic_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "High Energy Gas Cylinder_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 1.05,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 2.1,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 3.15,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 1.05,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 2.1,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 3.15,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 1.05,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 2.1,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 3.15,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 1.05,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 2.1,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.energy_burst_dmg"
+     ],
+     "stat_id": 79,
+     "amount": 3.15,
+     "effect": "Energy Lode",
+     "gates": [
+      {
+       "type": "if_stack_charge",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.advanced_prototype.blood_tracker"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_2",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 28800.0
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 28800.0
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect",
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 28800.0
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation",
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "High Energy Gas Cylinder_5",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 28800.0
+    },
+    {
+     "effect": "Energy Lode",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 28800.0
+    },
+    {
+     "effect": "High Energy Gas Cylinder_2",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.special.power_yield": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.special.power_yield",
+   "name": "Power Yield",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/special/power_yield.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": 0.4,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.4,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 5,
+      "max": 5
+     },
+     "gates": null,
+     "effect": "Power Yield",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 5,
+      "max": 5
+     },
+     "gates": null,
+     "effect": "Power Yield",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Power Yield",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.powerlode": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.powerlode",
+   "name": "Powerlode",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/powerlode.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "stat_id": 135,
+     "amount": 1.0,
+     "effect": "Powerlode_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.trooper.skill.tactics.cell_burst"
+     ],
+     "stat_id": 135,
+     "amount": 1.0,
+     "effect": "Powerlode_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Powerlode_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.flame_detonation": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.flame_detonation",
+   "name": "Flame Detonation",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/flame_detonation.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Flame Detonation_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.energy_rebounder": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.energy_rebounder",
+   "name": "Energy Rebounder",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/energy_rebounder.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Energy Rebounder_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Rebounder_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Redoubt",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_base": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_base",
+   "name": "Personal Heavy Ordnance",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/shoulder_cannon_base.json",
+   "cooldown": 1.5,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.bounty_hunter.shoulder_cannon_charges"
+     ],
+     "amount_min": 1.0,
+     "amount_max": 1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.bounty_hunter.shoulder_cannon_charges"
+     ],
+     "amount_min": 3.0,
+     "amount_max": 3.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.bounty_hunter.skill.advanced_prototype.power_loaders",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 300.0
+    },
+    {
+     "effect": "Missile Loader",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Missile Loader",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 20.0
+    },
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 300.0
+    },
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 300.0
+    },
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 300.0
+    },
+    {
+     "effect": "Personal Heavy Ordnance_5",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+     ],
+     "negated": [],
+     "duration": 300.0
+    },
+    {
+     "effect": "Personal Heavy Ordnance",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.energy_burst": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.energy_burst",
+   "name": "Energy Burst",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/energy_burst.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.bounty_hunter.energy_burst",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.thermal_detonator_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.16,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 79,
+     "amount": 0.16,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.thermal_detonator_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.12,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 79,
+     "amount": 0.12,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.thermal_detonator_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.08,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 79,
+     "amount": 0.08,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.thermal_detonator_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.04,
+     "effect": "Power Burst",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 79,
+     "amount": 0.04,
+     "effect": "Power Burst",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Energy Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Energy Burn",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Lingering Heat",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Energy Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Energy Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Energy Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Energy Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Power Burst",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.retractable_blade": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.retractable_blade",
+   "name": "Retractable Blade",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/retractable_blade.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.gauntlet_ability",
+    "tag.abl.bounty_hunter.meltdown_proc",
+    "tag.abl.bounty_hunter.rb"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Retractable Blade",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_apply",
+      "on_refresh",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.prototype_rail",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_apply",
+      "on_refresh",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.prototype_rail",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Retractable Blade",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_refresh"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.retracted_refresh"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Retractable Blade",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos"
+     ],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Bleeding (Retractable Blade)",
+     "trigger": [
+      "on_refresh"
+     ],
+     "gates": [
+      "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.retracted_refresh"
+     ],
+     "negated": [],
+     "duration": 18.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.sonic_defense": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.sonic_defense",
+   "name": "Sonic Defense",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/sonic_defense.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sonic Defense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sonic Defense_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.bounty_hunter.sonic_missile",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sonic Defense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sonic Defense_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.bounty_hunter.sonic_missile",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sonic Defense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sonic Defense_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.bounty_hunter.sonic_missile",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sonic Defense",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sonic Defense_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.bounty_hunter.sonic_missile",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sonic Defense_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sonic Defense",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.energy_burn": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.energy_burn",
+   "name": "Energy Burn",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/energy_burn.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.prototype_particle_accelerator": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.prototype_particle_accelerator",
+   "name": "Prototype Particle Accelerator",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/prototype_particle_accelerator.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.rail_shot"
+     ],
+     "stat_id": 69,
+     "amount": -1.0,
+     "effect": "Prototype Particle Accelerator",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Prototype Particle Accelerator_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Prototype Particle Accelerator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Prototype Particle Accelerator",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_ap": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_ap",
+   "name": "Personal Heavy Ordnance Salvo",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/shoulder_cannon_ap.json",
+   "cooldown": 1.5,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Personal Heavy Ordnance Salvo",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "eff_condition_enum[96]"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.prototype_rail": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.prototype_rail",
+   "name": "Prototype Rail",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/prototype_rail.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.rail_shot"
+     ],
+     "stat_id": 166,
+     "amount": 0.3,
+     "effect": "Prototype Rail_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Prototype Rail_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Prototype Rail_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Prototype Rail",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.magnetic_blast": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.magnetic_blast",
+   "name": "Magnetic Blast",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/magnetic_blast.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.magnetic_blast",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Magnetic Blast",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.bounty_hunter.skill.utility.prototype_electro_surge": {
+   "fqn": "tal.bounty_hunter.skill.utility.prototype_electro_surge",
+   "name": "Prototype Electro Surge",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/prototype_electro_surge.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -15.0,
+     "source": "tal.bounty_hunter.skill.utility.prototype_electro_surge"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.utility.torque_boosters": {
+   "fqn": "tal.bounty_hunter.skill.utility.torque_boosters",
+   "name": "Torque Boosters",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/torque_boosters.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 4.0,
+     "source": "tal.bounty_hunter.skill.utility.torque_boosters"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems",
+   "name": "Prototype Weapon Systems",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/prototype_weapon_systems.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_damage",
+     "raw": "STAT_cbt_tech_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_damage",
+     "raw": "STAT_cbt_ranged_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_damage",
+     "raw": "STAT_cbt_tech_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_damage",
+     "raw": "STAT_cbt_tech_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_damage",
+     "raw": "STAT_cbt_tech_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_damage",
+     "raw": "STAT_cbt_tech_critical_damage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_weapon_systems"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.power_loaders": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.power_loaders",
+   "name": "Power Loaders",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/power_loaders.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.15,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+    },
+    {
+     "op": "stat_change",
+     "stat": "eff_charges_max",
+     "raw": "STAT_eff_charges_max",
+     "value": 3.0,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "value": 0.05,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "value": 0.05,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_loaders"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.utility.overdrive": {
+   "fqn": "tal.bounty_hunter.skill.utility.overdrive",
+   "name": "Overdrive",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/overdrive.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.power_bracer": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.power_bracer",
+   "name": "Power Bracer",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/power_bracer.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.1,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.power_bracer"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation",
+   "name": "Critical Ventilation",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/critical_ventilation.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "value": 0.02,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation"
+    },
+    {
+     "op": "stat_change",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "value": 0.02,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.critical_ventilation"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.infrared_sensors": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.infrared_sensors",
+   "name": "Infrared Sensors",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/infrared_sensors.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "cbtStealthDetectEffectiveLevel",
+     "raw": "STAT_cbtStealthDetectEffectiveLevel",
+     "value": 3.0,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.infrared_sensors"
+    },
+    {
+     "op": "stat_change",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "value": 0.03,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.infrared_sensors"
+    },
+    {
+     "op": "stat_change",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "value": 0.03,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.infrared_sensors"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos",
+   "name": "Prototype Missile Silos",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/prototype_missile_silos.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -5.0,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -6.0,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.25,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.prototype_missile_silos"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.serrated_blades": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.serrated_blades",
+   "name": "Serrated Blades",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/serrated_blades.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.serrated_blades"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.advanced_prototype.blood_tracker": {
+   "fqn": "tal.bounty_hunter.skill.advanced_prototype.blood_tracker",
+   "name": "Blood Tracker",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/advanced_prototype/blood_tracker.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_if_target_bleeding_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_if_target_bleeding_modifier_percentage",
+     "value": 0.03,
+     "source": "tal.bounty_hunter.skill.advanced_prototype.blood_tracker"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.retracted_refresh": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.retracted_refresh",
+   "name": "Retracted Refresh",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier3/retracted_refresh.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.jugular": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.jugular",
+   "name": "Jugular",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier3/jugular.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.easy_prey": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier3.easy_prey",
+   "name": "Easy Prey",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier3/easy_prey.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.rb_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Easy Prey",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Easy Prey_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Easy Prey",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Easy Prey",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.second_contract": {
+   "fqn": "abl.bounty_hunter.second_contract",
+   "name": "Manhunter",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/second_contract.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.grapple"
+     ],
+     "stat_id": 422,
+     "amount": 1.0,
+     "effect": "Manhunter_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.trooper.harpoon"
+     ],
+     "stat_id": 422,
+     "amount": 1.0,
+     "effect": "Manhunter_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Manhunter_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Manhunter_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Manhunter_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Manhunter",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Manhunter_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Manhunter_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.jet_charge": {
+   "fqn": "abl.bounty_hunter.jet_charge",
+   "name": "Jet Charge",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/jet_charge.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "tree L27 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.jet_charge"
+     ],
+     "stat_id": 72,
+     "amount": -10.0,
+     "effect": "Battering Ram",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Jet Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect",
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Jet Charge_6",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Battering Ram Lockout",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Jet Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Jet Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Battering Ram",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Battering Ram",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Battering Ram",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Jet Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.utility.reel_and_rattle": {
+   "fqn": "abl.bounty_hunter.skill.utility.reel_and_rattle",
+   "name": "Reel and Rattle",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/reel_and_rattle.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.power_burst": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.power_burst",
+   "name": "Power Burst",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier1/power_burst.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.heat_zone": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.heat_zone",
+   "name": "Heat Zone",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier1/heat_zone.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.lingering_heat": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.tier1.lingering_heat",
+   "name": "Lingering Heat",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/tier1/lingering_heat.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_yield": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_yield",
+   "name": "Advanced Yield",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/passive/advanced_yield.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.flame_burst"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.magnetic_blast"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.shatter_slug"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.deadly_onslaught"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.shield_tech.heat_blast"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.energy_burst"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.firebug.immolate"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.firebug.scorch"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.rail_shot"
+     ],
+     "stat_id": 71,
+     "amount": 0.5,
+     "effect": "Pressure Overrides",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Pressure Overrides",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Advanced Yield_2",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Advanced Yield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_shielding": {
+   "fqn": "abl.bounty_hunter.skill.advanced_prototype.mods.passive.advanced_shielding",
+   "name": "Advanced Shielding",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/advanced_prototype/mods/passive/advanced_shielding.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.skill.advanced_prototype.mods.special.power_yield"
+     ],
+     "stat_id": 65,
+     "amount": 5.0,
+     "effect": "Duration Increase for Power Yield",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Advanced Shielding_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Advanced Shielding",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    },
+    {
+     "effect": "Duration Increase for Power Yield",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Advanced Shielding",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.stealth_scan": {
+   "fqn": "abl.bounty_hunter.stealth_scan",
+   "name": "Advanced Terminator Droid",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/stealth_scan.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "ground",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L43 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_accuracy",
+     "raw": "STAT_cbt_ranged_accuracy",
+     "pct": 0.0,
+     "min": -0.1,
+     "max": -0.1,
+     "value": -0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Terminator Droid (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Advanced Terminator Droid_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Advanced Terminator Droid",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "is_target_caster",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_accuracy",
+     "raw": "STAT_cbt_melee_accuracy",
+     "pct": 0.0,
+     "min": -0.1,
+     "max": -0.1,
+     "value": -0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Terminator Droid (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Advanced Terminator Droid_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Advanced Terminator Droid",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "is_target_caster",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_accuracy",
+     "raw": "STAT_cbt_tech_accuracy",
+     "pct": 0.0,
+     "min": -0.1,
+     "max": -0.1,
+     "value": -0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Terminator Droid (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Advanced Terminator Droid_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Advanced Terminator Droid",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "is_target_caster",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_accuracy",
+     "raw": "STAT_cbt_force_accuracy",
+     "pct": 0.0,
+     "min": -0.1,
+     "max": -0.1,
+     "value": -0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 3.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Terminator Droid (Tech)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Advanced Terminator Droid_1",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Advanced Terminator Droid",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        },
+        {
+         "trigger": "on_tick"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": true
+        },
+        {
+         "type": "is_target_caster",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Advanced Terminator Droid_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "if_spell_hit",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.bounty_hunter.skill.utility.adaptable_assailant"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_class"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "is_friend",
+      "has_effect",
+      "is_target_caster",
+      "tal.bounty_hunter.skill.utility.adaptable_assailant"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Advanced Terminator Droid",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect",
+      "is_target_caster"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 15.0
+    },
+    {
+     "effect": "Terminator Droid (Tech)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    },
+    {
+     "effect": "Advanced Terminator Droid_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_class"
+     ],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.utility.pyro_shield": {
+   "fqn": "abl.bounty_hunter.skill.utility.pyro_shield",
+   "name": "Pyro Shield",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/pyro_shield.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Pyro Shield_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Pyro Shield",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true,
+      true
+     ],
+     "duration": 12.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.utility.gyroscopic_alignment_jets": {
+   "fqn": "abl.bounty_hunter.skill.utility.gyroscopic_alignment_jets",
+   "name": "Gyroscopic Alignment Jets",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/gyroscopic_alignment_jets.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.direct_tech_attack"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Gyroscopic Alignment Jets",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.bounty_hunter.direct_heal"
+     ],
+     "stat_id": 83,
+     "amount": 0.1,
+     "effect": "Gyroscopic Alignment Jets",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Gyroscopic Alignment Jets_1",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Gyroscopic Alignment Jets",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gyroscopic Alignment Jets",
+     "trigger": [
+      "on_damage_dealt",
+      "on_healing_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "tal.bounty_hunter.skill.utility.iron_will": {
+   "fqn": "tal.bounty_hunter.skill.utility.iron_will",
+   "name": "Iron Will",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/iron_will.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.bounty_hunter.skill.utility.iron_will"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -15.0,
+     "source": "tal.bounty_hunter.skill.utility.iron_will"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.utility.reflective_armor": {
+   "fqn": "abl.bounty_hunter.skill.utility.reflective_armor",
+   "name": "Reflective Armor",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/reflective_armor.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.bounty_hunter.skill.utility.hitman": {
+   "fqn": "abl.bounty_hunter.skill.utility.hitman",
+   "name": "Hitman",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/hitman.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "tree L64 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_if_target_stunned_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_if_target_stunned_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.3,
+     "max": -0.3,
+     "value": -0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Hitman_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.bounty_hunter.quell"
+     ],
+     "stat_id": 64,
+     "amount": -2.0,
+     "effect": "Hitman_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Hitman_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hitman_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.utility.suppressive_tools": {
+   "fqn": "abl.bounty_hunter.skill.utility.suppressive_tools",
+   "name": "Suppressive Tools",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/suppressive_tools.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Suppressive Tools_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.skill.utility.shield_cannon": {
+   "fqn": "abl.bounty_hunter.skill.utility.shield_cannon",
+   "name": "Shield Cannon",
+   "type": "passive",
+   "path": "parsed/abl/bounty_hunter/skill/utility/shield_cannon.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L68 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shield Cannon_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.bounty_hunter.hydraulic_overrides_powertech": {
+   "fqn": "abl.bounty_hunter.hydraulic_overrides_powertech",
+   "name": "Hydraulic Overrides",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/hydraulic_overrides_powertech.json",
+   "cooldown": 40.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Hydraulic Overrides",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    }
+   ]
+  },
+  "abl.bounty_hunter.electro_dart": {
+   "fqn": "abl.bounty_hunter.electro_dart",
+   "name": "Electro Dart",
+   "type": "active",
+   "path": "parsed/abl/bounty_hunter/electro_dart.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.bounty_hunter.dart_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.heat_ability"
+   ],
+   "sources": [
+    "tree L68 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Electro Dart_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Electro Dart_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Tech)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "tal.bounty_hunter.skill.utility.enhanced_paralytics": {
+   "fqn": "tal.bounty_hunter.skill.utility.enhanced_paralytics",
+   "name": "Enhanced Paralytics",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/enhanced_paralytics.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.enhanced_paralytics"
+    },
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 0.5,
+     "source": "tal.bounty_hunter.skill.utility.enhanced_paralytics"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.utility.sonic_rebounder": {
+   "fqn": "tal.bounty_hunter.skill.utility.sonic_rebounder",
+   "name": "Sonic Rebounder",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/sonic_rebounder.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.bounty_hunter.skill.utility.efficient_suit": {
+   "fqn": "tal.bounty_hunter.skill.utility.efficient_suit",
+   "name": "Efficient Suit",
+   "type": null,
+   "path": "parsed/tal/bounty_hunter/skill/utility/efficient_suit.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_energy",
+     "raw": "STAT_abl_cost_energy",
+     "value": -1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_energy",
+     "raw": "STAT_abl_cost_energy",
+     "value": -1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_range_max",
+     "raw": "STAT_abl_range_max",
+     "value": 1.0,
+     "source": "tal.bounty_hunter.skill.utility.efficient_suit"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  }
+ }
+}

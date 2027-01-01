@@ -1,0 +1,741 @@
+{
+  "fqn": "abl.bounty_hunter.deadly_onslaught",
+  "name": "Deadly Onslaught",
+  "icon": "abl_bh_pt_ordnance_onslaught.png",
+  "type": "active",
+  "cooldown": 20.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "ground",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.bounty_hunter.aoe_ability",
+    "tag.abl.bounty_hunter.heat_cost_channel",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.bounty_hunter.deadly_onslaught",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.jetpack_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4085454496334141",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 5.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      },
+      {
+        "id": "4085454496334143",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.bounty_hunter.thermal_sensor_override"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "4085454496334141"
+        },
+        {
+          "condition": "4085454496334143"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Deadly Onslaught_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.bounty_hunter.thermal_sensor_override"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "4085454496334147",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.thermal_sensor_override"
+                ]
+              },
+              {
+                "id": "4085454496334149",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 5.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "4085454496334147"
+                },
+                {
+                  "condition": "4085454496334149"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 1,
+              "delay": 0.5
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 3,
+              "delay": 1.5
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 5,
+              "delay": 2.5
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "run_if_none_ran": [
+            5
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4085454496334153",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.thermal_sensor_override"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4085454496334153"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 1,
+              "delay": 0.5
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 3,
+              "delay": 1.5
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 5,
+              "delay": 2.5
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "4085454496334157",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.thermal_sensor_override"
+                ]
+              },
+              {
+                "id": "4085454496334159",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 5.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "4085454496334157"
+                },
+                {
+                  "condition": "4085454496334159"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 2,
+              "delay": 1.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 4,
+              "delay": 2.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 6,
+              "delay": 3.0
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "run_if_none_ran": [
+            7
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4085454496334163",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.thermal_sensor_override"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4085454496334163"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 2,
+              "delay": 1.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 4,
+              "delay": 2.0
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 6,
+              "delay": 3.0
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "run_if_none_ran": [
+            7,
+            8
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4085454496334167",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.thermal_sensor_override"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4085454496334167"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.heat_cost_channel",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.deadly_onslaught",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.jetpack_ability"
+      ],
+      "tick_interval": 0.5,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Deadly Onslaught_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 6.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.46000000834465027,
+              "amp": 0.0,
+              "shp_min": 0.035999998450279236,
+              "shp_max": 0.0560000017285347,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.heat_cost_channel",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.deadly_onslaught",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.jetpack_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Deadly Onslaught_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 6.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.4099999964237213,
+              "amp": 0.0,
+              "shp_min": 0.04100000113248825,
+              "shp_max": 0.04100000113248825,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.energy_or_kinetic_ability",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.heat_cost_channel",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.deadly_onslaught",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.jetpack_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Knockdown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.0,
+                "pitch": 85.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 5,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4085454496334185",
+            "type": "if_toughness",
+            "negated": false,
+            "actor": "target",
+            "comparison": "lte",
+            "ints": {
+              "toughness": 3
+            }
+          }
+        ],
+        "logic": {
+          "condition": "4085454496334185"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.debuff.physics",
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.heat_cost_channel",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.deadly_onslaught",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.jetpack_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 2.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Deadly Onslaught",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "spend_energy",
+              "floats": {
+                "amount": 5.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4085454496334195",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.thermal_sensor_override"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4085454496334195"
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.aoe_ability",
+        "tag.abl.bounty_hunter.heat_cost_channel",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.bounty_hunter.deadly_onslaught",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.jetpack_ability"
+      ]
+    }
+  ]
+}

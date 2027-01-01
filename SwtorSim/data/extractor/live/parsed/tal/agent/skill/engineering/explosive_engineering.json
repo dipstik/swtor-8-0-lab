@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.engineering.explosive_engineering",
+  "name": "Explosive Engineering",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.explosive_engineering"
+      }
+    }
+  ],
+  "icon": "explosiveprobe.png"
+}

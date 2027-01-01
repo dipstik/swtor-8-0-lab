@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.plasmatech.hazardous_heat",
+  "name": "Hazardous Heat",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.plasmatech.plasmatize"
+      }
+    }
+  ],
+  "icon": "van_pass_hazardous_heat.png"
+}

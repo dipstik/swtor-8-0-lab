@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_warrior.skill.rage.brutality",
+  "name": "Brutality",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.vicious_throw"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.rage.furious_strike"
+      }
+    }
+  ],
+  "icon": "slash.png"
+}

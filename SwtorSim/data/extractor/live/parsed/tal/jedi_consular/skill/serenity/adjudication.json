@@ -1,0 +1,62 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.adjudication",
+  "name": "Adjudication",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.double_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.spinning_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.serenity.serenity_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.spinning_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.serenity.spinning_strike_plus"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.serenity.spinning_strike_plus"
+      }
+    }
+  ],
+  "icon": "zabrakswordsman.png"
+}

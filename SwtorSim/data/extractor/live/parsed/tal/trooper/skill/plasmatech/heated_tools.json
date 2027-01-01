@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.plasmatech.heated_tools",
+  "name": "Heated Tools",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.ion_wave"
+      }
+    }
+  ],
+  "icon": "toolbox.png"
+}

@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.jedi_consular.skill.telekinetics.mods.tier3.mental_disparity",
+  "name": "Mental Disparity",
+  "icon": "cloudmind_2.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

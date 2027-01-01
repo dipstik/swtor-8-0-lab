@@ -1,0 +1,6857 @@
+{
+ "patch": "8.0.0c",
+ "class": "Guardian",
+ "spec": "Vigilance",
+ "class_folder": "guardian",
+ "source": "disciplines/guardian/vigilance.json",
+ "tree": [
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.branding_burst",
+   "name": "Branding Burst"
+  },
+  {
+   "level": 23,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.cauterizing_brand",
+   "name": "Cauterizing Brand"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.branding_smite",
+   "name": "Branding Smite"
+  },
+  {
+   "level": 27,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.mods.tier1.debilitating_slashes",
+   "name": "Debilitating Slashes"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.mods.tier1.blade_burst",
+   "name": "Blade Burst"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "fqn": "tal.jedi_knight.skill.utility.trailblazer",
+   "name": "Trailblazer"
+  },
+  {
+   "level": 39,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.leaping_strike",
+   "name": "Leaping Strike"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.burning_pommel",
+   "name": "Burning Pommel"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.vigilance.overhead_slash",
+   "name": "Overhead Slash"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.burning_offense",
+   "name": "Burning Offense"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.jedi_knight.skill.vigilance.overhead_slash",
+   "name": "Overhead Slash"
+  },
+  {
+   "level": 43,
+   "column": 1,
+   "fqn": "abl.jedi_knight.force_clarity",
+   "name": "Force Clarity"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.passive.searing_meditation",
+   "name": "Searing Meditation"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.passive.critical_conditions",
+   "name": "Critical Conditions"
+  },
+  {
+   "level": 51,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.utility.unyielding_justice",
+   "name": "Unyielding Justice"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.utility.defiance",
+   "name": "Defiance"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "fqn": "abl.jedi_knight.skill.utility.battlefield_command",
+   "name": "Battlefield Command"
+  },
+  {
+   "level": 64,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.utility.stalwart_defense",
+   "name": "Stalwart Defense"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.utility.war_master",
+   "name": "War Master"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "fqn": "tal.jedi_knight.skill.utility.second_wind",
+   "name": "Second Wind"
+  },
+  {
+   "level": 68,
+   "column": 1,
+   "fqn": "abl.jedi_knight.awe",
+   "name": "Awe"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "fqn": "abl.jedi_knight.saber_reflect",
+   "name": "Saber Reflect"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "fqn": "abl.jedi_knight.blade_blitz",
+   "name": "Blade Blitz"
+  },
+  {
+   "level": 73,
+   "column": 1,
+   "fqn": "abl.jedi_knight.skill.utility.purifying_sweep",
+   "name": "Purifying Sweep"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "fqn": "abl.jedi_knight.skill.utility.gather_strength",
+   "name": "Gather Strength"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "fqn": "tal.jedi_knight.skill.utility.through_peace",
+   "name": "Through Peace"
+  }
+ ],
+ "entries": {
+  "abl.jedi_knight.blade_barrage": {
+   "fqn": "abl.jedi_knight.blade_barrage",
+   "name": "Blade Barrage",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/blade_barrage.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.master_strike",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Blade Barrage_1",
+     "trigger": [
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Blade Barrage_1",
+     "trigger": [
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Blade Barrage_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Blade Barrage_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.jedi_knight.force_kick": {
+   "fqn": "abl.jedi_knight.force_kick",
+   "name": "Force Kick",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/force_kick.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Kick",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Kick",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.focused_striking": {
+   "fqn": "abl.jedi_knight.focused_striking",
+   "name": "Focused Striking",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/focused_striking.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.sundering_strike"
+     ],
+     "stat_id": 64,
+     "amount": -3.0,
+     "effect": "Focused Striking_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.defense.warding_strike"
+     ],
+     "stat_id": 64,
+     "amount": -3.0,
+     "effect": "Focused Striking_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Focused Striking_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Focused Striking_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.taunt": {
+   "fqn": "abl.jedi_knight.taunt",
+   "name": "Taunt",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/taunt.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.preparation": {
+   "fqn": "abl.jedi_knight.skill.utility.preparation",
+   "name": "Preparation",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/preparation.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Preparation_1",
+     "trigger": [
+      "on_exit_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.visionary": {
+   "fqn": "abl.jedi_knight.visionary",
+   "name": "Visionary",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/visionary.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Visionary_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.blade_storm": {
+   "fqn": "abl.jedi_knight.blade_storm",
+   "name": "Blade Storm",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/blade_storm.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.jedi_knight.blade_storm",
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Blade Storm_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Storm_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "in_range",
+      "has_effect",
+      "abl.jedi_knight.skill.utility.unyielding_justice"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Blade Storm",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Blade Storm",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Storm_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.utility.unyielding_justice"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.saber_ward": {
+   "fqn": "abl.jedi_knight.saber_ward",
+   "name": "Saber Ward",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/saber_ward.json",
+   "cooldown": 180.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Saber Ward",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Saber Ward",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_pre_damage_taken",
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.utility.zealous_ward"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Zealous Ward",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.jedi_knight.cyclone_slash": {
+   "fqn": "abl.jedi_knight.cyclone_slash",
+   "name": "Cyclone Slash",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/cyclone_slash.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.jedi_knight.cyclone_slash",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Trauma (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Cyclone Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_dual_wielding",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Cyclone Slash_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Cyclone Slash_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.5
+    },
+    {
+     "effect": "Trauma (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.jedi_knight.saber_throw": {
+   "fqn": "abl.jedi_knight.saber_throw",
+   "name": "Saber Throw",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/saber_throw.json",
+   "cooldown": 30.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.jedi_knight.melee_ability",
+    "tag.abl.jedi_knight.saber_throw"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Throw_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Saber Throw_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Saber Throw_2",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Saber Throw_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.jedi_knight.challenging_call": {
+   "fqn": "abl.jedi_knight.challenging_call",
+   "name": "Challenging Call",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/challenging_call.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.025,
+     "max": 0.025,
+     "value": 0.025,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Strengthening Call",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Challenging Call",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.025,
+     "max": 0.025,
+     "value": 0.025,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Strengthening Call",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Challenging Call",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.025,
+     "max": 0.025,
+     "value": 0.025,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Strengthening Call",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Challenging Call",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.025,
+     "max": 0.025,
+     "value": 0.025,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 8
+     },
+     "gates": null,
+     "effect": "Strengthening Call",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Challenging Call",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.6,
+     "effect": "Stalwart Defense",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Challenging Call",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Taunt",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Strengthening Call",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Stalwart Defense",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.jedi_knight.guardian_leap": {
+   "fqn": "abl.jedi_knight.guardian_leap",
+   "name": "Guardian Leap",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/guardian_leap.json",
+   "cooldown": 20.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "friendly",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.3,
+     "max": -0.3,
+     "value": -0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.jedi_knight.skill.utility.thwart",
+       "negated": false
+      }
+     ],
+     "effect": "Guardian Leap",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Guardian Leap",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.jedi_knight.skill.utility.thwart",
+       "negated": true
+      }
+     ],
+     "effect": "Guardian Leap",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Guardian Leap",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.focus.swift_slash"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.utility.thwart"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.utility.thwart"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 6.0
+    },
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.utility.thwart"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Guardian Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.force_push": {
+   "fqn": "abl.jedi_knight.force_push",
+   "name": "Force Push",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/force_push.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Push_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Push_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Knockdown",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Push_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.riposte_passive": {
+   "fqn": "abl.jedi_knight.riposte_passive",
+   "name": "Riposte Passive",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/riposte_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.riposte"
+     ],
+     "stat_id": 114,
+     "amount": 3.0,
+     "effect": "Riposte Passive_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Riposte Passive_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Riposte Passive_1",
+     "trigger": [
+      "on_damage_taken",
+      "on_ability_post_activate",
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.jedi_knight.riposte"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Riposte Passive_2",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    },
+    {
+     "effect": "Riposte Passive_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.focus.concentrated_power",
+      "abl.jedi_knight.riposte"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Riposte Passive_2",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 8.0
+    }
+   ]
+  },
+  "abl.jedi_knight.enure": {
+   "fqn": "abl.jedi_knight.enure",
+   "name": "Enure",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/enure.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "health_max",
+     "raw": "STAT_cbt_health_max",
+     "pct": 0.3,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Enure",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.commanding_awe",
+       "negated": false
+      }
+     ],
+     "effect": "Enure",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.commanding_awe",
+       "negated": false
+      }
+     ],
+     "effect": "Enure",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.commanding_awe",
+       "negated": false
+      }
+     ],
+     "effect": "Enure",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.commanding_awe",
+       "negated": false
+      }
+     ],
+     "effect": "Enure",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "if_health",
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.commanding_awe"
+     ],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Enure",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.flurry.jedi_knight.strike_optimize": {
+   "fqn": "abl.flurry.jedi_knight.strike_optimize",
+   "name": "Strike",
+   "type": "active",
+   "path": "parsed/abl/flurry/jedi_knight/strike_optimize.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.jedi_knight.direct_damage",
+    "tag.abl.jedi_knight.melee_damage",
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.blade_turning": {
+   "fqn": "abl.jedi_knight.blade_turning",
+   "name": "Blade Turning",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/blade_turning.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Turning",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Blade Turning_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.saber_ward",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Turning",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Blade Turning_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.saber_ward",
+          "from_actor": 2
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Blade Turning_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Turning",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "abl.jedi_knight.introspection": {
+   "fqn": "abl.jedi_knight.introspection",
+   "name": "Introspection",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/introspection.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 15.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.player.rest_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Introspection",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Introspection",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Introspection",
+     "trigger": [
+      "on_channeling_ended"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Introspection",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Introspection",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.force_leap": {
+   "fqn": "abl.jedi_knight.force_leap",
+   "name": "Force Leap",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/force_leap.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.force_leap",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Leap",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.utility.intercessor",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.slash": {
+   "fqn": "abl.jedi_knight.slash",
+   "name": "Slash",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/slash.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.slash",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Trauma (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Slash",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Trauma (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.riposte": {
+   "fqn": "abl.jedi_knight.riposte",
+   "name": "Riposte",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/riposte.json",
+   "cooldown": 6.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability",
+    "tag.abl.jedi_knight.riposte"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Riposte",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Riposte_2",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.jedi_knight.resolute": {
+   "fqn": "abl.jedi_knight.resolute",
+   "name": "Resolute",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/resolute.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.is_jailbreak",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Resolute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Resolute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.utility.second_wind"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.force_stasis": {
+   "fqn": "abl.jedi_knight.force_stasis",
+   "name": "Force Stasis",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/force_stasis.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "channel",
+    "duration": 1.5
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.jedi_knight.force_stasis"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Stasis_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Sapped",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Stasis",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Stasis",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Stasis_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Stasis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Stasis",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Stasis",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "abl.jedi_knight.force_might_passive": {
+   "fqn": "abl.jedi_knight.force_might_passive",
+   "name": "Force Might",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/force_might_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.buff.social"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_damage_bonus",
+     "raw": "STAT_cbt_force_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_damage_bonus",
+     "raw": "STAT_cbt_melee_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_damage_bonus",
+     "raw": "STAT_cbt_ranged_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_damage_bonus",
+     "raw": "STAT_cbt_tech_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_force",
+     "raw": "stat_cbt_healing_power_force",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_tech",
+     "raw": "stat_cbt_healing_power_tech",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "mastery",
+     "raw": "STAT_att_mastery",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Valor",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Valor",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Valor",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Lucky Shots",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Lucky Shots",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Lucky Shots",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Lucky Shots",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Fortification",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Might",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Valor",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Lucky Shots",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fortification",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.sundering_strike": {
+   "fqn": "abl.jedi_knight.sundering_strike",
+   "name": "Sundering Strike",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/sundering_strike.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sundering Strike",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sundering Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Sundering Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundering Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "tal.jedi_knight.skill.single_saber_mastery": {
+   "fqn": "tal.jedi_knight.skill.single_saber_mastery",
+   "name": "Single Saber Mastery",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/single_saber_mastery.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "base_weapon_damage_modifier_percentage",
+     "raw": "STAT_cbt_base_weapon_damage_modifier_percentage",
+     "value": 0.2,
+     "source": "tal.jedi_knight.skill.single_saber_mastery"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.jedi_knight.skill.vigilance.whirling_blade": {
+   "fqn": "abl.jedi_knight.skill.vigilance.whirling_blade",
+   "name": "Whirling Blade",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/whirling_blade.json",
+   "cooldown": 10.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.whirling_blade",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Whirling Blade_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Whirling Blade_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Whirling Blade_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.burning_blade": {
+   "fqn": "abl.jedi_knight.skill.vigilance.burning_blade",
+   "name": "Burning Blade",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/burning_blade.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.debuff.burn"
+     ],
+     "stat_id": 79,
+     "amount": 0.05,
+     "effect": "Burning Blade_4",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_burning_blade_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_burning_blade_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Burning Blade_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning Blade_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.1
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning Blade_4",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.1
+    },
+    {
+     "effect": "Burning Blade_5",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.1
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Blade)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.keening": {
+   "fqn": "abl.jedi_knight.skill.vigilance.keening",
+   "name": "Keening",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/keening.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.debuff.burn"
+     ],
+     "stat_id": 79,
+     "amount": 0.15,
+     "effect": "Keening_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.vigilance.whirling_blade"
+     ],
+     "stat_id": 70,
+     "amount": -1.0,
+     "effect": "Keening",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Keening_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Keening_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Keening",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Keening",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Keening",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.vigilant_thrust": {
+   "fqn": "abl.jedi_knight.skill.vigilance.vigilant_thrust",
+   "name": "Vigilant Thrust",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/vigilant_thrust.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.jedi_knight.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.jedi_knight.melee_ability",
+    "tag.abl.jedi_knight.vigilant_slash"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Vigilant Thrust_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Stunned (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 3.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.burning_vigilance": {
+   "fqn": "abl.jedi_knight.skill.vigilance.burning_vigilance",
+   "name": "Bloody Vengeance",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/burning_vigilance.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Bloody Vengeance_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Bloody Vengeance_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.sundering_throw": {
+   "fqn": "abl.jedi_knight.skill.vigilance.sundering_throw",
+   "name": "Sundering Throw",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/sundering_throw.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sundering Throw_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.saber_throw"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.saber_throw"
+     ],
+     "stat_id": 64,
+     "amount": -5.0,
+     "effect": "Sundering Throw_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sundering Throw_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundering Throw_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.special.burning_vengeance": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.special.burning_vengeance",
+   "name": "Burning Focus",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/special/burning_vengeance.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Burning Focus_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Focus",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Focus",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Focus",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Focus",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.zen_strike": {
+   "fqn": "abl.jedi_knight.skill.vigilance.zen_strike",
+   "name": "Zen Strike",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/zen_strike.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Zen Strike_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.force_rush": {
+   "fqn": "abl.jedi_knight.skill.vigilance.force_rush",
+   "name": "Force Rush",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/force_rush.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.blade_storm"
+     ],
+     "stat_id": 133,
+     "amount": 0.5,
+     "effect": "Force Rush",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Rush_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Rush",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Rush",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.burning_purpose": {
+   "fqn": "abl.jedi_knight.skill.vigilance.burning_purpose",
+   "name": "Burning Purpose",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/burning_purpose.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_melee_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_melee_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Beat Down (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Burning Purpose_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.overhead_slash"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.debuff.burn"
+     ],
+     "stat_id": 79,
+     "amount": 0.05,
+     "effect": "Burning Purpose_5",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_burning_purpose_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_burning_purpose_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Burning Purpose_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning Purpose_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.1
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning Purpose_5",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.1
+    },
+    {
+     "effect": "Burning Purpose_6",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.1
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Burning (Burning Purpose)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Beat Down (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.shien_form": {
+   "fqn": "abl.jedi_knight.skill.vigilance.shien_form",
+   "name": "Shien Form",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/shien_form.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.06,
+     "max": 0.06,
+     "value": 0.06,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Shien Form",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Shien Form",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Shien Form",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.combat_focus": {
+   "fqn": "abl.jedi_knight.combat_focus",
+   "name": "Combat Focus",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/combat_focus.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Combat Focus",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.plasma_brand": {
+   "fqn": "abl.jedi_knight.skill.vigilance.plasma_brand",
+   "name": "Plasma Brand",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/plasma_brand.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.debuff.burn"
+     ],
+     "stat_id": 79,
+     "amount": 0.05,
+     "effect": "Plasma Brand_4",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_plasma_brand_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.jedi_knight.burnmaster_plasma_brand_tracker"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.jedi_knight.skill.vigilance.burnmaster",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Plasma Brand",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_tick",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Plasma Brand_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.1
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_tick",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_damage_taken",
+      "on_pre_death"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burning_storm"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Plasma Brand_4",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.1
+    },
+    {
+     "effect": "Plasma Brand_5",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.1
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Plasma Brand",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_pre_remove",
+      "on_refresh"
+     ],
+     "gates": [
+      "tal.jedi_knight.skill.vigilance.burnmaster"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Burning (Plasma Brand)",
+     "trigger": [
+      "on_pre_death"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 12.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.focused_defense_vigilance": {
+   "fqn": "abl.jedi_knight.skill.vigilance.focused_defense_vigilance",
+   "name": "Tranquil Endurance",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/focused_defense_vigilance.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_taken",
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "if_health",
+       "negated": false,
+       "comparison": "lte",
+       "health_percent": 99.0
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Tranquil Endurance",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Tranquil Endurance_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 25.0
+    },
+    {
+     "effect": "Tranquil Endurance",
+     "trigger": [
+      "on_damage_taken",
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Tranquil Endurance",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "if_health"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "True Harmony",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "tal.jedi_knight.skill.vigilance.commanding_awe": {
+   "fqn": "tal.jedi_knight.skill.vigilance.commanding_awe",
+   "name": "Commanding Awe",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/commanding_awe.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.commanding_awe"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.commanding_awe"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.commanding_awe"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.commanding_awe"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.smoldering_saber": {
+   "fqn": "tal.jedi_knight.skill.vigilance.smoldering_saber",
+   "name": "Smoldering Saber",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/smoldering_saber.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "value": 0.1,
+     "source": "tal.jedi_knight.skill.vigilance.smoldering_saber"
+    },
+    {
+     "op": "stat_change",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "value": 0.1,
+     "source": "tal.jedi_knight.skill.vigilance.smoldering_saber"
+    },
+    {
+     "op": "stat_change",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "value": 0.1,
+     "source": "tal.jedi_knight.skill.vigilance.smoldering_saber"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.effluence": {
+   "fqn": "tal.jedi_knight.skill.vigilance.effluence",
+   "name": "Effluence",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/effluence.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_action_points",
+     "raw": "STAT_abl_cost_action_points",
+     "value": -1.0,
+     "source": "tal.jedi_knight.skill.vigilance.effluence"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_action_points",
+     "raw": "STAT_abl_cost_action_points",
+     "value": -1.0,
+     "source": "tal.jedi_knight.skill.vigilance.effluence"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -6.0,
+     "source": "tal.jedi_knight.skill.vigilance.effluence"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -6.0,
+     "source": "tal.jedi_knight.skill.vigilance.effluence"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.burning_storm": {
+   "fqn": "tal.jedi_knight.skill.vigilance.burning_storm",
+   "name": "Burning Storm",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/burning_storm.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_if_target_on_fire_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_if_target_on_fire_modifier_percentage",
+     "value": 0.25,
+     "source": "tal.jedi_knight.skill.vigilance.burning_storm"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.burnmaster": {
+   "fqn": "tal.jedi_knight.skill.vigilance.burnmaster",
+   "name": "Burnmaster",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/burnmaster.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.master_focus": {
+   "fqn": "tal.jedi_knight.skill.vigilance.master_focus",
+   "name": "Master Focus",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/master_focus.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_dealt_scale_channel_melee_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.master_focus"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.jedi_knight.skill.vigilance.master_focus"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.vigilance.vigilance": {
+   "fqn": "tal.jedi_knight.skill.vigilance.vigilance",
+   "name": "Vigilance",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/vigilance/vigilance.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -6.0,
+     "source": "tal.jedi_knight.skill.vigilance.vigilance"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.jedi_knight.skill.vigilance.vigilance"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -6.0,
+     "source": "tal.jedi_knight.skill.vigilance.vigilance"
+    },
+    {
+     "op": "stat_change",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "value": 1.0,
+     "source": "tal.jedi_knight.skill.vigilance.vigilance"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier2.branding_burst": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.branding_burst",
+   "name": "Branding Burst",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier2/branding_burst.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier2.cauterizing_brand": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.cauterizing_brand",
+   "name": "Cauterizing Brand",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier2/cauterizing_brand.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.jedi_knight.plasma_brand_dd"
+     ],
+     "stat_id": 79,
+     "amount": 0.5,
+     "effect": "Cauterizing Brand_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Cauterizing Brand_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier2.branding_smite": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier2.branding_smite",
+   "name": "Branding Smite",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier2/branding_smite.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Branding Smite_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.mods.tier1.debilitating_slashes": {
+   "fqn": "abl.jedi_knight.skill.mods.tier1.debilitating_slashes",
+   "name": "Debilitating Slashes",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/mods/tier1/debilitating_slashes.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Debilitating Slashes_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.mods.tier1.blade_burst": {
+   "fqn": "abl.jedi_knight.skill.mods.tier1.blade_burst",
+   "name": "Blade Burst",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/mods/tier1/blade_burst.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.jedi_knight.skill.utility.trailblazer": {
+   "fqn": "tal.jedi_knight.skill.utility.trailblazer",
+   "name": "Trailblazer",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/utility/trailblazer.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.15,
+     "source": "tal.jedi_knight.skill.utility.trailblazer"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier3.leaping_strike": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.leaping_strike",
+   "name": "Leaping Strike",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier3/leaping_strike.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.overhead_slash",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "tree L39 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Leaping Strike",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier3.burning_pommel": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.burning_pommel",
+   "name": "Burning Pommel",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier3/burning_pommel.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.vigilance.overhead_slash"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Burning Pommel_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Burning Pommel_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.overhead_slash": {
+   "fqn": "abl.jedi_knight.skill.vigilance.overhead_slash",
+   "name": "Overhead Slash",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/overhead_slash.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.overhead_slash",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "tree L39 c2",
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Overhead Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Overhead Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Overhead Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Overhead Slash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.tier3.burning_offense": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.tier3.burning_offense",
+   "name": "Burning Offense",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/tier3/burning_offense.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.vigilance.overhead_slash"
+     ],
+     "stat_id": 116,
+     "amount": 0.2,
+     "effect": "Burning Offense_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Burning Offense_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Offense",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Burning Offense_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.force_clarity": {
+   "fqn": "abl.jedi_knight.force_clarity",
+   "name": "Force Clarity",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/force_clarity.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "tree L43 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.zealous_leap"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.zealous_leap"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.zealous_leap"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Force Clarity",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.zealous_leap"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.jedi_knight.force_clarity_benefit"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Force Clarity",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.combat.clashing_blast"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Force Clarity",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.focus.zealous_leap"
+     ],
+     "stat_id": 116,
+     "amount": 1.0,
+     "effect": "Force Clarity",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Obliterator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Clarity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.passive.searing_meditation": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.passive.searing_meditation",
+   "name": "Searing Meditation",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/passive/searing_meditation.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.combat_focus"
+     ],
+     "stat_id": 91,
+     "amount": -100.0,
+     "effect": "Searing Meditation_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.jedi_knight.periodic_damage"
+     ],
+     "stat_id": 133,
+     "amount": 0.5,
+     "effect": "Searing Meditation",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Searing Meditation_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Searing Meditation_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Searing Meditation",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Searing Meditation",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.vigilance.mods.passive.critical_conditions": {
+   "fqn": "abl.jedi_knight.skill.vigilance.mods.passive.critical_conditions",
+   "name": "Critical Conditions",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/vigilance/mods/passive/critical_conditions.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Critical Conditions_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Critical Conditions_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Critical Conditions_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Critical Conditions_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.1
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.unyielding_justice": {
+   "fqn": "abl.jedi_knight.skill.utility.unyielding_justice",
+   "name": "Unyielding Justice",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/unyielding_justice.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.force_push"
+     ],
+     "stat_id": 79,
+     "amount": 0.2,
+     "effect": "Unyielding Justice_1",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.blade_storm"
+     ],
+     "stat_id": 71,
+     "amount": 2.0,
+     "effect": "Unyielding Justice_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unyielding Justice_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unyielding Justice_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unyielding Justice",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.defiance": {
+   "fqn": "abl.jedi_knight.skill.utility.defiance",
+   "name": "Defiance",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/defiance.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Defiance_1",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.battlefield_command": {
+   "fqn": "abl.jedi_knight.skill.utility.battlefield_command",
+   "name": "Battlefield Command",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/battlefield_command.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Battlefield Command_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Battlefield Command_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Battlefield Command",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.stalwart_defense": {
+   "fqn": "abl.jedi_knight.skill.utility.stalwart_defense",
+   "name": "Stalwart Defense",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/stalwart_defense.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_if_target_stunned_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_if_target_stunned_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.3,
+     "max": -0.3,
+     "value": -0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": [
+      {
+       "type": "is_discipline",
+       "negated": false
+      }
+     ],
+     "effect": "Stalwart Defense_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Stalwart Defense_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_discipline"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.war_master": {
+   "fqn": "abl.jedi_knight.skill.utility.war_master",
+   "name": "War Master",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/war_master.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 4.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unremitting",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "War Master_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.force_leap",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 4.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unremitting",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "War Master_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.force_leap",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 4.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unremitting",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "War Master_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.force_leap",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 4.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unremitting",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "War Master_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "proc_chance_percent": 100.0,
+         "ints": {
+          "ability_spec": "abl.jedi_knight.force_leap",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "War Master_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unremitting",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "tal.jedi_knight.skill.utility.second_wind": {
+   "fqn": "tal.jedi_knight.skill.utility.second_wind",
+   "name": "Second Wind",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/utility/second_wind.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.jedi_knight.skill.utility.second_wind"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.jedi_knight.awe": {
+   "fqn": "abl.jedi_knight.awe",
+   "name": "Awe",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/awe.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_channel_melee_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Damage Reduced (Mental)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_spell_hit",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Incapacitated (Mental)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Awe_5",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_channel_ranged_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_channel_ranged_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Damage Reduced (Mental)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_spell_hit",
+         "negated": false
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Incapacitated (Mental)",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 5,
+       "via_name": "Awe_5",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_channel_melee_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_channel_melee_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Damage Reduced (Mental)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_spell_hit",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_dealt_scale_channel_ranged_modifier_percentage",
+     "raw": "stat_cbt_damage_dealt_scale_channel_ranged_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.15,
+     "max": -0.15,
+     "value": -0.15,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Damage Reduced (Mental)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Awe",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "if_spell_hit",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Awe",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Awe",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Incapacitated (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Incapacitated (Mental)",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Incapacitated (Mental)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Awe_5",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.1
+    },
+    {
+     "effect": "Damage Reduced (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Damage Reduced (Mental)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.jedi_knight.saber_reflect": {
+   "fqn": "abl.jedi_knight.saber_reflect",
+   "name": "Saber Reflect",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/saber_reflect.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Reflect",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Saber Reflect",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Saber Reflect",
+     "trigger": [
+      "on_pre_damage_taken"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 5.0
+    }
+   ]
+  },
+  "abl.jedi_knight.blade_blitz": {
+   "fqn": "abl.jedi_knight.blade_blitz",
+   "name": "Blade Blitz",
+   "type": "active",
+   "path": "parsed/abl/jedi_knight/blade_blitz.json",
+   "cooldown": 35.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.jedi_knight.melee_ability"
+   ],
+   "sources": [
+    "tree L68 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Blitz",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Blitz",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Blitz",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Blade Blitz",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Blade Blitz",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Blade Blitz",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Blitz",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Blitz",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blade Blitz_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 1.0
+    },
+    {
+     "effect": "Blade Blitz_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 1.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.purifying_sweep": {
+   "fqn": "abl.jedi_knight.skill.utility.purifying_sweep",
+   "name": "Purifying Sweep",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/purifying_sweep.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Purifying Sweep_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.jedi_knight.force_sweep",
+          "tag.abl.jedi_knight.vigilant_slash"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.jedi_knight.skill.vigilance.plasma_brand",
+         "negated": false
+        },
+        {
+         "type": "has_ability",
+         "ability_spec": "abl.jedi_knight.skill.focus.focused_burst",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Purifying Sweep_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.defense.warding_strike"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Purifying Sweep_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.jedi_knight.skill.vigilance.plasma_brand",
+      "abl.jedi_knight.skill.focus.focused_burst"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.jedi_knight.skill.utility.gather_strength": {
+   "fqn": "abl.jedi_knight.skill.utility.gather_strength",
+   "name": "Gather Strength",
+   "type": "passive",
+   "path": "parsed/abl/jedi_knight/skill/utility/gather_strength.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.jedi_knight.gather_strength_beneficiary"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Gather Strength",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.jedi_knight.gather_strength_beneficiary_dot"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Gather Strength_4",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Gather Strength_1",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength_5",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength_4",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.1
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Gather Strength",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "tal.jedi_knight.skill.utility.through_peace": {
+   "fqn": "tal.jedi_knight.skill.utility.through_peace",
+   "name": "Through Peace",
+   "type": null,
+   "path": "parsed/tal/jedi_knight/skill/utility/through_peace.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.jedi_knight.skill.utility.through_peace"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.jedi_knight.skill.utility.through_peace"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.jedi_knight.skill.utility.through_peace"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.jedi_knight.skill.utility.through_peace"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  }
+ }
+}

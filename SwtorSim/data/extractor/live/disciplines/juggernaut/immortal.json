@@ -1,0 +1,148 @@
+{
+  "fqn": "dis.juggernaut.immortal",
+  "tab_name": "Juggernaut",
+  "package_name": "Immortal",
+  "active_abilities": [
+    "abl.sith_warrior.ravage",
+    "abl.sith_warrior.vicious_slash",
+    "abl.sith_warrior.sweeping_slash",
+    "abl.sith_warrior.saber_ward",
+    "abl.sith_warrior.endless_rage",
+    "abl.flurry.sith_warrior.assault_optimize",
+    "abl.sith_warrior.retaliation",
+    "abl.sith_warrior.raging_assault",
+    "abl.sith_warrior.force_scream",
+    "abl.sith_warrior.skill.utility.seething_hatred",
+    "abl.sith_warrior.force_choke",
+    "abl.sith_warrior.force_charge",
+    "abl.sith_warrior.blade_turning",
+    "abl.sith_warrior.unnatural_might_passive",
+    "abl.sith_warrior.endure_pain",
+    "abl.sith_warrior.riposte_passive",
+    "abl.sith_warrior.force_push",
+    "abl.sith_warrior.threatening_scream",
+    "abl.sith_warrior.vicious_throw",
+    "abl.sith_warrior.intercede",
+    "abl.sith_warrior.unleash",
+    "abl.sith_warrior.saber_throw",
+    "abl.sith_warrior.smash",
+    "abl.sith_warrior.taunt",
+    "abl.sith_warrior.disruption",
+    "abl.sith_warrior.channel_hatred",
+    "tal.sith_warrior.skill.single_saber_mastery",
+    "abl.sith_warrior.skill.immortal.blade_barricade",
+    "abl.sith_warrior.skill.immortal.enraged_defense_immortal",
+    "abl.sith_warrior.skill.immortal.backhand",
+    "abl.sith_warrior.skill.immortal.leviathans_hide",
+    "abl.sith_warrior.guard",
+    "abl.sith_warrior.skill.immortal.revenge",
+    "abl.sith_warrior.skill.immortal.defensive_slashes",
+    "abl.sith_warrior.skill.immortal.sonic_barrier",
+    "abl.sith_warrior.skill.immortal.crushing_blow",
+    "abl.sith_warrior.skill.immortal.quake",
+    "abl.sith_warrior.skill.immortal.aegis_assault",
+    "abl.sith_warrior.skill.immortal.invincible",
+    "abl.sith_warrior.skill.immortal.soresu_form",
+    "abl.sith_warrior.enrage",
+    "abl.sith_warrior.skill.immortal.mods.special.unrelenting_rage",
+    "tal.sith_warrior.skill.immortal.dark_blood",
+    "tal.sith_warrior.skill.immortal.lash_out",
+    "tal.sith_warrior.skill.immortal.heavy_handed",
+    "tal.sith_warrior.skill.immortal.consuming_power",
+    "tal.sith_warrior.skill.immortal.force_grip",
+    "tal.sith_warrior.skill.immortal.rule_of_two",
+    "tal.sith_warrior.skill.immortal.sweeping_fury",
+    "tal.sith_warrior.skill.immortal.conquering_defense",
+    "tal.sith_warrior.skill.immortal.pillar_of_strength"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_warrior.skill.immortal.mods.tier2.through_strength"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.immortal.mods.tier2.sithari_strike"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.immortal.mods.tier2.aegis_shield"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.mods.tier1.projected_scream"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.path_carver"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_warrior.skill.immortal.mods.tier3.critical_blow"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.immortal.mods.tier3.crushing_mark"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.immortal.mods.tier3.retribution"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_warrior.skill.immortal.mods.passive.critical_defense"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.immortal.mods.passive.marked_for_death"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.utility.reckoning"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_warrior.skill.utility.extending_roar"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.warmonger"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.utility.unyielding"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_warrior.skill.utility.hardened_defense"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.field_commander"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.payback"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_warrior.saber_reflect"
+      ],
+      "2": [
+        "abl.sith_warrior.intimidating_roar"
+      ],
+      "3": [
+        "abl.sith_warrior.mad_dash"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_warrior.skill.utility.pooled_hatred"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.crushing_fist"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.through_passion"
+      ]
+    }
+  }
+}

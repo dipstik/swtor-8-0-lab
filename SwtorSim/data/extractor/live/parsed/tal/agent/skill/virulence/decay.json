@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.agent.skill.virulence.decay",
+  "name": "Decay",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.snipe"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.virulence.cull"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.virulence.lethal_shot"
+      }
+    }
+  ],
+  "icon": "sacrifice.png"
+}

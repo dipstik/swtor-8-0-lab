@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.trooper.skill.tactics.mods.tier1.kill_zone",
+  "name": "Kill Zone",
+  "icon": "snipe_pass_field_command.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

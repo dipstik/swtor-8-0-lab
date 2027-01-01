@@ -1,0 +1,145 @@
+{
+  "fqn": "dis.marauder.annihilation",
+  "tab_name": "Marauder",
+  "package_name": "Annihilation",
+  "active_abilities": [
+    "abl.sith_warrior.fury",
+    "abl.sith_warrior.ravage",
+    "abl.player.dual_wield",
+    "abl.sith_warrior.dual_saber_throw",
+    "abl.sith_warrior.vicious_slash",
+    "abl.sith_warrior.cloak_of_pain",
+    "abl.sith_warrior.sweeping_slash",
+    "abl.sith_warrior.saber_ward",
+    "abl.sith_warrior.enraged_slash",
+    "abl.flurry.sith_warrior.assault_optimize",
+    "abl.sith_warrior.force_scream",
+    "abl.sith_warrior.force_charge",
+    "abl.sith_warrior.force_camouflage",
+    "abl.sith_warrior.unnatural_might_passive",
+    "abl.sith_warrior.vicious_throw",
+    "abl.sith_warrior.battering_assault",
+    "abl.sith_warrior.drive",
+    "abl.sith_warrior.unleash",
+    "abl.sith_warrior.bloodthirst",
+    "abl.sith_warrior.smash",
+    "abl.sith_warrior.disruption",
+    "abl.sith_warrior.channel_hatred",
+    "tal.sith_warrior.skill.short_fuse",
+    "tal.sith_warrior.skill.utility.brooding",
+    "tal.sith_warrior.skill.utility.cloak_of_carnage",
+    "abl.sith_warrior.skill.annihilation.annihilate",
+    "abl.sith_warrior.skill.annihilation.bloodlust",
+    "abl.sith_warrior.skill.annihilation.devious_wounds",
+    "abl.sith_warrior.skill.annihilation.frenzy_juyo",
+    "abl.sith_warrior.skill.annihilation.blood_guard",
+    "abl.sith_warrior.skill.annihilation.juyo_form",
+    "abl.sith_warrior.skill.annihilation.deadly_saber",
+    "abl.sith_warrior.skill.annihilation.berserk_juyo",
+    "abl.sith_warrior.skill.annihilation.force_gash",
+    "abl.sith_warrior.skill.annihilation.pulverize",
+    "abl.sith_warrior.skill.annihilation.hemmorhage",
+    "abl.sith_warrior.skill.annihilation.vicious_saber",
+    "abl.sith_warrior.skill.annihilation.hungering",
+    "tal.sith_warrior.skill.annihilation.deep_wound",
+    "tal.sith_warrior.skill.annihilation.indefatigable_onslaught",
+    "tal.sith_warrior.skill.annihilation.juyo_mastery",
+    "tal.sith_warrior.skill.annihilation.hastened_rend",
+    "tal.sith_warrior.skill.annihilation.enraged_rend",
+    "tal.sith_warrior.skill.annihilation.hemorrhaging_smash",
+    "tal.sith_warrior.skill.annihilation.bleedout",
+    "tal.sith_warrior.skill.annihilation.swift_demise"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_warrior.skill.annihilation.mods.tier2.juyo_rend"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.annihilation.mods.tier2.draining_center"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.annihilation.mods.tier2.critical_bleeds"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_warrior.skill.mods.tier1.snaring_slash"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes"
+      ],
+      "3": [
+        "abl.sith_warrior.predation"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_warrior.skill.annihilation.mods.tier3.blood_wave",
+        "abl.sith_warrior.skill.annihilation.rupture"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.annihilation.mods.tier3.force_lash"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.annihilation.mods.tier3.rupturing_rage",
+        "abl.sith_warrior.skill.annihilation.rupture"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_warrior.furious_focus"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.annihilation.mods.passive.bleeding_center"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.annihilation.mods.passive.blood_fury"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_warrior.skill.utility.inexorable"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.steel_self"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.interloper"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_warrior.skill.utility.cloak_of_retribution"
+      ],
+      "2": [
+        "tal.sith_warrior.skill.utility.path_carver"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.blood_ward"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_warrior.force_choke"
+      ],
+      "2": [
+        "abl.sith_warrior.mad_dash"
+      ],
+      "3": [
+        "abl.sith_warrior.undying_rage"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_warrior.skill.utility.thirst_for_rage"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.interceptor"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.brazen"
+      ]
+    }
+  }
+}

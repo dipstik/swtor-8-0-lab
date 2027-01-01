@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.lightning.chaos_nexus",
+  "name": "Chaos Nexus",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.polarity_shift"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.polarity_shift"
+      }
+    }
+  ],
+  "icon": "chaosnexus.png"
+}

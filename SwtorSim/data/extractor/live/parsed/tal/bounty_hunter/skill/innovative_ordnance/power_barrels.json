@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.innovative_ordnance.power_barrels",
+  "name": "Power Barrels",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.fusion_missile"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.fusion_missile"
+      }
+    }
+  ],
+  "icon": "shockround.png"
+}

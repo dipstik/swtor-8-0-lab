@@ -1,0 +1,9 @@
+{
+  "fqn": "tal.agent.hold_position",
+  "name": "Hold Position",
+  "tags": [
+    "tag.abl.cover.hold_position"
+  ],
+  "stat_changes": [],
+  "icon": "takeportablecover.png"
+}

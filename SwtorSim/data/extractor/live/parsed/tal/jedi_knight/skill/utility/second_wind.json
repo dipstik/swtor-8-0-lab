@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.second_wind",
+  "name": "Second Wind",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.resolute"
+      }
+    }
+  ],
+  "icon": "unwaveringresolve.png"
+}

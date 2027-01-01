@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.advanced_prototype.serrated_blades",
+  "name": "Serrated Blades",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.rb_bleed"
+      }
+    }
+  ],
+  "icon": "criticalblade.png"
+}

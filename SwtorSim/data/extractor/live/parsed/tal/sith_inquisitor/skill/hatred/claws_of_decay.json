@@ -1,0 +1,62 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.hatred.claws_of_decay",
+  "name": "Claws of Decay",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.thrash"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.assassinate"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.hatred.leeching_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.assassinate"
+      }
+    },
+    {
+      "name": "STAT_cbt_melee_critical_damage",
+      "value": 0.11999999731779099,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.hatred.assassinate_plus"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.hatred.assassinate_plus"
+      }
+    }
+  ],
+  "icon": "animalinsectclaw.png"
+}

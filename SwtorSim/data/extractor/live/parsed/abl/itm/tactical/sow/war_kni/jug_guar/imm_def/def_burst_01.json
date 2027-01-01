@@ -1,0 +1,142 @@
+{
+  "fqn": "abl.itm.tactical.sow.war_kni.jug_guar.imm_def.def_burst_01",
+  "name": "Indomitable",
+  "icon": "frenzy.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Indomitable_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4274841079251201",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.sith_warrior.skill.immortal.invincible",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4274841079251201"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_active_duration",
+              "tags": [
+                "tag.abl.sith_warrior.invincible"
+              ],
+              "ints": {
+                "actor": 1
+              },
+              "strings": {
+                "tag": ""
+              },
+              "intervals": {
+                "18": 5.0
+              },
+              "duration": 5.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.sith_warrior.skill.immortal.backhand",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "4274841079251203",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.jedi_knight.skill.defense.warding_call",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "4274841079251203"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_active_duration",
+              "tags": [
+                "tag.abl.jedi_knight.warding_call"
+              ],
+              "ints": {
+                "actor": 1
+              },
+              "strings": {
+                "tag": ""
+              },
+              "intervals": {
+                "18": 5.0
+              },
+              "duration": 5.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "ints": {
+                "ability_spec": "abl.jedi_knight.skill.defense.hilt_bash",
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

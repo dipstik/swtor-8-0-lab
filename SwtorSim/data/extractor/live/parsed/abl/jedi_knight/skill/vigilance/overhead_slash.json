@@ -1,0 +1,229 @@
+{
+  "fqn": "abl.jedi_knight.skill.vigilance.overhead_slash",
+  "name": "Overhead Slash",
+  "icon": "overheadstrike.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 4.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.overhead_slash",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Overhead Slash",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.7799999713897705,
+              "amp": 0.8500000238418579,
+              "shp_min": 0.27799999713897705,
+              "shp_max": 0.27799999713897705,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.force_clarity_benefit",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.overhead_slash",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Overhead Slash",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "2210512293069063",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "actor_4",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.plasma_brand_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2210512293069063"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2210512293069065",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "actor_4",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.burning_purpose_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2210512293069065"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "2210512293069067",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "actor_4",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.jedi_knight.burning_blade_dot"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "2210512293069067"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "restore_action_points",
+              "floats": {
+                "amount_max": 1.0,
+                "amount_min": 1.0,
+                "amount_percent": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "2210512293069061",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.jedi_knight.skill.vigilance.mods.tier3.burning_pommel",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "2210512293069061"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.overhead_slash",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    }
+  ]
+}

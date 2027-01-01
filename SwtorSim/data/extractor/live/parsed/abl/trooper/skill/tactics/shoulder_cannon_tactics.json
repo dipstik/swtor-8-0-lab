@@ -1,0 +1,472 @@
+{
+  "fqn": "abl.trooper.skill.tactics.shoulder_cannon_tactics",
+  "name": "Personal Heavy Ordnance Volley",
+  "icon": "abl_van_tactics_shoulder_cannon_plus.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4989678256128327",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.trooper.shoulder_cannon_charges"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4989678256128327"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Volley",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128335",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "gt",
+                "count": 5,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128335"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128339",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 5,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128339"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128343",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 4,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128343"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            2,
+            3,
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128347",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 3,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128347"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "run_if_none_ran": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128351",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 2,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128351"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "run_if_none_ran": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4989678256128355",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 1,
+                "tags": [
+                  "tag.abl.trooper.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4989678256128355"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Volley",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.trooper.skill.tactics.shoulder_cannon_custom_tactics",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4989678256128363",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.trooper.shoulder_cannon_charges"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4989678256128363"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Volley",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.trooper.skill.tactics.shoulder_cannon_custom_tactics_volley",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4989678256128367",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.trooper.shoulder_cannon_charges"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4989678256128367"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    }
+  ]
+}

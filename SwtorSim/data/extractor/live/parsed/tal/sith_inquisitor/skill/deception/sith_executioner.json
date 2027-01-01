@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.deception.sith_executioner",
+  "name": "Executioner",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.assassinate"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.deception.assassinate_plus"
+      }
+    }
+  ],
+  "icon": "disorientingblow.png"
+}

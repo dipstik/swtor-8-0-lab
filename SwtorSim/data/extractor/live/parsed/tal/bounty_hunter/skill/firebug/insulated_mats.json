@@ -1,0 +1,29 @@
+{
+  "fqn": "tal.bounty_hunter.skill.firebug.insulated_mats",
+  "name": "Insulated Mats",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.sonic_missile"
+      }
+    }
+  ],
+  "icon": "abl_bh_pt_insulated_mats.png"
+}

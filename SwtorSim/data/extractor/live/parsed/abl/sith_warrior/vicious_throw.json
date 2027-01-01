@@ -1,0 +1,176 @@
+{
+  "fqn": "abl.sith_warrior.vicious_throw",
+  "name": "Vicious Throw",
+  "icon": "throwexecute.png",
+  "type": "active",
+  "cooldown": 10.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.vicious_throw",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2145542322782473",
+        "type": "if_health",
+        "negated": false,
+        "actor": "target",
+        "comparison": "lte",
+        "floats": {
+          "health_percent": 30.0,
+          "health": 0.0
+        }
+      },
+      {
+        "id": "2145542322782477",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.sith_warrior.destroyer",
+          "tag.abl.sith_warrior.war_bringer",
+          "tag.abl.sith_warrior.dispatcher"
+        ]
+      },
+      {
+        "id": "2145542322782486",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "target",
+        "from_actor": "caster",
+        "count": 1,
+        "ability_spec": "abl.sith_warrior.obfuscate",
+        "strings": {
+          "tag": ""
+        }
+      },
+      {
+        "id": "2145542322782488",
+        "type": "has_ability",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "ability_spec": "abl.sith_warrior.skill.utility.ruthless_aggressor",
+        "ints": {
+          "rank": 1
+        }
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "2145542322782473"
+        },
+        {
+          "condition": "2145542322782477"
+        },
+        {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "2145542322782488"
+            },
+            {
+              "condition": "2145542322782486"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Vicious Throw_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 0.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": true,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.5
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.6700000762939453,
+              "amp": 0.7799999713897705,
+              "shp_min": 0.2669999897480011,
+              "shp_max": 0.2669999897480011,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.melee_damage",
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.sith_warrior.ferocity_benefit",
+        "tag.abl.sith_warrior.furious_focus_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.sith_warrior.vicious_throw",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender"
+      ]
+    }
+  ]
+}

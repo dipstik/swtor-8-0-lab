@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.madness.creeping_death",
+  "name": "Creeping Death",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.periodic_damage"
+      }
+    }
+  ],
+  "icon": "forcecrush.png"
+}

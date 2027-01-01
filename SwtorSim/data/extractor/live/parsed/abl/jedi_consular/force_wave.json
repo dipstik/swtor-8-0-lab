@@ -1,0 +1,405 @@
+{
+  "fqn": "abl.jedi_consular.force_wave",
+  "name": "Force Wave",
+  "icon": "shockwave.png",
+  "type": "active",
+  "cooldown": 20.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 10.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.jedi_consular.force_attack",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.telekinetic_ability",
+    "tag.abl.jedi_consular.aoe_ability",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Wave",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "aoe_cone",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "direction": 2,
+              "sort_type": "closest",
+              "distance": 1.5099999904632568,
+              "angle": 120.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 0.550000011920929,
+              "amp": 0.0,
+              "shp_min": 0.03500000014901161,
+              "shp_max": 0.07500000298023224,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_damage",
+        "tag.abl.utility.is_aoe",
+        "tag.abl.jedi_consular.force_wave",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.aoe_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Force Wave",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3414095273394441",
+                "type": "if_toughness",
+                "negated": false,
+                "actor": "target",
+                "comparison": "lte",
+                "ints": {
+                  "toughness": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3414095273394441"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.899999976158142,
+                "pitch": 30.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "3414095273394443",
+                "type": "if_toughness",
+                "negated": false,
+                "actor": "target",
+                "comparison": "gt",
+                "ints": {
+                  "toughness": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3414095273394443"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.899999976158142,
+                "pitch": 30.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 1,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.physics",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.aoe_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Knockdown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.jedi_consular.force_wave_kd",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.aoe_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Force)",
+      "icon": "immobilized.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "excluded_tags": [
+                "tag.abl.debuff.damage_over_time"
+              ],
+              "intervals": {
+                "interval_72": 2.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3414095273394459",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "3414095273394459"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.force",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.aoe_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Force)",
+      "icon": "movementSlowed.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "excluded_tags": [
+                "tag.abl.debuff.damage_over_time"
+              ],
+              "intervals": {
+                "interval_72": 2.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3414095273394467",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "condition": "3414095273394467"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.force",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.jedi_consular.force_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.telekinetic_ability",
+        "tag.abl.jedi_consular.aoe_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

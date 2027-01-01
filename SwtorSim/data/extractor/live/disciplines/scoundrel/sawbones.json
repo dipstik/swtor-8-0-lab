@@ -1,0 +1,151 @@
+{
+  "fqn": "dis.scoundrel.sawbones",
+  "tab_name": "Scoundrel",
+  "package_name": "Sawbones",
+  "active_abilities": [
+    "abl.agent.escape",
+    "abl.smuggler.flurry_of_bolts_optimize",
+    "abl.smuggler.triage",
+    "abl.smuggler.cool_head",
+    "abl.smuggler.blaster_whip",
+    "abl.smuggler.recuperate",
+    "abl.smuggler.quick_shot",
+    "abl.smuggler.stack_the_deck",
+    "abl.smuggler.scamper",
+    "abl.smuggler.back_blast",
+    "abl.smuggler.kolto_pack",
+    "abl.smuggler.stealth",
+    "abl.smuggler.distraction",
+    "abl.smuggler.tranquilizer",
+    "abl.smuggler.disappearing_act",
+    "abl.smuggler.upper_hand",
+    "abl.smuggler.lucky_shots_passive",
+    "abl.smuggler.thermal_grenade",
+    "abl.smuggler.lacerating_blast",
+    "abl.smuggler.defense_screen",
+    "abl.smuggler.diagnostic_scan",
+    "abl.smuggler.vital_shot",
+    "abl.smuggler.slow_release_medpac",
+    "abl.smuggler.dodge",
+    "tal.smuggler.street_tough",
+    "tal.smuggler.blasters_blazing",
+    "tal.smuggler.defibrillator",
+    "tal.smuggler.element_of_surprise",
+    "tal.smuggler.browbeater",
+    "abl.smuggler.skill.sawbones.underworld_medicine",
+    "abl.smuggler.skill.sawbones.emergent_emergencies",
+    "abl.smuggler.heartrigger_patch",
+    "abl.smuggler.skill.sawbones.exploratory_surgery",
+    "abl.smuggler.skill.sawbones.bootlegged_remedy",
+    "abl.smuggler.skill.sawbones.underworld_medpac",
+    "abl.smuggler.skill.sawbones.kolto_cloud",
+    "abl.smuggler.skill.sawbones.kolto_waves",
+    "abl.smuggler.skill.sawbones.medpac_mastery",
+    "abl.smuggler.skill.sawbones.emergency_medpac",
+    "abl.smuggler.pugnacity_plus",
+    "abl.smuggler.skill.sawbones.psych_meds",
+    "abl.smuggler.skill.sawbones.bushwhack_ranged",
+    "abl.smuggler.skill.sawbones.patient_studies",
+    "abl.smuggler.skill.sawbones.medical_stims",
+    "abl.smuggler.skill.utility.surprise_comeback_pug",
+    "tal.smuggler.skill.sawbones.puissant_poultices",
+    "tal.smuggler.skill.sawbones.accomplished_sawbones",
+    "tal.smuggler.skill.sawbones.smuggled_technology",
+    "tal.smuggler.skill.sawbones.bedside_manner",
+    "tal.smuggler.skill.sawbones.prolonged_prescription",
+    "tal.smuggler.skill.sawbones.healing_hand",
+    "tal.smuggler.skill.sawbones.prognosis_critical",
+    "tal.smuggler.skill.sawbones.smuggled_med_delivery",
+    "tal.smuggler.skill.sawbones.homegrown_pharmacology"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.smuggler.skill.sawbones.mods.tier2.underworld_tactics"
+      ],
+      "2": [
+        "abl.smuggler.skill.sawbones.mods.tier2.medical_burst"
+      ],
+      "3": [
+        "abl.smuggler.skill.sawbones.mods.tier2.defensive_medicine"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.smuggler.skill.mods.tier1.curbing_strategies"
+      ],
+      "2": [
+        "abl.smuggler.skill.sawbones.mods.tier1.clever_surrender"
+      ],
+      "3": [
+        "abl.smuggler.dirty_kick"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.smuggler.skill.sawbones.mods.tier3.critical_cloud"
+      ],
+      "2": [
+        "abl.smuggler.skill.sawbones.mods.tier3.nutrient_tech"
+      ],
+      "3": [
+        "abl.smuggler.skill.sawbones.mods.tier3.kolto_mark"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.smuggler.skill.sawbones.mods.passive.healers_edge"
+      ],
+      "2": [
+        "abl.smuggler.skill.sawbones.mods.passive.in_the_zone"
+      ],
+      "3": [
+        "abl.smuggler.hot_streak"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.smuggler.skill.utility.flee_the_scene"
+      ],
+      "2": [
+        "abl.smuggler.skill.utility.sneaky"
+      ],
+      "3": [
+        "tal.smuggler.skill.utility.scartissue"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.smuggler.skill.utility.med_screen"
+      ],
+      "2": [
+        "abl.smuggler.skill.utility.keep_cool"
+      ],
+      "3": [
+        "tal.smuggler.skill.utility.skedaddle"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.smuggler.smuggle"
+      ],
+      "2": [
+        "abl.smuggler.flash_grenade"
+      ],
+      "3": [
+        "abl.smuggler.trick_move"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.smuggler.skill.utility.scramble"
+      ],
+      "2": [
+        "tal.smuggler.skill.utility.back_at_ya"
+      ],
+      "3": [
+        "tal.smuggler.skill.utility.knockout"
+      ]
+    }
+  }
+}

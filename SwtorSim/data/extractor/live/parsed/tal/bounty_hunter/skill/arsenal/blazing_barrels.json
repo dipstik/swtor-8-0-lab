@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.blazing_barrels",
+  "name": "Blazing Barrels",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.sweeping_blasters"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_damage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.sweeping_blasters"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_blazing_barrels.png"
+}

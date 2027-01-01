@@ -1,0 +1,151 @@
+{
+  "fqn": "dis.sage.seer",
+  "tab_name": "Sage",
+  "package_name": "Seer",
+  "active_abilities": [
+    "abl.jedi_consular.force_stun",
+    "abl.jedi_consular.mind_snap",
+    "abl.jedi_consular.force_potency",
+    "abl.jedi_consular.weaken_mind",
+    "abl.jedi_consular.meditation",
+    "abl.jedi_consular.force_speed",
+    "abl.jedi_consular.force_of_will",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02",
+    "abl.jedi_consular.force_mend",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02_4piece",
+    "abl.jedi_consular.benevolence",
+    "abl.jedi_consular.mental_alacrity",
+    "abl.jedi_consular.mind_blast",
+    "abl.jedi_consular.forcequake",
+    "abl.jedi_consular.vindicate",
+    "abl.jedi_consular.rescue",
+    "abl.jedi_consular.force_valor_passive",
+    "abl.jedi_consular.project",
+    "abl.jedi_consular.rejuvenate",
+    "abl.jedi_consular.force_wave",
+    "abl.flurry.jedi_consular.saber_strike_optimize",
+    "abl.jedi_consular.disturbance",
+    "abl.jedi_consular.force_barrier",
+    "abl.jedi_consular.force_armor",
+    "abl.jedi_consular.restoration",
+    "tal.jedi_consular.skill.jedi_healer",
+    "tal.jedi_consular.skill.inner_strength",
+    "tal.jedi_consular.skill.force_reach",
+    "tal.jedi_consular.skill.force_studies",
+    "abl.jedi_consular.skill.utility.blockout",
+    "abl.jedi_consular.skill.seer.altruism",
+    "abl.jedi_consular.skill.seer.salvation",
+    "abl.jedi_consular.revive",
+    "abl.jedi_consular.skill.seer.conveyance",
+    "abl.jedi_consular.skill.seer.one_for_all",
+    "abl.jedi_consular.skill.seer.wandering_mend",
+    "abl.jedi_consular.skill.seer.telekinetic_throw_seer",
+    "abl.jedi_consular.skill.seer.soothing_protection",
+    "abl.jedi_consular.skill.seer.resplendence",
+    "abl.jedi_consular.skill.seer.renewal",
+    "abl.jedi_consular.skill.seer.mend_wounds",
+    "abl.jedi_consular.skill.seer.healing_trance",
+    "abl.jedi_consular.skill.seer.force_warden",
+    "tal.jedi_consular.skill.utility.containment",
+    "tal.jedi_consular.skill.seer.preservation",
+    "tal.jedi_consular.skill.seer.erudite_mender",
+    "tal.jedi_consular.skill.seer.foresight",
+    "tal.jedi_consular.skill.seer.immutable_force",
+    "tal.jedi_consular.skill.seer.clairvoyance",
+    "tal.jedi_consular.skill.seer.force_shelter",
+    "tal.jedi_consular.skill.seer.amnesty",
+    "tal.jedi_consular.skill.seer.serenity"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_consular.skill.seer.mods.tier1.keeper_of_peace"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.seer.mods.tier1.sustained_aura",
+        "abl.jedi_consular.skill.seer.deliverance"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.seer.mods.tier1.hastening_call",
+        "abl.jedi_consular.skill.seer.deliverance"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_consular.cloud_mind"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.benevolent_haste"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.seer.mods.tier2.bastion_of_light"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_consular.skill.seer.mods.tier3.potent_resolve"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.seer.mods.tier3.resurging_power"
+      ],
+      "3": [
+        "abl.jedi_consular.skill.seer.mods.tier3.rejuvenating_aura"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_consular.skill.seer.mods.passive.force_defense"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.seer.mods.passive.there_is_no_death"
+      ],
+      "3": [
+        "abl.jedi_consular.force_empowerment"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_consular.skill.utility.telekinetic_defense"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.jedi_resistance"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.force_mobility_healer"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_consular.skill.utility.metaphysical_alacrity"
+      ],
+      "2": [
+        "abl.jedi_consular.skill.utility.valorous_spirit"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.kinetic_collapse"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_consular.telekinetic_blitz"
+      ],
+      "2": [
+        "abl.jedi_consular.force_lift"
+      ],
+      "3": [
+        "abl.jedi_consular.phase_walk"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_consular.skill.utility.egress"
+      ],
+      "2": [
+        "tal.jedi_consular.skill.utility.confound"
+      ],
+      "3": [
+        "tal.jedi_consular.skill.utility.mind_ward"
+      ]
+    }
+  }
+}

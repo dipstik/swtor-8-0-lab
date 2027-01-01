@@ -1,0 +1,473 @@
+{
+ "generated": "2026-12-23 21:03:50",
+ "roles": [
+  "dps",
+  "heal"
+ ],
+ "specs": {
+  "Assassin/Deception": {
+   "role": "dps",
+   "file": "assassin_deception.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Lambaste"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Assassin/Hatred": {
+   "role": "dps",
+   "file": "assassin_hatred.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Lambaste"
+   ],
+   "n_nonflat_options": 10
+  },
+  "Commando/Assault Specialist": {
+   "role": "dps",
+   "file": "commando_assault_specialist.json",
+   "n_combos": 6561,
+   "n_states": 8,
+   "n_perf_options": 3,
+   "perf_options": [
+    "L23c3 Incendiary Ignition",
+    "L39c2 Slow Burn",
+    "L64c2 Adrenal Surge"
+   ],
+   "n_nonflat_options": 6
+  },
+  "Commando/Combat Medic": {
+   "role": "heal",
+   "file": "commando_combat_medic.json",
+   "n_combos": 6561,
+   "n_states": 4,
+   "n_perf_options": 2,
+   "perf_options": [
+    "L23c3 Critical Probes",
+    "L64c3 Adrenal Surge"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Commando/Gunnery": {
+   "role": "dps",
+   "file": "commando_gunnery.json",
+   "n_combos": 6561,
+   "n_states": 12,
+   "n_perf_options": 4,
+   "perf_options": [
+    "L23c3 Gravitating Bolt",
+    "L39c2 Gravitating Compound",
+    "L39c3 Customized Round",
+    "L64c2 Adrenal Surge"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Guardian/Focus": {
+   "role": "dps",
+   "file": "guardian_focus.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L27c3 Trailblazer"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Guardian/Vigilance": {
+   "role": "dps",
+   "file": "guardian_vigilance.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L27c3 Trailblazer"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Gunslinger/Dirty Fighting": {
+   "role": "dps",
+   "file": "gunslinger_dirty_fighting.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Efficient Ammo"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Gunslinger/Saboteur": {
+   "role": "dps",
+   "file": "gunslinger_saboteur.json",
+   "n_combos": 6561,
+   "n_states": 4,
+   "n_perf_options": 3,
+   "perf_options": [
+    "L43c2 Illegal Mods",
+    "L43c3 Hothead",
+    "L64c3 Efficient Ammo"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Gunslinger/Sharpshooter": {
+   "role": "dps",
+   "file": "gunslinger_sharpshooter.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Efficient Ammo"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Juggernaut/Rage": {
+   "role": "dps",
+   "file": "juggernaut_rage.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L27c3 Path Carver"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Juggernaut/Vengeance": {
+   "role": "dps",
+   "file": "juggernaut_vengeance.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L27c3 Path Carver"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Marauder/Annihilation": {
+   "role": "dps",
+   "file": "marauder_annihilation.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Path Carver"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Marauder/Carnage": {
+   "role": "dps",
+   "file": "marauder_carnage.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Path Carver"
+   ],
+   "n_nonflat_options": 11
+  },
+  "Marauder/Fury": {
+   "role": "dps",
+   "file": "marauder_fury.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Path Carver"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Mercenary/Arsenal": {
+   "role": "dps",
+   "file": "mercenary_arsenal.json",
+   "n_combos": 6561,
+   "n_states": 12,
+   "n_perf_options": 5,
+   "perf_options": [
+    "L23c2 Signature Shot",
+    "L39c2 Tracing Residue",
+    "L39c3 Thermonuclear Fusion",
+    "L64c2 Power Shield",
+    "L64c3 Tag and Bag"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Mercenary/Bodyguard": {
+   "role": "heal",
+   "file": "mercenary_bodyguard.json",
+   "n_combos": 6561,
+   "n_states": 4,
+   "n_perf_options": 3,
+   "perf_options": [
+    "L23c3 Critical Scanning",
+    "L64c2 Power Shield",
+    "L64c3 Mobile Protection"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Mercenary/Innovative Ordnance": {
+   "role": "dps",
+   "file": "mercenary_innovative_ordnance.json",
+   "n_combos": 6561,
+   "n_states": 8,
+   "n_perf_options": 4,
+   "perf_options": [
+    "L23c2 Incendiary Ignition",
+    "L39c3 Slow Burn",
+    "L64c2 Power Shield",
+    "L64c3 Tag and Bag"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Operative/Concealment": {
+   "role": "dps",
+   "file": "operative_concealment.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 9
+  },
+  "Operative/Lethality": {
+   "role": "dps",
+   "file": "operative_lethality.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 8
+  },
+  "Operative/Medicine": {
+   "role": "heal",
+   "file": "operative_medicine.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 5
+  },
+  "Powertech/Advanced Prototype": {
+   "role": "dps",
+   "file": "powertech_advanced_prototype.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 8
+  },
+  "Powertech/Pyrotech": {
+   "role": "dps",
+   "file": "powertech_pyrotech.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 10
+  },
+  "Sage/Balance": {
+   "role": "dps",
+   "file": "sage_balance.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 10
+  },
+  "Sage/Seer": {
+   "role": "heal",
+   "file": "sage_seer.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 8
+  },
+  "Sage/Telekinetics": {
+   "role": "dps",
+   "file": "sage_telekinetics.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 10
+  },
+  "Scoundrel/Ruffian": {
+   "role": "dps",
+   "file": "scoundrel_ruffian.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 7
+  },
+  "Scoundrel/Sawbones": {
+   "role": "heal",
+   "file": "scoundrel_sawbones.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 6
+  },
+  "Scoundrel/Scrapper": {
+   "role": "dps",
+   "file": "scoundrel_scrapper.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 9
+  },
+  "Sentinel/Combat": {
+   "role": "dps",
+   "file": "sentinel_combat.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Trailblazer"
+   ],
+   "n_nonflat_options": 10
+  },
+  "Sentinel/Concentration": {
+   "role": "dps",
+   "file": "sentinel_concentration.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Trailblazer"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Sentinel/Watchman": {
+   "role": "dps",
+   "file": "sentinel_watchman.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Trailblazer"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Shadow/Infiltration": {
+   "role": "dps",
+   "file": "shadow_infiltration.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Lambaste"
+   ],
+   "n_nonflat_options": 9
+  },
+  "Shadow/Serenity": {
+   "role": "dps",
+   "file": "shadow_serenity.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c3 Lambaste"
+   ],
+   "n_nonflat_options": 10
+  },
+  "Sniper/Engineering": {
+   "role": "dps",
+   "file": "sniper_engineering.json",
+   "n_combos": 6561,
+   "n_states": 4,
+   "n_perf_options": 2,
+   "perf_options": [
+    "L43c2 Targeting Beam",
+    "L64c2 Ruthless Efficiency"
+   ],
+   "n_nonflat_options": 8
+  },
+  "Sniper/Marksmanship": {
+   "role": "dps",
+   "file": "sniper_marksmanship.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Ruthless Efficiency"
+   ],
+   "n_nonflat_options": 10
+  },
+  "Sniper/Virulence": {
+   "role": "dps",
+   "file": "sniper_virulence.json",
+   "n_combos": 6561,
+   "n_states": 2,
+   "n_perf_options": 1,
+   "perf_options": [
+    "L64c2 Ruthless Efficiency"
+   ],
+   "n_nonflat_options": 7
+  },
+  "Sorcerer/Corruption": {
+   "role": "heal",
+   "file": "sorcerer_corruption.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 8
+  },
+  "Sorcerer/Lightning": {
+   "role": "dps",
+   "file": "sorcerer_lightning.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 10
+  },
+  "Sorcerer/Madness": {
+   "role": "dps",
+   "file": "sorcerer_madness.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 11
+  },
+  "Vanguard/Plasmatech": {
+   "role": "dps",
+   "file": "vanguard_plasmatech.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 11
+  },
+  "Vanguard/Tactics": {
+   "role": "dps",
+   "file": "vanguard_tactics.json",
+   "n_combos": 6561,
+   "n_states": 1,
+   "n_perf_options": 0,
+   "perf_options": [],
+   "n_nonflat_options": 7
+  }
+ },
+ "summary": {
+  "dps": {
+   "specs": 36,
+   "with_perf_opts": 24,
+   "states": 96,
+   "perf_opts": 39,
+   "nonflat": 312
+  },
+  "heal": {
+   "specs": 6,
+   "with_perf_opts": 2,
+   "states": 12,
+   "perf_opts": 5,
+   "nonflat": 42
+  }
+ }
+}

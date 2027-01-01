@@ -1,0 +1,80 @@
+{
+  "fqn": "tal.smuggler.crack_shot",
+  "name": "Crack Shot",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.pistol_ability"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.distraction"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.quick_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.flash_grenade"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.xs_freighter_flyby"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.vital_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.thermal_grenade"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.dirty_fighting.shrap_bomb"
+      }
+    }
+  ],
+  "icon": "iaassassin.png"
+}

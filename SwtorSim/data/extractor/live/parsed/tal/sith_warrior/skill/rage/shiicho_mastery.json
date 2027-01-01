@@ -1,0 +1,20 @@
+{
+  "fqn": "tal.sith_warrior.skill.rage.shiicho_mastery",
+  "name": "Shii-Cho Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "stat_cbt_damage_dealt_scale_channel_force_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "spike.png"
+}

@@ -1,0 +1,94 @@
+{
+  "fqn": "abl.agent.skill.engineering.mods.tier3.multinterrogate",
+  "name": "Shocking Blast",
+  "icon": "upgrade_damageSustained.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shocking Blast_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "tag.abl.agent.emp_discharge_dmg"
+              ],
+              "floats": {
+                "amount": 0.20000000298023224,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.agent.interrogation_probe"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.agent.interrogation_probe"
+              }
+            },
+            {
+              "action_type": "apply_conditional_meta_stat_mod",
+              "tags": [
+                "tag.abl.agent.fragmentation_grenade"
+              ],
+              "floats": {
+                "amount": 0.20000000298023224,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 79,
+                "actor": 3,
+                "nr_occurances": 0,
+                "stat_mod_type": 1,
+                "conditional_tag": "tag.abl.agent.interrogation_probe"
+              },
+              "bools": {
+                "require_conditional_tag_applied_by_owner": true
+              },
+              "strings": {
+                "tag": "",
+                "conditional_tag": "tag.abl.agent.interrogation_probe"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

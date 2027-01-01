@@ -1,0 +1,310 @@
+{
+  "fqn": "abl.sith_warrior.skill.rage.furious_strike",
+  "name": "Furious Strike",
+  "icon": "abl_sw_ju_furious_strike.png",
+  "type": "active",
+  "cooldown": 9.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 5.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_warrior.enkindling_agony_proc",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender",
+    "tag.abl.sith_warrior.furious_strike"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Furious Strike",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3451633287561473",
+                "type": "is_dual_wielding",
+                "negated": false,
+                "actor": "caster",
+                "ints": {
+                  "weapon_mode": 2
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3451633287561473"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.9100000858306885,
+              "amp": 0.9399999976158142,
+              "shp_min": 0.29100000858306885,
+              "shp_max": 0.29100000858306885,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.9399999976158142,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.9100000858306885,
+              "amp": 0.9399999976158142,
+              "shp_min": 0.29100000858306885,
+              "shp_max": 0.29100000858306885,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_warrior.melee_damage",
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.sith_warrior.furious_focus_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.enkindling_agony_proc",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.furious_strike"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Beat Down (Physical)",
+      "icon": "cbt_st_beat_down.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_melee_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3451633287561485",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.sith_warrior.skill.rage.furious_power",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3451633287561485"
+        }
+      },
+      "tags": [
+        "tag.abl.dispel_type.physical",
+        "tag.abl.debuff.melee_vulnerability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.enkindling_agony_proc",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.furious_strike"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.melee_vulnerability",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Furious Strike",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3451633287561509",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3451633287561509"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 0.5099999904632568
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 1.4550000429153442,
+              "amp": 1.4700000286102295,
+              "shp_min": 0.14550000429153442,
+              "shp_max": 0.14550000429153442,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 3,
+              "spell_type": 3,
+              "damage_type": 1,
+              "coeff": 0.0,
+              "amp": 1.4700000286102295,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3451633287561503",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.sith_warrior.skill.fury.berserk_shiicho_frenzy_buff",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3451633287561503"
+        }
+      },
+      "tags": [
+        "tag.abl.sith_warrior.direct_damage",
+        "tag.abl.sith_warrior.pooled_hatred_beneficiary",
+        "tag.abl.sith_warrior.furious_focus_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.sith_warrior.enkindling_agony_proc",
+        "tag.abl.sith_warrior.melee_ability",
+        "tag.abl.sith_warrior.rage_spender",
+        "tag.abl.sith_warrior.furious_strike"
+      ]
+    }
+  ]
+}

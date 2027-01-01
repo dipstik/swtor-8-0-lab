@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.medic.accomplished_doctor",
+  "name": "Accomplished Doctor",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.medic.kolto_injection"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.kolto_infusion"
+      }
+    }
+  ],
+  "icon": "accomplishedsawbones.png"
+}

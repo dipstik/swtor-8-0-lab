@@ -1,0 +1,183 @@
+{
+  "fqn": "abl.itm.relic.onhit.tank_absorb.scales_with_item_rating",
+  "name": "Shield Overcharge",
+  "icon": "absorbtionField.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "tags": [
+    "tag.abl.itm.is_relic",
+    "tag.abl.itm.relic.on_hit"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shield Overcharge_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4626736339747082",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.itm.relic.lockout.tank_absorb"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4626736339747082"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "intervals": {
+                "interval_61": 20.0,
+                "interval_72": 30.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 100.0
+              },
+              "effResults": [
+                "effResultGlance"
+              ]
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.relic.onhit.proc_tank_absorb",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.itm.relic.onhit.proc_tank_absorb",
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shield Overcharge",
+      "icon": "absorbtionField.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_glance_absorb",
+              "amount_percent": 0.0,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        },
+        {
+          "initializer_type": "eff_initializer__set_ignore_alacrity",
+          "bools": {
+            "ignore_alacrity": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Shield Overcharge_3",
+      "branches": [],
+      "tags": [
+        "tag.abl.itm.relic.lockout.tank_absorb",
+        "tag.abl.itm.is_relic",
+        "tag.abl.itm.relic.on_hit"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.itm.relic.lockout.tank_absorb",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 24.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

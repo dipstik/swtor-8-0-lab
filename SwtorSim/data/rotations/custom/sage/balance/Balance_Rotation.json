@@ -1,0 +1,76 @@
+{
+  "weave": [
+    {
+      "ability_id": "mental_alacrity",
+      "rules": {}
+    }
+  ],
+  "sequence": [
+    {
+      "type": "fixed",
+      "ability_id": "vanquish"
+    },
+    {
+      "type": "optional",
+      "ability_id": "mental_alacrity",
+      "rules": {}
+    },
+    {
+      "type": "loop_anchor"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "sever_force"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "psychokinetic_channel"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "weaken_mind"
+    },
+    {
+      "type": "optional",
+      "ability_id": "force_potency",
+      "rules": {}
+    },
+    {
+      "type": "optional",
+      "ability_id": "force_speed",
+      "rules": {}
+    },
+    {
+      "type": "fixed",
+      "ability_id": "force_serenity"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "psychokinetic_channel"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "psychokinetic_channel"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "psychokinetic_channel"
+    },
+    {
+      "type": "fixed",
+      "ability_id": "psychokinetic_channel"
+    },
+    {
+      "type": "optional",
+      "ability_id": "psychokinetic_channel",
+      "rules": {
+        "caster_has_buff": "Mental Alacrity"
+      }
+    },
+    {
+      "type": "fixed",
+      "ability_id": "vanquish"
+    }
+  ],
+  "_mirrored_from": "data/rotations/sorcerer/madness/Madness_Rotation.json"
+}

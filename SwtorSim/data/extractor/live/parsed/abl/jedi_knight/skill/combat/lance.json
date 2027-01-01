@@ -1,0 +1,314 @@
+{
+  "fqn": "abl.jedi_knight.skill.combat.lance",
+  "name": "Lance",
+  "icon": "abl_jk_se_lance.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 3.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_knight.focus_spender",
+    "tag.abl.jedi_knight.lance_instant",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.jedi_knight.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3915700208926985",
+        "type": "is_dual_wielding",
+        "negated": false,
+        "actor": "caster",
+        "ints": {
+          "weapon_mode": 2
+        }
+      }
+    ],
+    "logic": {
+      "condition": "3915700208926985"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.4000000953674316,
+              "amp": 0.6000000238418579,
+              "shp_min": 0.23999999463558197,
+              "shp_max": 0.23999999463558197,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.6000000238418579,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "3"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_knight.direct_damage",
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.precision_benefit",
+        "tag.abl.jedi_knight.force_clarity_benefit",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Hindered",
+      "icon": "damagevulnerability.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.debuff.hindered",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 1.5,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sundered (Physical)",
+      "icon": "armorReduced.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": -0.20000000298023224,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3915700208926999",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.jedi_knight.skill.combat.excise",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3915700208926999"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "tag.abl.debuff.armor_reduced",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Lance",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3915700208927009",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "3915700208927009"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_cone",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "direction": 2,
+              "sort_type": "closest",
+              "distance": 1.0,
+              "angle": 30.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 2.4000000953674316,
+              "amp": 0.6000000238418579,
+              "shp_min": 0.23999999463558197,
+              "shp_max": 0.23999999463558197,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3915700208927003",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "ability_spec": "abl.jedi_knight.skill.combat.mods.tier2.puncture",
+            "strings": {
+              "tag": ""
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3915700208927003"
+        }
+      },
+      "tags": [
+        "tag.abl.jedi_knight.melee_damage",
+        "tag.abl.jedi_knight.gather_strength_beneficiary",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_knight.focus_spender",
+        "tag.abl.jedi_knight.lance_instant",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.jedi_knight.melee_ability"
+      ]
+    }
+  ]
+}

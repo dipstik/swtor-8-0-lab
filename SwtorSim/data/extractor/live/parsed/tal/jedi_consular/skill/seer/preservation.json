@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.seer.preservation",
+  "name": "Preservation",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -25.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_armor"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.force_armor_debuff"
+      }
+    },
+    {
+      "name": "STAT_eff_action_absorb_damage_max_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.force_armor"
+      }
+    }
+  ],
+  "icon": "forcearmor.png"
+}

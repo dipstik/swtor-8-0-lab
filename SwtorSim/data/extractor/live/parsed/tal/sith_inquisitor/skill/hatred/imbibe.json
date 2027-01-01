@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.hatred.imbibe",
+  "name": "Imbibe",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.hatred.leeching_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.madness.death_field"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.discharge_effect_lightning"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.madness.creeping_terror"
+      }
+    }
+  ],
+  "icon": "venomsackrecolor.png"
+}

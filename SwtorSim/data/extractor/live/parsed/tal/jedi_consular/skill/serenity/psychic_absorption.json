@@ -1,0 +1,44 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.psychic_absorption",
+  "name": "Psychic Absorption",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.serenity.serenity_strike"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_percentage",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.force_in_balance"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.breach_force"
+      }
+    },
+    {
+      "name": "STAT_abl_lifesteal_modifier_fixed",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.balance.sever_force"
+      }
+    }
+  ],
+  "icon": "mentalblock.png"
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.gunnery.rotary_cannon",
+  "name": "Rotary Cannon",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.boltstorm"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.vortex_bolt"
+      }
+    }
+  ],
+  "icon": "rotarycannon.png"
+}

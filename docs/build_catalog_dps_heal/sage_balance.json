@@ -1,0 +1,284 @@
+{
+ "spec": "Sage/Balance",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 1,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.2,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.05,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.35,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": -0.2
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.35
+  ],
+  "Damage bonus": [
+   -0.2,
+   0.05
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.2
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Consuming Light",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Shifted Balance",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "One with the Force",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Teachings of Rajivari",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Enhanced Force Speed",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Destructive Wave",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Center Point",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Shatter Connection",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Returning Light",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Cloud Mind",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Warden of the Force",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Force Empowerment",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Telekinetic Defense",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Staggering Stratagem",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Resistance",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Metaphysical Alacrity",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Valorous Spirit",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Kinetic Collapse",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Telekinetic Blitz",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Force Lift",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Phase Walk",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Egress",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Confound",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Mind Ward",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 0,
+ "perf_options": [],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Shifted Balance"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "name": "One with the Force"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Warden of the Force"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Force Empowerment"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Staggering Stratagem"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Resistance"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "name": "Valorous Spirit"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Force Lift"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "name": "Phase Walk"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "name": "Mind Ward"
+  }
+ ],
+ "n_nonflat_options": 10,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.2,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.05,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.35,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": -0.2
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.35
+    ],
+    "Damage bonus": [
+     -0.2,
+     0.05
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.2
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

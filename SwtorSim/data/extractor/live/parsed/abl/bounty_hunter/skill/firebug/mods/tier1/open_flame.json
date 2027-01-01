@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.bounty_hunter.skill.firebug.mods.tier1.open_flame",
+  "name": "Open Flame",
+  "icon": "abl_bh_pt_fuel_additives.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

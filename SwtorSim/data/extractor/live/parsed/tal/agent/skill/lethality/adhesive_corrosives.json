@@ -1,0 +1,7 @@
+{
+  "fqn": "tal.agent.skill.lethality.adhesive_corrosives",
+  "name": "Adhesive Corrosives",
+  "tags": [],
+  "stat_changes": [],
+  "icon": "movementslowed.png"
+}

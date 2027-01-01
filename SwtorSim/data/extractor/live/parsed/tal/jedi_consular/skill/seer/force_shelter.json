@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.seer.force_shelter",
+  "name": "Force Shelter",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 6.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.rejuvenate_hot"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -10.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.rejuvenate"
+      }
+    }
+  ],
+  "icon": "mediumarmors.png"
+}

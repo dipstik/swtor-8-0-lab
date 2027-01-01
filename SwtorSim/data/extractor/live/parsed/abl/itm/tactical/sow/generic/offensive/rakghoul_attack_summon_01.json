@@ -1,0 +1,169 @@
+{
+  "fqn": "abl.itm.tactical.sow.generic.offensive.rakghoul_attack_summon_01",
+  "name": "Rakghoul Pheromone",
+  "icon": "6_0_Cognitive_Accelerator.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Rakghoul Pheromone_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4277529728778519",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.itm.tactical.sow.generic.offensive.rakghoul_attack_summon_01"
+                ]
+              },
+              {
+                "id": "4277529728778521",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.world_design.polymorph_abilities.is_polymorphed"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "4277529728778519"
+                },
+                {
+                  "condition": "4277529728778521"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_ability_post_activate",
+              "tags": [
+                "tag.abl.utility.aggressive_action"
+              ],
+              "intervals": {
+                "interval_61": 120.0
+              },
+              "ints": {
+                "ability_spec": 0,
+                "from_actor": 2,
+                "ignore_if_cast_type": 1
+              },
+              "floats": {
+                "proc_chance_percent": 20.0
+              }
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_persists_after_death",
+          "bools": {
+            "does_persist_after_death": true
+          }
+        }
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Rakghoul Pheromone_2",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "summon_pet",
+              "floats": {
+                "eff_param_enum[658]": 0.0,
+                "eff_param_enum[659]": 0.0,
+                "eff_param_enum[660]": 0.0
+              },
+              "ints": {
+                "ai_mode": 1,
+                "location": 2
+              },
+              "bools": {
+                "follow": true,
+                "is_interactive": true
+              },
+              "strings": {
+                "npc_spec": "npc.itm.tactical.sow.offensive.rakghoul_attack_summon_01",
+                "spawn_in_epp": "epp.world_design.utility.spawn_in.creature_destealth"
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_area_restricted",
+          "bools": {
+            "is_area_restricted": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.itm.tactical.sow.generic.offensive.rakghoul_attack_summon_01"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.smuggler.skill.sharpshooter.rapid_fire",
+  "name": "Rapid Fire",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sharpshooter.aimed_shot"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sharpshooter.penetrating_rounds"
+      }
+    }
+  ],
+  "icon": "rapidshots.png"
+}

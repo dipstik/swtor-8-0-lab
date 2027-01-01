@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.burst_mode",
+  "name": "Burst Mode",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.bounty_hunter.supercharged_velocity"
+      }
+    }
+  ],
+  "icon": "abl_bhtr_meco_burst_mode.png"
+}

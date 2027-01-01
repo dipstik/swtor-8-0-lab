@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.sawbones.healing_hand",
+  "name": "Healing Hand",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.slow_release_medpac"
+      }
+    }
+  ],
+  "icon": "firstaid.png"
+}

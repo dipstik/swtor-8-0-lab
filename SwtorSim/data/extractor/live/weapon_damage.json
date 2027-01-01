@@ -1,0 +1,4016 @@
+{
+  "by_rating": {
+    "8": {
+      "blaster": {
+        "min": 1160,
+        "max": 2154
+      },
+      "cannon": {
+        "min": 1392,
+        "max": 2585
+      },
+      "lightsaber": {
+        "min": 1326,
+        "max": 1989
+      },
+      "polesaber": {
+        "min": 1591,
+        "max": 2387
+      },
+      "rifle": {
+        "min": 1326,
+        "max": 1989
+      },
+      "rifle_sniper": {
+        "min": 1790,
+        "max": 2188
+      },
+      "shotgun": {
+        "min": 1492,
+        "max": 2486
+      },
+      "vibroknife": {
+        "min": 1591,
+        "max": 2387
+      }
+    },
+    "18": {
+      "blaster": {
+        "min": 26,
+        "max": 48
+      },
+      "cannon": {
+        "min": 31,
+        "max": 58
+      },
+      "lightsaber": {
+        "min": 30,
+        "max": 44
+      },
+      "polesaber": {
+        "min": 36,
+        "max": 53
+      },
+      "rifle": {
+        "min": 30,
+        "max": 44
+      },
+      "rifle_sniper": {
+        "min": 40,
+        "max": 49
+      },
+      "shotgun": {
+        "min": 33,
+        "max": 55
+      },
+      "vibroknife": {
+        "min": 36,
+        "max": 53
+      }
+    },
+    "24": {
+      "blaster": {
+        "min": 29,
+        "max": 53
+      },
+      "cannon": {
+        "min": 34,
+        "max": 64
+      },
+      "lightsaber": {
+        "min": 33,
+        "max": 49
+      },
+      "polesaber": {
+        "min": 39,
+        "max": 59
+      },
+      "rifle": {
+        "min": 33,
+        "max": 49
+      },
+      "rifle_sniper": {
+        "min": 44,
+        "max": 54
+      },
+      "shotgun": {
+        "min": 37,
+        "max": 61
+      },
+      "vibroknife": {
+        "min": 39,
+        "max": 59
+      }
+    },
+    "30": {
+      "blaster": {
+        "min": 32,
+        "max": 60
+      },
+      "cannon": {
+        "min": 39,
+        "max": 72
+      },
+      "lightsaber": {
+        "min": 37,
+        "max": 55
+      },
+      "polesaber": {
+        "min": 44,
+        "max": 66
+      },
+      "rifle": {
+        "min": 37,
+        "max": 55
+      },
+      "rifle_sniper": {
+        "min": 50,
+        "max": 61
+      },
+      "shotgun": {
+        "min": 42,
+        "max": 69
+      },
+      "vibroknife": {
+        "min": 44,
+        "max": 66
+      }
+    },
+    "32": {
+      "blaster": {
+        "min": 34,
+        "max": 63
+      },
+      "cannon": {
+        "min": 40,
+        "max": 75
+      },
+      "lightsaber": {
+        "min": 39,
+        "max": 58
+      },
+      "polesaber": {
+        "min": 46,
+        "max": 69
+      },
+      "rifle": {
+        "min": 39,
+        "max": 58
+      },
+      "rifle_sniper": {
+        "min": 52,
+        "max": 64
+      },
+      "shotgun": {
+        "min": 43,
+        "max": 72
+      },
+      "vibroknife": {
+        "min": 46,
+        "max": 69
+      }
+    },
+    "38": {
+      "blaster": {
+        "min": 39,
+        "max": 72
+      },
+      "cannon": {
+        "min": 47,
+        "max": 86
+      },
+      "lightsaber": {
+        "min": 44,
+        "max": 67
+      },
+      "polesaber": {
+        "min": 53,
+        "max": 80
+      },
+      "rifle": {
+        "min": 44,
+        "max": 67
+      },
+      "rifle_sniper": {
+        "min": 60,
+        "max": 73
+      },
+      "shotgun": {
+        "min": 50,
+        "max": 83
+      },
+      "vibroknife": {
+        "min": 53,
+        "max": 80
+      }
+    },
+    "42": {
+      "blaster": {
+        "min": 43,
+        "max": 79
+      },
+      "cannon": {
+        "min": 51,
+        "max": 95
+      },
+      "lightsaber": {
+        "min": 49,
+        "max": 73
+      },
+      "polesaber": {
+        "min": 59,
+        "max": 88
+      },
+      "rifle": {
+        "min": 49,
+        "max": 73
+      },
+      "rifle_sniper": {
+        "min": 66,
+        "max": 81
+      },
+      "shotgun": {
+        "min": 55,
+        "max": 92
+      },
+      "vibroknife": {
+        "min": 59,
+        "max": 88
+      }
+    },
+    "44": {
+      "blaster": {
+        "min": 45,
+        "max": 83
+      },
+      "cannon": {
+        "min": 54,
+        "max": 100
+      },
+      "lightsaber": {
+        "min": 51,
+        "max": 77
+      },
+      "polesaber": {
+        "min": 62,
+        "max": 92
+      },
+      "rifle": {
+        "min": 51,
+        "max": 77
+      },
+      "rifle_sniper": {
+        "min": 69,
+        "max": 85
+      },
+      "shotgun": {
+        "min": 58,
+        "max": 96
+      },
+      "vibroknife": {
+        "min": 62,
+        "max": 92
+      }
+    },
+    "46": {
+      "blaster": {
+        "min": 47,
+        "max": 87
+      },
+      "cannon": {
+        "min": 57,
+        "max": 105
+      },
+      "lightsaber": {
+        "min": 54,
+        "max": 81
+      },
+      "polesaber": {
+        "min": 65,
+        "max": 97
+      },
+      "rifle": {
+        "min": 54,
+        "max": 81
+      },
+      "rifle_sniper": {
+        "min": 73,
+        "max": 89
+      },
+      "shotgun": {
+        "min": 61,
+        "max": 101
+      },
+      "vibroknife": {
+        "min": 65,
+        "max": 97
+      }
+    },
+    "48": {
+      "blaster": {
+        "min": 49,
+        "max": 92
+      },
+      "cannon": {
+        "min": 59,
+        "max": 110
+      },
+      "lightsaber": {
+        "min": 57,
+        "max": 85
+      },
+      "polesaber": {
+        "min": 68,
+        "max": 102
+      },
+      "rifle": {
+        "min": 57,
+        "max": 85
+      },
+      "rifle_sniper": {
+        "min": 76,
+        "max": 93
+      },
+      "shotgun": {
+        "min": 64,
+        "max": 106
+      },
+      "vibroknife": {
+        "min": 68,
+        "max": 102
+      }
+    },
+    "50": {
+      "blaster": {
+        "min": 52,
+        "max": 96
+      },
+      "cannon": {
+        "min": 62,
+        "max": 116
+      },
+      "lightsaber": {
+        "min": 59,
+        "max": 89
+      },
+      "polesaber": {
+        "min": 71,
+        "max": 107
+      },
+      "rifle": {
+        "min": 59,
+        "max": 89
+      },
+      "rifle_sniper": {
+        "min": 80,
+        "max": 98
+      },
+      "shotgun": {
+        "min": 67,
+        "max": 111
+      },
+      "vibroknife": {
+        "min": 71,
+        "max": 107
+      }
+    },
+    "52": {
+      "blaster": {
+        "min": 55,
+        "max": 101
+      },
+      "cannon": {
+        "min": 65,
+        "max": 122
+      },
+      "lightsaber": {
+        "min": 62,
+        "max": 93
+      },
+      "polesaber": {
+        "min": 75,
+        "max": 112
+      },
+      "rifle": {
+        "min": 62,
+        "max": 93
+      },
+      "rifle_sniper": {
+        "min": 84,
+        "max": 103
+      },
+      "shotgun": {
+        "min": 70,
+        "max": 117
+      },
+      "vibroknife": {
+        "min": 75,
+        "max": 112
+      }
+    },
+    "54": {
+      "blaster": {
+        "min": 57,
+        "max": 106
+      },
+      "cannon": {
+        "min": 69,
+        "max": 128
+      },
+      "lightsaber": {
+        "min": 65,
+        "max": 98
+      },
+      "polesaber": {
+        "min": 78,
+        "max": 118
+      },
+      "rifle": {
+        "min": 65,
+        "max": 98
+      },
+      "rifle_sniper": {
+        "min": 88,
+        "max": 108
+      },
+      "shotgun": {
+        "min": 74,
+        "max": 123
+      },
+      "vibroknife": {
+        "min": 78,
+        "max": 118
+      }
+    },
+    "56": {
+      "blaster": {
+        "min": 60,
+        "max": 112
+      },
+      "cannon": {
+        "min": 72,
+        "max": 134
+      },
+      "lightsaber": {
+        "min": 69,
+        "max": 103
+      },
+      "polesaber": {
+        "min": 82,
+        "max": 124
+      },
+      "rifle": {
+        "min": 69,
+        "max": 103
+      },
+      "rifle_sniper": {
+        "min": 93,
+        "max": 113
+      },
+      "shotgun": {
+        "min": 77,
+        "max": 129
+      },
+      "vibroknife": {
+        "min": 82,
+        "max": 124
+      }
+    },
+    "58": {
+      "blaster": {
+        "min": 63,
+        "max": 117
+      },
+      "cannon": {
+        "min": 76,
+        "max": 140
+      },
+      "lightsaber": {
+        "min": 72,
+        "max": 108
+      },
+      "polesaber": {
+        "min": 86,
+        "max": 130
+      },
+      "rifle": {
+        "min": 72,
+        "max": 108
+      },
+      "rifle_sniper": {
+        "min": 97,
+        "max": 119
+      },
+      "shotgun": {
+        "min": 81,
+        "max": 135
+      },
+      "vibroknife": {
+        "min": 86,
+        "max": 130
+      }
+    },
+    "60": {
+      "blaster": {
+        "min": 66,
+        "max": 123
+      },
+      "cannon": {
+        "min": 79,
+        "max": 147
+      },
+      "lightsaber": {
+        "min": 75,
+        "max": 113
+      },
+      "polesaber": {
+        "min": 91,
+        "max": 136
+      },
+      "rifle": {
+        "min": 75,
+        "max": 113
+      },
+      "rifle_sniper": {
+        "min": 102,
+        "max": 124
+      },
+      "shotgun": {
+        "min": 85,
+        "max": 141
+      },
+      "vibroknife": {
+        "min": 91,
+        "max": 136
+      }
+    },
+    "62": {
+      "blaster": {
+        "min": 69,
+        "max": 128
+      },
+      "cannon": {
+        "min": 83,
+        "max": 154
+      },
+      "lightsaber": {
+        "min": 79,
+        "max": 119
+      },
+      "polesaber": {
+        "min": 95,
+        "max": 142
+      },
+      "rifle": {
+        "min": 79,
+        "max": 119
+      },
+      "rifle_sniper": {
+        "min": 107,
+        "max": 130
+      },
+      "shotgun": {
+        "min": 89,
+        "max": 148
+      },
+      "vibroknife": {
+        "min": 95,
+        "max": 142
+      }
+    },
+    "64": {
+      "blaster": {
+        "min": 72,
+        "max": 134
+      },
+      "cannon": {
+        "min": 87,
+        "max": 161
+      },
+      "lightsaber": {
+        "min": 83,
+        "max": 124
+      },
+      "polesaber": {
+        "min": 99,
+        "max": 149
+      },
+      "rifle": {
+        "min": 83,
+        "max": 124
+      },
+      "rifle_sniper": {
+        "min": 112,
+        "max": 137
+      },
+      "shotgun": {
+        "min": 93,
+        "max": 155
+      },
+      "vibroknife": {
+        "min": 99,
+        "max": 149
+      }
+    },
+    "66": {
+      "blaster": {
+        "min": 76,
+        "max": 141
+      },
+      "cannon": {
+        "min": 91,
+        "max": 169
+      },
+      "lightsaber": {
+        "min": 87,
+        "max": 130
+      },
+      "polesaber": {
+        "min": 104,
+        "max": 156
+      },
+      "rifle": {
+        "min": 87,
+        "max": 130
+      },
+      "rifle_sniper": {
+        "min": 117,
+        "max": 143
+      },
+      "shotgun": {
+        "min": 97,
+        "max": 162
+      },
+      "vibroknife": {
+        "min": 104,
+        "max": 156
+      }
+    },
+    "68": {
+      "blaster": {
+        "min": 79,
+        "max": 147
+      },
+      "cannon": {
+        "min": 95,
+        "max": 177
+      },
+      "lightsaber": {
+        "min": 91,
+        "max": 136
+      },
+      "polesaber": {
+        "min": 109,
+        "max": 163
+      },
+      "rifle": {
+        "min": 91,
+        "max": 136
+      },
+      "rifle_sniper": {
+        "min": 122,
+        "max": 149
+      },
+      "shotgun": {
+        "min": 102,
+        "max": 170
+      },
+      "vibroknife": {
+        "min": 109,
+        "max": 163
+      }
+    },
+    "70": {
+      "blaster": {
+        "min": 83,
+        "max": 154
+      },
+      "cannon": {
+        "min": 99,
+        "max": 185
+      },
+      "lightsaber": {
+        "min": 95,
+        "max": 142
+      },
+      "polesaber": {
+        "min": 114,
+        "max": 170
+      },
+      "rifle": {
+        "min": 95,
+        "max": 142
+      },
+      "rifle_sniper": {
+        "min": 128,
+        "max": 156
+      },
+      "shotgun": {
+        "min": 107,
+        "max": 178
+      },
+      "vibroknife": {
+        "min": 114,
+        "max": 170
+      }
+    },
+    "72": {
+      "blaster": {
+        "min": 87,
+        "max": 161
+      },
+      "cannon": {
+        "min": 104,
+        "max": 193
+      },
+      "lightsaber": {
+        "min": 99,
+        "max": 148
+      },
+      "polesaber": {
+        "min": 119,
+        "max": 178
+      },
+      "rifle": {
+        "min": 99,
+        "max": 148
+      },
+      "rifle_sniper": {
+        "min": 134,
+        "max": 163
+      },
+      "shotgun": {
+        "min": 111,
+        "max": 186
+      },
+      "vibroknife": {
+        "min": 119,
+        "max": 178
+      }
+    },
+    "74": {
+      "blaster": {
+        "min": 90,
+        "max": 168
+      },
+      "cannon": {
+        "min": 108,
+        "max": 201
+      },
+      "lightsaber": {
+        "min": 103,
+        "max": 155
+      },
+      "polesaber": {
+        "min": 124,
+        "max": 186
+      },
+      "rifle": {
+        "min": 103,
+        "max": 155
+      },
+      "rifle_sniper": {
+        "min": 139,
+        "max": 170
+      },
+      "shotgun": {
+        "min": 116,
+        "max": 194
+      },
+      "vibroknife": {
+        "min": 124,
+        "max": 186
+      }
+    },
+    "76": {
+      "blaster": {
+        "min": 94,
+        "max": 175
+      },
+      "cannon": {
+        "min": 113,
+        "max": 210
+      },
+      "lightsaber": {
+        "min": 108,
+        "max": 162
+      },
+      "polesaber": {
+        "min": 129,
+        "max": 194
+      },
+      "rifle": {
+        "min": 108,
+        "max": 162
+      },
+      "rifle_sniper": {
+        "min": 146,
+        "max": 178
+      },
+      "shotgun": {
+        "min": 121,
+        "max": 202
+      },
+      "vibroknife": {
+        "min": 129,
+        "max": 194
+      }
+    },
+    "78": {
+      "blaster": {
+        "min": 98,
+        "max": 183
+      },
+      "cannon": {
+        "min": 118,
+        "max": 219
+      },
+      "lightsaber": {
+        "min": 112,
+        "max": 169
+      },
+      "polesaber": {
+        "min": 135,
+        "max": 202
+      },
+      "rifle": {
+        "min": 112,
+        "max": 169
+      },
+      "rifle_sniper": {
+        "min": 152,
+        "max": 186
+      },
+      "shotgun": {
+        "min": 127,
+        "max": 211
+      },
+      "vibroknife": {
+        "min": 135,
+        "max": 202
+      }
+    },
+    "80": {
+      "blaster": {
+        "min": 103,
+        "max": 190
+      },
+      "cannon": {
+        "min": 123,
+        "max": 229
+      },
+      "lightsaber": {
+        "min": 117,
+        "max": 176
+      },
+      "polesaber": {
+        "min": 141,
+        "max": 211
+      },
+      "rifle": {
+        "min": 117,
+        "max": 176
+      },
+      "rifle_sniper": {
+        "min": 158,
+        "max": 193
+      },
+      "shotgun": {
+        "min": 132,
+        "max": 220
+      },
+      "vibroknife": {
+        "min": 141,
+        "max": 211
+      }
+    },
+    "82": {
+      "blaster": {
+        "min": 107,
+        "max": 198
+      },
+      "cannon": {
+        "min": 128,
+        "max": 238
+      },
+      "lightsaber": {
+        "min": 122,
+        "max": 183
+      },
+      "polesaber": {
+        "min": 147,
+        "max": 220
+      },
+      "rifle": {
+        "min": 122,
+        "max": 183
+      },
+      "rifle_sniper": {
+        "min": 165,
+        "max": 201
+      },
+      "shotgun": {
+        "min": 137,
+        "max": 229
+      },
+      "vibroknife": {
+        "min": 147,
+        "max": 220
+      }
+    },
+    "86": {
+      "blaster": {
+        "min": 116,
+        "max": 215
+      },
+      "cannon": {
+        "min": 139,
+        "max": 258
+      },
+      "lightsaber": {
+        "min": 132,
+        "max": 198
+      },
+      "polesaber": {
+        "min": 159,
+        "max": 238
+      },
+      "rifle": {
+        "min": 132,
+        "max": 198
+      },
+      "rifle_sniper": {
+        "min": 179,
+        "max": 218
+      },
+      "shotgun": {
+        "min": 149,
+        "max": 248
+      },
+      "vibroknife": {
+        "min": 159,
+        "max": 238
+      }
+    },
+    "88": {
+      "blaster": {
+        "min": 120,
+        "max": 223
+      },
+      "cannon": {
+        "min": 144,
+        "max": 268
+      },
+      "lightsaber": {
+        "min": 138,
+        "max": 206
+      },
+      "polesaber": {
+        "min": 165,
+        "max": 248
+      },
+      "rifle": {
+        "min": 138,
+        "max": 206
+      },
+      "rifle_sniper": {
+        "min": 186,
+        "max": 227
+      },
+      "shotgun": {
+        "min": 155,
+        "max": 258
+      },
+      "vibroknife": {
+        "min": 165,
+        "max": 248
+      }
+    },
+    "90": {
+      "blaster": {
+        "min": 125,
+        "max": 232
+      },
+      "cannon": {
+        "min": 150,
+        "max": 279
+      },
+      "lightsaber": {
+        "min": 143,
+        "max": 214
+      },
+      "polesaber": {
+        "min": 172,
+        "max": 257
+      },
+      "rifle": {
+        "min": 143,
+        "max": 214
+      },
+      "rifle_sniper": {
+        "min": 193,
+        "max": 236
+      },
+      "shotgun": {
+        "min": 161,
+        "max": 268
+      },
+      "vibroknife": {
+        "min": 172,
+        "max": 257
+      }
+    },
+    "92": {
+      "blaster": {
+        "min": 130,
+        "max": 241
+      },
+      "cannon": {
+        "min": 156,
+        "max": 290
+      },
+      "lightsaber": {
+        "min": 148,
+        "max": 223
+      },
+      "polesaber": {
+        "min": 178,
+        "max": 267
+      },
+      "rifle": {
+        "min": 148,
+        "max": 223
+      },
+      "rifle_sniper": {
+        "min": 200,
+        "max": 245
+      },
+      "shotgun": {
+        "min": 167,
+        "max": 278
+      },
+      "vibroknife": {
+        "min": 178,
+        "max": 267
+      }
+    },
+    "94": {
+      "blaster": {
+        "min": 135,
+        "max": 250
+      },
+      "cannon": {
+        "min": 162,
+        "max": 301
+      },
+      "lightsaber": {
+        "min": 154,
+        "max": 231
+      },
+      "polesaber": {
+        "min": 185,
+        "max": 277
+      },
+      "rifle": {
+        "min": 154,
+        "max": 231
+      },
+      "rifle_sniper": {
+        "min": 208,
+        "max": 254
+      },
+      "shotgun": {
+        "min": 173,
+        "max": 289
+      },
+      "vibroknife": {
+        "min": 185,
+        "max": 277
+      }
+    },
+    "96": {
+      "blaster": {
+        "min": 140,
+        "max": 260
+      },
+      "cannon": {
+        "min": 168,
+        "max": 312
+      },
+      "lightsaber": {
+        "min": 160,
+        "max": 240
+      },
+      "polesaber": {
+        "min": 192,
+        "max": 288
+      },
+      "rifle": {
+        "min": 160,
+        "max": 240
+      },
+      "rifle_sniper": {
+        "min": 216,
+        "max": 264
+      },
+      "shotgun": {
+        "min": 180,
+        "max": 300
+      },
+      "vibroknife": {
+        "min": 192,
+        "max": 288
+      }
+    },
+    "98": {
+      "blaster": {
+        "min": 145,
+        "max": 269
+      },
+      "cannon": {
+        "min": 174,
+        "max": 323
+      },
+      "lightsaber": {
+        "min": 166,
+        "max": 249
+      },
+      "polesaber": {
+        "min": 199,
+        "max": 299
+      },
+      "rifle": {
+        "min": 166,
+        "max": 249
+      },
+      "rifle_sniper": {
+        "min": 224,
+        "max": 274
+      },
+      "shotgun": {
+        "min": 187,
+        "max": 311
+      },
+      "vibroknife": {
+        "min": 199,
+        "max": 299
+      }
+    },
+    "100": {
+      "blaster": {
+        "min": 150,
+        "max": 279
+      },
+      "cannon": {
+        "min": 180,
+        "max": 335
+      },
+      "lightsaber": {
+        "min": 172,
+        "max": 258
+      },
+      "polesaber": {
+        "min": 206,
+        "max": 309
+      },
+      "rifle": {
+        "min": 172,
+        "max": 258
+      },
+      "rifle_sniper": {
+        "min": 232,
+        "max": 284
+      },
+      "shotgun": {
+        "min": 193,
+        "max": 322
+      },
+      "vibroknife": {
+        "min": 206,
+        "max": 309
+      }
+    },
+    "102": {
+      "blaster": {
+        "min": 156,
+        "max": 289
+      },
+      "cannon": {
+        "min": 187,
+        "max": 347
+      },
+      "lightsaber": {
+        "min": 178,
+        "max": 267
+      },
+      "polesaber": {
+        "min": 214,
+        "max": 321
+      },
+      "rifle": {
+        "min": 178,
+        "max": 267
+      },
+      "rifle_sniper": {
+        "min": 240,
+        "max": 294
+      },
+      "shotgun": {
+        "min": 200,
+        "max": 334
+      },
+      "vibroknife": {
+        "min": 214,
+        "max": 321
+      }
+    },
+    "104": {
+      "blaster": {
+        "min": 161,
+        "max": 300
+      },
+      "cannon": {
+        "min": 194,
+        "max": 360
+      },
+      "lightsaber": {
+        "min": 184,
+        "max": 277
+      },
+      "polesaber": {
+        "min": 221,
+        "max": 332
+      },
+      "rifle": {
+        "min": 184,
+        "max": 277
+      },
+      "rifle_sniper": {
+        "min": 249,
+        "max": 304
+      },
+      "shotgun": {
+        "min": 207,
+        "max": 346
+      },
+      "vibroknife": {
+        "min": 221,
+        "max": 332
+      }
+    },
+    "106": {
+      "blaster": {
+        "min": 167,
+        "max": 310
+      },
+      "cannon": {
+        "min": 200,
+        "max": 372
+      },
+      "lightsaber": {
+        "min": 191,
+        "max": 286
+      },
+      "polesaber": {
+        "min": 229,
+        "max": 343
+      },
+      "rifle": {
+        "min": 191,
+        "max": 286
+      },
+      "rifle_sniper": {
+        "min": 258,
+        "max": 315
+      },
+      "shotgun": {
+        "min": 215,
+        "max": 358
+      },
+      "vibroknife": {
+        "min": 229,
+        "max": 343
+      }
+    },
+    "108": {
+      "blaster": {
+        "min": 173,
+        "max": 321
+      },
+      "cannon": {
+        "min": 207,
+        "max": 385
+      },
+      "lightsaber": {
+        "min": 197,
+        "max": 296
+      },
+      "polesaber": {
+        "min": 237,
+        "max": 355
+      },
+      "rifle": {
+        "min": 197,
+        "max": 296
+      },
+      "rifle_sniper": {
+        "min": 266,
+        "max": 326
+      },
+      "shotgun": {
+        "min": 222,
+        "max": 370
+      },
+      "vibroknife": {
+        "min": 237,
+        "max": 355
+      }
+    },
+    "112": {
+      "blaster": {
+        "min": 185,
+        "max": 343
+      },
+      "cannon": {
+        "min": 221,
+        "max": 411
+      },
+      "lightsaber": {
+        "min": 211,
+        "max": 316
+      },
+      "polesaber": {
+        "min": 253,
+        "max": 380
+      },
+      "rifle": {
+        "min": 211,
+        "max": 316
+      },
+      "rifle_sniper": {
+        "min": 285,
+        "max": 348
+      },
+      "shotgun": {
+        "min": 237,
+        "max": 395
+      },
+      "vibroknife": {
+        "min": 253,
+        "max": 380
+      }
+    },
+    "114": {
+      "blaster": {
+        "min": 191,
+        "max": 355
+      },
+      "cannon": {
+        "min": 229,
+        "max": 425
+      },
+      "lightsaber": {
+        "min": 218,
+        "max": 327
+      },
+      "polesaber": {
+        "min": 262,
+        "max": 393
+      },
+      "rifle": {
+        "min": 218,
+        "max": 327
+      },
+      "rifle_sniper": {
+        "min": 295,
+        "max": 360
+      },
+      "shotgun": {
+        "min": 245,
+        "max": 409
+      },
+      "vibroknife": {
+        "min": 262,
+        "max": 393
+      }
+    },
+    "118": {
+      "blaster": {
+        "min": 204,
+        "max": 378
+      },
+      "cannon": {
+        "min": 244,
+        "max": 454
+      },
+      "lightsaber": {
+        "min": 233,
+        "max": 349
+      },
+      "polesaber": {
+        "min": 279,
+        "max": 419
+      },
+      "rifle": {
+        "min": 233,
+        "max": 349
+      },
+      "rifle_sniper": {
+        "min": 314,
+        "max": 384
+      },
+      "shotgun": {
+        "min": 262,
+        "max": 436
+      },
+      "vibroknife": {
+        "min": 279,
+        "max": 419
+      }
+    },
+    "124": {
+      "blaster": {
+        "min": 223,
+        "max": 414
+      },
+      "cannon": {
+        "min": 267,
+        "max": 497
+      },
+      "lightsaber": {
+        "min": 255,
+        "max": 382
+      },
+      "polesaber": {
+        "min": 306,
+        "max": 458
+      },
+      "rifle": {
+        "min": 255,
+        "max": 382
+      },
+      "rifle_sniper": {
+        "min": 344,
+        "max": 420
+      },
+      "shotgun": {
+        "min": 286,
+        "max": 477
+      },
+      "vibroknife": {
+        "min": 306,
+        "max": 458
+      }
+    },
+    "126": {
+      "blaster": {
+        "min": 229,
+        "max": 426
+      },
+      "cannon": {
+        "min": 275,
+        "max": 511
+      },
+      "lightsaber": {
+        "min": 262,
+        "max": 393
+      },
+      "polesaber": {
+        "min": 314,
+        "max": 472
+      },
+      "rifle": {
+        "min": 262,
+        "max": 393
+      },
+      "rifle_sniper": {
+        "min": 354,
+        "max": 432
+      },
+      "shotgun": {
+        "min": 295,
+        "max": 491
+      },
+      "vibroknife": {
+        "min": 314,
+        "max": 472
+      }
+    },
+    "132": {
+      "blaster": {
+        "min": 248,
+        "max": 461
+      },
+      "cannon": {
+        "min": 298,
+        "max": 553
+      },
+      "lightsaber": {
+        "min": 284,
+        "max": 426
+      },
+      "polesaber": {
+        "min": 341,
+        "max": 511
+      },
+      "rifle": {
+        "min": 284,
+        "max": 426
+      },
+      "rifle_sniper": {
+        "min": 383,
+        "max": 468
+      },
+      "shotgun": {
+        "min": 319,
+        "max": 532
+      },
+      "vibroknife": {
+        "min": 341,
+        "max": 511
+      }
+    },
+    "138": {
+      "blaster": {
+        "min": 268,
+        "max": 497
+      },
+      "cannon": {
+        "min": 321,
+        "max": 596
+      },
+      "lightsaber": {
+        "min": 306,
+        "max": 459
+      },
+      "polesaber": {
+        "min": 367,
+        "max": 550
+      },
+      "rifle": {
+        "min": 306,
+        "max": 459
+      },
+      "rifle_sniper": {
+        "min": 413,
+        "max": 504
+      },
+      "shotgun": {
+        "min": 344,
+        "max": 573
+      },
+      "vibroknife": {
+        "min": 367,
+        "max": 550
+      }
+    },
+    "140": {
+      "blaster": {
+        "min": 274,
+        "max": 509
+      },
+      "cannon": {
+        "min": 329,
+        "max": 610
+      },
+      "lightsaber": {
+        "min": 313,
+        "max": 470
+      },
+      "polesaber": {
+        "min": 376,
+        "max": 563
+      },
+      "rifle": {
+        "min": 313,
+        "max": 470
+      },
+      "rifle_sniper": {
+        "min": 423,
+        "max": 516
+      },
+      "shotgun": {
+        "min": 352,
+        "max": 587
+      },
+      "vibroknife": {
+        "min": 376,
+        "max": 563
+      }
+    },
+    "146": {
+      "blaster": {
+        "min": 293,
+        "max": 544
+      },
+      "cannon": {
+        "min": 352,
+        "max": 653
+      },
+      "lightsaber": {
+        "min": 335,
+        "max": 502
+      },
+      "polesaber": {
+        "min": 402,
+        "max": 603
+      },
+      "rifle": {
+        "min": 335,
+        "max": 502
+      },
+      "rifle_sniper": {
+        "min": 452,
+        "max": 553
+      },
+      "shotgun": {
+        "min": 377,
+        "max": 628
+      },
+      "vibroknife": {
+        "min": 402,
+        "max": 603
+      }
+    },
+    "152": {
+      "blaster": {
+        "min": 312,
+        "max": 580
+      },
+      "cannon": {
+        "min": 375,
+        "max": 696
+      },
+      "lightsaber": {
+        "min": 357,
+        "max": 535
+      },
+      "polesaber": {
+        "min": 428,
+        "max": 642
+      },
+      "rifle": {
+        "min": 357,
+        "max": 535
+      },
+      "rifle_sniper": {
+        "min": 482,
+        "max": 589
+      },
+      "shotgun": {
+        "min": 401,
+        "max": 669
+      },
+      "vibroknife": {
+        "min": 428,
+        "max": 642
+      }
+    },
+    "158": {
+      "blaster": {
+        "min": 331,
+        "max": 615
+      },
+      "cannon": {
+        "min": 398,
+        "max": 738
+      },
+      "lightsaber": {
+        "min": 379,
+        "max": 568
+      },
+      "polesaber": {
+        "min": 454,
+        "max": 682
+      },
+      "rifle": {
+        "min": 379,
+        "max": 568
+      },
+      "rifle_sniper": {
+        "min": 511,
+        "max": 625
+      },
+      "shotgun": {
+        "min": 426,
+        "max": 710
+      },
+      "vibroknife": {
+        "min": 454,
+        "max": 682
+      }
+    },
+    "160": {
+      "blaster": {
+        "min": 338,
+        "max": 627
+      },
+      "cannon": {
+        "min": 405,
+        "max": 753
+      },
+      "lightsaber": {
+        "min": 386,
+        "max": 579
+      },
+      "polesaber": {
+        "min": 463,
+        "max": 695
+      },
+      "rifle": {
+        "min": 386,
+        "max": 579
+      },
+      "rifle_sniper": {
+        "min": 521,
+        "max": 637
+      },
+      "shotgun": {
+        "min": 434,
+        "max": 724
+      },
+      "vibroknife": {
+        "min": 463,
+        "max": 695
+      }
+    },
+    "168": {
+      "blaster": {
+        "min": 363,
+        "max": 675
+      },
+      "cannon": {
+        "min": 436,
+        "max": 810
+      },
+      "lightsaber": {
+        "min": 415,
+        "max": 623
+      },
+      "polesaber": {
+        "min": 498,
+        "max": 747
+      },
+      "rifle": {
+        "min": 415,
+        "max": 623
+      },
+      "rifle_sniper": {
+        "min": 560,
+        "max": 685
+      },
+      "shotgun": {
+        "min": 467,
+        "max": 778
+      },
+      "vibroknife": {
+        "min": 498,
+        "max": 747
+      }
+    },
+    "170": {
+      "blaster": {
+        "min": 370,
+        "max": 686
+      },
+      "cannon": {
+        "min": 444,
+        "max": 824
+      },
+      "lightsaber": {
+        "min": 422,
+        "max": 634
+      },
+      "polesaber": {
+        "min": 507,
+        "max": 760
+      },
+      "rifle": {
+        "min": 422,
+        "max": 634
+      },
+      "rifle_sniper": {
+        "min": 570,
+        "max": 697
+      },
+      "shotgun": {
+        "min": 475,
+        "max": 792
+      },
+      "vibroknife": {
+        "min": 507,
+        "max": 760
+      }
+    },
+    "178": {
+      "blaster": {
+        "min": 395,
+        "max": 734
+      },
+      "cannon": {
+        "min": 474,
+        "max": 881
+      },
+      "lightsaber": {
+        "min": 452,
+        "max": 677
+      },
+      "polesaber": {
+        "min": 542,
+        "max": 813
+      },
+      "rifle": {
+        "min": 452,
+        "max": 677
+      },
+      "rifle_sniper": {
+        "min": 610,
+        "max": 745
+      },
+      "shotgun": {
+        "min": 508,
+        "max": 847
+      },
+      "vibroknife": {
+        "min": 542,
+        "max": 813
+      }
+    },
+    "182": {
+      "blaster": {
+        "min": 408,
+        "max": 758
+      },
+      "cannon": {
+        "min": 490,
+        "max": 909
+      },
+      "lightsaber": {
+        "min": 466,
+        "max": 699
+      },
+      "polesaber": {
+        "min": 559,
+        "max": 839
+      },
+      "rifle": {
+        "min": 466,
+        "max": 699
+      },
+      "rifle_sniper": {
+        "min": 629,
+        "max": 769
+      },
+      "shotgun": {
+        "min": 525,
+        "max": 874
+      },
+      "vibroknife": {
+        "min": 559,
+        "max": 839
+      }
+    },
+    "186": {
+      "blaster": {
+        "min": 421,
+        "max": 781
+      },
+      "cannon": {
+        "min": 505,
+        "max": 938
+      },
+      "lightsaber": {
+        "min": 481,
+        "max": 721
+      },
+      "polesaber": {
+        "min": 577,
+        "max": 865
+      },
+      "rifle": {
+        "min": 481,
+        "max": 721
+      },
+      "rifle_sniper": {
+        "min": 649,
+        "max": 793
+      },
+      "shotgun": {
+        "min": 541,
+        "max": 902
+      },
+      "vibroknife": {
+        "min": 577,
+        "max": 865
+      }
+    },
+    "194": {
+      "blaster": {
+        "min": 474,
+        "max": 880
+      },
+      "cannon": {
+        "min": 568,
+        "max": 1055
+      },
+      "lightsaber": {
+        "min": 541,
+        "max": 812
+      },
+      "polesaber": {
+        "min": 650,
+        "max": 974
+      },
+      "rifle": {
+        "min": 541,
+        "max": 812
+      },
+      "rifle_sniper": {
+        "min": 731,
+        "max": 893
+      },
+      "shotgun": {
+        "min": 609,
+        "max": 1015
+      },
+      "vibroknife": {
+        "min": 650,
+        "max": 974
+      }
+    },
+    "200": {
+      "blaster": {
+        "min": 513,
+        "max": 953
+      },
+      "cannon": {
+        "min": 616,
+        "max": 1144
+      },
+      "lightsaber": {
+        "min": 587,
+        "max": 880
+      },
+      "polesaber": {
+        "min": 704,
+        "max": 1056
+      },
+      "rifle": {
+        "min": 587,
+        "max": 880
+      },
+      "rifle_sniper": {
+        "min": 792,
+        "max": 968
+      },
+      "shotgun": {
+        "min": 660,
+        "max": 1100
+      },
+      "vibroknife": {
+        "min": 704,
+        "max": 1056
+      }
+    },
+    "204": {
+      "blaster": {
+        "min": 540,
+        "max": 1002
+      },
+      "cannon": {
+        "min": 648,
+        "max": 1203
+      },
+      "lightsaber": {
+        "min": 617,
+        "max": 925
+      },
+      "polesaber": {
+        "min": 740,
+        "max": 1110
+      },
+      "rifle": {
+        "min": 617,
+        "max": 925
+      },
+      "rifle_sniper": {
+        "min": 833,
+        "max": 1018
+      },
+      "shotgun": {
+        "min": 694,
+        "max": 1157
+      },
+      "vibroknife": {
+        "min": 740,
+        "max": 1110
+      }
+    },
+    "206": {
+      "blaster": {
+        "min": 554,
+        "max": 1028
+      },
+      "cannon": {
+        "min": 664,
+        "max": 1234
+      },
+      "lightsaber": {
+        "min": 633,
+        "max": 949
+      },
+      "polesaber": {
+        "min": 759,
+        "max": 1139
+      },
+      "rifle": {
+        "min": 633,
+        "max": 949
+      },
+      "rifle_sniper": {
+        "min": 854,
+        "max": 1044
+      },
+      "shotgun": {
+        "min": 712,
+        "max": 1186
+      },
+      "vibroknife": {
+        "min": 759,
+        "max": 1139
+      }
+    },
+    "208": {
+      "blaster": {
+        "min": 568,
+        "max": 1054
+      },
+      "cannon": {
+        "min": 681,
+        "max": 1265
+      },
+      "lightsaber": {
+        "min": 649,
+        "max": 973
+      },
+      "polesaber": {
+        "min": 778,
+        "max": 1168
+      },
+      "rifle": {
+        "min": 649,
+        "max": 973
+      },
+      "rifle_sniper": {
+        "min": 876,
+        "max": 1070
+      },
+      "shotgun": {
+        "min": 730,
+        "max": 1216
+      },
+      "vibroknife": {
+        "min": 778,
+        "max": 1168
+      }
+    },
+    "210": {
+      "blaster": {
+        "min": 582,
+        "max": 1080
+      },
+      "cannon": {
+        "min": 698,
+        "max": 1296
+      },
+      "lightsaber": {
+        "min": 665,
+        "max": 997
+      },
+      "polesaber": {
+        "min": 798,
+        "max": 1196
+      },
+      "rifle": {
+        "min": 665,
+        "max": 997
+      },
+      "rifle_sniper": {
+        "min": 897,
+        "max": 1097
+      },
+      "shotgun": {
+        "min": 748,
+        "max": 1246
+      },
+      "vibroknife": {
+        "min": 798,
+        "max": 1196
+      }
+    },
+    "218": {
+      "blaster": {
+        "min": 637,
+        "max": 1183
+      },
+      "cannon": {
+        "min": 765,
+        "max": 1420
+      },
+      "lightsaber": {
+        "min": 728,
+        "max": 1092
+      },
+      "polesaber": {
+        "min": 874,
+        "max": 1311
+      },
+      "rifle": {
+        "min": 728,
+        "max": 1092
+      },
+      "rifle_sniper": {
+        "min": 983,
+        "max": 1202
+      },
+      "shotgun": {
+        "min": 819,
+        "max": 1366
+      },
+      "vibroknife": {
+        "min": 874,
+        "max": 1311
+      }
+    },
+    "220": {
+      "blaster": {
+        "min": 651,
+        "max": 1209
+      },
+      "cannon": {
+        "min": 781,
+        "max": 1451
+      },
+      "lightsaber": {
+        "min": 744,
+        "max": 1116
+      },
+      "polesaber": {
+        "min": 893,
+        "max": 1340
+      },
+      "rifle": {
+        "min": 744,
+        "max": 1116
+      },
+      "rifle_sniper": {
+        "min": 1005,
+        "max": 1228
+      },
+      "shotgun": {
+        "min": 837,
+        "max": 1395
+      },
+      "vibroknife": {
+        "min": 893,
+        "max": 1340
+      }
+    },
+    "230": {
+      "blaster": {
+        "min": 751,
+        "max": 1395
+      },
+      "cannon": {
+        "min": 901,
+        "max": 1674
+      },
+      "lightsaber": {
+        "min": 859,
+        "max": 1288
+      },
+      "polesaber": {
+        "min": 1030,
+        "max": 1545
+      },
+      "rifle": {
+        "min": 859,
+        "max": 1288
+      },
+      "rifle_sniper": {
+        "min": 1159,
+        "max": 1417
+      },
+      "shotgun": {
+        "min": 966,
+        "max": 1610
+      },
+      "vibroknife": {
+        "min": 1030,
+        "max": 1545
+      }
+    },
+    "240": {
+      "blaster": {
+        "min": 872,
+        "max": 1619
+      },
+      "cannon": {
+        "min": 1046,
+        "max": 1942
+      },
+      "lightsaber": {
+        "min": 996,
+        "max": 1494
+      },
+      "polesaber": {
+        "min": 1195,
+        "max": 1793
+      },
+      "rifle": {
+        "min": 996,
+        "max": 1494
+      },
+      "rifle_sniper": {
+        "min": 1345,
+        "max": 1643
+      },
+      "shotgun": {
+        "min": 1121,
+        "max": 1868
+      },
+      "vibroknife": {
+        "min": 1195,
+        "max": 1793
+      }
+    },
+    "242": {
+      "blaster": {
+        "min": 896,
+        "max": 1663
+      },
+      "cannon": {
+        "min": 1075,
+        "max": 1996
+      },
+      "lightsaber": {
+        "min": 1024,
+        "max": 1535
+      },
+      "polesaber": {
+        "min": 1228,
+        "max": 1842
+      },
+      "rifle": {
+        "min": 1024,
+        "max": 1535
+      },
+      "rifle_sniper": {
+        "min": 1382,
+        "max": 1689
+      },
+      "shotgun": {
+        "min": 1152,
+        "max": 1919
+      },
+      "vibroknife": {
+        "min": 1228,
+        "max": 1842
+      }
+    },
+    "252": {
+      "blaster": {
+        "min": 1016,
+        "max": 1887
+      },
+      "cannon": {
+        "min": 1219,
+        "max": 2264
+      },
+      "lightsaber": {
+        "min": 1161,
+        "max": 1742
+      },
+      "polesaber": {
+        "min": 1393,
+        "max": 2090
+      },
+      "rifle": {
+        "min": 1161,
+        "max": 1742
+      },
+      "rifle_sniper": {
+        "min": 1567,
+        "max": 1916
+      },
+      "shotgun": {
+        "min": 1306,
+        "max": 2177
+      },
+      "vibroknife": {
+        "min": 1393,
+        "max": 2090
+      }
+    },
+    "254": {
+      "blaster": {
+        "min": 1040,
+        "max": 1931
+      },
+      "cannon": {
+        "min": 1248,
+        "max": 2318
+      },
+      "lightsaber": {
+        "min": 1189,
+        "max": 1783
+      },
+      "polesaber": {
+        "min": 1426,
+        "max": 2139
+      },
+      "rifle": {
+        "min": 1189,
+        "max": 1783
+      },
+      "rifle_sniper": {
+        "min": 1605,
+        "max": 1961
+      },
+      "shotgun": {
+        "min": 1337,
+        "max": 2229
+      },
+      "vibroknife": {
+        "min": 1426,
+        "max": 2139
+      }
+    },
+    "258": {
+      "blaster": {
+        "min": 1088,
+        "max": 2021
+      },
+      "cannon": {
+        "min": 1306,
+        "max": 2425
+      },
+      "lightsaber": {
+        "min": 1244,
+        "max": 1865
+      },
+      "polesaber": {
+        "min": 1492,
+        "max": 2238
+      },
+      "rifle": {
+        "min": 1244,
+        "max": 1865
+      },
+      "rifle_sniper": {
+        "min": 1679,
+        "max": 2052
+      },
+      "shotgun": {
+        "min": 1399,
+        "max": 2332
+      },
+      "vibroknife": {
+        "min": 1492,
+        "max": 2238
+      }
+    },
+    "260": {
+      "blaster": {
+        "min": 1100,
+        "max": 2043
+      },
+      "cannon": {
+        "min": 1320,
+        "max": 2452
+      },
+      "lightsaber": {
+        "min": 1257,
+        "max": 1886
+      },
+      "polesaber": {
+        "min": 1509,
+        "max": 2263
+      },
+      "rifle": {
+        "min": 1257,
+        "max": 1886
+      },
+      "rifle_sniper": {
+        "min": 1697,
+        "max": 2075
+      },
+      "shotgun": {
+        "min": 1414,
+        "max": 2357
+      },
+      "vibroknife": {
+        "min": 1509,
+        "max": 2263
+      }
+    },
+    "266": {
+      "blaster": {
+        "min": 1136,
+        "max": 2110
+      },
+      "cannon": {
+        "min": 1363,
+        "max": 2532
+      },
+      "lightsaber": {
+        "min": 1298,
+        "max": 1948
+      },
+      "polesaber": {
+        "min": 1558,
+        "max": 2337
+      },
+      "rifle": {
+        "min": 1298,
+        "max": 1948
+      },
+      "rifle_sniper": {
+        "min": 1753,
+        "max": 2142
+      },
+      "shotgun": {
+        "min": 1461,
+        "max": 2435
+      },
+      "vibroknife": {
+        "min": 1558,
+        "max": 2337
+      }
+    },
+    "268": {
+      "blaster": {
+        "min": 1148,
+        "max": 2132
+      },
+      "cannon": {
+        "min": 1378,
+        "max": 2559
+      },
+      "lightsaber": {
+        "min": 1312,
+        "max": 1968
+      },
+      "polesaber": {
+        "min": 1575,
+        "max": 2362
+      },
+      "rifle": {
+        "min": 1312,
+        "max": 1968
+      },
+      "rifle_sniper": {
+        "min": 1771,
+        "max": 2165
+      },
+      "shotgun": {
+        "min": 1476,
+        "max": 2460
+      },
+      "vibroknife": {
+        "min": 1575,
+        "max": 2362
+      }
+    },
+    "278": {
+      "blaster": {
+        "min": 1208,
+        "max": 2244
+      },
+      "cannon": {
+        "min": 1450,
+        "max": 2692
+      },
+      "lightsaber": {
+        "min": 1381,
+        "max": 2071
+      },
+      "polesaber": {
+        "min": 1657,
+        "max": 2485
+      },
+      "rifle": {
+        "min": 1381,
+        "max": 2071
+      },
+      "rifle_sniper": {
+        "min": 1864,
+        "max": 2278
+      },
+      "shotgun": {
+        "min": 1553,
+        "max": 2589
+      },
+      "vibroknife": {
+        "min": 1657,
+        "max": 2485
+      }
+    },
+    "290": {
+      "blaster": {
+        "min": 1280,
+        "max": 2377
+      },
+      "cannon": {
+        "min": 1536,
+        "max": 2853
+      },
+      "lightsaber": {
+        "min": 1463,
+        "max": 2194
+      },
+      "polesaber": {
+        "min": 1756,
+        "max": 2633
+      },
+      "rifle": {
+        "min": 1463,
+        "max": 2194
+      },
+      "rifle_sniper": {
+        "min": 1975,
+        "max": 2414
+      },
+      "shotgun": {
+        "min": 1646,
+        "max": 2743
+      },
+      "vibroknife": {
+        "min": 1756,
+        "max": 2633
+      }
+    },
+    "300": {
+      "blaster": {
+        "min": 1340,
+        "max": 2489
+      },
+      "cannon": {
+        "min": 1608,
+        "max": 2986
+      },
+      "lightsaber": {
+        "min": 1532,
+        "max": 2297
+      },
+      "polesaber": {
+        "min": 1838,
+        "max": 2757
+      },
+      "rifle": {
+        "min": 1532,
+        "max": 2297
+      },
+      "rifle_sniper": {
+        "min": 2068,
+        "max": 2527
+      },
+      "shotgun": {
+        "min": 1723,
+        "max": 2872
+      },
+      "vibroknife": {
+        "min": 1838,
+        "max": 2757
+      }
+    },
+    "302": {
+      "blaster": {
+        "min": 1352,
+        "max": 2511
+      },
+      "cannon": {
+        "min": 1622,
+        "max": 3013
+      },
+      "lightsaber": {
+        "min": 1545,
+        "max": 2318
+      },
+      "polesaber": {
+        "min": 1854,
+        "max": 2781
+      },
+      "rifle": {
+        "min": 1545,
+        "max": 2318
+      },
+      "rifle_sniper": {
+        "min": 2086,
+        "max": 2550
+      },
+      "shotgun": {
+        "min": 1738,
+        "max": 2897
+      },
+      "vibroknife": {
+        "min": 1854,
+        "max": 2781
+      }
+    },
+    "306": {
+      "blaster": {
+        "min": 1376,
+        "max": 2556
+      },
+      "cannon": {
+        "min": 1651,
+        "max": 3067
+      },
+      "lightsaber": {
+        "min": 1573,
+        "max": 2359
+      },
+      "polesaber": {
+        "min": 1887,
+        "max": 2831
+      },
+      "rifle": {
+        "min": 1573,
+        "max": 2359
+      },
+      "rifle_sniper": {
+        "min": 2123,
+        "max": 2595
+      },
+      "shotgun": {
+        "min": 1769,
+        "max": 2949
+      },
+      "vibroknife": {
+        "min": 1887,
+        "max": 2831
+      }
+    },
+    "310": {
+      "blaster": {
+        "min": 1400,
+        "max": 2600
+      },
+      "cannon": {
+        "min": 1680,
+        "max": 3120
+      },
+      "lightsaber": {
+        "min": 1600,
+        "max": 2400
+      },
+      "polesaber": {
+        "min": 1920,
+        "max": 2880
+      },
+      "rifle": {
+        "min": 1600,
+        "max": 2400
+      },
+      "rifle_sniper": {
+        "min": 2160,
+        "max": 2640
+      },
+      "shotgun": {
+        "min": 1800,
+        "max": 3000
+      },
+      "vibroknife": {
+        "min": 1920,
+        "max": 2880
+      }
+    },
+    "312": {
+      "blaster": {
+        "min": 1412,
+        "max": 2622
+      },
+      "cannon": {
+        "min": 1694,
+        "max": 3147
+      },
+      "lightsaber": {
+        "min": 1614,
+        "max": 2421
+      },
+      "polesaber": {
+        "min": 1937,
+        "max": 2905
+      },
+      "rifle": {
+        "min": 1614,
+        "max": 2421
+      },
+      "rifle_sniper": {
+        "min": 2179,
+        "max": 2663
+      },
+      "shotgun": {
+        "min": 1816,
+        "max": 3026
+      },
+      "vibroknife": {
+        "min": 1937,
+        "max": 2905
+      }
+    },
+    "316": {
+      "blaster": {
+        "min": 1465,
+        "max": 2720
+      },
+      "cannon": {
+        "min": 1757,
+        "max": 3264
+      },
+      "lightsaber": {
+        "min": 1674,
+        "max": 2511
+      },
+      "polesaber": {
+        "min": 2009,
+        "max": 3013
+      },
+      "rifle": {
+        "min": 1674,
+        "max": 2511
+      },
+      "rifle_sniper": {
+        "min": 2260,
+        "max": 2762
+      },
+      "shotgun": {
+        "min": 1883,
+        "max": 3138
+      },
+      "vibroknife": {
+        "min": 2009,
+        "max": 3013
+      }
+    },
+    "318": {
+      "blaster": {
+        "min": 1491,
+        "max": 2769
+      },
+      "cannon": {
+        "min": 1789,
+        "max": 3322
+      },
+      "lightsaber": {
+        "min": 1704,
+        "max": 2556
+      },
+      "polesaber": {
+        "min": 2045,
+        "max": 3067
+      },
+      "rifle": {
+        "min": 1704,
+        "max": 2556
+      },
+      "rifle_sniper": {
+        "min": 2300,
+        "max": 2811
+      },
+      "shotgun": {
+        "min": 1917,
+        "max": 3195
+      },
+      "vibroknife": {
+        "min": 2045,
+        "max": 3067
+      }
+    },
+    "320": {
+      "blaster": {
+        "min": 1517,
+        "max": 2817
+      },
+      "cannon": {
+        "min": 1821,
+        "max": 3381
+      },
+      "lightsaber": {
+        "min": 1734,
+        "max": 2601
+      },
+      "polesaber": {
+        "min": 2081,
+        "max": 3121
+      },
+      "rifle": {
+        "min": 1734,
+        "max": 2601
+      },
+      "rifle_sniper": {
+        "min": 2341,
+        "max": 2861
+      },
+      "shotgun": {
+        "min": 1951,
+        "max": 3251
+      },
+      "vibroknife": {
+        "min": 2081,
+        "max": 3121
+      }
+    },
+    "322": {
+      "blaster": {
+        "min": 1543,
+        "max": 2866
+      },
+      "cannon": {
+        "min": 1852,
+        "max": 3439
+      },
+      "lightsaber": {
+        "min": 1764,
+        "max": 2646
+      },
+      "polesaber": {
+        "min": 2117,
+        "max": 3175
+      },
+      "rifle": {
+        "min": 1764,
+        "max": 2646
+      },
+      "rifle_sniper": {
+        "min": 2381,
+        "max": 2910
+      },
+      "shotgun": {
+        "min": 1984,
+        "max": 3307
+      },
+      "vibroknife": {
+        "min": 2117,
+        "max": 3175
+      }
+    },
+    "324": {
+      "blaster": {
+        "min": 1570,
+        "max": 2915
+      },
+      "cannon": {
+        "min": 1884,
+        "max": 3498
+      },
+      "lightsaber": {
+        "min": 1794,
+        "max": 2691
+      },
+      "polesaber": {
+        "min": 2153,
+        "max": 3229
+      },
+      "rifle": {
+        "min": 1794,
+        "max": 2691
+      },
+      "rifle_sniper": {
+        "min": 2422,
+        "max": 2960
+      },
+      "shotgun": {
+        "min": 2018,
+        "max": 3363
+      },
+      "vibroknife": {
+        "min": 2153,
+        "max": 3229
+      }
+    },
+    "326": {
+      "blaster": {
+        "min": 1596,
+        "max": 2964
+      },
+      "cannon": {
+        "min": 1915,
+        "max": 3557
+      },
+      "lightsaber": {
+        "min": 1824,
+        "max": 2736
+      },
+      "polesaber": {
+        "min": 2189,
+        "max": 3283
+      },
+      "rifle": {
+        "min": 1824,
+        "max": 2736
+      },
+      "rifle_sniper": {
+        "min": 2462,
+        "max": 3009
+      },
+      "shotgun": {
+        "min": 2052,
+        "max": 3420
+      },
+      "vibroknife": {
+        "min": 2189,
+        "max": 3283
+      }
+    },
+    "328": {
+      "blaster": {
+        "min": 1622,
+        "max": 3013
+      },
+      "cannon": {
+        "min": 1947,
+        "max": 3615
+      },
+      "lightsaber": {
+        "min": 1854,
+        "max": 2781
+      },
+      "polesaber": {
+        "min": 2225,
+        "max": 3337
+      },
+      "rifle": {
+        "min": 1854,
+        "max": 2781
+      },
+      "rifle_sniper": {
+        "min": 2503,
+        "max": 3059
+      },
+      "shotgun": {
+        "min": 2086,
+        "max": 3476
+      },
+      "vibroknife": {
+        "min": 2225,
+        "max": 3337
+      }
+    },
+    "330": {
+      "blaster": {
+        "min": 1648,
+        "max": 3061
+      },
+      "cannon": {
+        "min": 1978,
+        "max": 3674
+      },
+      "lightsaber": {
+        "min": 1884,
+        "max": 2826
+      },
+      "polesaber": {
+        "min": 2261,
+        "max": 3391
+      },
+      "rifle": {
+        "min": 1884,
+        "max": 2826
+      },
+      "rifle_sniper": {
+        "min": 2543,
+        "max": 3108
+      },
+      "shotgun": {
+        "min": 2119,
+        "max": 3532
+      },
+      "vibroknife": {
+        "min": 2261,
+        "max": 3391
+      }
+    },
+    "332": {
+      "blaster": {
+        "min": 1675,
+        "max": 3110
+      },
+      "cannon": {
+        "min": 2010,
+        "max": 3732
+      },
+      "lightsaber": {
+        "min": 1914,
+        "max": 2871
+      },
+      "polesaber": {
+        "min": 2297,
+        "max": 3445
+      },
+      "rifle": {
+        "min": 1914,
+        "max": 2871
+      },
+      "rifle_sniper": {
+        "min": 2584,
+        "max": 3158
+      },
+      "shotgun": {
+        "min": 2153,
+        "max": 3589
+      },
+      "vibroknife": {
+        "min": 2297,
+        "max": 3445
+      }
+    },
+    "334": {
+      "blaster": {
+        "min": 1701,
+        "max": 3159
+      },
+      "cannon": {
+        "min": 2041,
+        "max": 3791
+      },
+      "lightsaber": {
+        "min": 1944,
+        "max": 2916
+      },
+      "polesaber": {
+        "min": 2333,
+        "max": 3499
+      },
+      "rifle": {
+        "min": 1944,
+        "max": 2916
+      },
+      "rifle_sniper": {
+        "min": 2624,
+        "max": 3207
+      },
+      "shotgun": {
+        "min": 2187,
+        "max": 3645
+      },
+      "vibroknife": {
+        "min": 2333,
+        "max": 3499
+      }
+    },
+    "336": {
+      "blaster": {
+        "min": 1727,
+        "max": 3208
+      },
+      "cannon": {
+        "min": 2073,
+        "max": 3849
+      },
+      "lightsaber": {
+        "min": 1974,
+        "max": 2961
+      },
+      "polesaber": {
+        "min": 2369,
+        "max": 3553
+      },
+      "rifle": {
+        "min": 1974,
+        "max": 2961
+      },
+      "rifle_sniper": {
+        "min": 2665,
+        "max": 3257
+      },
+      "shotgun": {
+        "min": 2221,
+        "max": 3701
+      },
+      "vibroknife": {
+        "min": 2369,
+        "max": 3553
+      }
+    },
+    "338": {
+      "blaster": {
+        "min": 1753,
+        "max": 3256
+      },
+      "cannon": {
+        "min": 2104,
+        "max": 3908
+      },
+      "lightsaber": {
+        "min": 2004,
+        "max": 3006
+      },
+      "polesaber": {
+        "min": 2405,
+        "max": 3607
+      },
+      "rifle": {
+        "min": 2004,
+        "max": 3006
+      },
+      "rifle_sniper": {
+        "min": 2705,
+        "max": 3306
+      },
+      "shotgun": {
+        "min": 2254,
+        "max": 3757
+      },
+      "vibroknife": {
+        "min": 2405,
+        "max": 3607
+      }
+    },
+    "340": {
+      "blaster": {
+        "min": 1780,
+        "max": 3305
+      },
+      "cannon": {
+        "min": 2136,
+        "max": 3966
+      },
+      "lightsaber": {
+        "min": 2034,
+        "max": 3051
+      },
+      "polesaber": {
+        "min": 2441,
+        "max": 3661
+      },
+      "rifle": {
+        "min": 2034,
+        "max": 3051
+      },
+      "rifle_sniper": {
+        "min": 2746,
+        "max": 3356
+      },
+      "shotgun": {
+        "min": 2288,
+        "max": 3814
+      },
+      "vibroknife": {
+        "min": 2441,
+        "max": 3661
+      }
+    },
+    "342": {
+      "blaster": {
+        "min": 1806,
+        "max": 3354
+      },
+      "cannon": {
+        "min": 2167,
+        "max": 4025
+      },
+      "lightsaber": {
+        "min": 2064,
+        "max": 3096
+      },
+      "polesaber": {
+        "min": 2477,
+        "max": 3715
+      },
+      "rifle": {
+        "min": 2064,
+        "max": 3096
+      },
+      "rifle_sniper": {
+        "min": 2786,
+        "max": 3405
+      },
+      "shotgun": {
+        "min": 2322,
+        "max": 3870
+      },
+      "vibroknife": {
+        "min": 2477,
+        "max": 3715
+      }
+    },
+    "344": {
+      "blaster": {
+        "min": 1832,
+        "max": 3403
+      },
+      "cannon": {
+        "min": 2199,
+        "max": 4083
+      },
+      "lightsaber": {
+        "min": 2094,
+        "max": 3141
+      },
+      "polesaber": {
+        "min": 2513,
+        "max": 3769
+      },
+      "rifle": {
+        "min": 2094,
+        "max": 3141
+      },
+      "rifle_sniper": {
+        "min": 2827,
+        "max": 3455
+      },
+      "shotgun": {
+        "min": 2356,
+        "max": 3926
+      },
+      "vibroknife": {
+        "min": 2513,
+        "max": 3769
+      }
+    },
+    "346": {
+      "blaster": {
+        "min": 1858,
+        "max": 3451
+      },
+      "cannon": {
+        "min": 2230,
+        "max": 4142
+      },
+      "lightsaber": {
+        "min": 2124,
+        "max": 3186
+      },
+      "polesaber": {
+        "min": 2549,
+        "max": 3823
+      },
+      "rifle": {
+        "min": 2124,
+        "max": 3186
+      },
+      "rifle_sniper": {
+        "min": 2867,
+        "max": 3505
+      },
+      "shotgun": {
+        "min": 2389,
+        "max": 3982
+      },
+      "vibroknife": {
+        "min": 2549,
+        "max": 3823
+      }
+    },
+    "348": {
+      "blaster": {
+        "min": 1885,
+        "max": 3500
+      },
+      "cannon": {
+        "min": 2262,
+        "max": 4200
+      },
+      "lightsaber": {
+        "min": 2154,
+        "max": 3231
+      },
+      "polesaber": {
+        "min": 2585,
+        "max": 3877
+      },
+      "rifle": {
+        "min": 2154,
+        "max": 3231
+      },
+      "rifle_sniper": {
+        "min": 2908,
+        "max": 3554
+      },
+      "shotgun": {
+        "min": 2423,
+        "max": 4039
+      },
+      "vibroknife": {
+        "min": 2585,
+        "max": 3877
+      }
+    },
+    "350": {
+      "blaster": {
+        "min": 1911,
+        "max": 3549
+      },
+      "cannon": {
+        "min": 2293,
+        "max": 4259
+      },
+      "lightsaber": {
+        "min": 2184,
+        "max": 3276
+      },
+      "polesaber": {
+        "min": 2621,
+        "max": 3931
+      },
+      "rifle": {
+        "min": 2184,
+        "max": 3276
+      },
+      "rifle_sniper": {
+        "min": 2948,
+        "max": 3604
+      },
+      "shotgun": {
+        "min": 2457,
+        "max": 4095
+      },
+      "vibroknife": {
+        "min": 2621,
+        "max": 3931
+      }
+    },
+    "352": {
+      "blaster": {
+        "min": 1937,
+        "max": 3598
+      },
+      "cannon": {
+        "min": 2325,
+        "max": 4317
+      },
+      "lightsaber": {
+        "min": 2214,
+        "max": 3321
+      },
+      "polesaber": {
+        "min": 2657,
+        "max": 3985
+      },
+      "rifle": {
+        "min": 2214,
+        "max": 3321
+      },
+      "rifle_sniper": {
+        "min": 2989,
+        "max": 3653
+      },
+      "shotgun": {
+        "min": 2491,
+        "max": 4151
+      },
+      "vibroknife": {
+        "min": 2657,
+        "max": 3985
+      }
+    },
+    "354": {
+      "blaster": {
+        "min": 1963,
+        "max": 3646
+      },
+      "cannon": {
+        "min": 2356,
+        "max": 4376
+      },
+      "lightsaber": {
+        "min": 2244,
+        "max": 3366
+      },
+      "polesaber": {
+        "min": 2693,
+        "max": 4039
+      },
+      "rifle": {
+        "min": 2244,
+        "max": 3366
+      },
+      "rifle_sniper": {
+        "min": 3029,
+        "max": 3703
+      },
+      "shotgun": {
+        "min": 2524,
+        "max": 4207
+      },
+      "vibroknife": {
+        "min": 2693,
+        "max": 4039
+      }
+    },
+    "356": {
+      "blaster": {
+        "min": 1990,
+        "max": 3695
+      },
+      "cannon": {
+        "min": 2388,
+        "max": 4434
+      },
+      "lightsaber": {
+        "min": 2274,
+        "max": 3411
+      },
+      "polesaber": {
+        "min": 2729,
+        "max": 4093
+      },
+      "rifle": {
+        "min": 2274,
+        "max": 3411
+      },
+      "rifle_sniper": {
+        "min": 3070,
+        "max": 3752
+      },
+      "shotgun": {
+        "min": 2558,
+        "max": 4264
+      },
+      "vibroknife": {
+        "min": 2729,
+        "max": 4093
+      }
+    },
+    "358": {
+      "blaster": {
+        "min": 2016,
+        "max": 3744
+      },
+      "cannon": {
+        "min": 2419,
+        "max": 4493
+      },
+      "lightsaber": {
+        "min": 2304,
+        "max": 3456
+      },
+      "polesaber": {
+        "min": 2765,
+        "max": 4147
+      },
+      "rifle": {
+        "min": 2304,
+        "max": 3456
+      },
+      "rifle_sniper": {
+        "min": 3110,
+        "max": 3802
+      },
+      "shotgun": {
+        "min": 2592,
+        "max": 4320
+      },
+      "vibroknife": {
+        "min": 2765,
+        "max": 4147
+      }
+    },
+    "360": {
+      "blaster": {
+        "min": 2042,
+        "max": 3793
+      },
+      "cannon": {
+        "min": 2451,
+        "max": 4551
+      },
+      "lightsaber": {
+        "min": 2334,
+        "max": 3501
+      },
+      "polesaber": {
+        "min": 2801,
+        "max": 4201
+      },
+      "rifle": {
+        "min": 2334,
+        "max": 3501
+      },
+      "rifle_sniper": {
+        "min": 3151,
+        "max": 3851
+      },
+      "shotgun": {
+        "min": 2626,
+        "max": 4376
+      },
+      "vibroknife": {
+        "min": 2801,
+        "max": 4201
+      }
+    },
+    "362": {
+      "blaster": {
+        "min": 2069,
+        "max": 3842
+      },
+      "cannon": {
+        "min": 2482,
+        "max": 4610
+      },
+      "lightsaber": {
+        "min": 2364,
+        "max": 3546
+      },
+      "polesaber": {
+        "min": 2837,
+        "max": 4255
+      },
+      "rifle": {
+        "min": 2364,
+        "max": 3546
+      },
+      "rifle_sniper": {
+        "min": 3191,
+        "max": 3901
+      },
+      "shotgun": {
+        "min": 2660,
+        "max": 4433
+      },
+      "vibroknife": {
+        "min": 2837,
+        "max": 4255
+      }
+    },
+    "364": {
+      "blaster": {
+        "min": 2095,
+        "max": 3890
+      },
+      "cannon": {
+        "min": 2514,
+        "max": 4668
+      },
+      "lightsaber": {
+        "min": 2394,
+        "max": 3591
+      },
+      "polesaber": {
+        "min": 2873,
+        "max": 4309
+      },
+      "rifle": {
+        "min": 2394,
+        "max": 3591
+      },
+      "rifle_sniper": {
+        "min": 3232,
+        "max": 3950
+      },
+      "shotgun": {
+        "min": 2693,
+        "max": 4489
+      },
+      "vibroknife": {
+        "min": 2873,
+        "max": 4309
+      }
+    },
+    "366": {
+      "blaster": {
+        "min": 2121,
+        "max": 3939
+      },
+      "cannon": {
+        "min": 2545,
+        "max": 4727
+      },
+      "lightsaber": {
+        "min": 2424,
+        "max": 3636
+      },
+      "polesaber": {
+        "min": 2909,
+        "max": 4363
+      },
+      "rifle": {
+        "min": 2424,
+        "max": 3636
+      },
+      "rifle_sniper": {
+        "min": 3272,
+        "max": 4000
+      },
+      "shotgun": {
+        "min": 2727,
+        "max": 4545
+      },
+      "vibroknife": {
+        "min": 2909,
+        "max": 4363
+      }
+    },
+    "368": {
+      "blaster": {
+        "min": 2147,
+        "max": 3988
+      },
+      "cannon": {
+        "min": 2577,
+        "max": 4785
+      },
+      "lightsaber": {
+        "min": 2454,
+        "max": 3681
+      },
+      "polesaber": {
+        "min": 2945,
+        "max": 4417
+      },
+      "rifle": {
+        "min": 2454,
+        "max": 3681
+      },
+      "rifle_sniper": {
+        "min": 3313,
+        "max": 4049
+      },
+      "shotgun": {
+        "min": 2761,
+        "max": 4601
+      },
+      "vibroknife": {
+        "min": 2945,
+        "max": 4417
+      }
+    },
+    "370": {
+      "blaster": {
+        "min": 2174,
+        "max": 4037
+      },
+      "cannon": {
+        "min": 2608,
+        "max": 4844
+      },
+      "lightsaber": {
+        "min": 2484,
+        "max": 3726
+      },
+      "polesaber": {
+        "min": 2981,
+        "max": 4471
+      },
+      "rifle": {
+        "min": 2484,
+        "max": 3726
+      },
+      "rifle_sniper": {
+        "min": 3354,
+        "max": 4099
+      },
+      "shotgun": {
+        "min": 2795,
+        "max": 4658
+      },
+      "vibroknife": {
+        "min": 2981,
+        "max": 4471
+      }
+    },
+    "372": {
+      "blaster": {
+        "min": 2200,
+        "max": 4085
+      },
+      "cannon": {
+        "min": 2640,
+        "max": 4902
+      },
+      "lightsaber": {
+        "min": 2514,
+        "max": 3771
+      },
+      "polesaber": {
+        "min": 3017,
+        "max": 4525
+      },
+      "rifle": {
+        "min": 2514,
+        "max": 3771
+      },
+      "rifle_sniper": {
+        "min": 3394,
+        "max": 4148
+      },
+      "shotgun": {
+        "min": 2828,
+        "max": 4714
+      },
+      "vibroknife": {
+        "min": 3017,
+        "max": 4525
+      }
+    },
+    "374": {
+      "blaster": {
+        "min": 2226,
+        "max": 4134
+      },
+      "cannon": {
+        "min": 2671,
+        "max": 4961
+      },
+      "lightsaber": {
+        "min": 2544,
+        "max": 3816
+      },
+      "polesaber": {
+        "min": 3053,
+        "max": 4579
+      },
+      "rifle": {
+        "min": 2544,
+        "max": 3816
+      },
+      "rifle_sniper": {
+        "min": 3435,
+        "max": 4198
+      },
+      "shotgun": {
+        "min": 2862,
+        "max": 4770
+      },
+      "vibroknife": {
+        "min": 3053,
+        "max": 4579
+      }
+    },
+    "376": {
+      "blaster": {
+        "min": 2252,
+        "max": 4183
+      },
+      "cannon": {
+        "min": 2703,
+        "max": 5020
+      },
+      "lightsaber": {
+        "min": 2574,
+        "max": 3861
+      },
+      "polesaber": {
+        "min": 3089,
+        "max": 4633
+      },
+      "rifle": {
+        "min": 2574,
+        "max": 3861
+      },
+      "rifle_sniper": {
+        "min": 3475,
+        "max": 4247
+      },
+      "shotgun": {
+        "min": 2896,
+        "max": 4826
+      },
+      "vibroknife": {
+        "min": 3089,
+        "max": 4633
+      }
+    },
+    "378": {
+      "blaster": {
+        "min": 2279,
+        "max": 4232
+      },
+      "cannon": {
+        "min": 2734,
+        "max": 5078
+      },
+      "lightsaber": {
+        "min": 2604,
+        "max": 3906
+      },
+      "polesaber": {
+        "min": 3125,
+        "max": 4687
+      },
+      "rifle": {
+        "min": 2604,
+        "max": 3906
+      },
+      "rifle_sniper": {
+        "min": 3516,
+        "max": 4297
+      },
+      "shotgun": {
+        "min": 2930,
+        "max": 4883
+      },
+      "vibroknife": {
+        "min": 3125,
+        "max": 4687
+      }
+    },
+    "380": {
+      "blaster": {
+        "min": 2305,
+        "max": 4280
+      },
+      "cannon": {
+        "min": 2766,
+        "max": 5137
+      },
+      "lightsaber": {
+        "min": 2634,
+        "max": 3951
+      },
+      "polesaber": {
+        "min": 3161,
+        "max": 4741
+      },
+      "rifle": {
+        "min": 2634,
+        "max": 3951
+      },
+      "rifle_sniper": {
+        "min": 3556,
+        "max": 4346
+      },
+      "shotgun": {
+        "min": 2963,
+        "max": 4939
+      },
+      "vibroknife": {
+        "min": 3161,
+        "max": 4741
+      }
+    },
+    "382": {
+      "blaster": {
+        "min": 2331,
+        "max": 4329
+      },
+      "cannon": {
+        "min": 2797,
+        "max": 5195
+      },
+      "lightsaber": {
+        "min": 2664,
+        "max": 3996
+      },
+      "polesaber": {
+        "min": 3197,
+        "max": 4795
+      },
+      "rifle": {
+        "min": 2664,
+        "max": 3996
+      },
+      "rifle_sniper": {
+        "min": 3597,
+        "max": 4396
+      },
+      "shotgun": {
+        "min": 2997,
+        "max": 4995
+      },
+      "vibroknife": {
+        "min": 3197,
+        "max": 4795
+      }
+    },
+    "384": {
+      "blaster": {
+        "min": 2357,
+        "max": 4378
+      },
+      "cannon": {
+        "min": 2829,
+        "max": 5254
+      },
+      "lightsaber": {
+        "min": 2694,
+        "max": 4041
+      },
+      "polesaber": {
+        "min": 3233,
+        "max": 4849
+      },
+      "rifle": {
+        "min": 2694,
+        "max": 4041
+      },
+      "rifle_sniper": {
+        "min": 3637,
+        "max": 4445
+      },
+      "shotgun": {
+        "min": 3031,
+        "max": 5052
+      },
+      "vibroknife": {
+        "min": 3233,
+        "max": 4849
+      }
+    },
+    "386": {
+      "blaster": {
+        "min": 2384,
+        "max": 4427
+      },
+      "cannon": {
+        "min": 2860,
+        "max": 5312
+      },
+      "lightsaber": {
+        "min": 2724,
+        "max": 4086
+      },
+      "polesaber": {
+        "min": 3269,
+        "max": 4903
+      },
+      "rifle": {
+        "min": 2724,
+        "max": 4086
+      },
+      "rifle_sniper": {
+        "min": 3678,
+        "max": 4495
+      },
+      "shotgun": {
+        "min": 3065,
+        "max": 5108
+      },
+      "vibroknife": {
+        "min": 3269,
+        "max": 4903
+      }
+    },
+    "388": {
+      "blaster": {
+        "min": 2410,
+        "max": 4476
+      },
+      "cannon": {
+        "min": 2892,
+        "max": 5371
+      },
+      "lightsaber": {
+        "min": 2754,
+        "max": 4131
+      },
+      "polesaber": {
+        "min": 3305,
+        "max": 4958
+      },
+      "rifle": {
+        "min": 2754,
+        "max": 4131
+      },
+      "rifle_sniper": {
+        "min": 3718,
+        "max": 4544
+      },
+      "shotgun": {
+        "min": 3098,
+        "max": 5164
+      },
+      "vibroknife": {
+        "min": 3305,
+        "max": 4958
+      }
+    },
+    "390": {
+      "blaster": {
+        "min": 2436,
+        "max": 4524
+      },
+      "cannon": {
+        "min": 2923,
+        "max": 5429
+      },
+      "lightsaber": {
+        "min": 2784,
+        "max": 4176
+      },
+      "polesaber": {
+        "min": 3341,
+        "max": 5012
+      },
+      "rifle": {
+        "min": 2784,
+        "max": 4176
+      },
+      "rifle_sniper": {
+        "min": 3759,
+        "max": 4594
+      },
+      "shotgun": {
+        "min": 3132,
+        "max": 5220
+      },
+      "vibroknife": {
+        "min": 3341,
+        "max": 5012
+      }
+    }
+  }
+}

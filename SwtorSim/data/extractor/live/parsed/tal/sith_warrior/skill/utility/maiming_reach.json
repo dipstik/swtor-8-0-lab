@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_warrior.skill.utility.maiming_reach",
+  "name": "Maiming Reach",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.crippling_slash"
+      }
+    },
+    {
+      "name": "STAT_abl_range_max",
+      "value": 0.6000000238418579,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.crippling_slash"
+      }
+    }
+  ],
+  "icon": "abl_sw_ma_inescapable.png"
+}

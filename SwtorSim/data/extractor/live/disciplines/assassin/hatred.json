@@ -1,0 +1,143 @@
+{
+  "fqn": "dis.assassin.hatred",
+  "tab_name": "Assassin",
+  "package_name": "Hatred",
+  "active_abilities": [
+    "abl.sith_inquisitor.stealth",
+    "abl.sith_inquisitor.mark_of_power_passive",
+    "abl.sith_inquisitor.force_slow",
+    "abl.sith_inquisitor.mass_mind_control",
+    "abl.sith_inquisitor.lacerate",
+    "abl.sith_inquisitor.assassins_training",
+    "abl.sith_inquisitor.seethe",
+    "abl.sith_inquisitor.force_speed",
+    "abl.sith_inquisitor.mind_control",
+    "abl.sith_inquisitor.lightning_charge",
+    "abl.sith_inquisitor.jolt",
+    "abl.sith_inquisitor.thrash",
+    "abl.sith_inquisitor.discharge",
+    "abl.sith_inquisitor.electrocution",
+    "abl.sith_inquisitor.unbreakable_will",
+    "abl.sith_inquisitor.mind_trap",
+    "abl.sith_inquisitor.deflection",
+    "abl.flurry.sith_inquisitor.saber_strike_optimize",
+    "abl.sith_inquisitor.phantom_stride",
+    "abl.sith_inquisitor.exploitive_strikes",
+    "abl.sith_inquisitor.force_cloak",
+    "tal.sith_inquisitor.skill.thrashing_blades",
+    "tal.sith_inquisitor.skill.utility.haunted_dreams",
+    "abl.sith_inquisitor.recklessness",
+    "abl.sith_inquisitor.skill.hatred.reckless_hatred",
+    "abl.sith_inquisitor.skill.hatred.leeching_strike",
+    "abl.sith_inquisitor.skill.hatred.assassinate_plus",
+    "abl.sith_inquisitor.skill.hatred.thrashing_terror",
+    "abl.sith_inquisitor.skill.madness.creeping_terror",
+    "abl.sith_inquisitor.skill.hatred.bloodletting",
+    "abl.sith_inquisitor.skill.hatred.raze",
+    "abl.sith_inquisitor.skill.madness.death_field",
+    "abl.sith_inquisitor.skill.hatred.fulguration",
+    "abl.sith_inquisitor.skill.hatred.eradicate",
+    "abl.sith_inquisitor.skill.madness.deathmark",
+    "abl.sith_inquisitor.skill.hatred.languishing_lashes",
+    "tal.sith_inquisitor.skill.hatred.nefarious_methods",
+    "tal.sith_inquisitor.skill.hatred.force_horrors",
+    "tal.sith_inquisitor.skill.hatred.imbibe",
+    "tal.sith_inquisitor.skill.hatred.dreadful_nightmares",
+    "tal.sith_inquisitor.skill.hatred.crackling_charge",
+    "tal.sith_inquisitor.skill.hatred.fanatacism",
+    "tal.sith_inquisitor.skill.hatred.leeching_hunger",
+    "tal.sith_inquisitor.skill.hatred.profuse_horror",
+    "tal.sith_inquisitor.skill.hatred.inevitable_demise",
+    "tal.sith_inquisitor.skill.hatred.claws_of_decay"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier2.death_focus"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier2.penetrating_death"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier2.deadly_field"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_inquisitor.overload"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.mods.tier1.maul_spike"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.mods.tier1.force_magnetism"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier3.bouncing_eradicate"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier3.eradication_ray"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.hatred.mods.tier3.befall"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_inquisitor.skill.hatred.mods.passive.maliciousness"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.hatred.mods.passive.hungering_force"
+      ],
+      "3": [
+        "abl.sith_inquisitor.overcharge_saber"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.formless_phantom"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.fade"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.dark_stability"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.obfuscating_speed"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.utility.force_phase"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.lambaste"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_inquisitor.severing_slash"
+      ],
+      "2": [
+        "abl.sith_inquisitor.whirlwind"
+      ],
+      "3": [
+        "abl.sith_inquisitor.force_shroud"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.reapers_rush"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.avoidance"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.shroud_of_madness"
+      ]
+    }
+  }
+}

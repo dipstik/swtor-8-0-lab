@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.skill.concealment.surgical_strikes",
+  "name": "Surgical Strikes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.concealment.veiled_strike"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.overload_shot"
+      }
+    }
+  ],
+  "icon": "perforatingshot.png"
+}

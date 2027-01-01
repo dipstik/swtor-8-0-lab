@@ -1,0 +1,338 @@
+{
+ "Assassin/Darkness": {
+  "file": "assassin_darkness.json",
+  "entries": 72,
+  "with_stats": 44,
+  "with_any_effect": 54,
+  "tree_rows": 8
+ },
+ "Assassin/Deception": {
+  "file": "assassin_deception.json",
+  "entries": 71,
+  "with_stats": 32,
+  "with_any_effect": 43,
+  "tree_rows": 8
+ },
+ "Assassin/Hatred": {
+  "file": "assassin_hatred.json",
+  "entries": 70,
+  "with_stats": 33,
+  "with_any_effect": 48,
+  "tree_rows": 8
+ },
+ "Commando/Assault Specialist": {
+  "file": "commando_assault_specialist.json",
+  "entries": 78,
+  "with_stats": 34,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Commando/Combat Medic": {
+  "file": "commando_combat_medic.json",
+  "entries": 80,
+  "with_stats": 37,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Commando/Gunnery": {
+  "file": "commando_gunnery.json",
+  "entries": 77,
+  "with_stats": 38,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Guardian/Defense": {
+  "file": "guardian_defense.json",
+  "entries": 75,
+  "with_stats": 37,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Guardian/Focus": {
+  "file": "guardian_focus.json",
+  "entries": 76,
+  "with_stats": 32,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Guardian/Vigilance": {
+  "file": "guardian_vigilance.json",
+  "entries": 72,
+  "with_stats": 28,
+  "with_any_effect": 41,
+  "tree_rows": 8
+ },
+ "Gunslinger/Dirty Fighting": {
+  "file": "gunslinger_dirty_fighting.json",
+  "entries": 74,
+  "with_stats": 30,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Gunslinger/Saboteur": {
+  "file": "gunslinger_saboteur.json",
+  "entries": 75,
+  "with_stats": 29,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Gunslinger/Sharpshooter": {
+  "file": "gunslinger_sharpshooter.json",
+  "entries": 74,
+  "with_stats": 30,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Juggernaut/Immortal": {
+  "file": "juggernaut_immortal.json",
+  "entries": 75,
+  "with_stats": 37,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Juggernaut/Rage": {
+  "file": "juggernaut_rage.json",
+  "entries": 76,
+  "with_stats": 32,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Juggernaut/Vengeance": {
+  "file": "juggernaut_vengeance.json",
+  "entries": 72,
+  "with_stats": 28,
+  "with_any_effect": 41,
+  "tree_rows": 8
+ },
+ "Marauder/Annihilation": {
+  "file": "marauder_annihilation.json",
+  "entries": 71,
+  "with_stats": 28,
+  "with_any_effect": 38,
+  "tree_rows": 8
+ },
+ "Marauder/Carnage": {
+  "file": "marauder_carnage.json",
+  "entries": 69,
+  "with_stats": 31,
+  "with_any_effect": 39,
+  "tree_rows": 8
+ },
+ "Marauder/Fury": {
+  "file": "marauder_fury.json",
+  "entries": 71,
+  "with_stats": 30,
+  "with_any_effect": 40,
+  "tree_rows": 8
+ },
+ "Mercenary/Arsenal": {
+  "file": "mercenary_arsenal.json",
+  "entries": 78,
+  "with_stats": 38,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Mercenary/Bodyguard": {
+  "file": "mercenary_bodyguard.json",
+  "entries": 81,
+  "with_stats": 37,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Mercenary/Innovative Ordnance": {
+  "file": "mercenary_innovative_ordnance.json",
+  "entries": 79,
+  "with_stats": 34,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Operative/Concealment": {
+  "file": "operative_concealment.json",
+  "entries": 76,
+  "with_stats": 36,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Operative/Lethality": {
+  "file": "operative_lethality.json",
+  "entries": 75,
+  "with_stats": 35,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Operative/Medicine": {
+  "file": "operative_medic.json",
+  "entries": 78,
+  "with_stats": 34,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Powertech/Advanced Prototype": {
+  "file": "powertech_advanced_prototype.json",
+  "entries": 73,
+  "with_stats": 26,
+  "with_any_effect": 41,
+  "tree_rows": 8
+ },
+ "Powertech/Pyrotech": {
+  "file": "powertech_firebug.json",
+  "entries": 69,
+  "with_stats": 23,
+  "with_any_effect": 38,
+  "tree_rows": 8
+ },
+ "Powertech/Shield Tech": {
+  "file": "powertech_shield_tech.json",
+  "entries": 72,
+  "with_stats": 29,
+  "with_any_effect": 42,
+  "tree_rows": 8
+ },
+ "Sage/Balance": {
+  "file": "sage_balance.json",
+  "entries": 78,
+  "with_stats": 33,
+  "with_any_effect": 50,
+  "tree_rows": 8
+ },
+ "Sage/Seer": {
+  "file": "sage_seer.json",
+  "entries": 77,
+  "with_stats": 31,
+  "with_any_effect": 48,
+  "tree_rows": 8
+ },
+ "Sage/Telekinetics": {
+  "file": "sage_telekinetics.json",
+  "entries": 78,
+  "with_stats": 32,
+  "with_any_effect": 51,
+  "tree_rows": 8
+ },
+ "Scoundrel/Ruffian": {
+  "file": "scoundrel_ruffian.json",
+  "entries": 75,
+  "with_stats": 35,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Scoundrel/Sawbones": {
+  "file": "scoundrel_sawbones.json",
+  "entries": 78,
+  "with_stats": 34,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Scoundrel/Scrapper": {
+  "file": "scoundrel_scrapper.json",
+  "entries": 76,
+  "with_stats": 36,
+  "with_any_effect": 45,
+  "tree_rows": 8
+ },
+ "Sentinel/Combat": {
+  "file": "sentinel_combat.json",
+  "entries": 69,
+  "with_stats": 31,
+  "with_any_effect": 39,
+  "tree_rows": 8
+ },
+ "Sentinel/Concentration": {
+  "file": "sentinel_concentration.json",
+  "entries": 71,
+  "with_stats": 30,
+  "with_any_effect": 40,
+  "tree_rows": 8
+ },
+ "Sentinel/Watchman": {
+  "file": "sentinel_watchman.json",
+  "entries": 71,
+  "with_stats": 28,
+  "with_any_effect": 38,
+  "tree_rows": 8
+ },
+ "Shadow/Kinetic Combat": {
+  "file": "shadow_combat.json",
+  "entries": 72,
+  "with_stats": 44,
+  "with_any_effect": 54,
+  "tree_rows": 8
+ },
+ "Shadow/Infiltration": {
+  "file": "shadow_infiltration.json",
+  "entries": 71,
+  "with_stats": 32,
+  "with_any_effect": 43,
+  "tree_rows": 8
+ },
+ "Shadow/Serenity": {
+  "file": "shadow_serenity.json",
+  "entries": 70,
+  "with_stats": 33,
+  "with_any_effect": 48,
+  "tree_rows": 8
+ },
+ "Sniper/Engineering": {
+  "file": "sniper_engineering.json",
+  "entries": 74,
+  "with_stats": 29,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Sniper/Marksmanship": {
+  "file": "sniper_marksmanship.json",
+  "entries": 73,
+  "with_stats": 30,
+  "with_any_effect": 46,
+  "tree_rows": 8
+ },
+ "Sniper/Virulence": {
+  "file": "sniper_virulence.json",
+  "entries": 73,
+  "with_stats": 30,
+  "with_any_effect": 44,
+  "tree_rows": 8
+ },
+ "Sorcerer/Corruption": {
+  "file": "sorcerer_corruption.json",
+  "entries": 77,
+  "with_stats": 31,
+  "with_any_effect": 48,
+  "tree_rows": 8
+ },
+ "Sorcerer/Lightning": {
+  "file": "sorcerer_lightning.json",
+  "entries": 78,
+  "with_stats": 32,
+  "with_any_effect": 51,
+  "tree_rows": 8
+ },
+ "Sorcerer/Madness": {
+  "file": "sorcerer_madness.json",
+  "entries": 78,
+  "with_stats": 33,
+  "with_any_effect": 50,
+  "tree_rows": 8
+ },
+ "Vanguard/Plasmatech": {
+  "file": "specialist_plasmatech.json",
+  "entries": 69,
+  "with_stats": 23,
+  "with_any_effect": 38,
+  "tree_rows": 8
+ },
+ "Vanguard/Shield Specialist": {
+  "file": "specialist_shield_specialist.json",
+  "entries": 72,
+  "with_stats": 29,
+  "with_any_effect": 42,
+  "tree_rows": 8
+ },
+ "Vanguard/Tactics": {
+  "file": "specialist_tactics.json",
+  "entries": 71,
+  "with_stats": 25,
+  "with_any_effect": 40,
+  "tree_rows": 8
+ }
+}

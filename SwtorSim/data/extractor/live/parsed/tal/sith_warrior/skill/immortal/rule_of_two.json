@@ -1,0 +1,15 @@
+{
+  "fqn": "tal.sith_warrior.skill.immortal.rule_of_two",
+  "name": "Rule of Two",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_rtg_armor",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": null,
+      "enum_type": "modStatType_PercentOfCurrent"
+    }
+  ],
+  "icon": "hustle.png"
+}

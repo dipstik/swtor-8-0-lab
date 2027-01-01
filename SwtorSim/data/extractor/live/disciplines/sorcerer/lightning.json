@@ -1,0 +1,152 @@
+{
+  "fqn": "dis.sorcerer.lightning",
+  "tab_name": "Sorcerer",
+  "package_name": "Lightning",
+  "active_abilities": [
+    "abl.sith_inquisitor.overload",
+    "abl.sith_inquisitor.resurgence",
+    "abl.sith_inquisitor.recklessness",
+    "abl.sith_inquisitor.shock",
+    "abl.sith_inquisitor.unnatural_preservation",
+    "abl.sith_inquisitor.mark_of_power_passive",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02",
+    "abl.itm.setbonus.sow.inq_con.sorc_sage.dmg_burst_02_4piece",
+    "abl.sith_inquisitor.polarity_shift",
+    "abl.sith_inquisitor.crushing_darkness",
+    "abl.sith_inquisitor.seethe",
+    "abl.sith_inquisitor.affliction",
+    "abl.sith_inquisitor.extrication",
+    "abl.sith_inquisitor.force_speed",
+    "abl.sith_inquisitor.consuming_darkness",
+    "abl.sith_inquisitor.force_storm",
+    "abl.sith_inquisitor.jolt",
+    "abl.sith_inquisitor.electrocution",
+    "abl.sith_inquisitor.unbreakable_will",
+    "abl.sith_inquisitor.expunge",
+    "abl.flurry.sith_inquisitor.saber_strike_optimize",
+    "abl.sith_inquisitor.force_barrier",
+    "abl.sith_inquisitor.dark_heal",
+    "tal.sith_inquisitor.skill.sith_lifebinder",
+    "tal.sith_inquisitor.skill.electric_induction",
+    "tal.sith_inquisitor.skill.transmission",
+    "tal.sith_inquisitor.skill.force_attunement",
+    "abl.sith_inquisitor.skill.lightning.convection",
+    "abl.sith_inquisitor.skill.lightning.stormwatch",
+    "abl.sith_inquisitor.skill.lightning.forked_lightning",
+    "abl.sith_inquisitor.skill.lightning.mods.special.deionized_damage_reduction",
+    "abl.sith_inquisitor.skill.lightning.lightning_effusion",
+    "abl.sith_inquisitor.skill.lightning.charged_reaction",
+    "abl.sith_inquisitor.skill.lightning.subversion",
+    "abl.sith_inquisitor.skill.lightning.lightning_flash",
+    "abl.sith_inquisitor.skill.lightning.forked_darkness",
+    "abl.sith_inquisitor.skill.lightning.fulgurous_fortification",
+    "abl.sith_inquisitor.skill.lightning.conduction",
+    "abl.sith_inquisitor.skill.lightning.focal_lightning",
+    "abl.sith_inquisitor.skill.lightning.lightning_bolt",
+    "abl.sith_inquisitor.skill.lightning.thundering_blast",
+    "abl.sith_inquisitor.skill.lightning.force_lightning",
+    "abl.sith_inquisitor.skill.lightning.lightning_swarm",
+    "abl.sith_inquisitor.skill.lightning.lightning_storm",
+    "abl.sith_inquisitor.static_barrier",
+    "abl.sith_inquisitor.skill.utility.suppression",
+    "tal.sith_inquisitor.skill.utility.force_mobility",
+    "tal.sith_inquisitor.skill.lightning.reverberating_force",
+    "tal.sith_inquisitor.skill.lightning.storm_brewing",
+    "tal.sith_inquisitor.skill.lightning.thundering_blast_forked_darkness",
+    "tal.sith_inquisitor.skill.lightning.chaos_nexus",
+    "tal.sith_inquisitor.skill.lightning.convulsing_currents",
+    "tal.sith_inquisitor.skill.utility.haunted_dreams"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier1.forbidden_knowledge",
+        "abl.sith_inquisitor.skill.lightning.chain_lightning"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier1.halted_offensive"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier1.suppresive_current",
+        "abl.sith_inquisitor.skill.lightning.chain_lightning"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier2.overloaded_strike"
+      ],
+      "2": [
+        "abl.sith_inquisitor.cloud_mind"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier2.finish_them"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier3.off_balance"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier3.thunder_lightning"
+      ],
+      "3": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier3.dark_embrace"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_inquisitor.skill.lightning.mods.tier3.insulating_blast"
+      ],
+      "2": [
+        "abl.sith_inquisitor.unlimited_power"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.over_charged_barrier"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.lightning_barrier"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.sith_defiance"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.torturous_tactics"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.unnatural_vigor"
+      ],
+      "2": [
+        "abl.sith_inquisitor.skill.utility.surging_speed"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.backlash"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_inquisitor.whirlwind"
+      ],
+      "2": [
+        "abl.sith_inquisitor.phase_walk"
+      ],
+      "3": [
+        "abl.sith_inquisitor.volt_rush"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_inquisitor.skill.utility.emersion"
+      ],
+      "2": [
+        "tal.sith_inquisitor.skill.utility.corrupted_flesh"
+      ],
+      "3": [
+        "tal.sith_inquisitor.skill.utility.conspiring_force"
+      ]
+    }
+  }
+}

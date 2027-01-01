@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.utility.paralytic_augs",
+  "name": "Paralytic Augs",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.cryo_snare"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.neural_surge_stun"
+      }
+    }
+  ],
+  "icon": "abl_tr_vg_paralytic_augs.png"
+}

@@ -1,0 +1,710 @@
+{
+ "spec": "Mercenary/Innovative Ordnance",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 8,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.05,
+  "ranged_critical_chance": 0.1,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.35,
+  "ranged_critical_damage": 0.45,
+  "tech_critical_damage": 0.15,
+  "healing_done_modifier_percentage": 1.0
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.1
+  ],
+  "Crit damage": [
+   0.15,
+   0.45
+  ],
+  "Damage bonus": [
+   0.05,
+   0.35
+  ],
+  "Healing bonus": [
+   0.05,
+   1.0
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Eruptive Flames",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Incendiary Ignition",
+    "delta": {
+     "damage_done_modifier_percentage": 0.35
+    }
+   },
+   {
+    "col": 3,
+    "name": "Volatile Cinders",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Sticky Dart",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Power Barrier",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Advanced Terminator Droid",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Impact Explosives",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Heavy Shrapnel",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Slow Burn",
+    "delta": {
+     "damage_done_modifier_percentage": 0.3
+    }
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Chaff Flare",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Supercharged Celerity",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Power Overrides",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Improved Vents",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Energy Rebounder",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Jet Escape",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Kolto Surge",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Power Shield",
+    "delta": {
+     "healing_done_modifier_percentage": -1.0
+    }
+   },
+   {
+    "col": 3,
+    "name": "Tag and Bag",
+    "delta": {
+     "healing_done_modifier_percentage": -1.0
+    }
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Responsive Safeguards",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Rocket Out",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Electro Dart",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Afterburners",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Gyroscopic Alignment Jets",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Trauma Regulators",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 4,
+ "perf_options": [
+  "L23c2 Incendiary Ignition",
+  "L39c3 Slow Burn",
+  "L64c2 Power Shield",
+  "L64c3 Tag and Bag"
+ ],
+ "nonflat_options": [
+  {
+   "level": 27,
+   "column": 2,
+   "name": "Power Barrier"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Advanced Terminator Droid"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Supercharged Celerity"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Power Overrides"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Jet Escape"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Rocket Out"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "name": "Gyroscopic Alignment Jets"
+  }
+ ],
+ "n_nonflat_options": 7,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.35,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 1.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.35
+    ],
+    "Healing bonus": [
+     0.05,
+     1.0
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "healing_done_modifier_percentage": -1.0
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.35,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 0.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.35
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S3",
+   "label": "L23:1 L27:1 L39:3 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 3,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.3
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.65,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 1.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.65
+    ],
+    "Healing bonus": [
+     0.05,
+     1.0
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S4",
+   "label": "L23:1 L27:1 L39:3 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 3,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.3,
+    "healing_done_modifier_percentage": -1.0
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.65,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 0.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.65
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S5",
+   "label": "L23:2 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 2,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.35
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.7,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 1.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.7
+    ],
+    "Healing bonus": [
+     0.05,
+     1.0
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S6",
+   "label": "L23:2 L27:1 L39:1 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 2,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.35,
+    "healing_done_modifier_percentage": -1.0
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.7,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 0.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     0.7
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S7",
+   "label": "L23:2 L27:1 L39:3 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 2,
+    "L27": 1,
+    "L39": 3,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.65
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 1.0,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 1.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     1.0
+    ],
+    "Healing bonus": [
+     0.05,
+     1.0
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "S8",
+   "label": "L23:2 L27:1 L39:3 L43:1 L51:1 L64:2 L68:1 L73:1",
+   "choices": {
+    "L23": 2,
+    "L27": 1,
+    "L39": 3,
+    "L43": 1,
+    "L51": 1,
+    "L64": 2,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {
+    "damage_done_modifier_percentage": 0.65,
+    "healing_done_modifier_percentage": -1.0
+   },
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.05,
+    "ranged_critical_chance": 0.1,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 1.0,
+    "ranged_critical_damage": 0.45,
+    "tech_critical_damage": 0.15,
+    "healing_done_modifier_percentage": 0.0
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.1
+    ],
+    "Crit damage": [
+     0.15,
+     0.45
+    ],
+    "Damage bonus": [
+     0.05,
+     1.0
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

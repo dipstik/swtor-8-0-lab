@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.lightning.mods.tier3.dark_embrace",
+  "name": "Dark Embrace",
+  "icon": "abl_si_as_audacity.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}

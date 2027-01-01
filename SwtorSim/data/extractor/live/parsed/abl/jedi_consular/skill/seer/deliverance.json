@@ -1,0 +1,151 @@
+{
+  "fqn": "abl.jedi_consular.skill.seer.deliverance",
+  "name": "Deliverance",
+  "icon": "benevolence.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 45.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 2.5
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.jedi_consular.force_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.jedi_consular.cast_time_attack",
+    "tag.abl.jedi_consular.altruism_proc",
+    "tag.abl.jedi_consular.healing_ability",
+    "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Deliverance",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.1509999930858612,
+                "standard_health_percent_min": 0.11100000143051147,
+                "healing_power_coefficient": 2.619999885559082,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.direct_heal",
+        "tag.abl.jedi_consular.deliverance",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.altruism_proc",
+        "tag.abl.jedi_consular.healing_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Sustained Aura",
+      "icon": "abl_sm_sc_bedside_manner.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.019999999552965164,
+                "standard_health_percent_min": 0.019999999552965164,
+                "healing_power_coefficient": 0.4000000059604645,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "812951409787145",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.jedi_consular.skill.seer.mods.tier1.sustained_aura",
+            "ints": {
+              "rank": 0
+            }
+          }
+        ],
+        "logic": {
+          "condition": "812951409787145"
+        }
+      },
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.jedi_consular.periodic_healing",
+        "tag.abl.buff.heal_over_time",
+        "tag.abl.jedi_consular.force_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.jedi_consular.cast_time_attack",
+        "tag.abl.jedi_consular.altruism_proc",
+        "tag.abl.jedi_consular.healing_ability",
+        "tag.abl.jedi_consular.hastening_rejuvenation_dispel"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 12.0,
+      "tick_interval": 3.0,
+      "effIgnoreAlacrity": false
+    }
+  ]
+}

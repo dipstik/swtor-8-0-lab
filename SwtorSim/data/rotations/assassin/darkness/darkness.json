@@ -1,0 +1,17 @@
+[{
+        "type": "priority_block",
+        "name": "MPRIO 2 Window",
+        "pool": [
+            {"ability_id": "shock", "rules": {"caster_has_buff": "Energize"}},
+            {"ability_id": "assassinate+", "rules": {}},
+            {"ability_id": "depredating_volts", "rules": {"caster_buff_stacks": ["Harnessed Darkness", 3]}},
+            {"ability_id": "shock", "rules": {}},
+			{"ability_id": "wither", "rules": {}},
+            {"ability_id": "discharge", "rules": {"target_doesnt_have_debuff": "Unsteady (Force)"},
+              "caster_has_buff": "Lightning Reflexes"},
+            {"ability_id": "maul", "rules": {"caster_has_buff": "Conspirator's Cloak"}},
+            {"ability_id": "thrash", "rules": {}},
+            {"ability_id": "saber_strike", "rules": {}}
+        ]
+    }
+]

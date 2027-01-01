@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.seer.foresight",
+  "name": "Foresight",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.healing_ability"
+      }
+    },
+    {
+      "name": "STAT_cbt_threat_generated_modifier_percentage",
+      "value": -0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.healing_ability"
+      }
+    }
+  ],
+  "icon": "bhoutlaw.png"
+}

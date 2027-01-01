@@ -1,0 +1,521 @@
+{
+  "fqn": "abl.smuggler.skill.sawbones.kolto_waves",
+  "name": "Kolto Waves",
+  "icon": "abl_sm_sc_kolto_waves.png",
+  "type": "active",
+  "cooldown": 10.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "channel",
+    "duration": 3.0
+  },
+  "target_rule": "ground",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.smuggler.healing_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3406411576901952",
+        "type": "has_specified_resource_amount",
+        "negated": false,
+        "actor": "caster",
+        "comparison": "gte",
+        "floats": {
+          "resource_amount": 7.0
+        },
+        "ints": {
+          "resource_type": 2
+        }
+      },
+      {
+        "id": "3406411576901954",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.exp.seasons.02_uprisings.force_focus"
+        ]
+      },
+      {
+        "id": "3406411576901968",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.finishing_move"
+        ]
+      },
+      {
+        "id": "3406411576901970",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01",
+        "strings": {
+          "tag": ""
+        }
+      },
+      {
+        "id": "3406411576901972",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01",
+        "strings": {
+          "tag": ""
+        }
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "op": "or",
+          "operands": [
+            {
+              "condition": "3406411576901952"
+            },
+            {
+              "condition": "3406411576901954"
+            }
+          ]
+        },
+        {
+          "op": "or",
+          "operands": [
+            {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3406411576901968"
+                },
+                {
+                  "condition": "3406411576901970"
+                }
+              ]
+            },
+            {
+              "condition": "3406411576901972"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Kolto Waves_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406411576901950",
+                "type": "has_specified_resource_amount",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "floats": {
+                  "resource_amount": 7.0
+                },
+                "ints": {
+                  "resource_type": 2
+                }
+              },
+              {
+                "id": "3406411576901962",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.exp.seasons.02_uprisings.force_focus"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "or",
+              "operands": [
+                {
+                  "condition": "3406411576901950"
+                },
+                {
+                  "condition": "3406411576901962"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "ability_cancel"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406411576901974",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.itm.tactical.sow.age_smu.op_sco.med_saw.heal_aoe_01",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3406411576901974"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "modify_stack_charge",
+              "tags": [
+                "tag.abl.smuggler.finishing_move"
+              ],
+              "floats": {
+                "amount_max": -1.0,
+                "amount_min": -1.0,
+                "amount_percent": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_channeling_ended",
+              "bools": {
+                "is_successful": false
+              }
+            }
+          ]
+        }
+      ],
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        },
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability"
+      ],
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": false
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Waves",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406411576901936",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "3406411576901938",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3406411576901936"
+                },
+                {
+                  "condition": "3406411576901938"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.027000000700354576,
+                "standard_health_percent_min": 0.027000000700354576,
+                "healing_power_coefficient": 0.5400000214576721,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.kolto_wave_tick",
+        "tag.abl.smuggler.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Waves",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "spend_energy",
+              "floats": {
+                "amount": 7.0,
+                "amount_percent_of_current": 0.0,
+                "amount_percent_of_max": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406411576901966",
+            "type": "has_effect",
+            "negated": true,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.exp.seasons.02_uprisings.force_focus"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3406411576901966"
+        }
+      },
+      "tags": [
+        "tag.abl.smuggler.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Kolto Waves",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406411576901980",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "3406411576901984",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.not_aoe_healable"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "3406411576901980"
+                },
+                {
+                  "condition": "3406411576901984"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "least_health",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.013500000350177288,
+                "standard_health_percent_min": 0.013500000350177288,
+                "healing_power_coefficient": 0.27000001072883606,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406411576901978",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "caster",
+            "count": 1,
+            "tags": [
+              "tag.abl.agent.upgraded_stims"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "3406411576901978"
+        }
+      },
+      "tags": [
+        "tag.abl.smuggler.healing_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability"
+      ]
+    }
+  ]
+}

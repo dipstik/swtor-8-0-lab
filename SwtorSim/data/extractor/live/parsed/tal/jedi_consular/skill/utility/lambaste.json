@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.lambaste",
+  "name": "Lambaste",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.25,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.whirling_blow"
+      }
+    }
+  ],
+  "icon": "bladedance.png"
+}

@@ -1,0 +1,102 @@
+{
+  "fqn": "abl.sith_inquisitor.skill.deception.reaping_strike",
+  "name": "Reaping Strike",
+  "icon": "abl_si_as_reaping_strike.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_inquisitor.melee_ability"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3915266417230109",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.stealth"
+        ]
+      },
+      {
+        "id": "3915266417230111",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.inquisitor.reaping_strike_proc"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "3915266417230109"
+        },
+        {
+          "condition": "3915266417230111"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Reaping Strike",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 1,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 3.0250000953674316,
+              "amp": 0.8299999833106995,
+              "shp_min": 0.30250000953674316,
+              "shp_max": 0.30250000953674316,
+              "slots": [
+                "5"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.sith_inquisitor.reaping_strike_damage",
+        "tag.abl.sith_inquisitor.direct_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.sith_inquisitor.melee_ability"
+      ]
+    }
+  ]
+}

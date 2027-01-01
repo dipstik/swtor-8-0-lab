@@ -1,0 +1,495 @@
+{
+  "fqn": "abl.bounty_hunter.sonic_missile",
+  "name": "Sonic Missile",
+  "icon": "sonicmissle.png",
+  "type": "active",
+  "cooldown": 45.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Sonic Missile_1",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 4.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 20,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "880189122806382",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.bounty_hunter.skill.utility.sonic_rebounder",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "880189122806384",
+                "type": "is_friend",
+                "negated": false
+              },
+              {
+                "id": "880189122806386",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "880189122806382"
+                },
+                {
+                  "condition": "880189122806386"
+                },
+                {
+                  "condition": "880189122806384"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 20,
+              "sort_type": "closest",
+              "radius": 0.800000011920929
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "target",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Taunt",
+      "icon": "taunt.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "taunt",
+              "intervals": {
+                "18": 6.0
+              },
+              "duration": 6.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "880189122806372",
+            "type": "is_not_player",
+            "negated": false,
+            "actor": "target"
+          },
+          {
+            "id": "880189122806390",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "caster",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.ion_gas_cylinder_passive"
+            ]
+          },
+          {
+            "id": "880189122806410",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 2
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "880189122806390"
+            },
+            {
+              "condition": "880189122806372"
+            },
+            {
+              "condition": "880189122806410"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.taunt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Taunt",
+      "icon": "taunt.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "taunt_damage_reduce",
+              "floats": {
+                "amount_percent": 0.30000001192092896
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "880189122806374",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          },
+          {
+            "id": "880189122806412",
+            "type": "if_spell_hit",
+            "negated": false,
+            "ints": {
+              "spell_type": 2
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "880189122806374"
+            },
+            {
+              "condition": "880189122806412"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.taunt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.debuff.taunt",
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Sonic Rebounder",
+      "icon": "abl_bh_pt_sonic_rebounder.png",
+      "branches": [
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "trigger_caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "reflect_damage",
+              "floats": {
+                "amount_percent": 1.0,
+                "standard_health_percent_max": 6.0
+              },
+              "bools": {
+                "absorb_damage": true,
+                "reflect_melee": true,
+                "reflect_ranged": true,
+                "reflect_force": true,
+                "reflect_tech": true,
+                "cap_damage": true
+              }
+            },
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_damage_taken",
+              "excluded_tags": [
+                "tag.abl.utility.is_aoe",
+                "tag.abl.debuff.damage_over_time",
+                "tag.abl.itm.relic.onhit_damage",
+                "tag.abl.utility.is_not_reflectable"
+              ],
+              "intervals": {
+                "interval_61": 5.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.reflect_damage",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 6,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Hitman",
+      "icon": "battlefrenzy.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.utility.is_aoe"
+              ],
+              "floats": {
+                "amount": -0.6000000238418579,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 46,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "880189122806418",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "abl.bounty_hunter.skill.utility.hitman",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "880189122806420",
+            "type": "is_discipline",
+            "negated": false,
+            "actor": "target",
+            "disciplines": [
+              "dis.powertech.advanced_prototype",
+              "dis.powertech.firebug"
+            ]
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "880189122806418"
+            },
+            {
+              "condition": "880189122806420"
+            }
+          ]
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

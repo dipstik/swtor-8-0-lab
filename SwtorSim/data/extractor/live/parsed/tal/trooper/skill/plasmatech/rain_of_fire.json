@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.plasmatech.rain_of_fire",
+  "name": "Rain of Fire",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.plasmatech.incendiary_round"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.plasmatech.mods.tier3.armor_piercing_round"
+      }
+    }
+  ],
+  "icon": "decoyarsenal.png"
+}

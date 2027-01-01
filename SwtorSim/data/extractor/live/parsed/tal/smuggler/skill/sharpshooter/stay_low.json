@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.sharpshooter.stay_low",
+  "name": "Stay Low",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 3.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.hunker_down_duration"
+      }
+    }
+  ],
+  "icon": "portablebunker.png"
+}

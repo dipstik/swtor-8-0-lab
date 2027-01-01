@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.agent.imperial_brew",
+  "name": "Potent Brew",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.corrosive_dart"
+      }
+    },
+    {
+      "name": "STAT_cbt_healing_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.kolto_probe"
+      }
+    }
+  ],
+  "icon": "bubblydrink.png"
+}

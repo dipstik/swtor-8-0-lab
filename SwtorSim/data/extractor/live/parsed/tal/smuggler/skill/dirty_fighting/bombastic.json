@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.bombastic",
+  "name": "Bombastic",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.dirty_fighting.shrap_bomb"
+      }
+    }
+  ],
+  "icon": "shrapnelburst.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.mass_accelerator",
+  "name": "Mass Accelerator",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.high_impact_round"
+      }
+    }
+  ],
+  "icon": "abl_ag_op_imp_ammo.png"
+}

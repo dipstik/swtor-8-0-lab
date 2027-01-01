@@ -1,0 +1,624 @@
+{
+  "fqn": "abl.smuggler.back_blast",
+  "name": "Back Blast",
+  "icon": "scatterblast.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.scatter_gun_ability",
+    "tag.abl.smuggler.instant_damage",
+    "tag.abl.smuggler.back_blast",
+    "tag.abl.smuggler.tech_attack"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "981331307659595",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.backstab_clear_positional"
+        ]
+      },
+      {
+        "id": "981331307659597",
+        "type": "if_caster_positioning",
+        "negated": false
+      },
+      {
+        "id": "981331307659627",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "target",
+        "from_actor": "actor_1",
+        "count": 0,
+        "tags": [
+          "tag.abl.utility.can_be_backstabbed_from_any_position"
+        ]
+      },
+      {
+        "id": "981331307659641",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "target",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.on_the_shoot_vulnerability"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "or",
+      "operands": [
+        {
+          "condition": "981331307659597"
+        },
+        {
+          "condition": "981331307659595"
+        },
+        {
+          "condition": "981331307659627"
+        },
+        {
+          "condition": "981331307659641"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Back Blast",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "981331307659599",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              },
+              {
+                "id": "981331307659645",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.smuggler.on_the_shoot_vulnerability"
+                ]
+              },
+              {
+                "id": "981331307659663",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.agent.fake_stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "981331307659599"
+                },
+                {
+                  "condition": "981331307659663"
+                },
+                {
+                  "condition": "981331307659645"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.259999990463257,
+              "amp": 0.0,
+              "shp_min": 0.20600000023841858,
+              "shp_max": 0.2460000067949295,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Back Blast",
+      "branches": [
+        {
+          "index": 2,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.buff.stealth"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 2.8299999237060547,
+              "amp": 0.0,
+              "shp_min": 0.2630000114440918,
+              "shp_max": 0.30300000309944153,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 7,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Physical)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "981331307659613",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "981331307659637",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          },
+          {
+            "id": "981331307659657",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "981331307659613"
+            },
+            {
+              "condition": "981331307659657"
+            },
+            {
+              "condition": "981331307659637"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Back Blast",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 3.0
+              },
+              "duration": 3.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "981331307659619",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "981331307659619"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.interrupt",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Back Blast",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 0
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.uh_granter",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "981331307659635",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          },
+          {
+            "id": "981331307659639",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "981331307659659",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "981331307659639"
+            },
+            {
+              "condition": "981331307659659"
+            },
+            {
+              "condition": "981331307659635"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 7,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Thrown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.0,
+                "pitch": 1.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "981331307659651",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "981331307659655",
+            "type": "is_player",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "981331307659651"
+            },
+            {
+              "condition": "981331307659655"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.debuff.physics",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.smuggler.back_blast",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.darkness.dark_bastion",
+  "name": "Dark Bastion",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_action_modify_stat_modifier_fixed",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.dark_ward_glance_chance"
+      }
+    },
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.dark_bulwark_stacks"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.darkness.dark_ward"
+      }
+    }
+  ],
+  "icon": "ass_pass_dark_bastion.png"
+}

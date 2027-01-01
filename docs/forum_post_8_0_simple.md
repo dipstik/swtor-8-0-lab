@@ -1,0 +1,88 @@
+# SWTOR 8.0 (Level 85) Tank / Heal / DPS Workbench — simplified guide
+
+**TL;DR:** a free, portable desktop workbench for 8.0 theorycrafting: level-85 character sheet, tank DTPS/EHP/TTL, healer HPS, DPS simulation + closed-form DPS manifold, gear-budget picker, and parse comparison. Download the zip, extract it, double-click the exe. No install and no game client needed.
+
+- Windows portable build: **[Google Drive link — paste here]**
+- Source / Git repository: **[GitHub link — paste here]**
+- Full equations, calibration tables and data provenance: **[detailed write-up link — paste here]** (also in `docs/forum_post_8_0_stats.md` in the source build)
+
+---
+
+## How to use the app
+
+1. Download `SWTOR-8.0-Lab-Windows.zip`, extract the **whole folder**, and double-click **`SWTOR 8.0 Lab.exe`**.
+   Keep `_internal` next to the exe. First launch may take a few seconds.
+   Windows may show a SmartScreen prompt because the exe is unsigned: **More info → Run anyway**.
+2. **Build & Sheet**
+   - Pick your discipline at the top.
+   - Pick a preset in **Preset build**, or press **Tank default** / **Heal default (0 accuracy)**.
+   - Edit gear ratings on the left; the sheet and build analysis update automatically.
+   - Use the discipline tree dropdowns and Tactical / Legendary / Relic dropdowns to change the loadout. The blue description lines explain the selected gear preset, tree option and item.
+   - **Save build** writes a JSON you can keep/share.
+3. **DPS Sim**
+   - Choose the discipline, rotation, duration and seed.
+   - Under **Raid debuffs on target**, choose **All 7 (dummy standard)** (default), **Sundered only (8.0 raid)**, or **None**. The result header shows the target mode used.
+   - **Run Single** gives one fight + ability breakdown. **Run Monte Carlo** runs multiple seeds and reports mean/median/std/min/max.
+4. **DPS Manifold**
+   - Closed-form DPS grid over two stats; **hold pool constant** or **pin** a stat (e.g. Accuracy 2,862 = 110%) as needed.
+   - Press **Compute manifold/profile**, then click the plot to pick a point and write it to the Build tab.
+   - **Mute long CDs (keep resource CDs)** is on by default for the sustained model. Optional **Simulation grid** mode runs real engine fights per cell.
+5. **Tank**
+   - Choose a class preset (`Generic`, `Assassin / Darkness`, `Juggernaut / Immortal`, `Powertech / Shield Tech`).
+   - The default fight is **20,000 incoming DPS, 75% bland melee/ranged kinetic/energy**; edit the profile fields for your own scenario.
+   - Shows squish, DTPS, EHP, TTL and confidence band, plus a rating sweep. **Apply 8.0 build** overlays the Build-tab class build state.
+6. **Heal**
+   - Pick a healer and heal rotation; start from **Heal default (0 accuracy)**.
+   - Reports HPS mean/median/std and per-ability healing. Same numbers apply to Republic mirrors.
+7. **DPS / Heal Gear Picker**
+   - Explores the gear-budget pool for the active spec and fight; **Role** follows your discipline automatically.
+8. **Parse Compare**
+   - **Open HTML file...** with a Parsely parse page you saved yourself to compare tank builds for that fight, see the HP timeline, and inspect the **Boss timer table** (anonymous aggregate rows).
+   - In the public build, **Load link** and the bundled sample parse are disabled; no credentials or player parses are included.
+
+---
+
+## Core assumptions (read these before quoting numbers)
+
+### General
+
+- **Level 85 / update 8.0 only.** All ratings use the 8.0 combat curves (alacrity/accuracy k = 3.2, crit k = 2.41, defense k = 5, shield k = 2.079, absorb k = 2.189; armor DR denominator uses 389.99 × level + 800).
+- **Closed-form models are calibrated approximations, not official game formulas.** DPS manifold calibration: 57 cases across 6 specs + Corruption heal, 300 s Monte Carlo reference runs, mean |error| ~1.0%, median 0.40%, worst ~12.7% (accuracy-floor/proc-cascade cases). Results outside the calibrated range, short burst windows, or unusual rotations can differ more.
+- **Gear reference:** IR-380 heavy armor = **12,728** rating (derived from in-game piece anchors: head/chest/legs 1.0, hands/feet/wrists/waist 5/8; medium 9,547; light 6,742). Enter your real character-sheet armor on the Build tab if it differs.
+- **8.0 fixed-stat tank pieces:** 10 pieces always carry Defense 987 + Shield/Absorb 810 (9,870 Defense floor); only the 14 augments (147 each) can hold Crit/Alacrity. 0 Accuracy Rating is 111% in a tank stance (101% base + 10% stance).
+- **Blue descriptions:** tank tree options use hand-written model notes for all 72 options; DPS/heal tree options are auto-summarized from 8.0.0c effect data where available (and say so when not); tactical tooltips are the in-game item text; legendaries use parsed-effect summaries; relics use on-use/on-hit notes.
+
+### Tank model
+
+- **“No cooldowns, just perfect execution.”** Maintained rotational buffs/debuffs are always on; stacking/windowed effects are time-weighted; long-cooldown defensive cooldowns are **excluded**. Group raid cooldowns (Bloodthirst, Predation, Supercharged Celerity, Ballistic Shield, etc.) are not modeled.
+- Default fight: **20,000 pre-mitigation DPS, 75% bland melee/ranged kinetic/energy**, with the rest split as named attacks / Force-Tech according to the class profile. Change these fields to test other boss profiles.
+- Armor is `Build Armor Rating × armor_weight_mult × (1 + class armor multiplier)` — Darkness light multiplier 0.52967 (effective DR 33.18% at reference), Juggernaut/Powertech heavy 1.0 (effective DR 39.82%).
+- Tank accuracy: 110% cap is met with **0 Accuracy Rating** because of the +10% tank stance; the sheet shows 111% with companion/legacy base.
+- Reference sanity check (20k DPS / 75% bland, generic vs class presets): DTPS ~10,606 generic; Assassin/Darkness ~5,885; Juggernaut/Immortal ~5,681; Powertech/Shield Tech ~6,372. `Tank_Balanced_NoAlac` is the balanced reference variant.
+
+### DPS model
+
+- **Target debuffs:** default is the **7-debuff Operation Training Dummy bundle**: Sundered −20% armor; Beat Down +5% melee taken; Marked +5% ranged taken; Vulnerable +5% Force taken; Susceptible +5% Tech taken; Assailable +7% internal/elemental taken; Overwhelmed +10% AoE taken. In general 8.0 raid content only **Sundered** has practical 100% uptime from class rotations; use **Sundered only** for a real-raid estimate, or **None** for raw dummy/baseline checks. Disabling dummy Sundered does **not** turn off Sundered applied by your own rotation.
+- **Rotations are the stock SwtorSim rotation files** (plus mirrored Republic/custom files). The closed-form sustained manifold mutes long cooldown abilities (>30 s) by default with the **Mute long CDs (keep resource CDs)** toggle; engine Sim runs execute the rotation as written.
+- **Closed-form DPS** uses `DPS ≈ G/G_ref × (A × X + B)` where X = Mastery/Power-effective plus the fitted alacrity/crit terms; it **does not model crit-driven extra casts/resets** for specs with strong crit feedback (Deception, Hatred, Vigilance, Vengeance, Sharpshooter, Rage/Focus). Use simulation mode for those when crit-sensitive.
+- **Accuracy cap:** 110% needs **2,862** Accuracy Rating at level 85. **Alacrity GCD quanta:** 1.4 s at 2,182; 1.3 s at 5,770; 1.2 s at 14,376 (with guild Zeal +5%: 595 / 3,409 / 8,814).
+- **DPS vs dummy parses:** the sim is an ideal-uptime, perfect-rotation sustained model at the listed stats; real parses include gear/consumable/uptime/crit variance and 10M-dummy kill-time timing. Example from the local leaderboard: top Powertech/Advanced Prototype dummy parse = 50,325 DPS at 199 s; sim at the same duration = 53,905 (+7.1%), and at fixed 120 s = 57,808. Use the sim for relative build/stat decisions, not as a guaranteed parse score.
+
+### Healer model
+
+- Heals cannot miss and healer pieces cannot roll Accuracy: use **0 Accuracy Rating** (`Heal_NoAccuracy` preset; reference crit 38.11%, alacrity 15.94% → 1.3 s GCD).
+- HPS model ignores overheal, absorb shields and heal-triggered procs; ground/AoE heals tick on the dummy and count as healing done.
+- Rotation benchmark caveat: the engine does **not** apply healer tree passives (Bodyguard/Medicine/Corruption tree choices show no HPS sensitivity), so do not use the heal tree options to rank healers. Republic healers are numerically identical to their Imperial counterparts.
+
+### Parse data and provenance
+
+- Boss timer / pre-mitigation tables use **21 anonymous tank-POV parses across 7 8.0 Master Mode bosses**; no player names, log links or raw parse pages ship with the app.
+- **Pre-mitigation DPS/DTPS are model estimates**, not logged tooltips: recorded damage received is divided by the reference-build (IR 380) model squish per damage bucket. They are intended for relative boss profiling only.
+- DPS/heal/tank models were calibrated against SwtorSim 8.0 live blueprints; item tooltips for tacticals come from public Jedipedia item pages; full formulas, calibration tables and boss profiles are in the detailed write-up.
+
+---
+
+## Credits and disclaimer
+
+- Built on **[SwtorSim](https://github.com/Rasoubar/SwtorSim)** by Rasoubar and contributors (GPL-3.0; license and credits included in the download). The portable app is an unofficial fan-made theorycrafting tool, not affiliated with BioWare, Electronic Arts or Lucasfilm.
+- Numbers are offered for discussion and build comparison — **find my errors** and post corrections/repro cases in the thread. Tank assumptions and dummy-debuff defaults are deliberate; use the toggles/fields for your own scenario.

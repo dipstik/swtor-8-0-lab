@@ -1,0 +1,18 @@
+{
+  "fqn": "tal.trooper.skill.gunnery.mods.gravitating_compound",
+  "name": "Gravitating Compound",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.grav_round"
+      },
+      "requires_tag": "tag.abl.bounty_hunter.tracing_residue"
+    }
+  ],
+  "icon": "abl_tr_vg_muzzle_augs.png"
+}

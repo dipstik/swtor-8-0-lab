@@ -1,0 +1,40 @@
+{
+  "name": "Medicine Heal Rotation",
+  "loop": true,
+  "sequence": [
+    {
+      "type": "priority_block",
+      "name": "Heal Priority",
+      "pool": [
+        {
+          "ability_id": "recuperative_nano_tech",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_waves",
+          "rules": {}
+        },
+        {
+          "ability_id": "surgical_probe",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_infusion",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_injection",
+          "rules": {}
+        },
+        {
+          "ability_id": "kolto_probe",
+          "rules": {}
+        },
+        {
+          "ability_id": "diagnostic_scan",
+          "rules": {}
+        }
+      ]
+    }
+  ]
+}

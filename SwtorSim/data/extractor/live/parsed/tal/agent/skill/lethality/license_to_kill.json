@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.lethality.license_to_kill",
+  "name": "License to Kill",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.lethality.corrosive_assault"
+      }
+    }
+  ],
+  "icon": "imperialagent.png"
+}

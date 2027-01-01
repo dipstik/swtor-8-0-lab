@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.serenity.force_focus",
+  "name": "Force Focus",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.breach_force"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.technique_force_damage"
+      }
+    }
+  ],
+  "icon": "railshot.png"
+}

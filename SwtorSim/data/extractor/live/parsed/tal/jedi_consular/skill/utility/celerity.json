@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.celerity",
+  "name": "Celerity",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.mind_snap"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -45.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_of_will"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -7.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_speed"
+      }
+    }
+  ],
+  "icon": "mentalblock.png"
+}

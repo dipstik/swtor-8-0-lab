@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.smuggler.skill.sharpshooter.slick_shooter",
+  "name": "Slick Shooter",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.charged_burst"
+      }
+    },
+    {
+      "name": "STAT_cbt_ranged_critical_chance",
+      "value": 0.03999999910593033,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sharpshooter.trickshot"
+      }
+    }
+  ],
+  "icon": "chargedburst.png"
+}

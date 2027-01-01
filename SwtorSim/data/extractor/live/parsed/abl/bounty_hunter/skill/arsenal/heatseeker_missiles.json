@@ -1,0 +1,366 @@
+{
+  "fqn": "abl.bounty_hunter.skill.arsenal.heatseeker_missiles",
+  "name": "Heatseeker Missiles",
+  "icon": "heatseekermissiles.png",
+  "type": "active",
+  "cooldown": 15.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.bounty_hunter.missile_ability",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.bounty_hunter.heat_ability",
+    "tag.abl.bounty_hunter.heatseeker_missiles"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Heatseeker Missiles_1",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "814592087294414",
+                "type": "if_primary_target",
+                "negated": true
+              },
+              {
+                "id": "814592087294420",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.heat_signature"
+                ]
+              },
+              {
+                "id": "814592087294426",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "tal.bounty_hunter.skill.arsenal.mods.thermonuclear_fusion",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "814592087294426"
+                },
+                {
+                  "condition": "814592087294420"
+                },
+                {
+                  "condition": "814592087294414"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 8,
+              "sort_type": "closest",
+              "radius": 2.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "814592087294345",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.heat_signature"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "814592087294345"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 3.7946999073028564,
+              "amp": 0.0,
+              "shp_min": 0.3521699905395508,
+              "shp_max": 0.4067699909210205,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            4
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 3.0302999019622803,
+              "amp": 0.0,
+              "shp_min": 0.2757300138473511,
+              "shp_max": 0.3303300142288208,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.heatseeker_missiles"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Tracing Residue",
+      "icon": "spvp_communicationjammed1.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "814592087294410",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.bounty_hunter.skill.arsenal.mods.tracing_residue",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "814592087294410"
+        }
+      },
+      "tags": [
+        "tag.abl.bounty_hunter.tracing_residue",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.heatseeker_missiles"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 45.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Heatseeker Missiles_3",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "invoke_projectile",
+              "floats": {
+                "travel_speed": 2.0
+              },
+              "ints": {
+                "slot": 5,
+                "spell_type": 1
+              },
+              "bools": {
+                "determine_hit": false,
+                "timed_projectile": false,
+                "hit_checked": false,
+                "ignore_dual_wield_modifier": false
+              },
+              "intervals": {
+                "41": 0.0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 0.6949999928474426,
+              "amp": 0.0,
+              "shp_min": 0.06449999660253525,
+              "shp_max": 0.07450000196695328,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_travel_complete",
+              "bools": {
+                "projectile_hit": true
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.bounty_hunter.direct_tech_attack",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.bounty_hunter.missile_ability",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.bounty_hunter.heat_ability",
+        "tag.abl.bounty_hunter.heatseeker_missiles"
+      ]
+    }
+  ]
+}

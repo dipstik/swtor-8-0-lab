@@ -1,0 +1,726 @@
+{
+  "fqn": "abl.smuggler.skill.ruffian.point_blank_shot",
+  "name": "Point Blank Shot",
+  "icon": "abl_sm_sc_point_blank_shot.png",
+  "type": "active",
+  "cooldown": 12.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 0.4000000059604645,
+  "tags": [
+    "tag.abl.smuggler.scatter_gun_ability",
+    "tag.abl.smuggler.instant_damage",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.smuggler.point_blank_shot",
+    "tag.abl.smuggler.tech_attack"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Point Blank Shot",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406802418925859",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3406802418925859"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.309999942779541,
+              "amp": 0.0,
+              "shp_min": 0.11100000143051147,
+              "shp_max": 0.1509999930858612,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 1,
+              "coeff": 1.5740000009536743,
+              "amp": 0.0,
+              "shp_min": 0.13699999451637268,
+              "shp_max": 0.1770000010728836,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 6,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 8,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": true,
+              "match_all": false,
+              "results": [
+                "effResultGlance",
+                "effResultCrit",
+                "effResultOk"
+              ]
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Point Blank Shot",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406802418925891",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3406802418925891"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 1.0199999809265137,
+              "amp": 0.0,
+              "shp_min": 0.0820000022649765,
+              "shp_max": 0.12200000137090683,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 4,
+              "coeff": 1.2200000286102295,
+              "amp": 0.0,
+              "shp_min": 0.10199999809265137,
+              "shp_max": 0.1420000046491623,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "3406802418925869",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "count": 1,
+                "tags": [
+                  "tag.abl.buff.stealth"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "3406802418925869"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 5,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.buff.stealth"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.bleed_ability",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Immobilized (Physical)",
+      "icon": "immobilized.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406802418925877",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3406802418925917",
+            "type": "immune_by_resolve",
+            "negated": true,
+            "actor": "target"
+          },
+          {
+            "id": "3406802418925937",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3406802418925877"
+            },
+            {
+              "condition": "3406802418925937"
+            },
+            {
+              "condition": "3406802418925917"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.root",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Point Blank Shot",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "ability_interrupt",
+              "intervals": {
+                "18": 3.0
+              },
+              "duration": 3.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406802418925883",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3406802418925883"
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.interrupt",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 5,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Point Blank Shot",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "custom",
+              "ints": {
+                "param1": 0
+              },
+              "strings": {
+                "param2": "",
+                "param3": "",
+                "param4": "",
+                "param5": "",
+                "param6": "",
+                "param7": "",
+                "param8": "",
+                "param9": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.uh_granter",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ]
+    },
+    {
+      "number": 6,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Slowed (Physical)",
+      "icon": "movementSlowed.png",
+      "branches": [],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406802418925915",
+            "type": "immune_by_resolve",
+            "negated": false,
+            "actor": "target"
+          },
+          {
+            "id": "3406802418925919",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3406802418925935",
+            "type": "is_player",
+            "negated": false,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3406802418925919"
+            },
+            {
+              "condition": "3406802418925935"
+            },
+            {
+              "condition": "3406802418925915"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.snare",
+        "tag.abl.dispel_type.physical",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 7,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Cut to the Quick",
+      "icon": "abl_sm_sc_cut_to_the_quick.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.smuggler.damage_over_time"
+              ],
+              "floats": {
+                "amount": 0.30000001192092896,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 135,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.smuggler.heal_over_time"
+              ],
+              "floats": {
+                "amount": 0.30000001192092896,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 135,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.smuggler.damage_over_time"
+              ],
+              "floats": {
+                "amount": 0.30000001192092896,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 136,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.smuggler.heal_over_time"
+              ],
+              "floats": {
+                "amount": 0.30000001192092896,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 136,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406802418925923",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.ruffian.cut_to_the_quick",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "condition": "3406802418925923"
+        }
+      },
+      "target_overrides": [
+        {
+          "type": "caster"
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_per_caster": true,
+        "is_by_tag": false,
+        "is_multi_target": false
+      },
+      "duration": 6.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 8,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Thrown",
+      "icon": "thrown.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "stun"
+            },
+            {
+              "action_type": "ballistic_impulse",
+              "floats": {
+                "momentum": 1.0,
+                "pitch": 1.0,
+                "yaw": 0.0
+              },
+              "ints": {
+                "knockdown": 2,
+                "impulse_center": 1,
+                "impulse_direction_mode": 1
+              },
+              "bools": {
+                "ignore_height_difference": false
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "3406802418925929",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.utility.knockout",
+            "ints": {
+              "rank": 1
+            }
+          },
+          {
+            "id": "3406802418925933",
+            "type": "is_player",
+            "negated": true,
+            "actor": "target"
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "3406802418925929"
+            },
+            {
+              "condition": "3406802418925933"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.debuff.knockdown",
+        "tag.abl.debuff.physics",
+        "tag.abl.debuff.break_cover",
+        "tag.abl.smuggler.scatter_gun_ability",
+        "tag.abl.smuggler.instant_damage",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.point_blank_shot",
+        "tag.abl.smuggler.tech_attack"
+      ],
+      "duration": 3.0,
+      "effIgnoreAlacrity": true
+    }
+  ]
+}

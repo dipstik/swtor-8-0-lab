@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.agent.skill.engineering.efficient_engineering",
+  "name": "Efficient Engineering",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.explosive_probe"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.interrogation_probe"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.engineering.plasma_probe"
+      }
+    }
+  ],
+  "icon": "slicing.png"
+}

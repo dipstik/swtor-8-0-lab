@@ -1,0 +1,28 @@
+{
+  "fqn": "abl.jedi_consular.skill.seer.mods.tier1.sustained_aura",
+  "name": "Sustained Aura",
+  "icon": "abl_sm_sc_bedside_manner.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectOther",
+      "name": "Sustained Aura",
+      "branches": [],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ]
+    }
+  ]
+}

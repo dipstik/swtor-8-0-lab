@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.dirty_fighting.cold_blooded",
+  "name": "Cold Blooded",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.bleed_ability"
+      }
+    }
+  ],
+  "icon": "shadowcloak.png"
+}

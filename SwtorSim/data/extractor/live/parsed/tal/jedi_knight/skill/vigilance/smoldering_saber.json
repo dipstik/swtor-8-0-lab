@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_knight.skill.vigilance.smoldering_saber",
+  "name": "Smoldering Saber",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_knight.plasma_brand_dd"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.debuff.burn"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.vigilance.vigilant_thrust"
+      }
+    }
+  ],
+  "icon": "abl_jk_gu_smoldering_saber.png"
+}

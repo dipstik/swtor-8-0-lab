@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.corruption.efficacious_currents",
+  "name": "Efficacious Currents",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_force",
+      "value": -25.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.static_barrier"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.static_barrier_debuff"
+      }
+    },
+    {
+      "name": "STAT_eff_action_absorb_damage_max_modifier_percentage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_inquisitor.static_barrier"
+      }
+    }
+  ],
+  "icon": "electricshield.png"
+}

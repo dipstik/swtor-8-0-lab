@@ -1,0 +1,7220 @@
+{
+ "patch": "8.0.0c",
+ "class": "Marauder",
+ "spec": "Carnage",
+ "class_folder": "marauder",
+ "source": "disciplines/marauder/carnage.json",
+ "tree": [
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.piercing_gore",
+   "name": "Piercing Gore"
+  },
+  {
+   "level": 23,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.carnage.gore",
+   "name": "Gore"
+  },
+  {
+   "level": 23,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.gore_leap",
+   "name": "Driving Gore"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.berserk_gore",
+   "name": "Berserk Gore"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "fqn": "abl.sith_warrior.skill.carnage.gore",
+   "name": "Gore"
+  },
+  {
+   "level": 27,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.mods.tier1.snaring_slash",
+   "name": "Snaring Slash"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes",
+   "name": "Overwhelming Slashes"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "fqn": "abl.sith_warrior.predation",
+   "name": "Predation"
+  },
+  {
+   "level": 39,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.defensive_stance",
+   "name": "Defensive Stance"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.rush_down",
+   "name": "Rush Down"
+  },
+  {
+   "level": 39,
+   "column": 3,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.frenzied_blade",
+   "name": "Frenzied Blade"
+  },
+  {
+   "level": 43,
+   "column": 1,
+   "fqn": "abl.sith_warrior.furious_focus",
+   "name": "Furious Power"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.passive.swiftness",
+   "name": "Swiftness"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "fqn": "abl.sith_warrior.skill.carnage.mods.passive.quickness",
+   "name": "Quickness"
+  },
+  {
+   "level": 51,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.utility.inexorable",
+   "name": "Inexorable"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.utility.steel_self",
+   "name": "Steel Self"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "fqn": "tal.sith_warrior.skill.utility.interloper",
+   "name": "Interloper"
+  },
+  {
+   "level": 64,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.utility.cloak_of_retribution",
+   "name": "Cloak of Retribution"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "fqn": "tal.sith_warrior.skill.utility.path_carver",
+   "name": "Path Carver"
+  },
+  {
+   "level": 64,
+   "column": 3,
+   "fqn": "tal.sith_warrior.skill.utility.blood_ward",
+   "name": "Blood Ward"
+  },
+  {
+   "level": 68,
+   "column": 1,
+   "fqn": "abl.sith_warrior.force_choke",
+   "name": "Force Choke"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "fqn": "abl.sith_warrior.mad_dash",
+   "name": "Mad Dash"
+  },
+  {
+   "level": 68,
+   "column": 3,
+   "fqn": "abl.sith_warrior.undying_rage",
+   "name": "Undying Rage"
+  },
+  {
+   "level": 73,
+   "column": 1,
+   "fqn": "abl.sith_warrior.skill.utility.thirst_for_rage",
+   "name": "Thirst for Rage"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "fqn": "abl.sith_warrior.skill.utility.interceptor",
+   "name": "Interceptor"
+  },
+  {
+   "level": 73,
+   "column": 3,
+   "fqn": "tal.sith_warrior.skill.utility.brazen",
+   "name": "Brazen"
+  }
+ ],
+ "entries": {
+  "abl.sith_warrior.fury": {
+   "fqn": "abl.sith_warrior.fury",
+   "name": "Fury",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/fury.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 9.0,
+     "amount_max": 9.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.annihilation.mods.tier2.juyo_rend",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 10.0,
+     "amount_max": 10.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.annihilation.mods.tier2.juyo_rend",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 3.0,
+     "amount_max": 3.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.fury.mods.tier3.furious_discovery",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 3.0,
+     "amount_max": 3.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.fury.mods.tier3.furious_discovery",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.annihilation.frenzy_juyo",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.annihilation.frenzy_juyo",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.fury_stacks"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.fury.frenzy_shiicho",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.predation_effect_proc"
+     ],
+     "amount_min": 30.0,
+     "amount_max": 30.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "abl.sith_warrior.skill.fury.frenzy_shiicho",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_discipline_utilities_changed"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_kill"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_discipline_utilities_changed"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.brooding",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury_3",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 7.5
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_discipline_utilities_changed"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.brazen",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_discipline_utilities_changed"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.short_fuse",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.fury.cruelty"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge",
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_stack_charge_increased"
+     ],
+     "gates": [
+      "if_stack_charge"
+     ],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury",
+     "trigger": [
+      "on_discipline_utilities_changed"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 60.0
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect",
+      "tal.sith_warrior.skill.utility.interloper"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.annihilation.mods.tier2.juyo_rend"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.annihilation.mods.passive.bleeding_center"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.fury.mods.tier3.furious_discovery"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.carnage.frenzy_ataru"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.annihilation.frenzy_juyo"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Fury_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.fury.frenzy_shiicho"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.ravage": {
+   "fqn": "abl.sith_warrior.ravage",
+   "name": "Ravage",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/ravage.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_warrior.ravage",
+    "tag.abl.sith_warrior.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ravage_1",
+     "trigger": [
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Ravage_1",
+     "trigger": [
+      "on_tick",
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Ravage_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Ravage_1",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.player.dual_wield": {
+   "fqn": "abl.player.dual_wield",
+   "name": "Dual Wield",
+   "type": "passive",
+   "path": "parsed/abl/player/dual_wield.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.dual_saber_throw": {
+   "fqn": "abl.sith_warrior.dual_saber_throw",
+   "name": "Dual Saber Throw",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/dual_saber_throw.json",
+   "cooldown": 18.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.saber_throw",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.dual_saber_throw"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Dual Saber Throw_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Dual Saber Throw_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Dual Saber Throw_2",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    },
+    {
+     "effect": "Dual Saber Throw_2",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.sith_warrior.cloak_of_pain": {
+   "fqn": "abl.sith_warrior.cloak_of_pain",
+   "name": "Cloak of Pain",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/cloak_of_pain.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cloak of Pain",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cloak of Pain",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cloak of Pain",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Cloak of Pain",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Cloak of Pain",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cloak of Pain",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cloak of Pain",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cloak of Pain",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.utility.cloak_of_retribution"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cloak of Pain",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Cloak of Pain_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 30.0
+    }
+   ]
+  },
+  "abl.sith_warrior.sweeping_slash": {
+   "fqn": "abl.sith_warrior.sweeping_slash",
+   "name": "Sweeping Slash",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/sweeping_slash.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.sweeping_slash",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_received_modifier_percentage",
+     "raw": "STAT_cbt_healing_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.2,
+     "max": -0.2,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Trauma (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Sweeping Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_pre_remove"
+        }
+       ],
+       "gates": [
+        {
+         "type": "is_dual_wielding",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Sweeping Slash_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Sweeping Slash_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.5
+    },
+    {
+     "effect": "Trauma (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.saber_ward": {
+   "fqn": "abl.sith_warrior.saber_ward",
+   "name": "Saber Ward",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/saber_ward.json",
+   "cooldown": 180.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Saber Ward",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.5,
+     "max": 0.5,
+     "value": 0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 12.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Saber Ward",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_pre_damage_taken",
+      "on_pre_damage_taken"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_damage_taken"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.blood_ward"
+     ],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Saber Ward",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 12.0
+    },
+    {
+     "effect": "Blood Ward",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.enraged_slash": {
+   "fqn": "abl.sith_warrior.enraged_slash",
+   "name": "Enraged Slash",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/enraged_slash.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_taken_scale_channel_melee_modifier_percentage",
+     "raw": "stat_cbt_damage_taken_scale_channel_melee_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Beat Down (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Enraged Slash_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "interval_s": 1.0,
+         "tags": [
+          "tag.abl.sith_warrior.battering_assault"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Enraged Slash_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Enraged Slash_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Beat Down (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    }
+   ]
+  },
+  "abl.flurry.sith_warrior.assault_optimize": {
+   "fqn": "abl.flurry.sith_warrior.assault_optimize",
+   "name": "Assault",
+   "type": "active",
+   "path": "parsed/abl/flurry/sith_warrior/assault_optimize.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.is_basic_attack",
+    "tag.abl.sith_warrior.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.force_charge": {
+   "fqn": "abl.sith_warrior.force_charge",
+   "name": "Force Charge",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/force_charge.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.force_charge",
+    "tag.abl.sith_warrior.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Charge",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.interloper",
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.force_camouflage": {
+   "fqn": "abl.sith_warrior.force_camouflage",
+   "name": "Force Camouflage",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/force_camouflage.json",
+   "cooldown": 45.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "cbtStealthEffectiveLevel",
+     "raw": "STAT_cbtStealthEffectiveLevel",
+     "pct": 0.0,
+     "min": 100.0,
+     "max": 100.0,
+     "value": 100.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Camouflage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Camouflage",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.5,
+     "max": -0.5,
+     "value": -0.5,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Force Camouflage",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Force Camouflage",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.melee_damage"
+     ],
+     "stat_id": 79,
+     "amount": 0.04,
+     "effect": "Hidden Savagery",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_conversation_entered",
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "abl.sith_warrior.skill.utility.phantom"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hidden Savagery",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hidden Savagery",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage_6",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Camouflage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.expunging_camouflage"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.unnatural_might_passive": {
+   "fqn": "abl.sith_warrior.unnatural_might_passive",
+   "name": "Unnatural Might",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/unnatural_might_passive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [
+    "tag.abl.buff.social"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_damage_bonus",
+     "raw": "STAT_cbt_force_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_damage_bonus",
+     "raw": "STAT_cbt_melee_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_damage_bonus",
+     "raw": "STAT_cbt_ranged_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_damage_bonus",
+     "raw": "STAT_cbt_tech_damage_bonus",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_force",
+     "raw": "stat_cbt_healing_power_force",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "healing_power_tech",
+     "raw": "stat_cbt_healing_power_tech",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Unnatural Might",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "mastery",
+     "raw": "STAT_att_mastery",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mark of Power",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Coordination",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "endurance",
+     "raw": "STAT_att_endurance",
+     "pct": 0.05,
+     "min": 0.0,
+     "max": 0.0,
+     "value": 0.05,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Hunter's Boon",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unnatural Might",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mark of Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Coordination",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hunter's Boon",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.vicious_throw": {
+   "fqn": "abl.sith_warrior.vicious_throw",
+   "name": "Vicious Throw",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/vicious_throw.json",
+   "cooldown": 10.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.vicious_throw",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Vicious Throw_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Vicious Throw_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.battering_assault": {
+   "fqn": "abl.sith_warrior.battering_assault",
+   "name": "Battering Assault",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/battering_assault.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.battering_assault",
+    "tag.abl.sith_warrior.melee_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Battering Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Battering Assault",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.drive": {
+   "fqn": "abl.sith_warrior.drive",
+   "name": "Drive",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/drive.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.unleash": {
+   "fqn": "abl.sith_warrior.unleash",
+   "name": "Unleash",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/unleash.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "any",
+   "tags": [
+    "tag.abl.utility.is_jailbreak",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Unleash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Unleash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.utility.payback"
+     ],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.bloodthirst": {
+   "fqn": "abl.sith_warrior.bloodthirst",
+   "name": "Bloodthirst",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/bloodthirst.json",
+   "cooldown": 300.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "healing_done_modifier_percentage",
+     "raw": "STAT_cbt_healing_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Bloodthirst",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Bloodthirst",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 4.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Bloodthirst",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Bloodthirst",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 4.0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Bloodthirst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Bloodthirst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Bloodthirst",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Bloodthirst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Bloodthirst",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.smash": {
+   "fqn": "abl.sith_warrior.smash",
+   "name": "Smash",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/smash.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.rage_spender",
+    "tag.abl.sith_warrior.smash",
+    "tag.abl.sith_warrior.force_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Smash_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Stunned (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    }
+   ]
+  },
+  "abl.sith_warrior.disruption": {
+   "fqn": "abl.sith_warrior.disruption",
+   "name": "Disruption",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/disruption.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Disruption",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_spell_hit"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Disruption",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.channel_hatred": {
+   "fqn": "abl.sith_warrior.channel_hatred",
+   "name": "Channel Hatred",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/channel_hatred.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "channel",
+    "duration": 15.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.player.rest_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Channel Hatred",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Channel Hatred",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Channel Hatred",
+     "trigger": [
+      "on_enter_combat"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Channel Hatred",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Channel Hatred",
+     "trigger": [
+      "on_channeling_ended"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_warrior.skill.short_fuse": {
+   "fqn": "tal.sith_warrior.skill.short_fuse",
+   "name": "Short Fuse",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/short_fuse.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.sith_warrior.skill.short_fuse"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.sith_warrior.skill.short_fuse"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.sith_warrior.skill.short_fuse"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -30.0,
+     "source": "tal.sith_warrior.skill.short_fuse"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.utility.brooding": {
+   "fqn": "tal.sith_warrior.skill.utility.brooding",
+   "name": "Brooding",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/brooding.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.utility.cloak_of_carnage": {
+   "fqn": "tal.sith_warrior.skill.utility.cloak_of_carnage",
+   "name": "Cloak of Carnage",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/cloak_of_carnage.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.15,
+     "source": "tal.sith_warrior.skill.utility.cloak_of_carnage"
+    },
+    {
+     "op": "stat_change",
+     "stat": "eff_time_duration",
+     "raw": "STAT_eff_time_duration",
+     "value": 4.0,
+     "source": "tal.sith_warrior.skill.utility.cloak_of_carnage"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.skill.carnage.ferocity": {
+   "fqn": "abl.sith_warrior.skill.carnage.ferocity",
+   "name": "Ferocity",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/ferocity.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity_benefit"
+     ],
+     "stat_id": 166,
+     "amount": 1.0,
+     "effect": "Ferocity",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.ravage"
+     ],
+     "stat_id": 166,
+     "amount": 1.0,
+     "effect": "Ferocity_3",
+     "gates": null
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity"
+     ],
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Ferocity",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Ferocity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Ferocity_2",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.3
+    },
+    {
+     "effect": "Ferocity",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Ferocity",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Ferocity_3",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.5
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.blood_frenzy": {
+   "fqn": "abl.sith_warrior.skill.carnage.blood_frenzy",
+   "name": "Blood Frenzy",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/blood_frenzy.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Blood Frenzy_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Blood Frenzy",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.hyper": {
+   "fqn": "abl.sith_warrior.skill.carnage.hyper",
+   "name": "Fang of Mortis",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/hyper.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Hyper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Fang of Mortis_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.sith_warrior.skill.carnage.massacre",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Hyper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Fang of Mortis_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.sith_warrior.skill.carnage.massacre",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Hyper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Fang of Mortis_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.jedi_knight.skill.combat.blade_rush",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.15,
+     "max": 0.15,
+     "value": 0.15,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_decreased"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Hyper",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Fang of Mortis_1",
+       "trigger": [
+        {
+         "trigger": "on_ability_post_activate",
+         "ints": {
+          "ability_spec": "abl.jedi_knight.skill.combat.blade_rush",
+          "from_actor": 2,
+          "ignore_if_cast_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.massacre"
+     ],
+     "stat_id": 70,
+     "amount": 1.0,
+     "effect": "Hyper",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.jedi_knight.skill.combat.blade_rush"
+     ],
+     "stat_id": 70,
+     "amount": 1.0,
+     "effect": "Hyper",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Fang of Mortis_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    },
+    {
+     "effect": "Fang of Mortis_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_decreased",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Hyper",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Fang of Mortis_6",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.5
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.ataru_form": {
+   "fqn": "abl.sith_warrior.skill.carnage.ataru_form",
+   "name": "Ataru Form",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/ataru_form.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "instant_reduction_percentage",
+     "raw": "stat_cbt_instant_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Ataru Form_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "spell_casting_reduction_percentage",
+     "raw": "STAT_cbt_spell_casting_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Ataru Form_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "spell_channeling_reduction_percentage",
+     "raw": "STAT_cbt_spell_channeling_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Ataru Form_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ataru Form_2",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.6
+    },
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "in_range"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ataru Form_2",
+     "trigger": [
+      "on_timer_expired"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 0.6
+    },
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.carnage.ataru_savvy"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Ataru Form_1",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.frenzied_sabers": {
+   "fqn": "abl.sith_warrior.skill.carnage.frenzied_sabers",
+   "name": "Frenzied Sabers",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/frenzied_sabers.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Frenzied Sabers",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Frenzied Sabers_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.ataru_swing_dmg"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Frenzied Sabers_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Frenzied Sabers",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.massacre": {
+   "fqn": "abl.sith_warrior.skill.carnage.massacre",
+   "name": "Massacre",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/massacre.json",
+   "cooldown": 0.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.massacre",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.ataru_swing_proc"
+     ],
+     "stat_id": 228,
+     "amount": 0.3,
+     "effect": "Massacre",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Massacre",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Massacre_3",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 0.5
+    },
+    {
+     "effect": "Massacre",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Massacre",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.frenzy_ataru": {
+   "fqn": "abl.sith_warrior.skill.carnage.frenzy_ataru",
+   "name": "Rabid",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/frenzy_ataru.json",
+   "cooldown": 120.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.skill.carnage.execute": {
+   "fqn": "abl.sith_warrior.skill.carnage.execute",
+   "name": "Execute",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/execute.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.force_scream"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Execute",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.devastating_blast"
+     ],
+     "stat_id": 79,
+     "amount": 0.1,
+     "effect": "Execute",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.force_scream"
+     ],
+     "stat_id": 133,
+     "amount": 1.0,
+     "effect": "Execute",
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_warrior.skill.carnage.towering_rage",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.devastating_blast"
+     ],
+     "stat_id": 133,
+     "amount": 1.0,
+     "effect": "Execute",
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_warrior.skill.carnage.towering_rage",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Execute_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Execute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Execute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.carnage.towering_rage"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Execute",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Execute",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.slaughter": {
+   "fqn": "abl.sith_warrior.skill.carnage.slaughter",
+   "name": "Slaughter",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/slaughter.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.vicious_throw"
+     ],
+     "stat_id": 70,
+     "amount": -1.0,
+     "effect": "Slaughter",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Slaughter_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Slaughter",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Slaughter",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    },
+    {
+     "effect": "Slaughter",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 18.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.force_vigor": {
+   "fqn": "abl.sith_warrior.skill.carnage.force_vigor",
+   "name": "Force Vigor",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/force_vigor.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Force Vigor_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Force Vigor_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Force Vigor_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Force Vigor_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Vigor_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Vigor_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.berserk_ataru": {
+   "fqn": "abl.sith_warrior.skill.carnage.berserk_ataru",
+   "name": "Berserk",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/berserk_ataru.json",
+   "cooldown": 1.5,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "spell_casting_reduction_percentage",
+     "raw": "STAT_cbt_spell_casting_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 6,
+      "max": 6
+     },
+     "gates": null,
+     "effect": "Berserk",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Berserk",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "spell_channeling_reduction_percentage",
+     "raw": "STAT_cbt_spell_channeling_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 6,
+      "max": 6
+     },
+     "gates": null,
+     "effect": "Berserk",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Berserk",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "instant_reduction_percentage",
+     "raw": "stat_cbt_instant_reduction_percentage",
+     "pct": 0.0,
+     "min": 0.3,
+     "max": 0.3,
+     "value": 0.3,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 20.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 6,
+      "max": 6
+     },
+     "gates": null,
+     "effect": "Berserk",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Berserk",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity"
+     ],
+     "stat_id": 61,
+     "amount": 1.0,
+     "effect": "Berserk",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.ferocity"
+     ],
+     "stat_id": 60,
+     "amount": 1.0,
+     "effect": "Berserk",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.massacre"
+     ],
+     "stat_id": 70,
+     "amount": -1.0,
+     "effect": "Berserk",
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_warrior.skill.carnage.efficient_strikes",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.sweeping_slash"
+     ],
+     "stat_id": 70,
+     "amount": -1.0,
+     "effect": "Berserk",
+     "gates": [
+      {
+       "type": "has_ability",
+       "ability_spec": "tal.sith_warrior.skill.carnage.efficient_strikes",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": null
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "tal.sith_warrior.skill.carnage.efficient_strikes"
+     ],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 20.0
+    },
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Berserk",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.devastating_blast": {
+   "fqn": "abl.sith_warrior.skill.carnage.devastating_blast",
+   "name": "Devastating Blast",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/devastating_blast.json",
+   "cooldown": 12.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.devastating_blast",
+    "tag.abl.sith_warrior.rage_spender",
+    "tag.abl.sith_warrior.force_ability"
+   ],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Devastating Blast_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Devastating Blast_1",
+     "trigger": [
+      "on_travel_complete"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 5.0
+    },
+    {
+     "effect": "Devastating Blast",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target",
+      "has_effect",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_warrior.skill.carnage.disembowel": {
+   "fqn": "tal.sith_warrior.skill.carnage.disembowel",
+   "name": "Disembowel",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/disembowel.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.ataru_savvy": {
+   "fqn": "tal.sith_warrior.skill.carnage.ataru_savvy",
+   "name": "Ataru Savvy",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/ataru_savvy.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.shriek": {
+   "fqn": "tal.sith_warrior.skill.carnage.shriek",
+   "name": "Shriek",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/shriek.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.sith_warrior.skill.carnage.shriek"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_action_points",
+     "raw": "STAT_abl_cost_action_points",
+     "value": -1.0,
+     "source": "tal.sith_warrior.skill.carnage.shriek"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.sith_warrior.skill.carnage.shriek"
+    },
+    {
+     "op": "stat_change",
+     "stat": "abl_cost_action_points",
+     "raw": "STAT_abl_cost_action_points",
+     "value": -1.0,
+     "source": "tal.sith_warrior.skill.carnage.shriek"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.ataru_mastery": {
+   "fqn": "tal.sith_warrior.skill.carnage.ataru_mastery",
+   "name": "Ataru Mastery",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/ataru_mastery.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.05,
+     "source": "tal.sith_warrior.skill.carnage.ataru_mastery"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.efficient_strikes": {
+   "fqn": "tal.sith_warrior.skill.carnage.efficient_strikes",
+   "name": "Efficient Strikes",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/efficient_strikes.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.dual_wield_mastery": {
+   "fqn": "tal.sith_warrior.skill.carnage.dual_wield_mastery",
+   "name": "Dual Wield Mastery",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/dual_wield_mastery.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "dual_wield_damage_done_modifier_percentage",
+     "raw": "STAT_cbt_dual_wield_damage_done_modifier_percentage",
+     "value": 0.25,
+     "source": "tal.sith_warrior.skill.carnage.dual_wield_mastery"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.towering_rage": {
+   "fqn": "tal.sith_warrior.skill.carnage.towering_rage",
+   "name": "Towering Rage",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/towering_rage.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.enraged_assault": {
+   "fqn": "tal.sith_warrior.skill.carnage.enraged_assault",
+   "name": "Enraged Assault",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/enraged_assault.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "abl_time_cooldown",
+     "raw": "STAT_abl_time_cooldown",
+     "value": -3.0,
+     "source": "tal.sith_warrior.skill.carnage.enraged_assault"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.carnage.sever": {
+   "fqn": "tal.sith_warrior.skill.carnage.sever",
+   "name": "Sever",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/carnage/sever.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "baseline"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "force_critical_damage",
+     "raw": "STAT_cbt_force_critical_damage",
+     "value": 0.15,
+     "source": "tal.sith_warrior.skill.carnage.sever"
+    },
+    {
+     "op": "stat_change",
+     "stat": "melee_critical_damage",
+     "raw": "STAT_cbt_melee_critical_damage",
+     "value": 0.15,
+     "source": "tal.sith_warrior.skill.carnage.sever"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier2.piercing_gore": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.piercing_gore",
+   "name": "Piercing Gore",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier2/piercing_gore.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.skill.carnage.gore": {
+   "fqn": "abl.sith_warrior.skill.carnage.gore",
+   "name": "Gore",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/gore.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_warrior.gore_instant",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "tree L23 c1",
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "rtg_armor",
+     "raw": "STAT_rtg_armor",
+     "pct": -0.2,
+     "min": 0.0,
+     "max": 0.0,
+     "value": -0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 45.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Sundered (Physical)",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Gore",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Gore",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Sundered (Physical)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 45.0
+    },
+    {
+     "effect": "Gore",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "if_primary_target"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier2.gore_leap": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.gore_leap",
+   "name": "Driving Gore",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier2/gore_leap.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.sith_warrior.gore_instant",
+    "tag.abl.sith_warrior.melee_ability",
+    "tag.abl.sith_warrior.rage_spender"
+   ],
+   "sources": [
+    "tree L23 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "aiRunBackSpeed",
+     "raw": "STAT_aiRunBackSpeed",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Driving Gore",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Driving Gore",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "aiRunSpeed",
+     "raw": "STAT_aiRunSpeed",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Driving Gore",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Driving Gore",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "aiWalkSpeed",
+     "raw": "STAT_aiWalkSpeed",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Driving Gore",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Driving Gore",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "aiTurnSpeed",
+     "raw": "STAT_aiTurnSpeed",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Driving Gore",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Driving Gore",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Driving Gore",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Driving Gore",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier2.berserk_gore": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier2.berserk_gore",
+   "name": "Berserk Gore",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier2/berserk_gore.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L23 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Berserk Gore_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Berserk Gore_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.mods.tier1.snaring_slash": {
+   "fqn": "abl.sith_warrior.skill.mods.tier1.snaring_slash",
+   "name": "Snaring Slash",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/mods/tier1/snaring_slash.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Snaring Slash_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes": {
+   "fqn": "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes",
+   "name": "Overwhelming Slashes",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/mods/tier1/overwhelming_slashes.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L27 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Overwhelming Slashes_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.predation": {
+   "fqn": "abl.sith_warrior.predation",
+   "name": "Predation",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/predation.json",
+   "cooldown": 30.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L27 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Predation",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Predation",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 4.0
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 0.1,
+     "max": 0.1,
+     "value": 0.1,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 10.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Predation",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Predation",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "in_range",
+         "negated": false,
+         "max": 4.0
+        },
+        {
+         "type": "has_effect",
+         "negated": true
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Predation",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "in_range",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": null
+    },
+    {
+     "effect": "Predation",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Predation",
+     "trigger": [
+      "on_apply",
+      "on_refresh"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Predation",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier3.defensive_stance": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.defensive_stance",
+   "name": "Defensive Stance",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier3/defensive_stance.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Defensive Stance",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Defensive Stance_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "interval_s": 1.0,
+         "tags": [
+          "tag.abl.sith_warrior.massacre_dd"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Defensive Stance",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Defensive Stance_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "interval_s": 1.0,
+         "tags": [
+          "tag.abl.sith_warrior.massacre_dd"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Defensive Stance",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Defensive Stance_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "interval_s": 1.0,
+         "tags": [
+          "tag.abl.sith_warrior.massacre_dd"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "pct": 0.0,
+     "min": 0.02,
+     "max": 0.02,
+     "value": 0.02,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 3
+     },
+     "gates": null,
+     "effect": "Defensive Stance",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Defensive Stance_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "interval_s": 1.0,
+         "tags": [
+          "tag.abl.sith_warrior.massacre_dd"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Defensive Stance_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Defensive Stance",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier3.rush_down": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.rush_down",
+   "name": "Rush Down",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier3/rush_down.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Rush Down_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.tier3.frenzied_blade": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.tier3.frenzied_blade",
+   "name": "Frenzied Blade",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/tier3/frenzied_blade.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L39 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.massacre"
+     ],
+     "stat_id": 116,
+     "amount": 0.2,
+     "effect": "Frenzied Blade_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Frenzied Blade_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Frenzied Blade_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.furious_focus": {
+   "fqn": "abl.sith_warrior.furious_focus",
+   "name": "Furious Power",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/furious_focus.json",
+   "cooldown": 15.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [],
+   "sources": [
+    "tree L43 c1"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.obliterate"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.obliterate"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "ranged_critical_chance",
+     "raw": "STAT_cbt_ranged_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.obliterate"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_critical_chance",
+     "raw": "STAT_cbt_tech_critical_chance",
+     "pct": 0.0,
+     "min": 0.2,
+     "max": 0.2,
+     "value": 0.2,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 2.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Obliterator",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": null
+      },
+      {
+       "via_effect": 2,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_apply"
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_ability_stack_charge",
+         "negated": false,
+         "comparison": "gte",
+         "amount": 3.0
+        }
+       ]
+      },
+      {
+       "via_effect": 3,
+       "via_name": "Furious Power",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "tags": [
+          "tag.abl.sith_warrior.obliterate"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": [
+        {
+         "type": "has_effect",
+         "negated": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.sith_warrior.furious_focus_benefit"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Furious Power",
+     "gates": null
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.devastating_blast"
+     ],
+     "stat_id": 79,
+     "amount": 0.25,
+     "effect": "Furious Power",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    },
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.rage.obliterate"
+     ],
+     "stat_id": 116,
+     "amount": 1.0,
+     "effect": "Furious Power",
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "stack_charges": [
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": null
+    },
+    {
+     "op": "modify_stack_charge",
+     "tags": null,
+     "amount_min": -1.0,
+     "amount_max": -1.0,
+     "pct": 0.0,
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      {
+       "type": "has_effect",
+       "negated": false
+      }
+     ]
+    }
+   ],
+   "effect_summary": [
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Obliterator",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 2.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 15.0
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "has_ability_stack_charge"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Furious Power",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.passive.swiftness": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.passive.swiftness",
+   "name": "Swiftness",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/passive/swiftness.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "melee_critical_chance",
+     "raw": "STAT_cbt_melee_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 5
+     },
+     "gates": null,
+     "effect": "Swiftness",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Swiftness_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "tags": [
+          "tag.abl.sith_warrior.direct_damage"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_critical_chance",
+     "raw": "STAT_cbt_force_critical_chance",
+     "pct": 0.0,
+     "min": 0.05,
+     "max": 0.05,
+     "value": 0.05,
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      },
+      {
+       "trigger": "on_stack_charge_increased"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1,
+      "initial": 1,
+      "max": 5
+     },
+     "gates": null,
+     "effect": "Swiftness",
+     "call_chain": [
+      {
+       "via_effect": 1,
+       "via_name": "Swiftness_1",
+       "trigger": [
+        {
+         "trigger": "on_damage_dealt",
+         "eff_results": [
+          "effResultCrit"
+         ],
+         "tags": [
+          "tag.abl.sith_warrior.direct_damage"
+         ],
+         "ints": {
+          "actor": 1,
+          "damage_type": 5,
+          "weapon_mode": 1,
+          "spell_type": 1
+         }
+        }
+       ],
+       "gates": null
+      }
+     ]
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Swiftness_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Swiftness",
+     "trigger": [
+      "on_apply",
+      "on_stack_charge_increased"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.carnage.mods.passive.quickness": {
+   "fqn": "abl.sith_warrior.skill.carnage.mods.passive.quickness",
+   "name": "Quickness",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/carnage/mods/passive/quickness.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L43 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.skill.carnage.ataru_form"
+     ],
+     "stat_id": 79,
+     "amount": 0.03,
+     "effect": "Quickness_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Quickness_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Quickness_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.utility.inexorable": {
+   "fqn": "abl.sith_warrior.skill.utility.inexorable",
+   "name": "Inexorable",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/utility/inexorable.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "abl.sith_warrior.unleash"
+     ],
+     "stat_id": 64,
+     "amount": -30.0,
+     "effect": "Inexorable_1",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Inexorable_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Inexorable_1",
+     "trigger": [
+      "on_effect_received"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.utility.steel_self": {
+   "fqn": "abl.sith_warrior.skill.utility.steel_self",
+   "name": "Steel Self",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/utility/steel_self.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Steel Self_1",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "pct": 0.0,
+     "min": 0.03,
+     "max": 0.03,
+     "value": 0.03,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": null,
+     "stacks": null,
+     "gates": null,
+     "effect": "Steel Self_1",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [
+    {
+     "op": "modify_meta_stat",
+     "tags": [
+      "tag.abl.utility.is_aoe"
+     ],
+     "stat_id": 46,
+     "amount": -0.3,
+     "effect": "Steel Self",
+     "gates": null
+    }
+   ],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Steel Self_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Steel Self",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 10.0
+    },
+    {
+     "effect": "Steel Self_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_warrior.skill.utility.interloper": {
+   "fqn": "tal.sith_warrior.skill.utility.interloper",
+   "name": "Interloper",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/interloper.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L51 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "stat_abl_charges_max",
+     "raw": "stat_abl_charges_max",
+     "value": 1.0,
+     "source": "tal.sith_warrior.skill.utility.interloper"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.skill.utility.cloak_of_retribution": {
+   "fqn": "abl.sith_warrior.skill.utility.cloak_of_retribution",
+   "name": "Cloak of Retribution",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/utility/cloak_of_retribution.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Cloak of Retribution_1",
+     "trigger": [
+      "on_ability_post_activate",
+      "on_ability_post_activate",
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_warrior.skill.utility.path_carver": {
+   "fqn": "tal.sith_warrior.skill.utility.path_carver",
+   "name": "Path Carver",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/path_carver.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_done_modifier_percentage",
+     "raw": "STAT_cbt_damage_done_modifier_percentage",
+     "value": 0.15,
+     "source": "tal.sith_warrior.skill.utility.path_carver"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "tal.sith_warrior.skill.utility.blood_ward": {
+   "fqn": "tal.sith_warrior.skill.utility.blood_ward",
+   "name": "Blood Ward",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/blood_ward.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L64 c3"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  },
+  "abl.sith_warrior.force_choke": {
+   "fqn": "abl.sith_warrior.force_choke",
+   "name": "Force Choke",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/force_choke.json",
+   "cooldown": 60.0,
+   "activation": {
+    "type": "channel",
+    "duration": 1.5
+   },
+   "target_rule": "attackable",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.sith_warrior.force_choke",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_warrior.force_ability"
+   ],
+   "sources": [
+    "tree L68 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Force Choke_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Stunned (Force)",
+     "trigger": [
+      "on_pre_remove"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Sapped",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    },
+    {
+     "effect": "Force Choke",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Choke",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Choke_1",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Force Choke",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Choke",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    },
+    {
+     "effect": "Force Choke",
+     "trigger": [
+      "on_apply",
+      "on_tick"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 4.0
+    }
+   ]
+  },
+  "abl.sith_warrior.mad_dash": {
+   "fqn": "abl.sith_warrior.mad_dash",
+   "name": "Mad Dash",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/mad_dash.json",
+   "cooldown": 35.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.sith_warrior.melee_ability"
+   ],
+   "sources": [
+    "tree L68 c2"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "ranged_defense",
+     "raw": "STAT_cbt_ranged_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mad Dash",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "melee_defense",
+     "raw": "STAT_cbt_melee_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mad Dash",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "force_defense",
+     "raw": "STAT_cbt_force_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mad Dash",
+     "call_chain": null
+    },
+    {
+     "op": "modify_stat",
+     "stat": "tech_defense",
+     "raw": "STAT_cbt_tech_defense",
+     "pct": 0.0,
+     "min": 1.0,
+     "max": 1.0,
+     "value": 1.0,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 1.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Mad Dash",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Mad Dash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 1.0
+    },
+    {
+     "effect": "Mad Dash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mad Dash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [
+      "is_dual_wielding"
+     ],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mad Dash",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Mad Dash_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "is_dual_wielding",
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 1.0
+    },
+    {
+     "effect": "Mad Dash_3",
+     "trigger": [
+      "on_tick"
+     ],
+     "gates": [
+      "has_effect"
+     ],
+     "negated": [
+      true
+     ],
+     "duration": 1.0
+    }
+   ]
+  },
+  "abl.sith_warrior.undying_rage": {
+   "fqn": "abl.sith_warrior.undying_rage",
+   "name": "Undying Rage",
+   "type": "active",
+   "path": "parsed/abl/sith_warrior/undying_rage.json",
+   "cooldown": 150.0,
+   "activation": {
+    "type": "instant",
+    "duration": 0.0
+   },
+   "target_rule": "self",
+   "tags": [
+    "tag.abl.utility.is_dcd",
+    "tag.abl.generic.long_cooldown"
+   ],
+   "sources": [
+    "tree L68 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "modify_stat",
+     "stat": "damage_received_modifier_percentage",
+     "raw": "STAT_cbt_damage_received_modifier_percentage",
+     "pct": 0.0,
+     "min": -0.99,
+     "max": -0.99,
+     "value": -0.99,
+     "trigger": [
+      "on_apply"
+     ],
+     "trigger_detail": [
+      {
+       "trigger": "on_apply"
+      }
+     ],
+     "duration": 6.0,
+     "stacks": {
+      "nr_occurances": 1
+     },
+     "gates": null,
+     "effect": "Undying Rage",
+     "call_chain": null
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Undying Rage",
+     "trigger": [
+      "on_apply"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": 6.0
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.utility.thirst_for_rage": {
+   "fqn": "abl.sith_warrior.skill.utility.thirst_for_rage",
+   "name": "Thirst for Rage",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/utility/thirst_for_rage.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c1"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Thirst for Rage_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    },
+    {
+     "effect": "Thirst for Rage_1",
+     "trigger": [
+      "on_ability_post_activate"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "abl.sith_warrior.skill.utility.interceptor": {
+   "fqn": "abl.sith_warrior.skill.utility.interceptor",
+   "name": "Interceptor",
+   "type": "passive",
+   "path": "parsed/abl/sith_warrior/skill/utility/interceptor.json",
+   "cooldown": 0.0,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c2"
+   ],
+   "levels": [],
+   "stats": [],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": [
+    {
+     "effect": "Interceptor_1",
+     "trigger": [
+      "on_damage_dealt"
+     ],
+     "gates": [],
+     "negated": [],
+     "duration": null
+    }
+   ]
+  },
+  "tal.sith_warrior.skill.utility.brazen": {
+   "fqn": "tal.sith_warrior.skill.utility.brazen",
+   "name": "Brazen",
+   "type": null,
+   "path": "parsed/tal/sith_warrior/skill/utility/brazen.json",
+   "cooldown": null,
+   "activation": null,
+   "target_rule": null,
+   "tags": [],
+   "sources": [
+    "tree L73 c3"
+   ],
+   "levels": [],
+   "stats": [
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_elemental",
+     "raw": "STAT_cbt_damage_reduction_elemental",
+     "value": 0.02,
+     "source": "tal.sith_warrior.skill.utility.brazen"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_energy",
+     "raw": "STAT_cbt_damage_reduction_energy",
+     "value": 0.02,
+     "source": "tal.sith_warrior.skill.utility.brazen"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_internal",
+     "raw": "STAT_cbt_damage_reduction_internal",
+     "value": 0.02,
+     "source": "tal.sith_warrior.skill.utility.brazen"
+    },
+    {
+     "op": "stat_change",
+     "stat": "damage_reduction_kinetic",
+     "raw": "STAT_cbt_damage_reduction_kinetic",
+     "value": 0.02,
+     "source": "tal.sith_warrior.skill.utility.brazen"
+    }
+   ],
+   "meta_stats": [],
+   "stack_charges": [],
+   "effect_summary": []
+  }
+ }
+}

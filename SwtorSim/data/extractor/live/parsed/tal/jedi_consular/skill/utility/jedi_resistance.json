@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.jedi_resistance",
+  "name": "Resistance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_energy",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_kinetic",
+      "value": 0.029999999329447746,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "jedigeneral.png"
+}

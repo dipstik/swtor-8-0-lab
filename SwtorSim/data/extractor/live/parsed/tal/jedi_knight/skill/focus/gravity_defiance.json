@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.focus.gravity_defiance",
+  "name": "Gravity Defiance",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.focus.zealous_leap"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_action_points",
+      "value": -1.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.skill.focus.force_exhaustion"
+      }
+    }
+  ],
+  "icon": "forceactivate.png"
+}

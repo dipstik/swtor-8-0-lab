@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.utility.augmented_shields",
+  "name": "Augmented Shields",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_action_absorb_damage_max_modifier_percentage",
+      "value": 0.30000001192092896,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.shield_probe"
+      }
+    }
+  ],
+  "icon": "poweredshieldprobe.png"
+}

@@ -1,0 +1,295 @@
+{
+ "spec": "Operative/Concealment",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 1,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.55,
+  "ranged_critical_chance": 0.2,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.9,
+  "healing_done_modifier_percentage": 0.05,
+  "ranged_critical_damage": 0.3,
+  "tech_critical_damage": 0.4
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.2,
+   0.55
+  ],
+  "Crit damage": [
+   0.3,
+   0.4
+  ],
+  "Damage bonus": [
+   0.05,
+   0.9
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Defensive Stance",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Roll Knife",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Relentless Blades",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Curbing Strategies",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Debilitate",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Quick Countermeasures",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Crippling Throw",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "The Best Defense",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Crippling Wounds",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Tactical Critical",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Advanced Stealth",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Tactical Overdrive",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Infiltrator",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Advanced Cloaking",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Chem-resistant Inlays",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Med Shield",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Endorphin Rush",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Evasive Screen",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Infiltrate",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Flash Bang",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Holotraverse",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Evasive Imperative",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Jarring Strike",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Blow for Blow",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 0,
+ "perf_options": [],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Roll Knife"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Relentless Blades"
+  },
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Quick Countermeasures"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "name": "The Best Defense"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Advanced Stealth"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Tactical Overdrive"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Advanced Cloaking"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Chem-resistant Inlays"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Flash Bang"
+  }
+ ],
+ "n_nonflat_options": 9,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.55,
+    "ranged_critical_chance": 0.2,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.9,
+    "healing_done_modifier_percentage": 0.05,
+    "ranged_critical_damage": 0.3,
+    "tech_critical_damage": 0.4
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.2,
+     0.55
+    ],
+    "Crit damage": [
+     0.3,
+     0.4
+    ],
+    "Damage bonus": [
+     0.05,
+     0.9
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

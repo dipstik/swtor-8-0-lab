@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.utility.deployed_shields",
+  "name": "Deployed Shields",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.ballistic_shield"
+      }
+    }
+  ],
+  "icon": "ballisticshield.png"
+}

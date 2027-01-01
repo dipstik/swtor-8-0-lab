@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.agent.preparedness",
+  "name": "Preparedness",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_energy_regen_rate",
+      "value": 1.0,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "healerunlock.png"
+}

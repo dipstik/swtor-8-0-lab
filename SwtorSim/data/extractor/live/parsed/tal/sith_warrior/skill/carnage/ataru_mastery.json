@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_warrior.skill.carnage.ataru_mastery",
+  "name": "Ataru Mastery",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.carnage.ataru_form"
+      }
+    }
+  ],
+  "icon": "vicioussaber.png"
+}

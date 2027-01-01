@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.propulsion_systems",
+  "name": "Propulsion Systems",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_range_max",
+      "value": 2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.rail_shot"
+      }
+    }
+  ],
+  "icon": "missletracking.png"
+}

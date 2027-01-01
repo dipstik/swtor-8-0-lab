@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.iron_will",
+  "name": "Iron Will",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -30.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.determination"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.vent_heat"
+      }
+    }
+  ],
+  "icon": "abl_bhtr_ptvg_iron_will.png"
+}

@@ -1,0 +1,530 @@
+{
+  "fqn": "abl.agent.infiltrate",
+  "name": "Infiltrate",
+  "icon": "abl_ag_op_infiltrate.png",
+  "type": "active",
+  "cooldown": 120.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "self",
+  "tags": [
+    "tag.abl.generic.long_cooldown"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "2144558775271766",
+        "type": "is_not_in_combat",
+        "negated": false,
+        "actor": "caster"
+      },
+      {
+        "id": "2144558775271769",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.utility.stealth_inhibitor"
+        ]
+      },
+      {
+        "id": "2144558775271770",
+        "type": "has_effect",
+        "negated": true,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.debuff.scripted_hindered",
+          "tag.abl.debuff.hindered"
+        ]
+      },
+      {
+        "id": "2144558775271782",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.buff.self_stealth"
+        ]
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "2144558775271766"
+        },
+        {
+          "condition": "2144558775271769"
+        },
+        {
+          "condition": "2144558775271770"
+        },
+        {
+          "condition": "2144558775271782"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Infiltrate",
+      "branches": [
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "2144558775271771",
+                "type": "is_not_in_combat",
+                "negated": false,
+                "actor": "target"
+              },
+              {
+                "id": "2144558775271772",
+                "type": "is_party_member",
+                "negated": false
+              },
+              {
+                "id": "2144558775271773",
+                "type": "is_player",
+                "negated": false,
+                "actor": "target"
+              },
+              {
+                "id": "2144558775271774",
+                "type": "is_not_in_cover",
+                "negated": false,
+                "actor": "target"
+              },
+              {
+                "id": "2144558775271775",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 0,
+                "tags": [
+                  "tag.abl.utility.stealth_inhibitor",
+                  "tag.abl.buff.revive_stealth",
+                  "tag.abl.buff.self_stealth",
+                  "tag.abl.debuff.hindered"
+                ]
+              },
+              {
+                "id": "2144558775271788",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.proficiency.armor.light"
+                ]
+              },
+              {
+                "id": "2144558775271794",
+                "type": "is_casting",
+                "negated": true,
+                "actor": "target"
+              },
+              {
+                "id": "2144558775271796",
+                "type": "is_channeling",
+                "negated": true,
+                "actor": "target"
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "2144558775271772"
+                },
+                {
+                  "condition": "2144558775271771"
+                },
+                {
+                  "condition": "2144558775271773"
+                },
+                {
+                  "condition": "2144558775271774"
+                },
+                {
+                  "condition": "2144558775271775"
+                },
+                {
+                  "condition": "2144558775271788"
+                },
+                {
+                  "condition": "2144558775271794"
+                },
+                {
+                  "condition": "2144558775271796"
+                }
+              ]
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 4,
+              "sort_type": "closest",
+              "radius": 1.0
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_tick",
+              "tick_number": 0,
+              "delay": 0.0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "excluded_tags": [
+                "tag.abl.utility.does_not_break_stealth"
+              ],
+              "intervals": {
+                "interval_72": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            },
+            {
+              "trigger": "on_conversation_entered"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_tick_rate"
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.is_detectable",
+        "tag.abl.agent.infiltrate_main",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 15.0,
+      "tick_interval": 1.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "is_hidden": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Infiltrate",
+      "icon": "stealth.png",
+      "branches": [
+        {
+          "index": 3,
+          "actions": [
+            {
+              "action_type": "become_stealthed"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_taken",
+              "excluded_tags": [
+                "tag.abl.utility.does_not_break_stealth"
+              ],
+              "intervals": {
+                "interval_72": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              },
+              "floats": {
+                "percent_health_threshold": 0.0
+              }
+            },
+            {
+              "trigger": "on_conversation_entered"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "target_overrides": [
+            {
+              "type": "companion",
+              "master": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.buff.stealth"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove",
+              "delay": 1.2
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.is_detectable",
+        "tag.abl.buff.group_stealth",
+        "tag.abl.buff.stealth",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      },
+      "duration": 1.2,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Infiltrate",
+      "icon": "stealth.png",
+      "branches": [
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "set_posture",
+              "ints": {
+                "posture": 3
+              }
+            },
+            {
+              "action_type": "become_stealthed"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            },
+            {
+              "trigger": "on_refresh"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_damage_dealt",
+              "intervals": {
+                "interval_72": 1.0
+              },
+              "ints": {
+                "actor": 1,
+                "damage_type": 5,
+                "weapon_mode": 1,
+                "spell_type": 1
+              }
+            },
+            {
+              "trigger": "on_conversation_entered"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "conditions": {
+            "list": [
+              {
+                "id": "2144558775271779",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.companion.follow",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "2144558775271779"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "set_posture",
+              "ints": {
+                "posture": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "target_overrides": [
+            {
+              "type": "master",
+              "pet": 3
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "dispel",
+              "tags": [
+                "tag.abl.buff.stealth"
+              ],
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": 0
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_pre_remove"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.buff.is_detectable",
+        "tag.abl.buff.group_stealth",
+        "tag.abl.buff.stealth",
+        "tag.abl.generic.long_cooldown"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": false,
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    }
+  ]
+}

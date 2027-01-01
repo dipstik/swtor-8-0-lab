@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_knight.skill.utility.jedi_warden",
+  "name": "Jedi Warden",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.force_push"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_knight.awe"
+      }
+    }
+  ],
+  "icon": "cloudmind.png"
+}

@@ -1,0 +1,291 @@
+{
+ "spec": "Vanguard/Tactics",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 1,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.17,
+  "ranged_critical_chance": 0.07,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "armor_penetration": 0.6,
+  "damage_done_modifier_percentage": 1.6,
+  "tech_critical_damage": 0.75,
+  "ranged_critical_damage": 0.15
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.07,
+   0.17
+  ],
+  "Crit damage": [
+   0.15,
+   0.75
+  ],
+  "Damage bonus": [
+   0.05,
+   1.6
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ],
+  "Armor pen": [
+   0.6
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Tactical Knife",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Serrated Blade",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Ricochet Rounds",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Storm",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Pull and Pummel",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Reserved Cables",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "High Yield Explosives",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Superheated Cells",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Kill Zone",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Advanced Infantry Tactics",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "War Machine",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Suppression Droid",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Electro Shield",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Parallactic Combat Stims",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Iron Will",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Reflective Armor",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Frontline Defense",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Entangling Tools",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Guard Cannon",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Cryo Grenade",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Hold the Line",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Paralytic Augs",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Efficient Tools",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Sonic Rebounder",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 0,
+ "perf_options": [],
+ "nonflat_options": [
+  {
+   "level": 27,
+   "column": 3,
+   "name": "Reserved Cables"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "War Machine"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Suppression Droid"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Parallactic Combat Stims"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Iron Will"
+  },
+  {
+   "level": 64,
+   "column": 2,
+   "name": "Frontline Defense"
+  },
+  {
+   "level": 73,
+   "column": 2,
+   "name": "Efficient Tools"
+  }
+ ],
+ "n_nonflat_options": 7,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.17,
+    "ranged_critical_chance": 0.07,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "armor_penetration": 0.6,
+    "damage_done_modifier_percentage": 1.6,
+    "tech_critical_damage": 0.75,
+    "ranged_critical_damage": 0.15
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.07,
+     0.17
+    ],
+    "Crit damage": [
+     0.15,
+     0.75
+    ],
+    "Damage bonus": [
+     0.05,
+     1.6
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ],
+    "Armor pen": [
+     0.6
+    ]
+   }
+  }
+ ]
+}

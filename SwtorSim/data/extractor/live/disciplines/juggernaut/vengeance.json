@@ -1,0 +1,146 @@
+{
+  "fqn": "dis.juggernaut.vengeance",
+  "tab_name": "Juggernaut",
+  "package_name": "Vengeance",
+  "active_abilities": [
+    "abl.sith_warrior.ravage",
+    "abl.sith_warrior.vicious_slash",
+    "abl.sith_warrior.sweeping_slash",
+    "abl.sith_warrior.saber_ward",
+    "abl.sith_warrior.endless_rage",
+    "abl.flurry.sith_warrior.assault_optimize",
+    "abl.sith_warrior.retaliation",
+    "abl.sith_warrior.raging_assault",
+    "abl.sith_warrior.force_scream",
+    "abl.sith_warrior.skill.utility.seething_hatred",
+    "abl.sith_warrior.force_choke",
+    "abl.sith_warrior.force_charge",
+    "abl.sith_warrior.blade_turning",
+    "abl.sith_warrior.unnatural_might_passive",
+    "abl.sith_warrior.endure_pain",
+    "abl.sith_warrior.riposte_passive",
+    "abl.sith_warrior.force_push",
+    "abl.sith_warrior.threatening_scream",
+    "abl.sith_warrior.intercede",
+    "abl.sith_warrior.sundering_assault",
+    "abl.sith_warrior.unleash",
+    "abl.sith_warrior.saber_throw",
+    "abl.sith_warrior.taunt",
+    "abl.sith_warrior.disruption",
+    "abl.sith_warrior.channel_hatred",
+    "tal.sith_warrior.skill.single_saber_mastery",
+    "abl.sith_warrior.skill.vengeance.vengeful_slam",
+    "abl.sith_warrior.skill.vengeance.shien_form",
+    "abl.sith_warrior.skill.vengeance.bloody_vengeance",
+    "abl.sith_warrior.skill.vengeance.mods.special.bloodrage",
+    "abl.sith_warrior.skill.vengeance.sundering_throw",
+    "abl.sith_warrior.skill.vengeance.draining_scream",
+    "abl.sith_warrior.skill.vengeance.savagery",
+    "abl.sith_warrior.skill.vengeance.enraged_defenese_veng",
+    "abl.sith_warrior.skill.vengeance.hew",
+    "abl.sith_warrior.skill.vengeance.destroyer",
+    "abl.sith_warrior.skill.vengeance.eviscerate",
+    "abl.sith_warrior.skill.vengeance.shatter",
+    "abl.sith_warrior.skill.vengeance.rampage",
+    "abl.sith_warrior.enrage",
+    "tal.sith_warrior.skill.vengeance.bloodbath",
+    "tal.sith_warrior.skill.vengeance.ruin",
+    "tal.sith_warrior.skill.vengeance.vengeance",
+    "tal.sith_warrior.skill.vengeance.bloodmaster",
+    "tal.sith_warrior.skill.vengeance.gushing_veins",
+    "tal.sith_warrior.skill.vengeance.deafening_defense",
+    "tal.sith_warrior.skill.vengeance.ravager"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_warrior.skill.vengeance.mods.tier2.deep_cuts"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.vengeance.mods.tier2.major_fracture"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.vengeance.mods.tier2.shatter_burst"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.mods.tier1.projected_scream"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.path_carver"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_warrior.skill.vengeance.mods.tier3.bleeding_pommel",
+        "abl.sith_warrior.skill.vengeance.impale"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.vengeance.mods.tier3.bleeding_offense",
+        "abl.sith_warrior.skill.vengeance.impale"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.vengeance.mods.tier3.skewering_strike"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_warrior.furious_focus"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.vengeance.mods.passive.bloodbound"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.vengeance.mods.passive.blood_rites"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_warrior.skill.utility.extending_roar"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.warmonger"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.utility.unyielding"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_warrior.skill.utility.war_master"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.hardened_defense"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.payback"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_warrior.saber_reflect"
+      ],
+      "2": [
+        "abl.sith_warrior.intimidating_roar"
+      ],
+      "3": [
+        "abl.sith_warrior.mad_dash"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_warrior.skill.utility.pooled_hatred"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.crushing_fist"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.through_passion"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.darkness.swelling_shadows",
+  "name": "Swelling Shadows",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_reduction_elemental",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_energy",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_internal",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_reduction_kinetic",
+      "value": 0.05000000074505806,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_rtg_armor",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": null,
+      "enum_type": "modStatType_PercentOfCurrent"
+    }
+  ],
+  "icon": "forcecharge.png"
+}

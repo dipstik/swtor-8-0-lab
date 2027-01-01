@@ -1,0 +1,50 @@
+{
+  "class": "Vanguard",
+  "spec": "Shield Specialist",
+  "spec_path": "data/extractor/live/disciplines/specialist/shield_specialist.json",
+  "stats_path": "data/builds/L85_Tank_14gcd.json",
+  "environment": "live",
+  "main_hand": {
+    "min": 2634,
+    "max": 3951
+  },
+  "off_hand": {
+    "min": 0,
+    "max": 0
+  },
+  "rotation_path": "",
+  "choices": {
+    "23": 1,
+    "27": 1,
+    "39": 1,
+    "43": 2,
+    "51": 1,
+    "64": 1,
+    "68": 3,
+    "73": 3
+  },
+  "tactical_fqn": "abl.itm.tactical.sow.generic.offensive.damage_increase_on_damage_dealt_01",
+  "legendary_fqns": [
+    "abl.itm.legendary.bh_tr.powertech.emergency_power",
+    "abl.itm.legendary.bh_tr.powertech.mandalorian_armaments"
+  ],
+  "relic_fqns": [],
+  "mode": "BATCH",
+  "iterations": 100,
+  "duration": 1000,
+  "level": 85,
+  "dummy_hp": 6000000,
+  "target_start_hp_pct": 100,
+  "seed": 42,
+  "training_dummy_armor_debuff": true,
+  "target_states": [],
+  "enable_stem_matching": false,
+  "enable_frame_timing": true,
+  "in_flashpoint_operation": true,
+  "combat_distance": 4,
+  "gcd_stall": 0.15,
+  "incoming_attack_interval": 1.5,
+  "incoming_avoid_chance": 0.4,
+  "incoming_shield_chance": 0.5,
+  "_mirrored_from": "Shieldtech.json"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.trooper.skill.combat_medic.potent_medicine",
+  "name": "Potent Medicine",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.trooper.healing_ability"
+      }
+    }
+  ],
+  "icon": "medicalcrate.png"
+}

@@ -1,0 +1,14 @@
+{
+  "fqn": "tal.agent.energy_tanks",
+  "name": "Energy Tanks",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_energy_max",
+      "value": 10.0,
+      "stackable": true,
+      "impact": null
+    }
+  ],
+  "icon": "powercore.png"
+}

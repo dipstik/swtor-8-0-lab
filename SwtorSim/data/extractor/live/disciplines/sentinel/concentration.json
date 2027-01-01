@@ -1,0 +1,144 @@
+{
+  "fqn": "dis.sentinel.concentration",
+  "tab_name": "Sentinel",
+  "package_name": "Concentration",
+  "active_abilities": [
+    "abl.jedi_knight.blade_barrage",
+    "abl.player.dual_wield",
+    "abl.jedi_knight.zealous_strike",
+    "abl.jedi_knight.force_kick",
+    "abl.jedi_knight.blade_storm",
+    "abl.jedi_knight.saber_ward",
+    "abl.jedi_knight.haste",
+    "abl.jedi_knight.force_camouflage",
+    "abl.jedi_knight.cyclone_slash",
+    "abl.jedi_knight.sweep",
+    "abl.jedi_knight.dispatch",
+    "abl.jedi_knight.shiicho_form",
+    "abl.jedi_knight.inspiration",
+    "abl.flurry.jedi_knight.strike_optimize",
+    "abl.jedi_knight.centering",
+    "abl.jedi_knight.introspection",
+    "abl.jedi_knight.force_leap",
+    "abl.jedi_knight.rebuke",
+    "abl.jedi_knight.dual_saber_throw",
+    "abl.jedi_knight.slash",
+    "abl.jedi_knight.resolute",
+    "abl.jedi_knight.force_might_passive",
+    "abl.jedi_knight.focused_slash",
+    "tal.jedi_knight.skill.valor",
+    "tal.jedi_knight.skill.utility.jedi_enforcer",
+    "tal.jedi_knight.skill.utility.contemplation",
+    "abl.jedi_knight.skill.focus.concentrated_slice",
+    "abl.jedi_knight.skill.concentration.gravity_fissure",
+    "abl.jedi_knight.skill.focus.zealous_leap",
+    "abl.jedi_knight.skill.focus.focused_burst",
+    "abl.jedi_knight.skill.concentration.concentrated_defense",
+    "abl.jedi_knight.skill.concentration.valorous_shiicho",
+    "abl.jedi_knight.skill.concentration.koan",
+    "abl.jedi_knight.skill.concentration.force_flagellation",
+    "abl.jedi_knight.skill.focus.momentum",
+    "abl.jedi_knight.skill.concentration.nimble_slashes",
+    "abl.jedi_knight.skill.concentration.heightened_blows",
+    "abl.jedi_knight.skill.concentration.shiicho_zealous",
+    "abl.jedi_knight.skill.concentration.centered_focus",
+    "abl.jedi_knight.zen",
+    "abl.jedi_knight.skill.focus.force_exhaustion",
+    "abl.jedi_knight.skill.concentration.burning_slices",
+    "tal.jedi_knight.skill.focus.shiicho_mastery",
+    "tal.jedi_knight.skill.focus.swelling_winds",
+    "tal.jedi_knight.skill.focus.saber_strength",
+    "tal.jedi_knight.skill.concentration.fervor",
+    "tal.jedi_knight.skill.concentration.decisive_slashes"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.jedi_knight.skill.concentration.mods.tier2.unstable_focus"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.concentration.mods.tier2.focusing_strike"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.concentration.mods.tier2.zenith"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.jedi_knight.skill.mods.tier1.snaring_slash"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.mods.tier1.debilitating_slashes"
+      ],
+      "3": [
+        "abl.jedi_knight.transcendence"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.jedi_knight.skill.concentration.mods.tier3.zealous_annihilation"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.concentration.mods.tier3.zealous_defense"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.concentration.mods.tier3.zealous_discovery"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.jedi_knight.force_clarity"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.concentration.mods.passive.focused_meditation"
+      ],
+      "3": [
+        "abl.jedi_knight.skill.concentration.mods.passive.criticality"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.jedi_knight.skill.utility.adamant"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.concentration.gravity_vortex"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.intercessor"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.jedi_knight.skill.utility.jedi_adjudicator"
+      ],
+      "2": [
+        "tal.jedi_knight.skill.utility.trailblazer"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.zealous_ward"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.jedi_knight.guarded_by_the_force"
+      ],
+      "2": [
+        "abl.jedi_knight.force_stasis"
+      ],
+      "3": [
+        "abl.jedi_knight.blade_blitz"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.jedi_knight.skill.utility.inspired_focus"
+      ],
+      "2": [
+        "abl.jedi_knight.skill.utility.incisor"
+      ],
+      "3": [
+        "tal.jedi_knight.skill.utility.stoic"
+      ]
+    }
+  }
+}

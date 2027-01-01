@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.sith_inquisitor.skill.hatred.dreadful_nightmares",
+  "name": "Dreadful Nightmares",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_inquisitor.skill.hatred.eradicate"
+      }
+    }
+  ],
+  "icon": "dark_embrace.png"
+}

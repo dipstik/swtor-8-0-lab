@@ -1,0 +1,32 @@
+{
+  "fqn": "tal.smuggler.blasters_blazing",
+  "name": "Blasters Blazing",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_base_weapon_damage_modifier_percentage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": null
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.quick_shot"
+      }
+    },
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.5,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.smuggler.aoe_damage"
+      }
+    }
+  ],
+  "icon": "unload.png"
+}

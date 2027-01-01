@@ -1,0 +1,224 @@
+{
+  "fqn": "abl.smuggler.skill.saboteur.sabotage",
+  "name": "Sabotage",
+  "icon": "detonateprobe.png",
+  "type": "active",
+  "cooldown": 18.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 15.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 3.5,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.generic.long_cooldown",
+    "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+    "tag.abl.smuggler.overload_charges"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "1957027618226442",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "target",
+        "from_actor": "caster",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.shock_charge"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "1957027618226442"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sabotage",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 2,
+              "coeff": 2.2699999809265137,
+              "amp": 0.0,
+              "shp_min": 0.2070000022649765,
+              "shp_max": 0.24699999392032623,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "1957027618226450",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.smuggler.skill.saboteur.sow_chaos",
+                "ints": {
+                  "rank": 1
+                }
+              },
+              {
+                "id": "1957027618226454",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "caster",
+                "count": 1,
+                "tags": [
+                  "tag.abl.smuggler.blazing_speed"
+                ]
+              }
+            ],
+            "logic": {
+              "op": "and",
+              "operands": [
+                {
+                  "condition": "1957027618226450"
+                },
+                {
+                  "condition": "1957027618226454"
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.sabotage_dmg",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.overload_charges"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sabotage",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "1957027618226458",
+                "type": "if_primary_target",
+                "negated": true
+              }
+            ],
+            "logic": {
+              "condition": "1957027618226458"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "aoe_sphere",
+              "aoe_include_phase_players": false,
+              "max_targets": 7,
+              "sort_type": "closest",
+              "radius": 0.5
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.overload_charges"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Sabotage",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 2,
+              "coeff": 2.2699999809265137,
+              "amp": 0.0,
+              "shp_min": 0.2070000022649765,
+              "shp_max": 0.24699999392032623,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.is_aoe",
+        "tag.abl.smuggler.sabotage_dmg",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.generic.long_cooldown",
+        "tag.abl.exp.seasons.02_uprisings.force_focus_ability",
+        "tag.abl.smuggler.overload_charges"
+      ]
+    }
+  ]
+}

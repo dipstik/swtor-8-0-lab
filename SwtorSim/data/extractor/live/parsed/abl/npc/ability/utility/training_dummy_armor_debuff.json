@@ -1,0 +1,337 @@
+{
+  "fqn": "abl.npc.ability.utility.training_dummy_armor_debuff",
+  "name": "Shattered Armor",
+  "icon": "armorReduced.png",
+  "type": "active",
+  "cooldown": 5.0,
+  "ablIgnoreAlacrity": true,
+  "energy_cost": null,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 5.0
+  },
+  "target_rule": "any",
+  "max_range": 2.0,
+  "tags": [],
+  "conditions": {
+    "list": [
+      {
+        "id": "3322127138685199",
+        "type": "is_area",
+        "negated": true,
+        "ints": {
+          "area_id": 4611686142106770000
+        }
+      },
+      {
+        "id": "3322127138685201",
+        "type": "is_area",
+        "negated": true,
+        "ints": {
+          "area_id": 4611686198204660000
+        }
+      },
+      {
+        "id": "3322127138685203",
+        "type": "is_object",
+        "negated": false,
+        "actor": "target",
+        "strings": {
+          "npc_plc_specs": "npc.location.ship.legacy.dummy.training_dummy_50_raid"
+        }
+      },
+      {
+        "id": "3322127138685207",
+        "type": "is_not_player",
+        "negated": false,
+        "actor": "target"
+      }
+    ],
+    "logic": {
+      "op": "and",
+      "operands": [
+        {
+          "condition": "3322127138685199"
+        },
+        {
+          "condition": "3322127138685201"
+        },
+        {
+          "condition": "3322127138685203"
+        },
+        {
+          "condition": "3322127138685207"
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shattered Armor",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "3322127138685191",
+                "type": "has_effect",
+                "negated": true,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.npc.ability.utility.training_dummy_armor_debuff",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3322127138685191"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "3322127138685193",
+                "type": "has_effect",
+                "negated": false,
+                "actor": "target",
+                "from_actor": "actor_1",
+                "count": 1,
+                "ability_spec": "abl.npc.ability.utility.training_dummy_armor_debuff",
+                "strings": {
+                  "tag": ""
+                }
+              }
+            ],
+            "logic": {
+              "condition": "3322127138685193"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Operation Debuffs",
+      "icon": "armorReduced.png",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "modify_stat",
+              "stat": "STAT_rtg_armor",
+              "amount_percent": -0.20000000298023224,
+              "amount_min": 0.0,
+              "amount_max": 0.0
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_melee_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_ranged_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_force_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_channel_tech_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.05000000074505806,
+              "amount_max": 0.05000000074505806
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_elemental_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            },
+            {
+              "action_type": "modify_stat",
+              "stat": "stat_cbt_damage_taken_scale_type_internal_modifier_percentage",
+              "amount_percent": 0.0,
+              "amount_min": 0.07000000029802322,
+              "amount_max": 0.07000000029802322
+            },
+            {
+              "action_type": "modify_meta_stat",
+              "tags": [
+                "tag.abl.utility.is_aoe"
+              ],
+              "floats": {
+                "amount": 0.10000000149011612,
+                "coefficient": 0.0
+              },
+              "ints": {
+                "stat": 46,
+                "nr_occurances": 0,
+                "stat_mod_type": 1
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "actions": [
+            {
+              "action_type": "remove_effect"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_exit_combat"
+            }
+          ]
+        }
+      ],
+      "initializers": [
+        {
+          "initializer_type": "eff_initializer__set_passive",
+          "bools": {
+            "is_passive": true
+          }
+        }
+      ],
+      "tags": [
+        "tag.abl.debuff.aoe_vulnerability",
+        "tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "tag.abl.debuff.tech_vulnerability",
+        "tag.abl.debuff.elemental_and_internal_vulnerability",
+        "tag.abl.debuff.ranged_vulnerability",
+        "tag.abl.debuff.melee_vulnerability",
+        "tag.abl.debuff.force_vulnerability"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "relevant_tags": "tag.abl.debuff.elemental_and_internal_vulnerability,tag.abl.debuff.force_vulnerability,tag.abl.debuff.melee_vulnerability, tag.abl.debuff.ranged_vulnerability, tag.abl.debuff.tech_vulnerability, tag.abl.debuff.aoe_vulnerability,tag.abl.debuff.armor_reduced_stacks_by_tag",
+        "is_per_caster": false,
+        "is_multi_target": false
+      }
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Shattered Armor",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "dispel",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0
+              },
+              "ints": {
+                "ability_spec": "abl.npc.ability.utility.training_dummy_armor_debuff"
+              },
+              "strings": {
+                "tag": ""
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

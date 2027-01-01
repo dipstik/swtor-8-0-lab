@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.jedi_consular.skill.infiltration.deep_impact",
+  "name": "Deep Impact",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.jedi_consular.breach_shadow"
+      }
+    },
+    {
+      "name": "STAT_cbt_force_critical_damage",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.skill.infiltration.psychokinetic_blast"
+      }
+    }
+  ],
+  "icon": "shrapnelburst.png"
+}

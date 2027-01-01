@@ -1,0 +1,297 @@
+{
+  "fqn": "abl.smuggler.charged_burst",
+  "name": "Charged Burst",
+  "icon": "chargedburst.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "cast",
+    "duration": 1.5
+  },
+  "target_rule": "attackable",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.smuggler.cover_only_ability",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.pistol_ability",
+    "tag.abl.smuggler.charged_burst"
+  ],
+  "conditions": null,
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Charged Burst",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "807157498904957",
+                "type": "is_not_dual_wielding",
+                "negated": false,
+                "actor": "caster",
+                "ints": {
+                  "weapon_mode": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "807157498904957"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.7400000095367432,
+              "amp": 0.1599999964237213,
+              "shp_min": 0.17399999499320984,
+              "shp_max": 0.17399999499320984,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "conditions": {
+            "list": [
+              {
+                "id": "807157498904958",
+                "type": "is_dual_wielding",
+                "negated": false,
+                "actor": "caster",
+                "ints": {
+                  "weapon_mode": 3
+                }
+              }
+            ],
+            "logic": {
+              "condition": "807157498904958"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.7400000095367432,
+              "amp": 0.1599999964237213,
+              "shp_min": 0.17399999499320984,
+              "shp_max": 0.17399999499320984,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "off",
+              "coeff": 0.0,
+              "amp": 0.1599999964237213,
+              "shp_min": 0.0,
+              "shp_max": 0.0,
+              "slots": [
+                "4"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "conditions": {
+            "list": [
+              {
+                "id": "807157498904959",
+                "type": "has_ability",
+                "negated": false,
+                "actor": "caster",
+                "comparison": "gte",
+                "ability_spec": "abl.smuggler.skill.sharpshooter.trickshot",
+                "ints": {
+                  "rank": 1
+                }
+              }
+            ],
+            "logic": {
+              "condition": "807157498904959"
+            }
+          },
+          "target_overrides": [
+            {
+              "type": "caster"
+            }
+          ],
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 2,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.charged_burst_dmg",
+        "tag.abl.smuggler.charged_burst_and_quickdraw_dmg",
+        "tag.abl.smuggler.cover_only_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.charged_burst"
+      ]
+    },
+    {
+      "number": 2,
+      "entry": false,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Trickshot",
+      "icon": "luckyshot.png",
+      "branches": [],
+      "tags": [
+        "tag.abl.smuggler.trickshot",
+        "tag.abl.smuggler.cover_only_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.charged_burst"
+      ],
+      "stack_charge": {
+        "nr_occurances": 1,
+        "is_by_tag": true,
+        "is_per_caster": true,
+        "relevant_tags": "tag.abl.smuggler.trickshot",
+        "is_multi_target": false
+      },
+      "duration": 5.0,
+      "effIgnoreAlacrity": true
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Charged Burst",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 4,
+              "spell_type": 2,
+              "damage_type": 3,
+              "coeff": 0.20000000298023224,
+              "amp": 0.0,
+              "shp_min": 0.0,
+              "shp_max": 0.019999999552965164,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "807157498904971",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "target",
+            "from_actor": "caster",
+            "count": 1,
+            "ability_spec": "abl.smuggler.skill.saboteur.shock_charge",
+            "strings": {
+              "tag": ""
+            }
+          },
+          {
+            "id": "807157498904973",
+            "type": "has_ability",
+            "negated": false,
+            "actor": "caster",
+            "comparison": "gte",
+            "ability_spec": "tal.smuggler.skill.saboteur.jury_rigged_mods",
+            "ints": {
+              "rank": 1
+            }
+          }
+        ],
+        "logic": {
+          "op": "and",
+          "operands": [
+            {
+              "condition": "807157498904971"
+            },
+            {
+              "condition": "807157498904973"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "tag.abl.smuggler.charged_burst_and_quickdraw_dmg",
+        "tag.abl.smuggler.cover_only_ability",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.charged_burst"
+      ]
+    }
+  ]
+}

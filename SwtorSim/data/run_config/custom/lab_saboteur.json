@@ -1,0 +1,53 @@
+{
+  "class": "Gunslinger",
+  "spec": "Saboteur",
+  "spec_path": "data/extractor/live/disciplines/gunslinger/saboteur.json",
+  "stats_path": "data/builds/L85_13gcd_yellow.json",
+  "environment": "live",
+  "main_hand": {
+    "min": 2305,
+    "max": 4280
+  },
+  "off_hand": {
+    "min": 2305,
+    "max": 4280
+  },
+  "rotation_path": "data/rotations/custom/gunslinger/saboteur/Saboteur_Rotation.json",
+  "choices": {
+    "23": 1,
+    "27": 1,
+    "39": 2,
+    "43": 1,
+    "51": 2,
+    "64": 1,
+    "68": 3,
+    "73": 1
+  },
+  "tactical_fqn": "abl.itm.tactical.sow.age_smu.sni_gun.eng_sab.dmg_burst_01",
+  "legendary_fqns": [
+    "abl.itm.legendary.age_smu.locked_and_loaded",
+    "abl.itm.legendary.age_smu.sni_gun.energy_regulators"
+  ],
+  "relic_fqns": [
+    "abl.itm.relic.onhit.primary_stat.scales_with_item_rating",
+    "abl.itm.relic.onhit.dps_critrating.scales_with_item_rating"
+  ],
+  "mode": "BATCH",
+  "iterations": 100,
+  "duration": 1000,
+  "level": 85,
+  "dummy_hp": 10000000,
+  "target_start_hp_pct": 100,
+  "seed": 42,
+  "training_dummy_armor_debuff": true,
+  "target_states": [],
+  "enable_stem_matching": false,
+  "enable_frame_timing": true,
+  "in_flashpoint_operation": true,
+  "combat_distance": 4,
+  "gcd_stall": 0.15,
+  "incoming_attack_interval": 0,
+  "incoming_avoid_chance": 0,
+  "incoming_shield_chance": 0,
+  "_mirrored_from": "Engineering.json"
+}

@@ -1,0 +1,10 @@
+{
+  "fqn": "tal.gld.perk.faster_sprint_3",
+  "name": "Sprinter III",
+  "tags": [
+    "tag.abl.gld.guild_perk_passive",
+    "tag.abl.category.guild_perk"
+  ],
+  "stat_changes": [],
+  "icon": "Gld_SprintSpeed2_Quick.png"
+}

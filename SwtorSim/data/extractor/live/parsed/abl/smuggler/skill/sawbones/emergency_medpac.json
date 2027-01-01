@@ -1,0 +1,85 @@
+{
+  "fqn": "abl.smuggler.skill.sawbones.emergency_medpac",
+  "name": "Emergency Medpac",
+  "icon": "koltoinfusion.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 5.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "friendly",
+  "max_range": 3.0,
+  "tags": [
+    "tag.abl.smuggler.healing_ability",
+    "tag.abl.smuggler.uh_exploit_heal",
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.emergency_medpac",
+    "tag.abl.smuggler.exploit"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "807518276157844",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.finishing_move"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "807518276157844"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectPositive",
+      "name": "Emergency Medpac",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "heal",
+              "floats": {
+                "amount_max": 0.0,
+                "amount_min": 0.0,
+                "amount_percent": 0.0,
+                "standard_health_percent_max": 0.07999999821186066,
+                "standard_health_percent_min": 0.04600000008940697,
+                "healing_power_coefficient": 1.0700000524520874,
+                "eff_param_enum[646]": 0.0,
+                "eff_param_enum[647]": 0.0
+              },
+              "ints": {
+                "spell_type": 2
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.healing_ability",
+        "tag.abl.smuggler.uh_exploit_heal",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.emergency_medpac",
+        "tag.abl.smuggler.exploit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.smuggler.skill.sawbones.homegrown_pharmacology",
+  "name": "Homegrown Pharmacology",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.smuggler.skill.sawbones.kolto_cloud"
+      }
+    }
+  ],
+  "icon": "bioanalysis.png"
+}

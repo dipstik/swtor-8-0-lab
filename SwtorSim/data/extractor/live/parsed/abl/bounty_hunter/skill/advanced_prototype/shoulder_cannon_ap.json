@@ -1,0 +1,472 @@
+{
+  "fqn": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_ap",
+  "name": "Personal Heavy Ordnance Salvo",
+  "icon": "abl_pt_ap_shoulder_cannon_plus.png",
+  "type": "active",
+  "cooldown": 1.5,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "triggers_gcd": false,
+  "base_gcd": 0.0,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "4971854141849928",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.bounty_hunter.shoulder_cannon_charges"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "4971854141849928"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Salvo",
+      "branches": [
+        {
+          "index": 2,
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141849983",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "gt",
+                "count": 5,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141849983"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 4,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "run_if_none_ran": [
+            2
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141850001",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 5,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141850001"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "run_if_none_ran": [
+            2,
+            3
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141850005",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 4,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141850005"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "run_if_none_ran": [
+            2,
+            3,
+            4
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141850009",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 3,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141850009"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "run_if_none_ran": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141850013",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 2,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141850013"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            },
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "run_if_none_ran": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "conditions": {
+            "list": [
+              {
+                "id": "4971854141850017",
+                "type": "eff_condition_enum[96]",
+                "negated": false,
+                "actor": "caster",
+                "from_actor": "actor_1",
+                "comparison": "eq",
+                "count": 1,
+                "tags": [
+                  "tag.abl.bounty_hunter.shoulder_cannon_charges"
+                ]
+              }
+            ],
+            "logic": {
+              "condition": "4971854141850017"
+            }
+          },
+          "actions": [
+            {
+              "action_type": "call_effect",
+              "effect": 3,
+              "from_actor": "caster",
+              "to_actor": "target",
+              "combat_math_only": false,
+              "match_all": false
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 3,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Salvo",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_custom_ap",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4971854141849977",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.shoulder_cannon_charges"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4971854141849977"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    },
+    {
+      "number": 4,
+      "entry": false,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Personal Heavy Ordnance Salvo",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "execute_ability",
+              "ints": {
+                "ability_spec": "abl.bounty_hunter.skill.advanced_prototype.shoulder_cannon_custom_ap_volley",
+                "from_actor": 2,
+                "to_actor": 3
+              }
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "conditions": {
+        "list": [
+          {
+            "id": "4971854141850021",
+            "type": "has_effect",
+            "negated": false,
+            "actor": "caster",
+            "from_actor": "actor_1",
+            "count": 1,
+            "tags": [
+              "tag.abl.bounty_hunter.shoulder_cannon_charges"
+            ]
+          }
+        ],
+        "logic": {
+          "condition": "4971854141850021"
+        }
+      },
+      "tags": [
+        "tag.abl.utility.aggressive_action"
+      ]
+    }
+  ]
+}

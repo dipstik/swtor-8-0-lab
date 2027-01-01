@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.sith_warrior.skill.rage.decimate",
+  "name": "Decimate",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_modifier_percentage",
+      "value": 0.4000000059604645,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.smash"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -3.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.sith_warrior.skill.rage.raging_burst"
+      }
+    }
+  ],
+  "icon": "thunderfist.png"
+}

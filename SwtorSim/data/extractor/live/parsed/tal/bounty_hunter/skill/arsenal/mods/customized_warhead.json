@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.bounty_hunter.skill.arsenal.mods.customized_warhead",
+  "name": "Customized Warhead",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_tech_critical_chance",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.heatseeker_missiles"
+      }
+    },
+    {
+      "name": "STAT_cbt_tech_critical_damage",
+      "value": 0.10000000149011612,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.skill.arsenal.heatseeker_missiles"
+      }
+    }
+  ],
+  "icon": "spvp_cruisemissile.png"
+}

@@ -1,0 +1,82 @@
+{
+  "fqn": "abl.smuggler.skill.ruffian.brutal_shots",
+  "name": "Brutal Shots",
+  "icon": "abl_sm_sc_BrutalShots.png",
+  "type": "active",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": 20.0,
+  "triggers_gcd": true,
+  "base_gcd": 1.5,
+  "activation": {
+    "type": "instant",
+    "duration": 0.0
+  },
+  "target_rule": "attackable",
+  "max_range": 1.0,
+  "tags": [
+    "tag.abl.utility.aggressive_action",
+    "tag.abl.smuggler.pistol_ability",
+    "tag.abl.smuggler.exploit"
+  ],
+  "conditions": {
+    "list": [
+      {
+        "id": "3406729404481826",
+        "type": "has_effect",
+        "negated": false,
+        "actor": "caster",
+        "from_actor": "actor_1",
+        "count": 1,
+        "tags": [
+          "tag.abl.smuggler.finishing_move"
+        ]
+      }
+    ],
+    "logic": {
+      "condition": "3406729404481826"
+    }
+  },
+  "effects": [
+    {
+      "number": 1,
+      "entry": true,
+      "slot_type": "conSlotEffectNegative",
+      "name": "Brutal Shots",
+      "branches": [
+        {
+          "index": 2,
+          "actions": [
+            {
+              "action_type": "damage",
+              "attack_type": 2,
+              "spell_type": 1,
+              "hand": "main",
+              "coeff": 1.5499999523162842,
+              "amp": 0.029999999329447746,
+              "shp_min": 0.1550000011920929,
+              "shp_max": 0.1550000011920929,
+              "slots": [
+                "2"
+              ],
+              "flurry_min": 1,
+              "flurry_max": 1,
+              "health_steal_percent": 0.0
+            }
+          ],
+          "triggers": [
+            {
+              "trigger": "on_apply"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tag.abl.smuggler.brutal_shot_tick",
+        "tag.abl.utility.aggressive_action",
+        "tag.abl.smuggler.pistol_ability",
+        "tag.abl.smuggler.exploit"
+      ]
+    }
+  ]
+}

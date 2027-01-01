@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.trooper.skill.assault_specialist.hyper_barrels",
+  "name": "Hyper Barrel",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.5,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.plasma_grenade"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -5.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.plasma_grenade"
+      }
+    }
+  ],
+  "icon": "shockround.png"
+}

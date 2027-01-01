@@ -1,0 +1,295 @@
+{
+ "spec": "Scoundrel/Scrapper",
+ "role": "dps",
+ "n_combos": 6561,
+ "n_states": 1,
+ "base_perf": {
+  "force_damage_bonus": 0.05,
+  "melee_damage_bonus": 0.05,
+  "ranged_damage_bonus": 0.05,
+  "tech_damage_bonus": 0.05,
+  "healing_power_force": 0.05,
+  "healing_power_tech": 0.05,
+  "mastery": 0.05,
+  "tech_critical_chance": 0.55,
+  "ranged_critical_chance": 0.2,
+  "melee_critical_chance": 0.05,
+  "force_critical_chance": 0.05,
+  "endurance": 0.05,
+  "damage_done_modifier_percentage": 0.9,
+  "healing_done_modifier_percentage": 0.05,
+  "ranged_critical_damage": 0.3,
+  "tech_critical_damage": 0.4
+ },
+ "base_groups": {
+  "Crit chance": [
+   0.05,
+   0.2,
+   0.55
+  ],
+  "Crit damage": [
+   0.3,
+   0.4
+  ],
+  "Damage bonus": [
+   0.05,
+   0.9
+  ],
+  "Healing bonus": [
+   0.05
+  ],
+  "Mastery": [
+   0.05
+  ],
+  "Endurance": [
+   0.05
+  ]
+ },
+ "per_level": {
+  "L23": [
+   {
+    "col": 1,
+    "name": "Relentless Fists",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Rolling Fists",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Defensive Stance",
+    "delta": {}
+   }
+  ],
+  "L27": [
+   {
+    "col": 1,
+    "name": "Curbing Strategies",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Strategic Surrender",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Dirty Kick",
+    "delta": {}
+   }
+  ],
+  "L39": [
+   {
+    "col": 1,
+    "name": "Crippling Shot",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "The Best Defense",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Setup Shot",
+    "delta": {}
+   }
+  ],
+  "L43": [
+   {
+    "col": 1,
+    "name": "Upper Critical",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Advanced Stealth",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Hot Streak",
+    "delta": {}
+   }
+  ],
+  "L51": [
+   {
+    "col": 1,
+    "name": "Flee the Scene",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Sneaky",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Scar Tissue",
+    "delta": {}
+   }
+  ],
+  "L64": [
+   {
+    "col": 1,
+    "name": "Med Screen",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Keep Cool",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Skedaddle",
+    "delta": {}
+   }
+  ],
+  "L68": [
+   {
+    "col": 1,
+    "name": "Smuggle",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Flash Grenade",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "Trick Move",
+    "delta": {}
+   }
+  ],
+  "L73": [
+   {
+    "col": 1,
+    "name": "Scramble",
+    "delta": {}
+   },
+   {
+    "col": 2,
+    "name": "Back At Ya",
+    "delta": {}
+   },
+   {
+    "col": 3,
+    "name": "K.O.",
+    "delta": {}
+   }
+  ]
+ },
+ "n_perf_options": 0,
+ "perf_options": [],
+ "nonflat_options": [
+  {
+   "level": 23,
+   "column": 2,
+   "name": "Rolling Fists"
+  },
+  {
+   "level": 23,
+   "column": 3,
+   "name": "Defensive Stance"
+  },
+  {
+   "level": 27,
+   "column": 2,
+   "name": "Strategic Surrender"
+  },
+  {
+   "level": 39,
+   "column": 2,
+   "name": "The Best Defense"
+  },
+  {
+   "level": 43,
+   "column": 2,
+   "name": "Advanced Stealth"
+  },
+  {
+   "level": 43,
+   "column": 3,
+   "name": "Hot Streak"
+  },
+  {
+   "level": 51,
+   "column": 2,
+   "name": "Sneaky"
+  },
+  {
+   "level": 51,
+   "column": 3,
+   "name": "Scar Tissue"
+  },
+  {
+   "level": 68,
+   "column": 2,
+   "name": "Flash Grenade"
+  }
+ ],
+ "n_nonflat_options": 9,
+ "states": [
+  {
+   "id": "S1",
+   "label": "L23:1 L27:1 L39:1 L43:1 L51:1 L64:1 L68:1 L73:1",
+   "choices": {
+    "L23": 1,
+    "L27": 1,
+    "L39": 1,
+    "L43": 1,
+    "L51": 1,
+    "L64": 1,
+    "L68": 1,
+    "L73": 1
+   },
+   "delta": {},
+   "total": {
+    "force_damage_bonus": 0.05,
+    "melee_damage_bonus": 0.05,
+    "ranged_damage_bonus": 0.05,
+    "tech_damage_bonus": 0.05,
+    "healing_power_force": 0.05,
+    "healing_power_tech": 0.05,
+    "mastery": 0.05,
+    "tech_critical_chance": 0.55,
+    "ranged_critical_chance": 0.2,
+    "melee_critical_chance": 0.05,
+    "force_critical_chance": 0.05,
+    "endurance": 0.05,
+    "damage_done_modifier_percentage": 0.9,
+    "healing_done_modifier_percentage": 0.05,
+    "ranged_critical_damage": 0.3,
+    "tech_critical_damage": 0.4
+   },
+   "groups": {
+    "Crit chance": [
+     0.05,
+     0.2,
+     0.55
+    ],
+    "Crit damage": [
+     0.3,
+     0.4
+    ],
+    "Damage bonus": [
+     0.05,
+     0.9
+    ],
+    "Healing bonus": [
+     0.05
+    ],
+    "Mastery": [
+     0.05
+    ],
+    "Endurance": [
+     0.05
+    ]
+   }
+  }
+ ]
+}

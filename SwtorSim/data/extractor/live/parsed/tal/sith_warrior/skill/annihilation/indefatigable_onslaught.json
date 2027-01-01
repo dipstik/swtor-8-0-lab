@@ -1,0 +1,26 @@
+{
+  "fqn": "tal.sith_warrior.skill.annihilation.indefatigable_onslaught",
+  "name": "Indefatigable Onslaught",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_warrior.ferocity_form_damage_boost"
+      }
+    },
+    {
+      "name": "STAT_eff_charges_max",
+      "value": 1.0,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.sith_warrior.annihilation_stacks"
+      }
+    }
+  ],
+  "icon": "intimidatingpresence.png"
+}

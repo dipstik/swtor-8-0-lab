@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.lethality.devouring_microbes",
+  "name": "Devouring Microbes",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_damage_done_if_target_health_low_modifier_percentage",
+      "value": 0.15000000596046448,
+      "stackable": true,
+      "impact": {
+        "type": "tag",
+        "fqn": "tag.abl.agent.poison_effect"
+      }
+    }
+  ],
+  "icon": "wither.png"
+}

@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.agent.skill.marksmanship.precision_ambush",
+  "name": "Precision Ambush",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_cbt_armor_penetration",
+      "value": 0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.agent.skill.marksmanship.ambush"
+      }
+    }
+  ],
+  "icon": "blasterhugescope.png"
+}

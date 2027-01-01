@@ -1,0 +1,144 @@
+{
+  "fqn": "dis.marauder.fury",
+  "tab_name": "Marauder",
+  "package_name": "Fury",
+  "active_abilities": [
+    "abl.sith_warrior.fury",
+    "abl.sith_warrior.ravage",
+    "abl.player.dual_wield",
+    "abl.sith_warrior.dual_saber_throw",
+    "abl.sith_warrior.vicious_slash",
+    "abl.sith_warrior.cloak_of_pain",
+    "abl.sith_warrior.sweeping_slash",
+    "abl.sith_warrior.saber_ward",
+    "abl.sith_warrior.enraged_slash",
+    "abl.flurry.sith_warrior.assault_optimize",
+    "abl.sith_warrior.force_scream",
+    "abl.sith_warrior.shiicho_form",
+    "abl.sith_warrior.force_charge",
+    "abl.sith_warrior.force_camouflage",
+    "abl.sith_warrior.unnatural_might_passive",
+    "abl.sith_warrior.vicious_throw",
+    "abl.sith_warrior.battering_assault",
+    "abl.sith_warrior.drive",
+    "abl.sith_warrior.unleash",
+    "abl.sith_warrior.bloodthirst",
+    "abl.sith_warrior.smash",
+    "abl.sith_warrior.disruption",
+    "abl.sith_warrior.channel_hatred",
+    "tal.sith_warrior.skill.short_fuse",
+    "tal.sith_warrior.skill.utility.brooding",
+    "tal.sith_warrior.skill.utility.cloak_of_carnage",
+    "abl.sith_warrior.berserk",
+    "abl.sith_warrior.skill.fury.furious_defense",
+    "abl.sith_warrior.skill.rage.battle_cry",
+    "abl.sith_warrior.skill.fury.furious_rage",
+    "abl.sith_warrior.skill.rage.furious_strike",
+    "abl.sith_warrior.skill.rage.force_crush",
+    "abl.sith_warrior.skill.fury.shiicho_obliteration",
+    "abl.sith_warrior.skill.fury.frenzy_shiicho",
+    "abl.sith_warrior.skill.rage.raging_burst",
+    "abl.sith_warrior.skill.fury.rout",
+    "abl.sith_warrior.skill.rage.obliterate",
+    "abl.sith_warrior.skill.fury.bloody_slashes",
+    "abl.sith_warrior.skill.fury.destruction",
+    "abl.sith_warrior.skill.fury.force_flagellation",
+    "abl.sith_warrior.skill.fury.gravity_fissure",
+    "abl.sith_warrior.skill.fury.cascading_domination",
+    "tal.sith_warrior.skill.fury.cruelty",
+    "tal.sith_warrior.skill.rage.shiicho_mastery",
+    "tal.sith_warrior.skill.rage.decimate",
+    "tal.sith_warrior.skill.fury.vehemence",
+    "tal.sith_warrior.skill.rage.saber_strength"
+  ],
+  "skill_tree": {
+    "23": {
+      "1": [
+        "abl.sith_warrior.skill.fury.mods.tier2.subjugate"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.fury.mods.tier2.dark_synergy"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.fury.mods.tier2.unrelenting_rage"
+      ]
+    },
+    "27": {
+      "1": [
+        "abl.sith_warrior.skill.mods.tier1.snaring_slash"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.mods.tier1.overwhelming_slashes"
+      ],
+      "3": [
+        "abl.sith_warrior.predation"
+      ]
+    },
+    "39": {
+      "1": [
+        "abl.sith_warrior.skill.fury.mods.tier3.seething_defense"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.fury.mods.tier3.furious_discovery"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.fury.mods.tier3.obliteration"
+      ]
+    },
+    "43": {
+      "1": [
+        "abl.sith_warrior.furious_focus"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.fury.mods.passive.criticality"
+      ],
+      "3": [
+        "abl.sith_warrior.skill.fury.mods.passive.furious_rumination"
+      ]
+    },
+    "51": {
+      "1": [
+        "abl.sith_warrior.skill.utility.inexorable"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.fury.gravity_vortex"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.interloper"
+      ]
+    },
+    "64": {
+      "1": [
+        "abl.sith_warrior.skill.utility.cloak_of_retribution"
+      ],
+      "2": [
+        "tal.sith_warrior.skill.utility.path_carver"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.blood_ward"
+      ]
+    },
+    "68": {
+      "1": [
+        "abl.sith_warrior.force_choke"
+      ],
+      "2": [
+        "abl.sith_warrior.mad_dash"
+      ],
+      "3": [
+        "abl.sith_warrior.undying_rage"
+      ]
+    },
+    "73": {
+      "1": [
+        "abl.sith_warrior.skill.utility.thirst_for_rage"
+      ],
+      "2": [
+        "abl.sith_warrior.skill.utility.interceptor"
+      ],
+      "3": [
+        "tal.sith_warrior.skill.utility.brazen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.jedi_consular.skill.utility.pinning_resolve",
+  "name": "Pinning Resolve",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_stun"
+      }
+    },
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_slow"
+      }
+    },
+    {
+      "name": "STAT_eff_time_duration",
+      "value": 6.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.jedi_consular.force_slow"
+      }
+    }
+  ],
+  "icon": "groundswell.png"
+}

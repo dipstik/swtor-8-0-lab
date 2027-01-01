@@ -1,0 +1,17 @@
+{
+  "fqn": "tal.bounty_hunter.skill.utility.prototype_electro_surge",
+  "name": "Prototype Electro Surge",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_cooldown",
+      "value": -15.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.bounty_hunter.electro_dart"
+      }
+    }
+  ],
+  "icon": "taserjolt.png"
+}

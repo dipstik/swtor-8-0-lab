@@ -1,0 +1,35 @@
+{
+  "fqn": "tal.trooper.skill.gunnery.mods.proficient_gravitation",
+  "name": "Proficient Gravitation",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_casting",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.grav_round"
+      }
+    },
+    {
+      "name": "STAT_abl_cost_energy",
+      "value": -2.0,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.grav_round"
+      }
+    },
+    {
+      "name": "STAT_abl_time_global_cooldown",
+      "value": -0.20000000298023224,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.grav_round"
+      }
+    }
+  ],
+  "icon": "abl_bh_me_tracing_shot.png"
+}

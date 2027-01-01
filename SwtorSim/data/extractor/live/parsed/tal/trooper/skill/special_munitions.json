@@ -1,0 +1,53 @@
+{
+  "fqn": "tal.trooper.skill.special_munitions",
+  "name": "Special Munitions",
+  "tags": [],
+  "stat_changes": [
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.charged_bolts"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.concussive_round"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.gunnery.grav_round"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.skill.assault_specialist.serrated_bolt"
+      }
+    },
+    {
+      "name": "STAT_abl_time_pushback_modifier_percentage",
+      "value": 0.75,
+      "stackable": true,
+      "impact": {
+        "type": "abl",
+        "fqn": "abl.trooper.plasma_grenade"
+      }
+    }
+  ],
+  "icon": "armament2.png"
+}

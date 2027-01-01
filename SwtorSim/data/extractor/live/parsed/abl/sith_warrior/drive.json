@@ -1,0 +1,12 @@
+{
+  "fqn": "abl.sith_warrior.drive",
+  "name": "Drive",
+  "icon": "jediagility.png",
+  "type": "passive",
+  "cooldown": 0.0,
+  "ablIgnoreAlacrity": false,
+  "energy_cost": null,
+  "tags": [],
+  "conditions": null,
+  "effects": []
+}
