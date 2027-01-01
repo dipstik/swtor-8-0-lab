@@ -16,7 +16,7 @@
    Windows may show a SmartScreen prompt because the exe is unsigned: **More info → Run anyway**.
 2. **Build & Sheet**
    - Pick your discipline at the top.
-   - In **8.0 default build — item rating & GCD**, choose **Item rating** (live 8.0 range **352–380**, step 2) and a build: `tank_1.5`, `tank_1.4`, `tank_1.4_zeal`, `tank_1.5_balanced`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.4`, `heal_1.3`, etc. Selecting either dropdown loads the generated build immediately.
+   - In **8.0 default build — item rating & GCD**, choose **Item rating** (**352–412**, step 2; live 8.0 range 352–380, 382–412 are PTS/future ratings) and a build: `tank_1.5`, `tank_1.4`, `tank_1.4_zeal`, `tank_1.5_balanced`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.4`, `heal_1.3`, etc. Selecting either dropdown loads the generated build immediately.
    - Builds are regenerated from the 8.0 item budget at that IR (10 tertiary pieces + 14 augments × 147; armor, Mastery, Endurance, Power and GCD targets scale with IR).
    - Saved/legacy presets remain in **Saved / legacy presets** below the IR controls.
    - Edit gear ratings on the left; the sheet and build analysis update automatically.
@@ -51,7 +51,7 @@
 
 - **Level 85 / update 8.0 only.** All ratings use the 8.0 combat curves (alacrity/accuracy k = 3.2, crit k = 2.41, defense k = 5, shield k = 2.079, absorb k = 2.189; armor DR denominator uses 389.99 × level + 800).
 - **Closed-form models are calibrated approximations, not official game formulas.** DPS manifold calibration: 57 cases across 6 specs + Corruption heal, 300 s Monte Carlo reference runs, mean |error| ~1.0%, median 0.40%, worst ~12.7% (accuracy-floor/proc-cascade cases). Results outside the calibrated range, short burst windows, or unusual rotations can differ more.
-- **Gear reference / IR defaults:** the IR dropdown generates builds from the live 8.0 per-slot budget: IR-380 clean template = 10 tertiary pieces × 848 + 14 augments × 147 = **10,538** tertiary pool (IR 352: 10 × 694 + 2,058 = **8,998**); heavy armor **11,798 → 12,728** across IR 352→380 (medium 9,547 / light 6,742 at 380). The old fixed `DEFAULT_BUILD` upstream blueprint carries 11,903 tertiary, which is not a clean live 380 set; the IR-generated builds use the clean template. Enter your real character-sheet armor on the Build tab if it differs.
+- **Gear reference / IR defaults:** the IR dropdown generates builds from 8.0 item-page anchors (352–412): IR-380 clean template = 10 tertiary pieces × 918 + 14 augments × 147 = **11,238** tertiary pool (IR 352: 10 × 694 + 2,058 = **8,998**; IR 412: 10 × 1,255 + 2,058 = **14,608**). Heavy armor **11,798 → 12,728** across IR 352→380 and **13,791** at IR 412 (medium 9,547 / light 6,742 at 380). Live 8.0 caps at IR 380; 382–412 are PTS/future item data included for future-proofing. The old fixed `DEFAULT_BUILD` upstream blueprint carries 11,903 tertiary; the IR-generated builds use the item-page template. Enter your real character-sheet armor on the Build tab if it differs.
 - **8.0 fixed-stat tank pieces:** 10 pieces always carry Defense 987 + Shield/Absorb 810 (9,870 Defense floor); only the 14 augments (147 each) can hold Crit/Alacrity. 0 Accuracy Rating is 111% in a tank stance (101% base + 10% stance).
 - **Blue descriptions:** tank tree options use hand-written model notes for all 72 options; DPS/heal tree options are auto-summarized from 8.0.0c effect data where available (and say so when not); tactical tooltips are the in-game item text; legendaries use parsed-effect summaries; relics use on-use/on-hit notes.
 

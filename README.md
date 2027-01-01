@@ -55,6 +55,13 @@ anonymized survey (only boss/class/gear/ability rows retained). Parse Compare in
 opens your own saved Parsely HTML file; live-link fetching and a sample parse are disabled.
 `DIST_BUILD` marks the public mode. Packaging scripts fail if sensitive content is found.
 
+## IR-dependent defaults
+
+The Build tab can generate default builds for item ratings **352–412** (step 2; live 8.0 caps at
+380, 382–412 are PTS/future anchors) for `tank_1.5`, `tank_1.4`, `tank_1.4_zeal`,
+`tank_1.5_balanced`, `dps_1.4`, `dps_1.3`, `dps_pvp_1.4`, `heal_1.4`, `heal_1.3` and 1.5 s variants.
+Budgets use 8.0 item-page anchors (clean pool 11,238 at IR 380 and 14,608 at IR 412).
+
 ## Key assumptions
 
 See [`docs/forum_post_8_0_simple.md`](docs/forum_post_8_0_simple.md) for the full

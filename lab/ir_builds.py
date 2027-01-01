@@ -1,21 +1,26 @@
-"""8.0 item-rating-dependent default builds (level 85).
+"""IR-dependent default builds for SWTOR 8.0 item ratings 352-412 (level 85).
 
-The Build tab's default build family is generated from the live 8.0 (Masters of the Force)
-item budget instead of one fixed hard-coded stat block:
+Live 8.0 (Masters of the Force) gear caps at item rating 380.  Ratings 382-412 are present in
+the 8.0 item data / PTS tables and are included so the defaults keep working if the cap rises.
 
-    item rating (IR)  352 .. 380 in steps of 2 (live 8.0 cap = 380)
+Per-piece budgets come from 8.0 item pages (Jedipedia `itm.gen.motf` Kalikoran/Ventura pieces):
+full-budget DPS/heal piece anchors at every observed rating 352..412 (interpolated between
+snapshots), e.g.:
 
-Per-piece budgets are anchored at the in-game 352 Kalikoran values and the IR-380 template
-used by the lab (linear in displayed rating across the live range; quality tiers map to the
-same live upgrade path).  Full set = 12 core slots (2 weapons, 5 full armor, 2 waist/wrists
-with full Mastery + reduced End/Power, earpiece, 2 implants) + 2 relics (End/Power only).
-10 of the core slots carry a tertiary; relics and waist/wrists do not.  Augments are
-14 x 147 (fixed 8.0 tier) at all ratings.
+    IR   Mastery  Endurance  Power  Tertiary
+    352   1383     1727       982    694
+    370   1656     2076      1184    831   (interpolated)
+    380   1829     2295      1311    918   (378/382 interpolation)
+    412   2501     3151      1806   1255
 
-Roles / GCD targets:
-  tank_1.5            max Defense (10 pieces + 14 Defense augments), 1.5 s base GCD
-  tank_1.4            legal 1.4 s route: one tank piece swapped for a DPS piece + 10 alac augments
-                      (Defense drops below the 9,870 floor at IR 380)
+Full set = 10 full-budget core pieces + 2 waist/wrists (full Mastery, reduced End/Power, no
+tertiary) + 2 relics (reduced End/Power only, no tertiary); 10 tertiary pieces + 14 augments
+x 147.  Tank pieces scale from the DPS piece with the 352/412 tank ratios; heavy armor
+reference is linear (352 -> 11,798; 380 -> 12,728; 412 -> 13,791).
+
+Tank/Heal/DPS build keys:
+  tank_1.5            max Defense (10 pieces + 14 Defense augments), base 1.5 s GCD
+  tank_1.4            legal 1.4 s route: one DPS piece swap + alacrity augments (below floor)
   tank_1.4_zeal       5 alac augments (735) + guild Zeal +5% = 1.4 s GCD (1.5 s without Zeal)
   tank_1.5_balanced   Defense floor; all 14 augments split Shield/Absorb
   dps_1.5             Accuracy 110% (2,862), no Alacrity, rest Critical
@@ -30,7 +35,10 @@ from functools import lru_cache
 
 from lab import formulas
 
-IR_CHOICES = tuple(range(352, 381, 2))
+IR_MIN = 352
+IR_MAX = 412
+LIVE_MAX_IR = 380
+IR_CHOICES = tuple(range(IR_MIN, IR_MAX + 1, 2))
 IR_DEFAULT = 380
 
 BUILD_KEYS = (
@@ -54,10 +62,26 @@ N_CORE_TERT = 10          # 2 weapons + 5 armor + earpiece + 2 implants
 N_WAIST = 2               # waist + wrists (full Mastery, reduced End/Power, no tertiary)
 N_RELIC = 2               # End/Power only, no tertiary
 
-
-def _lerp(a, b, ir):
-    t = (float(ir) - 352.0) / (380.0 - 352.0)
-    return a + (b - a) * t
+# Observed 8.0 full-budget DPS/heal piece stats by item rating (Jedipedia item pages).
+# Ratings not in this dict (380, 388, 390, 392, 404, 406, 408, etc.) are linearly interpolated.
+_DPS_ANCHORS = {
+    352: (1383, 1727, 982, 694),
+    358: (1468, 1837, 1046, 737),
+    362: (1529, 1914, 1090, 767),
+    368: (1623, 2034, 1160, 815),
+    374: (1723, 2160, 1233, 865),
+    376: (1758, 2205, 1258, 882),
+    378: (1793, 2249, 1284, 900),
+    382: (1865, 2341, 1337, 936),
+    384: (1903, 2388, 1364, 955),
+    386: (1940, 2436, 1393, 974),
+    394: (2099, 2638, 1510, 1054),
+    398: (2183, 2745, 1571, 1096),
+    402: (2270, 2855, 1635, 1139),
+    410: (2453, 3089, 1770, 1231),
+    412: (2501, 3151, 1806, 1255),
+}
+_ANCHOR_IRS = sorted(_DPS_ANCHORS)
 
 
 def available_irs():
@@ -69,29 +93,43 @@ def validate_ir(ir):
         val = int(round(float(ir)))
     except (TypeError, ValueError) as exc:
         raise ValueError(f"Invalid item rating: {ir!r}") from exc
-    if val < IR_CHOICES[0] or val > IR_CHOICES[-1] or val not in IR_CHOICES:
-        raise ValueError(f"Item rating must be one of {IR_CHOICES[0]}..{IR_CHOICES[-1]} step 2")
+    if val not in IR_CHOICES:
+        raise ValueError(f"Item rating must be an even value {IR_MIN}..{IR_MAX}")
     return val
 
 
-# ---------------------------------------------------------------- per-slot budgets
+def is_live_ir(ir):
+    return validate_ir(ir) <= LIVE_MAX_IR
+
+
+def _dps_piece_tuple(ir):
+    ir = validate_ir(ir)
+    if ir in _DPS_ANCHORS:
+        return _DPS_ANCHORS[ir]
+    lo = max(k for k in _ANCHOR_IRS if k < ir)
+    hi = min(k for k in _ANCHOR_IRS if k > ir)
+    t = (ir - lo) / float(hi - lo)
+    a, b = _DPS_ANCHORS[lo], _DPS_ANCHORS[hi]
+    return tuple(a[i] + (b[i] - a[i]) * t for i in range(4))
+
+
 def full_piece_stats(ir, role="dps"):
     """Stats on a full-budget tertiary piece (weapon, chest/head/legs/hands/feet, ear, implant)."""
     ir = validate_ir(ir)
-    if role == "tank":
-        return {
-            "Mastery": int(round(_lerp(1321, 1618, ir))),
-            "Endurance": int(round(_lerp(1977, 2410, ir))),
-            "Power": 0,
-            "Defense": int(round(_lerp(793, 987, ir))),
-            "Tertiary": int(round(_lerp(661, 810, ir))),
-        }
+    m, e, p, tert = (int(round(v)) for v in _dps_piece_tuple(ir))
+    if role != "tank":
+        return {"Mastery": m, "Endurance": e, "Power": p, "Defense": 0, "Tertiary": tert}
+    t = (ir - IR_MIN) / float(IR_MAX - IR_MIN)
+    r_m = (1321 / 1383) + ((2394 / 2501) - (1321 / 1383)) * t
+    r_e = (1977 / 1727) + ((3586 / 3151) - (1977 / 1727)) * t
+    r_d = (793 / 982) + ((1476 / 1806) - (793 / 982)) * t
+    r_t = (661 / 694) + ((1199 / 1255) - (661 / 694)) * t
     return {
-        "Mastery": int(round(_lerp(1383, 1690, ir))),
-        "Endurance": int(round(_lerp(1727, 2118, ir))),
-        "Power": int(round(_lerp(982, 1208, ir))),
-        "Defense": 0,
-        "Tertiary": int(round(_lerp(694, 848, ir))),
+        "Mastery": int(round(m * r_m)),
+        "Endurance": int(round(e * r_e)),
+        "Power": 0,
+        "Defense": int(round(p * r_d)),
+        "Tertiary": int(round(tert * r_t)),
     }
 
 
@@ -110,14 +148,15 @@ def waist_piece_stats(ir, role="dps"):
 def relic_stats(ir):
     """8.0 relics: reduced Endurance/Power only plus their proc (no tertiary)."""
     ir = validate_ir(ir)
-    return {"Endurance": int(round(_lerp(840, 1152, ir))),
-            "Power": int(round(_lerp(312, 442, ir)))}
+    t = (ir - IR_MIN) / float(IR_MAX - IR_MIN)
+    return {"Endurance": int(round(840 + (1509 - 840) * t)),
+            "Power": int(round(312 + (590 - 312) * t))}
 
 
 def armor_rating(ir):
-    """Heavy 7-slot armor reference at the chosen IR (352 -> 11,798; 380 -> 12,728)."""
+    """Heavy 7-slot armor reference; linear live anchor slope (352: 11,798; 380: 12,728)."""
     ir = validate_ir(ir)
-    return int(round(_lerp(11798, 12728, ir)))
+    return int(round(11798 + (ir - 352) * (12728 - 11798) / 28.0))
 
 
 def primary_stats(ir, role="dps"):
@@ -131,11 +170,11 @@ def primary_stats(ir, role="dps"):
     power = N_CORE_TERT * full["Power"] + N_WAIST * waist["Power"] + N_RELIC * relic["Power"]
     if role == "tank":
         power = 0
-        ftp380 = 9783.0
-        ftp = int(round(ftp380 * full["Mastery"] / 1618.0))
+        m380 = full_piece_stats(380, "tank")["Mastery"]
+        ftp = int(round(9783.0 * full["Mastery"] / m380))
     else:
-        ftp380 = 11740.0
-        ftp = int(round(ftp380 * full["Power"] / 1208.0))
+        p380 = full_piece_stats(380, "dps")["Power"]
+        ftp = int(round(11740.0 * full["Power"] / p380))
     return {"Mastery": int(mastery), "Endurance": int(endurance), "Power": int(power),
             "Force-Tech Power": int(ftp)}
 
@@ -208,6 +247,17 @@ def _split_tank_tertiary(ir, pieces=10, shield_pieces=None):
     return shield_pieces * t, absorb_pieces * t
 
 
+def _gcd_from_key(key):
+    for part in key.split("_"):
+        try:
+            g = float(part)
+        except ValueError:
+            continue
+        if g in (1.4, 1.3, 1.5, 1.2):
+            return g
+    return None
+
+
 def build(ir, key=DEFAULT_BUILD_KEY):
     """Return a normalized-ready build dict for IR + build key."""
     ir = validate_ir(ir)
@@ -217,7 +267,6 @@ def build(ir, key=DEFAULT_BUILD_KEY):
     if key.startswith("tank"):
         b = _base_build(ir, "tank")
         floor = tank_defense_floor(ir)
-        t = tank_piece_tertiary(ir)
         if key == "tank_1.5":
             b["Defense Rating"] = floor + AUG_COUNT * AUG_UNITS
             b["Shield Rating"], b["Absorb Rating"] = _split_tank_tertiary(ir)
@@ -227,12 +276,10 @@ def build(ir, key=DEFAULT_BUILD_KEY):
             b["Shield Rating"] = sh + 7 * AUG_UNITS
             b["Absorb Rating"] = ab + 7 * AUG_UNITS
         elif key == "tank_1.4_zeal":
-            alac = 5 * AUG_UNITS
-            b["Alacrity Rating"] = alac
+            b["Alacrity Rating"] = 5 * AUG_UNITS
             b["Defense Rating"] = floor + (AUG_COUNT - 5) * AUG_UNITS
             b["Shield Rating"], b["Absorb Rating"] = _split_tank_tertiary(ir)
         elif key == "tank_1.4":
-            # One tank tertiary piece swapped for a DPS piece; 10 alacrity augments.
             dps_full = full_piece_stats(ir, "dps")
             tank_full = full_piece_stats(ir, "tank")
             b["Mastery"] += dps_full["Mastery"] - tank_full["Mastery"]
@@ -250,25 +297,9 @@ def build(ir, key=DEFAULT_BUILD_KEY):
     role = "heal" if key.startswith("heal") else "dps"
     b = _base_build(ir, role)
     pool = tertiary_pool(ir, role)
-    if role == "heal":
-        acc = 0
-    else:
-        acc_total = 1.05 if "pvp" in key else 1.10
-        acc = min(pool, accuracy_target(acc_total))
-    gcd = None
-    for part in key.split("_"):
-        try:
-            g = float(part)
-        except ValueError:
-            continue
-        if g in (1.4, 1.3, 1.5):
-            gcd = g
-            break
-    if gcd is None or gcd >= 1.5:
-        alac = 0
-    else:
-        alac_need = alacrity_target(gcd)
-        alac = min(max(0, pool - acc), alac_need)
+    acc = 0 if role == "heal" else min(pool, accuracy_target(1.05 if "pvp" in key else 1.10))
+    gcd = _gcd_from_key(key)
+    alac = 0 if (gcd is None or gcd >= 1.5) else min(max(0, pool - acc), alacrity_target(gcd))
     crit = max(0, pool - acc - alac)
     b["Accuracy Rating"] = int(acc)
     b["Alacrity Rating"] = int(alac)
@@ -311,14 +342,16 @@ def describe(ir, key=DEFAULT_BUILD_KEY):
     ir = validate_ir(ir)
     b = build(ir, key)
     info = build_info(ir, key)
-    parts = [f"IR {ir} · {key} — {info['note']}"]
+    scope = "" if ir <= LIVE_MAX_IR else " (PTS/future rating; live 8.0 cap is 380)"
+    parts = [f"IR {ir}{scope} · {key} — {info['note']}"]
     if key.startswith("tank"):
         parts.append(f"Shield {b['Shield Rating']:,} / Absorb {b['Absorb Rating']:,} / Defense {b['Defense Rating']:,}; "
                      f"Armor {b['Armor Rating']:,}; Accuracy 0 (111% in tank stance)")
         parts.append(f"Mastery {b['Mastery']:,} / End {b['Endurance']:,} / Power {b['Power']:,} / F-T {b['Force-Tech Power']:,}")
     else:
-        pool = tertiary_pool(ir, "heal" if key.startswith("heal") else "dps")
-        per = full_piece_stats(ir, "heal" if key.startswith("heal") else "dps")["Tertiary"]
+        role = "heal" if key.startswith("heal") else "dps"
+        pool = tertiary_pool(ir, role)
+        per = full_piece_stats(ir, role)["Tertiary"]
         parts.append(f"Tertiary pool {pool:,} = 10 × {per:,} pieces + 14 × 147 augments; "
                      f"Mastery {b['Mastery']:,} / End {b['Endurance']:,} / Power {b['Power']:,}")
         if key.startswith("heal"):
