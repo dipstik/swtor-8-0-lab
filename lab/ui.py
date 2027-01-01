@@ -192,7 +192,7 @@ class LabApp(tk.Tk):
         self.my_min = tk.StringVar(value="0")
         self.my_max = tk.StringVar(value="8000")
         self.mn_var = tk.StringVar(value="21")
-        self.pool_on = tk.BooleanVar(value=False)
+        self.pool_on = tk.BooleanVar(value=True)
         self.mute_long_cds_var = tk.BooleanVar(value=True)
         self.man_mode_var = tk.StringVar(value="Closed form")
         self.man_sim_seeds_var = tk.StringVar(value="3")
@@ -209,7 +209,7 @@ class LabApp(tk.Tk):
         }
         self.pool_stat_var = tk.StringVar(value="Accuracy Rating")
         self.pool_total_var = tk.StringVar(value="0")
-        self.pool_pin_on = tk.BooleanVar(value=False)
+        self.pool_pin_on = tk.BooleanVar(value=True)
         self.pool_pin_var = tk.StringVar(value="")
 
         self.tank_vars = {k: tk.StringVar(value=str(v)) for k, _, v in tank.PROFILE_FIELDS}
@@ -800,6 +800,7 @@ class LabApp(tk.Tk):
         self.pool_pin_entry = ttk.Entry(row2, textvariable=self.pool_pin_var, width=8, state="disabled")
         self.pool_pin_entry.pack(side="left", padx=2)
         ttk.Label(row2, text="(X+Y <= pool - pin)").pack(side="left", padx=2)
+        self._on_pool_toggle()
 
         row3 = ttk.Frame(top); row3.pack(fill="x", padx=4, pady=3)
         ttk.Button(row3, text="Build profile (3 ref sims)", command=self._build_manifold_profile).pack(side="left", padx=(0, 6))
