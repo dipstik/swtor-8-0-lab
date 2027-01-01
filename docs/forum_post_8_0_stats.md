@@ -46,6 +46,63 @@ If you want to reproduce a number: the workbench (Build & Sheet, DPS Sim/Manifol
 
 ---
 
+## Definitions & variables
+
+### Gear and general terms
+
+| Term | Meaning |
+|---|---|
+| **IR** | Item Rating — gear tier. Live 8.0 range is **352–380**; this model includes anchors up to **412** (382–412 are PTS/future item data). |
+| **GCD** | Global Cooldown — base **1.5 s**, reduced by Alacrity; instant GCDs round in 0.1 s steps. |
+| **Zeal / Fortune** | Guild set perks: **+5% Alacrity** / **+5% Crit chance**. Off by default; disabled in Master Mode Ops and PvP. |
+| **Tertiary stat** | 8.0 fixed-gear stat line: Crit / Alacrity / Accuracy for DPS and healers; Shield / Absorb on tank pieces. 10 core slots carry one. |
+| **Augment** | 14 sockets; **147 rating** each at the 8.0 tier (or 193 Endurance). |
+| **Armor weight multiplier** | Scales the heavy reference armor to the class weight: Assassin/Shadow light **0.52967**; Juggernaut/Powertech heavy **1.0**. |
+| **Accuracy cap** | **110% total** = **2,862** Accuracy Rating with companion/legacy base (101% at 0). Tank stance adds +10%, so 0 rating = **111%**. |
+| **Alacrity GCD quanta** | 1.4 s = **2,182**; 1.3 s = **5,770**; 1.2 s = **14,376** rating (without Zeal). |
+| **Mastery / Power / F-T Power** | Offensive stats. `Mastery_buffed` includes the class +5% Mastery buff. Force/Tech Power adds to Power for Force/Tech abilities and healing. |
+| **Bonus damage / healing** | Sheet values: bonus damage = `0.20 × Mastery_buffed + 0.23 × Power (+ F-T Power)`; bonus healing = `0.14 × Mastery_buffed + 0.17 × Power (+ 0.17 × F-T Power)`. |
+| **Endurance** | `HP = base HP + 14 × Endurance`. |
+| **Defense / Shield / Absorb** | Defense = chance to avoid M/R attacks; Shield = chance to shield an attack; Absorb = fraction of damage removed when shielded. |
+| **DR** | Damage Reduction — armor DR plus passive/active generic/class DR. |
+| **SHP** | Standard Health Percent — blueprint coefficient (`standard_health_percent_min/max`) multiplied by level-standard healing (`140,160` at level 85) for heals, or standard damage for attacks. |
+| **7 dummy debuffs** | Operation Training Dummy target bundle: Sundered −20% armor; Beat Down/Marked/Vulnerable/Susceptible +5% melee/ranged/Force/Tech taken; Assailable +7% I/E; Overwhelmed +10% AoE. Only Sundered is a general 8.0 boss debuff. |
+| **M/R / F/T / K/E / I/E** | Melee/Ranged, Force/Tech, Kinetic/Energy, Internal/Elemental. |
+
+### DPS and heal model symbols
+
+| Symbol | Meaning |
+|---|---|
+| `DPS(stats)` / `HPS(stats)` | Model output for a stat block. |
+| `X(stats)` | Effective offense scalar: `0.20 × Mastery_buffed + 0.23 × Power`. |
+| `G(stats)` | Relative throughput factor: `(1 + crit_chance × crit_modifier) × hit(accuracy) / T(alacrity)`. |
+| `G / G_ref` | `G` divided by the same value at the reference build — normalizes the model to the calibration point. |
+| `ref` | Reference build used to fit/normalize a profile; `X_ref`, `G_ref`, `DPS_ref`/`HPS_ref` are those values at the reference build. |
+| `A`, `B` | Linear fit of DPS/HPS against `X`: `A = dDPS/dX`, `B = DPS_ref − A × X_ref`. |
+| `T(alacrity)` | Blended time factor: `w × GCD(alac) + (1 − w) × cast_clock(alac)`. |
+| `w` | Alacrity clock weight fitted per spec: `w = 1.0` instant-heavy (pure GCD), `w = 0.0` cast-heavy (smooth cast clock). |
+| `GCD(alac)` / `cast_clock(alac)` | Instant GCD rounded up to 0.1 s / cast-channel clock rounded to 0.01 s in the closed form. |
+| `hit(acc)` | `clamp(acc_total − 0.10, 0, 1)`; the 0.10 is the assumed 10% target defense. |
+| `uniform(shp_min, shp_max)` | Random roll of the ability's SHP coefficient range on each cast. |
+| `healing_power_coefficient` | Ability coefficient multiplying your sheet **bonus healing**. |
+
+### Tank and parse symbols
+
+| Symbol | Meaning |
+|---|---|
+| `boss_dps` | Assumed incoming **pre-mitigation** boss DPS (sample tables use **20,000**). |
+| `squish` | Fraction of incoming pre-mitigation damage that gets through all defenses; `DTPS = boss_dps × squish`. |
+| `DTPS` / `EHP` / `TTL` | Damage taken per second / Effective HP (`health / squish`) / Time to live (`health / DTPS`). |
+| `sigma` (σ) | Standard deviation of `squish` over hit outcomes; `sigma_dtps = boss_dps × sigma`. |
+| `d`, `s`, `a`, `r` | Defense chance, Shield chance, Absorb fraction, Force/Tech resist chance. |
+| `kw_named` / `kw_bland` | Named M/R K/E attacks / basic (bland) M/R K/E swings. Basic swings get an extra 10% defense: `d + 0.10`. |
+| `kf` / `ef` / `ew` / `god` | F/T K/E / F/T I/E / M/R I/E / untyped damage shares. |
+| `fn`, `fb` | Named and basic fractions of the M/R K/E bucket. |
+| `dr`, `dr_k`, `dr_e`, `dr_w`, `dr_f` | Generic DR and per-school DR: K/E, I/E, M/R, Force/Tech. |
+| `p_glance`, `lambda` | Dark Ward glance probability per hit and glance event rate per second (`lambda = hits × p_glance / swing`). |
+| `n_eff`, `d_eff` | Effective Dark Ward charges and duration after Dark Bastion refunds. |
+| **Pre-mitigation estimate** | Recorded damage received divided by the reference-build model squish for that damage bucket. It is a model estimate, not a logged tooltip. |
+
 ## Level-85 base character sheet
 
 From the 8.0 combat curves (`combat_curves.json`), every rating curve uses:
