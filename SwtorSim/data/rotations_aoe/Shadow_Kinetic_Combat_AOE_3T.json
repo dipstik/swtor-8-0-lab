@@ -61,10 +61,6 @@
    "name": "Priority Window 7",
    "pool": [
     {
-     "ability_id": "force_wave",
-     "rules": {}
-    },
-    {
      "ability_id": "project",
      "rules": {
       "caster_has_buff": "Particle Acceleration"

@@ -36,6 +36,10 @@
    "name": "Priority Window 1",
    "pool": [
     {
+     "ability_id": "noxious_knives",
+     "rules": {}
+    },
+    {
      "ability_id": "toxic_haze",
      "rules": {}
     },
@@ -74,7 +78,7 @@
      }
     },
     {
-     "ability_id": "noxious_knives",
+     "ability_id": "rifle_shot",
      "rules": {}
     }
    ]

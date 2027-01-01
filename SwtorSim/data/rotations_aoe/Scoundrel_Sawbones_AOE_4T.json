@@ -36,6 +36,10 @@
    "name": "Priority Window 1",
    "pool": [
     {
+     "ability_id": "lacerating_blast",
+     "rules": {}
+    },
+    {
      "ability_id": "bushwhack",
      "rules": {}
     },
@@ -74,7 +78,7 @@
      }
     },
     {
-     "ability_id": "lacerating_blast",
+     "ability_id": "flurry_of_bolts",
      "rules": {}
     }
    ]

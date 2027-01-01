@@ -44,10 +44,6 @@
    "name": "Window 1",
    "pool": [
     {
-     "ability_id": "smash",
-     "rules": {}
-    },
-    {
      "ability_id": "rupture",
      "rules": {
       "target_doesnt_have_debuff": "Bleeding (Rupture)"

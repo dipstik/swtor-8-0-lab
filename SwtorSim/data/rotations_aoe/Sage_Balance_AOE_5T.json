@@ -24,11 +24,6 @@
    "rules": {}
   },
   {
-   "type": "optional",
-   "ability_id": "forcequake",
-   "rules": {}
-  },
-  {
    "type": "fixed",
    "ability_id": "sever_force"
   },

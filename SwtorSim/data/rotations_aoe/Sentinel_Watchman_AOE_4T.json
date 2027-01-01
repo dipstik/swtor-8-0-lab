@@ -44,10 +44,6 @@
    "name": "Window 1",
    "pool": [
     {
-     "ability_id": "force_sweep",
-     "rules": {}
-    },
-    {
      "ability_id": "cauterize",
      "rules": {
       "target_doesnt_have_debuff": "Burning (Cauterize)"

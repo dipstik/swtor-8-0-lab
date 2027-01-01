@@ -421,11 +421,6 @@
  },
  {
   "type": "optional",
-  "ability_id": "force_wave",
-  "rules": {}
- },
- {
-  "type": "optional",
   "ability_id": "whirling_blow",
   "rules": {}
  }

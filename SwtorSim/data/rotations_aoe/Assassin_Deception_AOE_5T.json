@@ -89,6 +89,10 @@
    "name": "Priority Window 10",
    "pool": [
     {
+     "ability_id": "lacerate",
+     "rules": {}
+    },
+    {
      "ability_id": "voltaic_slash",
      "rules": {
       "caster_buff_remaining": {
@@ -136,7 +140,7 @@
      }
     },
     {
-     "ability_id": "lacerate",
+     "ability_id": "voltaic_slash",
      "rules": {}
     }
    ]

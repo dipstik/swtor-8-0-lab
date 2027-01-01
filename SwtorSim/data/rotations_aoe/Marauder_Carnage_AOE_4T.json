@@ -197,10 +197,6 @@
    "name": "Priority Window 43",
    "pool": [
     {
-     "ability_id": "smash",
-     "rules": {}
-    },
-    {
      "ability_id": "devastating_blast",
      "rules": {
       "caster_buff_stacks": [

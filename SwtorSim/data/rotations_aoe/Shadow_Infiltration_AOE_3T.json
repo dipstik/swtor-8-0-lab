@@ -89,10 +89,6 @@
    "name": "Priority Window 10",
    "pool": [
     {
-     "ability_id": "force_wave",
-     "rules": {}
-    },
-    {
      "ability_id": "clairvoyant_strike",
      "rules": {
       "caster_buff_remaining": {
@@ -140,7 +136,7 @@
      }
     },
     {
-     "ability_id": "whirling_blow",
+     "ability_id": "clairvoyant_strike",
      "rules": {}
     }
    ]

@@ -196,14 +196,6 @@
    "name": "Priority Window 3",
    "pool": [
     {
-     "ability_id": "neural_surge",
-     "rules": {}
-    },
-    {
-     "ability_id": "artillery_blitz",
-     "rules": {}
-    },
-    {
      "ability_id": "stockstrike",
      "rules": {}
     },

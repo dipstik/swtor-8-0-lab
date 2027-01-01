@@ -24,11 +24,6 @@
    "rules": {}
   },
   {
-   "type": "optional",
-   "ability_id": "force_storm",
-   "rules": {}
-  },
-  {
    "type": "fixed",
    "ability_id": "creeping_terror"
   },

@@ -197,10 +197,6 @@
    "name": "Priority Window 43",
    "pool": [
     {
-     "ability_id": "force_sweep",
-     "rules": {}
-    },
-    {
      "ability_id": "clashing_blast",
      "rules": {
       "caster_buff_stacks": [

@@ -69,6 +69,14 @@
      "rules": {}
     },
     {
+     "ability_id": "sweeping_blasters",
+     "rules": {}
+    },
+    {
+     "ability_id": "missile_blast",
+     "rules": {}
+    },
+    {
      "ability_id": "electro_net",
      "rules": {}
     },
@@ -114,11 +122,7 @@
      }
     },
     {
-     "ability_id": "sweeping_blasters",
-     "rules": {}
-    },
-    {
-     "ability_id": "missile_blast",
+     "ability_id": "rapid_shots",
      "rules": {}
     }
    ]

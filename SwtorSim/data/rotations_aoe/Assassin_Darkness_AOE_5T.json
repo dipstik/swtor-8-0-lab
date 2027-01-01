@@ -65,6 +65,10 @@
      "rules": {}
     },
     {
+     "ability_id": "lacerate",
+     "rules": {}
+    },
+    {
      "ability_id": "shock",
      "rules": {
       "caster_has_buff": "Energize"
@@ -115,7 +119,7 @@
      }
     },
     {
-     "ability_id": "lacerate",
+     "ability_id": "thrash",
      "rules": {}
     }
    ]

@@ -65,6 +65,10 @@
      "rules": {}
     },
     {
+     "ability_id": "whirling_blow",
+     "rules": {}
+    },
+    {
      "ability_id": "project",
      "rules": {
       "caster_has_buff": "Particle Acceleration"
@@ -115,7 +119,7 @@
      }
     },
     {
-     "ability_id": "whirling_blow",
+     "ability_id": "double_strike",
      "rules": {}
     }
    ]

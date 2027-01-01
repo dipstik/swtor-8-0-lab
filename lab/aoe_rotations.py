@@ -132,12 +132,24 @@ def _make_entry(m):
 _spec_hint_for_inject = [None]
 
 
-def _inject(doc, missing, targets):
-    """Return a copy of doc with missing AOE entries inserted."""
+def _inject(doc, missing, targets, policy="current"):
+    """Return a copy of doc with missing AOE entries inserted.
+
+    policy: current | no_spam | spam_only | top_all | only:<ability_id>
+    """
     new = deepcopy(doc)
+    if policy.startswith("only:"):
+        want = policy.split(":", 1)[1]
+        missing = [m for m in missing if m.get("id") == want]
     setup = [m for m in missing if _role(m) == "setup"]
     cooldown = [m for m in missing if _role(m) == "cooldown"]
     spam = [m for m in missing if _role(m) == "spam"]
+    if policy == "no_spam":
+        spam = []
+    elif policy == "spam_only":
+        setup, cooldown = [], []
+    elif policy == "top_all":
+        pass  # handled below: all entries go to the top
 
     if isinstance(new, dict) and isinstance(new.get("sequence"), list):
         seq = new["sequence"]
@@ -157,6 +169,9 @@ def _inject(doc, missing, targets):
         pblock, _ = find_priority(seq)
         if pblock is not None:
             pool = list(pblock.get("pool") or [])
+            if policy == "top_all":
+                pblock["pool"] = [_make_entry(m) for m in setup + cooldown + spam] + pool
+                return new
             insert_top = [_make_entry(m) for m in setup + cooldown]
             spam_entries = [_make_entry(m) for m in spam]
             if spam_entries:
@@ -226,7 +241,7 @@ def _inject(doc, missing, targets):
     return new
 
 
-def build_aoe_doc(spec_key, targets, rotation_rel=None, choices=None):
+def build_aoe_doc(spec_key, targets, rotation_rel=None, choices=None, policy="current"):
     """Build the AOE rotation document (returns (doc, info) or (None, info))."""
     try:
         targets = max(2, min(5, int(targets)))
@@ -240,7 +255,7 @@ def build_aoe_doc(spec_key, targets, rotation_rel=None, choices=None):
     existing = _rotation_ids(doc)
     missing = [m for m, est in used if m["id"] not in existing]
     _spec_hint_for_inject[0] = (spec_key or "").replace(" / ", "/")
-    new = _inject(doc, missing, targets)
+    new = _inject(doc, missing, targets, policy=policy)
     # Always keep loop semantics for priority-only docs where the base set loop=true.
     info = {
         "spec": (spec_key or "").replace(" / ", "/"),
@@ -251,19 +266,34 @@ def build_aoe_doc(spec_key, targets, rotation_rel=None, choices=None):
         "already_in_rotation": [m["name"] for m, _e in used if m["id"] in existing],
         "held_aoe": [m["name"] for m, _e in held],
         "fallback": fallback["name"] if fallback else None,
+        "policy": policy,
+        "used_aoe_ids": [m["id"] for m, _e in used],
     }
     return new, info
 
 
-def ensure_rotation(spec_key, targets, rotation_rel=None, choices=None):
-    """Write/refresh the AOE rotation JSON and return its engine-relative path."""
+def aoe_path(spec_key, targets):
     targets = max(2, min(5, int(targets)))
-    doc, info = build_aoe_doc(spec_key, targets, rotation_rel=rotation_rel, choices=choices)
-    if doc is None:
-        return None, info
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     stem = _slug((spec_key or "spec").replace(" / ", "_"))
-    path = OUT_DIR / f"{stem}_AOE_{targets}T.json"
+    return OUT_DIR / f"{stem}_AOE_{targets}T.json"
+
+
+def ensure_rotation(spec_key, targets, rotation_rel=None, choices=None, overwrite=False, policy="current"):
+    """Return the AOE rotation JSON path, generating it only if missing (or overwrite=True).
+
+    Optimized rotations written by aoe_optimizer.write_rotation are preserved by default; UI and
+    analysis paths must not silently replace them with the default heuristic.
+    """
+    targets = max(2, min(5, int(targets)))
+    path = aoe_path(spec_key, targets)
+    if path.is_file() and not overwrite:
+        rel = path.relative_to(ENGINE).as_posix()
+        return rel, {"spec": spec_key, "targets": targets, "path": str(path), "rel": rel,
+                     "existing": True, "policy": "optimized-or-existing"}
+    doc, info = build_aoe_doc(spec_key, targets, rotation_rel=rotation_rel, choices=choices, policy=policy)
+    if doc is None:
+        return None, info
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=1)
     rel = path.relative_to(ENGINE).as_posix()
@@ -272,13 +302,24 @@ def ensure_rotation(spec_key, targets, rotation_rel=None, choices=None):
     return rel, info
 
 
-def ensure_all(choices_by_spec=None):
+def write_rotation(spec_key, targets, doc):
+    """Write an explicit rotation doc as the AOE rotation file for spec/targets."""
+    targets = max(2, min(5, int(targets)))
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    stem = _slug((spec_key or "spec").replace(" / ", "_"))
+    path = OUT_DIR / f"{stem}_AOE_{targets}T.json"
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=1)
+    return path.relative_to(ENGINE).as_posix()
+
+
+def ensure_all(choices_by_spec=None, overwrite=False):
     """Generate AOE 2-5 rotations for every discipline with a base rotation."""
     from lab import codex
     out = []
     for spec in codex.list_specs():
         ch = (choices_by_spec or {}).get(spec["key"])
         for n in (2, 3, 4, 5):
-            rel, info = ensure_rotation(spec["key"], n, choices=ch)
+            rel, info = ensure_rotation(spec["key"], n, choices=ch, overwrite=overwrite)
             out.append((spec["key"], n, rel, info))
     return out

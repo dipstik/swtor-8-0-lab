@@ -421,11 +421,6 @@
  },
  {
   "type": "optional",
-  "ability_id": "overload",
-  "rules": {}
- },
- {
-  "type": "optional",
   "ability_id": "lacerate",
   "rules": {}
  }

@@ -142,7 +142,7 @@
      }
     },
     {
-     "ability_id": "noxious_knives",
+     "ability_id": "rifle_shot",
      "rules": {
       "caster_has_buff": "Experimental Stim"
      }
@@ -237,7 +237,7 @@
      }
     },
     {
-     "ability_id": "noxious_knives",
+     "ability_id": "laceration",
      "rules": {}
     },
     {

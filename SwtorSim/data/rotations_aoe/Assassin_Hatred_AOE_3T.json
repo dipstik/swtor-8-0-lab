@@ -418,10 +418,5 @@
     "rules": {}
    }
   ]
- },
- {
-  "type": "optional",
-  "ability_id": "lacerate",
-  "rules": {}
  }
 ]

@@ -240,10 +240,6 @@
    "name": "Priority Window 30",
    "pool": [
     {
-     "ability_id": "deadly_onslaught",
-     "rules": {}
-    },
-    {
      "ability_id": "scorch",
      "rules": {
       "target_doesnt_have_debuff": "Scorch"
@@ -303,7 +299,7 @@
      }
     },
     {
-     "ability_id": "flame_sweep",
+     "ability_id": "rapid_shots",
      "rules": {}
     }
    ]

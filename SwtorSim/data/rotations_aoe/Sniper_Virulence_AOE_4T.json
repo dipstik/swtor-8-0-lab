@@ -46,11 +46,6 @@
    "type": "loop_anchor"
   },
   {
-   "type": "optional",
-   "ability_id": "suppressive_fire",
-   "rules": {}
-  },
-  {
    "type": "fixed",
    "ability_id": "cull"
   },

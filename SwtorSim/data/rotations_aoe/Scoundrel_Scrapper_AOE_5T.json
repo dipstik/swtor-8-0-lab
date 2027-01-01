@@ -37,6 +37,10 @@
    "name": "Window 1",
    "pool": [
     {
+     "ability_id": "lacerating_blast",
+     "rules": {}
+    },
+    {
      "ability_id": "blood_boiler",
      "rules": {
       "caster_has_buff": "Truculence"
@@ -142,7 +146,7 @@
      }
     },
     {
-     "ability_id": "lacerating_blast",
+     "ability_id": "flurry_of_bolts",
      "rules": {
       "caster_has_buff": "Truculence"
      }
@@ -237,7 +241,7 @@
      }
     },
     {
-     "ability_id": "lacerating_blast",
+     "ability_id": "sucker_punch",
      "rules": {}
     },
     {

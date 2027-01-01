@@ -240,10 +240,6 @@
    "name": "Priority Window 30",
    "pool": [
     {
-     "ability_id": "artillery_blitz",
-     "rules": {}
-    },
-    {
      "ability_id": "plasmatize",
      "rules": {
       "target_doesnt_have_debuff": "Plasmatize"
@@ -303,7 +299,7 @@
      }
     },
     {
-     "ability_id": "explosive_surge",
+     "ability_id": "hammer_shot",
      "rules": {}
     }
    ]

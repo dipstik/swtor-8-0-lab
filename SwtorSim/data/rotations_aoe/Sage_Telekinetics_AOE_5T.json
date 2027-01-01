@@ -87,6 +87,10 @@
      "rules": {}
     },
     {
+     "ability_id": "forcequake",
+     "rules": {}
+    },
+    {
      "ability_id": "weaken_mind",
      "rules": {
       "target_doesnt_have_debuff": "Weaken Mind"
@@ -123,7 +127,7 @@
      }
     },
     {
-     "ability_id": "forcequake",
+     "ability_id": "telekinetic_burst",
      "rules": {}
     }
    ]

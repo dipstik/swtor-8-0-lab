@@ -196,10 +196,6 @@
    "name": "Priority Window 3",
    "pool": [
     {
-     "ability_id": "deadly_onslaught",
-     "rules": {}
-    },
-    {
      "ability_id": "rocket_punch",
      "rules": {}
     },

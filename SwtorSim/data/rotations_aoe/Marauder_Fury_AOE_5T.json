@@ -66,10 +66,6 @@
    "name": "Priority Window 13",
    "pool": [
     {
-     "ability_id": "dual_saber_throw",
-     "rules": {}
-    },
-    {
      "ability_id": "smash",
      "rules": {}
     },

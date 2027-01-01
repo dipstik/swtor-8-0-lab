@@ -240,10 +240,6 @@
    "name": "Priority Window 30",
    "pool": [
     {
-     "ability_id": "neural_surge",
-     "rules": {}
-    },
-    {
      "ability_id": "artillery_blitz",
      "rules": {}
     },
@@ -307,7 +303,7 @@
      }
     },
     {
-     "ability_id": "explosive_surge",
+     "ability_id": "hammer_shot",
      "rules": {}
     }
    ]

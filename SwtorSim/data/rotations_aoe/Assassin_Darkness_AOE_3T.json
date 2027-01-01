@@ -61,10 +61,6 @@
    "name": "Priority Window 7",
    "pool": [
     {
-     "ability_id": "overload",
-     "rules": {}
-    },
-    {
      "ability_id": "shock",
      "rules": {
       "caster_has_buff": "Energize"

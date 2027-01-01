@@ -205,7 +205,7 @@ def _build_config_dict(preset, stats_path_rel, rotation_path, seed, duration):
     return cfg
 
 
-def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbose=False, targets=1):
+def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbose=False, targets=1, ledger=False):
     """Runs one level-85 fight through the engine and returns a metrics summary.
 
     targets > 1 scales primary-AOE ability damage by min(targets, blueprint max_targets) in the
@@ -259,13 +259,42 @@ def run_single(preset, stats, rotation_path=None, seed=42, duration=None, verbos
                 sim.verbose = True
             except Exception:
                 pass
+        recorder = None
+        if ledger:
+            try:
+                from src.swtorsim.cast_timeline import CastTimelineRecorder
+                recorder = CastTimelineRecorder(player).install()
+            except Exception:
+                recorder = None
         sink = io.StringIO()
         if verbose:
             sim.run_timed(duration=float(cfg.duration), target=target)
         else:
             with contextlib.redirect_stdout(sink), contextlib.redirect_stderr(sink):
                 sim.run_timed(duration=float(cfg.duration), target=target)
-        return _summarize(sim, player, targets=targets, aoe_map=aoe_map)
+        res = _summarize(sim, player, targets=targets, aoe_map=aoe_map)
+        if ledger:
+            rows = []
+            if recorder is not None:
+                try:
+                    origin = sim.time_origin() if hasattr(sim, "time_origin") else 0.0
+                    rows = recorder.finalize(origin)
+                except Exception:
+                    rows = getattr(recorder, "rows", []) or []
+            try:
+                from lab import rotation_ledger
+                resource = getattr(player, "resource", None)
+                res["ledger"] = rotation_ledger.summarize_ledger(
+                    rows,
+                    pool_type=getattr(resource, "pool_type", "?"),
+                    max_value=float(getattr(resource, "max_value", 0.0) or 0.0),
+                    duration=float(res.get("duration") or 0.0),
+                    final_value=float(getattr(resource, "current_value", 0.0) or 0.0),
+                    base_regen=float(getattr(resource, "base_regen", 0.0) or 0.0),
+                )
+            except Exception as exc:
+                res["ledger"] = {"error": f"{type(exc).__name__}: {exc}", "casts": 0}
+        return res
     finally:
         os.chdir(prev_cwd)
         for f in (stats_file, cfg_file):

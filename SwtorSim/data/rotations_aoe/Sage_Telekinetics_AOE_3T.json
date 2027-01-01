@@ -83,10 +83,6 @@
    "name": "Priority Window 11",
    "pool": [
     {
-     "ability_id": "force_wave",
-     "rules": {}
-    },
-    {
      "ability_id": "weaken_mind",
      "rules": {
       "target_doesnt_have_debuff": "Weaken Mind"

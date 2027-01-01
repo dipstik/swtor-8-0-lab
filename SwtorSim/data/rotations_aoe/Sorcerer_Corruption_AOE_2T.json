@@ -82,6 +82,10 @@
    "name": "Priority Window 3",
    "pool": [
     {
+     "ability_id": "force_storm",
+     "rules": {}
+    },
+    {
      "ability_id": "affliction",
      "rules": {
       "target_doesnt_have_debuff": "Affliction"
@@ -100,7 +104,7 @@
      "rules": {}
     },
     {
-     "ability_id": "force_storm",
+     "ability_id": "lightning_strike",
      "rules": {}
     }
    ]

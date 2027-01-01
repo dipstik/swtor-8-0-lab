@@ -83,10 +83,6 @@
    "name": "Filler 4 (Copy)",
    "pool": [
     {
-     "ability_id": "fusion_missile",
-     "rules": {}
-    },
-    {
      "ability_id": "missile_blast",
      "rules": {
       "caster_has_buff": "Volatile Warhead"

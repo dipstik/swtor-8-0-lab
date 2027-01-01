@@ -65,6 +65,10 @@
    "name": "Priority Window 9",
    "pool": [
     {
+     "ability_id": "flame_sweep",
+     "rules": {}
+    },
+    {
      "ability_id": "heavy_flamethrower",
      "rules": {}
     },
@@ -103,7 +107,7 @@
      }
     },
     {
-     "ability_id": "flame_sweep",
+     "ability_id": "flame_burst",
      "rules": {}
     }
    ]

@@ -208,10 +208,5 @@
     "lt"
    ]
   }
- },
- {
-  "type": "optional",
-  "ability_id": "force_sweep",
-  "rules": {}
  }
 ]

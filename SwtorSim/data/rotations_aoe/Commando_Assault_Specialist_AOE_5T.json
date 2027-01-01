@@ -87,10 +87,6 @@
      "rules": {}
     },
     {
-     "ability_id": "plasma_grenade",
-     "rules": {}
-    },
-    {
      "ability_id": "explosive_round",
      "rules": {
       "caster_has_buff": "Hyper Assault Rounds"

@@ -81,11 +81,15 @@
    "name": "Priority Window 14",
    "pool": [
     {
+     "ability_id": "suppressive_fire",
+     "rules": {}
+    },
+    {
      "ability_id": "followthrough",
      "rules": {}
     },
     {
-     "ability_id": "suppressive_fire",
+     "ability_id": "snipe",
      "rules": {}
     }
    ]

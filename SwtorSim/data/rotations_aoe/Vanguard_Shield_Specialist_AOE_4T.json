@@ -69,6 +69,10 @@
      "rules": {}
     },
     {
+     "ability_id": "explosive_surge",
+     "rules": {}
+    },
+    {
      "ability_id": "pulse_cannon",
      "rules": {}
     },
@@ -107,7 +111,7 @@
      }
     },
     {
-     "ability_id": "explosive_surge",
+     "ability_id": "ion_pulse",
      "rules": {}
     }
    ]

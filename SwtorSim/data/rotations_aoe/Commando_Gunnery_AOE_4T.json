@@ -73,6 +73,14 @@
      "rules": {}
     },
     {
+     "ability_id": "explosive_round",
+     "rules": {}
+    },
+    {
+     "ability_id": "hail_of_bolts",
+     "rules": {}
+    },
+    {
      "ability_id": "electro_net",
      "rules": {}
     },
@@ -118,11 +126,7 @@
      }
     },
     {
-     "ability_id": "explosive_round",
-     "rules": {}
-    },
-    {
-     "ability_id": "hail_of_bolts",
+     "ability_id": "hammer_shot",
      "rules": {}
     }
    ]

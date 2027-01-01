@@ -86,6 +86,10 @@
      "rules": {}
     },
     {
+     "ability_id": "forcequake",
+     "rules": {}
+    },
+    {
      "ability_id": "weaken_mind",
      "rules": {
       "target_doesnt_have_debuff": "Weaken Mind"
@@ -104,7 +108,7 @@
      "rules": {}
     },
     {
-     "ability_id": "forcequake",
+     "ability_id": "disturbance",
      "rules": {}
     }
    ]

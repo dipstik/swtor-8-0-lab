@@ -80,7 +80,12 @@ def rotation_files_for(spec_path, cls_folder, spec_folder):
     and hand-written rotations live; duplicate filenames keep the shipped entry.
     """
     rot_root = ENGINE / "data" / "rotations"
-    dirs = (rot_root / cls_folder / spec_folder, rot_root / "custom" / cls_folder / spec_folder)
+    spec_variants = [spec_folder]
+    if "_" in spec_folder:
+        spec_variants.append(spec_folder.replace("_", ""))
+    dirs = []
+    for sf in spec_variants:
+        dirs.extend((rot_root / cls_folder / sf, rot_root / "custom" / cls_folder / sf))
     out = []
     seen = set()
     for d in dirs:

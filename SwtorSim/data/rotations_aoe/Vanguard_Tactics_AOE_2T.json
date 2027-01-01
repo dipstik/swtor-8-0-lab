@@ -196,15 +196,11 @@
    "name": "Priority Window 3",
    "pool": [
     {
-     "ability_id": "artillery_blitz",
-     "rules": {}
-    },
-    {
      "ability_id": "stockstrike",
      "rules": {}
     },
     {
-     "ability_id": "explosive_surge",
+     "ability_id": "tactical_surge",
      "rules": {}
     }
    ]

@@ -26,6 +26,10 @@ Windows SmartScreen may ask you to confirm.
   rotations** for all 48 disciplines auto-selected when Targets > 1.
 - All 48 disciplines have a rotation (Vanguard / Shield Specialist is mirrored from Powertech /
   Shield Tech); resizable panes; spec-aware Build analysis.
+- **Optimized AOE rotations**: candidates per discipline/target count are scored with the engine
+  resource ledger (DPS, resource headroom, low-resource casts, stalls); the best candidate is
+  shipped for 2-5 targets. `tools/rotation_ledger.py` and `tools/optimize_aoe_rotations.py`
+  expose the ledger and optimizer for custom loadouts.
 
 ## Run from source
 
