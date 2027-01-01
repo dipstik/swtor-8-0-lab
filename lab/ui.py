@@ -16,7 +16,7 @@ from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.ticker import FuncFormatter
 
-from lab import builds, codex, simcore, manifold, tank, gear_pool, heal_model, parse_ingest, parse_compare, parsely_fetch, hp_track, spec_builds, gear_targets, rotation_logic, loadout, sim_manifold, build_report, boss_table, descriptions, dist_info
+from lab import builds, codex, simcore, manifold, tank, gear_pool, heal_model, parse_ingest, parse_compare, parsely_fetch, hp_track, spec_builds, gear_targets, rotation_logic, loadout, sim_manifold, build_report, boss_table, descriptions, dist_info, ir_builds
 from lab.formulas import sheet_from_build, format_sheet
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -132,7 +132,9 @@ class LabApp(tk.Tk):
         except Exception:
             pass
 
-        self.build = builds.normalize_build(builds.DEFAULT_BUILD)
+        self.ir = ir_builds.IR_DEFAULT
+        self.ir_key = ir_builds.DEFAULT_BUILD_KEY
+        self.build = builds.normalize_build(ir_builds.build(self.ir, self.ir_key))
         self.specs = codex.list_specs()
         self.spec_by_key = {s["key"]: s for s in self.specs}
         self.rotation_map = {}
@@ -164,6 +166,9 @@ class LabApp(tk.Tk):
         self.build_vars["Base HP"] = tk.StringVar(value=str(int(self.build.get("Base HP", 109482))))
 
         self.preset_var = tk.StringVar(value="")
+        self.ir_var = tk.StringVar(value=str(ir_builds.IR_DEFAULT))
+        self.ir_build_var = tk.StringVar(value=ir_builds.DEFAULT_BUILD_KEY)
+        self.ir_desc_var = tk.StringVar(value=ir_builds.describe(ir_builds.IR_DEFAULT, ir_builds.DEFAULT_BUILD_KEY))
         self.spec_var = tk.StringVar(value="")
         self.rot_var = tk.StringVar(value="")
         self.preset_info_var = tk.StringVar(value="")
@@ -451,7 +456,8 @@ class LabApp(tk.Tk):
             label = self.preset_var.get()
             b = dict(getattr(self, "build", {}) or {})
             if not label:
-                label = "Current build"
+                self.preset_desc_var.set("")
+                return
             self.preset_desc_var.set(descriptions.describe_build(label, b))
         except Exception:
             self.preset_desc_var.set("")
@@ -552,7 +558,23 @@ class LabApp(tk.Tk):
         left = ttk.Frame(f); left.pack(side="left", fill="y", padx=8, pady=8)
         right = ttk.Frame(f); right.pack(side="left", fill="both", expand=True, padx=8, pady=8)
 
-        top = ttk.LabelFrame(left, text="Preset build")
+        ir_frame = ttk.LabelFrame(left, text="8.0 default build — item rating & GCD")
+        ir_frame.pack(fill="x", pady=(0, 6))
+        irrow = ttk.Frame(ir_frame); irrow.pack(fill="x", padx=4, pady=(4, 2))
+        ttk.Label(irrow, text="Item rating:").pack(side="left")
+        self.ir_combo = ttk.Combobox(irrow, textvariable=self.ir_var, state="readonly", width=6,
+                                     values=[str(x) for x in ir_builds.IR_CHOICES])
+        self.ir_combo.pack(side="left", padx=(2, 8))
+        self.ir_combo.bind("<<ComboboxSelected>>", lambda e: self._load_ir_build())
+        ttk.Label(irrow, text="Build:").pack(side="left")
+        self.ir_build_combo = ttk.Combobox(irrow, textvariable=self.ir_build_var, state="readonly", width=15,
+                                           values=list(ir_builds.BUILD_KEYS))
+        self.ir_build_combo.pack(side="left", padx=(2, 4))
+        self.ir_build_combo.bind("<<ComboboxSelected>>", lambda e: self._load_ir_build())
+        ttk.Label(ir_frame, textvariable=self.ir_desc_var, foreground="#1f5fa8", wraplength=340,
+                  justify="left").pack(fill="x", padx=6, pady=(0, 4))
+
+        top = ttk.LabelFrame(left, text="Saved / legacy presets")
         top.pack(fill="x", pady=(0, 6))
         prow = ttk.Frame(top); prow.pack(fill="x", padx=4, pady=(4, 2))
         self.preset_combo = ttk.Combobox(prow, textvariable=self.preset_var, state="readonly", width=24,
@@ -561,9 +583,6 @@ class LabApp(tk.Tk):
         self._preset_paths = {p[0]: p[1] for p in builds.list_presets()}
         ttk.Button(prow, text="Load", command=self._load_preset).pack(side="left", padx=2)
         ttk.Button(prow, text="Save...", command=self._save_build).pack(side="left", padx=2)
-        drow = ttk.Frame(top); drow.pack(fill="x", padx=4, pady=(0, 4))
-        ttk.Button(drow, text="Tank default", command=self._apply_tank_default).pack(side="left", padx=(0, 4))
-        ttk.Button(drow, text="Heal default (0 accuracy)", command=self._apply_heal_default).pack(side="left", padx=(0, 4))
         ttk.Label(top, textvariable=self.preset_desc_var, foreground="#1f5fa8", wraplength=360,
                   justify="left").pack(fill="x", padx=6, pady=(0, 4))
 
@@ -1136,19 +1155,35 @@ class LabApp(tk.Tk):
         self._fill_pool()
         self._update_preset_desc()
 
-    def _apply_tank_default(self):
+    def _load_ir_build(self):
+        try:
+            ir = ir_builds.validate_ir(self.ir_var.get())
+            key = self.ir_build_var.get()
+            b = ir_builds.build(ir, key)
+            desc = ir_builds.describe(ir, key)
+        except Exception as exc:
+            messagebox.showerror("IR default build", str(exc))
+            return
+        self.ir = ir
+        self.ir_key = key
+        self.ir_var.set(str(ir))
+        self.ir_build_var.set(key)
+        self._gp_applied_power = 0
         self._gear_applied_endurance = 0
         self._gear_applied_dps = {"Power": 0, "Critical Rating": 0, "Alacrity Rating": 0}
-        self.preset_var.set("Lab: tank (L85)")
-        self._apply_build(builds.TANK_BUILD)
+        self.preset_var.set("")
+        self._apply_build(b)
+        self.preset_desc_var.set("")
+        self.ir_desc_var.set(desc)
+        self.status_var.set(f"Loaded {ir} IR default build: {key}")
+
+    def _apply_tank_default(self):
+        self.ir_build_var.set("tank_1.5")
+        self._load_ir_build()
 
     def _apply_heal_default(self):
-        self._gear_applied_endurance = 0
-        self._gear_applied_dps = {"Power": 0, "Critical Rating": 0, "Alacrity Rating": 0}
-        self._gp_applied_power = 0
-        self.preset_var.set("Lab: Heal_NoAccuracy")
-        self._apply_build(builds.HEAL_BUILD)
-        self.status_var.set("Loaded Heal default (0 Accuracy Rating; Crit 5,824 / Alacrity 6,079)")
+        self.ir_build_var.set("heal_1.3")
+        self._load_ir_build()
 
     def _load_preset(self):
         label = self.preset_var.get()
@@ -1160,6 +1195,7 @@ class LabApp(tk.Tk):
             self._gp_applied_power = 0
             self._gear_applied_endurance = 0
             self._apply_build(data)
+            self.ir_desc_var.set("Legacy / saved preset loaded — select an IR build above to regenerate from 8.0 item budgets.")
             self.status_var.set(f"Loaded preset: {label}")
         except Exception as exc:
             messagebox.showerror("Load preset", str(exc))
