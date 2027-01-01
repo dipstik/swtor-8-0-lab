@@ -3,7 +3,7 @@ plus the distinct tank states they resolve to.
 
 For each spec, every combination of tree options is resolved through
 spec_builds.tank_profile_from_build() (option deltas vs the column-1 baseline) and evaluated with
-tank.dtps() on builds.TANK_BUILD and the default fight profile (20k boss, 75% melee, no raid
+tank.dtps() on builds.TANK_BUILD and the default fight profile (60k boss, 75% melee, no raid
 cooldowns).  Outputs under docs/build_catalog/:
   <folder>_<spec>.csv          6,561 rows: L23..L73, state, dtps, ttl, squish, ehp, health, sigma
   <folder>_<spec>_states.json  distinct states: id, label, overrides, metrics
@@ -128,7 +128,7 @@ def build_catalog(spec_key, build=None, fight_profile=None, out_dir=OUT, verbose
 def build_all(out_dir=OUT):
     os.makedirs(out_dir, exist_ok=True)
     index = {"generated": time.strftime("%Y-%m-%d %H:%M:%S"), "build": "8.0 TANK_BUILD (LV 85)",
-             "fight_profile": "default: 20k boss, 75% melee (kw_bland 0.75, kf 0.15, ef 0.10)",
+             "fight_profile": "default: 60k boss, 75% melee (kw_bland 0.75, kf 0.15, ef 0.10)",
              "model_params": MODEL_PARAMS, "specs": {}}
     for key in TANK_SPECS:
         res = build_catalog(key, out_dir=out_dir)
